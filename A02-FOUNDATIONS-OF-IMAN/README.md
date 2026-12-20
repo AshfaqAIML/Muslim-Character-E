@@ -15,11 +15,11 @@ A01 owns the devotional and introductory treatment of knowing Allah, Tawheed, se
 
 ## English-edition production
 
-**Status: In progress — 2 / 12 chapters.**
+**Status: In progress — 3 / 12 chapters.**
 
-Chapters 01–02 have initial English editorial packages: each includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 03–12 do not yet have English chapter packages.
+Chapters 01–03 have initial English editorial packages: each includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 04–12 do not yet have English chapter packages.
 
-The English Chapter 01 and Chapter 02 manuscripts are educational adaptations composed from the existing Urdu-first master drafts and A02 course architecture. They are not word-for-word translations of religious texts. No Qur'anic or Hadith wording or unapproved translation is reproduced. The edition's open translation decision ED-03 and the master A02 printed-source lock remain unresolved.
+The English Chapter 01–03 manuscripts are educational adaptations composed from the existing Urdu-first master drafts and A02 course architecture. They are not word-for-word translations of religious texts. No Qur'anic or Hadith wording or unapproved translation is reproduced. The edition's open translation decision ED-03 and the master A02 printed-source lock remain unresolved.
 
 ## Chapter sequence
 
@@ -27,7 +27,7 @@ The English Chapter 01 and Chapter 02 manuscripts are educational adaptations co
 |---:|---|---|
 | 01 | What Is Iman? | Initial editorial package — pending scholarly review |
 | 02 | Belief in Allah | Initial editorial package — pending scholarly review |
-| 03 | Belief in the Angels | Not yet started |
+| 03 | Belief in the Angels | Initial editorial package — pending scholarly review |
 | 04 | Belief in the Revealed Books | Not yet started |
 | 05 | Belief in the Prophets and Messengers | Not yet started |
 | 06 | Why Did Humanity Need Prophethood? | Not yet started |
@@ -47,6 +47,6 @@ The English Chapter 01 and Chapter 02 manuscripts are educational adaptations co
 
 ## Review and publication status
 
-Chapters 01–02 have preliminary source registers. For Chapter 02, the Qur'anic and Hadith online locators are recorded as LOCATOR-CHECKED in master Batch 01; printed Mushaf and Kanz-ul-Iman collation, printed Hadith checks, specialist Aqeedah review, Qur'an/Tafsir review, Hadith review, educational review, English language review, accessibility review and safeguarding review remain pending. No part of this course is described as scholar-approved or published.
+Chapters 01–03 have preliminary source registers. For Chapters 02–03, Qur'anic and Hadith online locators are recorded as LOCATOR-CHECKED in master Batch 01; printed Mushaf and Kanz-ul-Iman collation, printed Hadith checks, specialist Aqeedah review, Qur'an/Tafsir review, Hadith review, educational review, English language review, accessibility review and safeguarding review remain pending. No part of this course is described as scholar-approved or published.
 
-**Master snapshot mirrored:** `6e66cd6ec19bf43cc146b9a8ee5c22b3fb685513` (20 December 2026). The Urdu-first master remains the controlling source if the repositories diverge.
+**Master snapshot mirrored:** `a88fa04467bdf6a69f6fcbd7c0600c12145cfffe` (20 December 2026). The Urdu-first master remains the controlling source if the repositories diverge.

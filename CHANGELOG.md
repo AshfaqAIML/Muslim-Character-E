@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (twelfth delivery) — A02 Volume I: English Chapter 03
+
+- Added the third English editorial package for **A02 — The Foundations of Iman, Chapter 03: Belief in the Angels**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (source-based learning map; responsibilities source guide).
+- Composed an English educational adaptation from the Urdu-first master manuscript and A02 course architecture. Preserved the eight learning objectives and section sequence, including the creation and characteristics of angels, the account of Adam and Iblis, Jibril and revelation, recording angels, the Angel of Death, gatherings of remembrance, practical impact and source-cautious learning about the unseen.
+- **Source and safeguarding safeguards:** The eleven Qur'anic and four Hadith locators are recorded as LOCATOR-CHECKED in master Batch 01; printed Mushaf, Kanz-ul-Iman and Hadith-edition collation remain pending. No Arabic scripture, Hadith wording or unapproved translation is reproduced. Iblis is correctly identified as one of the jinn (Al-Kahf 18:50), the Angel of Death is identified by the Qur'anic title in As-Sajdah 32:11 without supplying a personal name, and the narration context for Sahih Muslim 2700a is preserved. The Bukhari 4857 report is a guided-study reference only and is not depicted. No angel is illustrated; no unsupported names, duties or physical descriptions are invented.
+- Updated the A02 Volume I chapter index, A02 course landing page, English progress dashboard, course status ledger, root README and changelog. A02 now has 3 of 12 initial English editorial packages. All printed-source, scholarly, educational, language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (eleventh delivery) — A02 Volume I: English Chapter 02
 
 - Added the second English editorial package for **A02 — The Foundations of Iman, Chapter 02: Belief in Allah**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (five foundations of belief in Allah; belief to everyday conduct).

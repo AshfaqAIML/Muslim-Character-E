@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Angel Responsibilities: A Source-Led Study Guide</title>
+  <desc id="desc">A non-depictive study chart with five text panels naming responsibilities established in the chapter's references: Jibril and revelation, recording guardians and deeds, the Angel of Death and taking souls, angels appointed over the Fire, and angels surrounding gatherings of remembrance. A bottom note cautions that the sources do not establish every popular name or detail. No angel or unseen being is depicted.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f3ea"/><stop offset="1" stop-color="#e7eee8"/></linearGradient>
+    <style>
+      .head{font:700 42px Georgia,serif;fill:#183b35}.sub{font:20px Arial,sans-serif;fill:#536960}
+      .cardhead{font:700 21px Arial,sans-serif;fill:#183b35}.body{font:17px Arial,sans-serif;fill:#52645b}
+      .ref{font:700 15px Arial,sans-serif;fill:#96754d}.card{fill:#fffdf8;stroke:#b3c7ba;stroke-width:2}
+      .num{font:700 18px Arial,sans-serif;fill:#fff}
+    </style>
+  </defs>
+  <rect width="1400" height="1000" rx="28" fill="url(#bg)"/>
+  <text x="700" y="70" text-anchor="middle" class="head">Responsibilities Assigned to Angels</text>
+  <text x="700" y="110" text-anchor="middle" class="sub">A source-led study guide · not an exhaustive list of every duty</text>
+
+  <g>
+    <rect x="85" y="165" width="580" height="180" rx="22" class="card"/>
+    <circle cx="135" cy="215" r="25" fill="#477d68"/><text x="135" y="221" class="num" text-anchor="middle">1</text>
+    <text x="180" y="222" class="cardhead">Jibril — bringing revelation</text>
+    <text x="125" y="275" class="body">The Qur'an refers to the Trustworthy Spirit</text>
+    <text x="125" y="303" class="body">bringing revelation to the Prophet's heart.</text>
+    <text x="125" y="330" class="ref">Ash-Shu'ara 26:193–194 · Al-Baqarah 2:97</text>
+
+    <rect x="735" y="165" width="580" height="180" rx="22" class="card"/>
+    <circle cx="785" cy="215" r="25" fill="#5c7959"/><text x="785" y="221" class="num" text-anchor="middle">2</text>
+    <text x="830" y="222" class="cardhead">Recording guardians</text>
+    <text x="775" y="275" class="body">The Qur'an refers to honourable recorders</text>
+    <text x="775" y="303" class="body">and the recording of words and deeds.</text>
+    <text x="775" y="330" class="ref">Al-Infitar 82:10–12 · Qaf 50:17–18</text>
+
+    <rect x="85" y="390" width="580" height="180" rx="22" class="card"/>
+    <circle cx="135" cy="440" r="25" fill="#96754d"/><text x="135" y="446" class="num" text-anchor="middle">3</text>
+    <text x="180" y="447" class="cardhead">Angel of Death</text>
+    <text x="125" y="500" class="body">The Qur'an uses this title for the angel</text>
+    <text x="125" y="528" class="body">assigned to take souls.</text>
+    <text x="125" y="555" class="ref">As-Sajdah 32:11</text>
+
+    <rect x="735" y="390" width="580" height="180" rx="22" class="card"/>
+    <circle cx="785" cy="440" r="25" fill="#477d68"/><text x="785" y="446" class="num" text-anchor="middle">4</text>
+    <text x="830" y="447" class="cardhead">Angels appointed over the Fire</text>
+    <text x="775" y="500" class="body">The cited verse describes angels who</text>
+    <text x="775" y="528" class="body">carry out the commands they receive.</text>
+    <text x="775" y="555" class="ref">At-Tahrim 66:6</text>
+
+    <rect x="410" y="615" width="580" height="180" rx="22" class="card"/>
+    <circle cx="460" cy="665" r="25" fill="#5c7959"/><text x="460" y="671" class="num" text-anchor="middle">5</text>
+    <text x="505" y="672" class="cardhead">Gatherings of remembrance</text>
+    <text x="450" y="725" class="body">A Hadith describes angels surrounding</text>
+    <text x="450" y="753" class="body">people who gather to remember Allah.</text>
+    <text x="450" y="780" class="ref">Sahih Muslim 2700a</text>
+  </g>
+
+  <rect x="95" y="835" width="1210" height="100" rx="20" fill="#f0e8d9" stroke="#d6c3a8" stroke-width="2"/>
+  <text x="700" y="875" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#183b35">What these references do not give us</text>
+  <text x="700" y="908" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#6b5a46">They do not establish every popular name, every task or the unseen form of any angel. Do not invent extra details.</text>
+  <text x="700" y="975" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#6b5a46">Original text-only reference chart · no angel or unseen being depicted.</text>
+</svg>

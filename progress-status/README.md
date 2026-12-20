@@ -36,7 +36,7 @@ remains **In progress** or **Draft completed**.
 | Workstream | Status | Evidence and next gate |
 |---|---|---|
 | Outline baseline | **Complete — 41 / 41** | One `chapters_outline.md` planning document per course folder (A01–A08, B01–B06, C01–C07, D01–D08, E01–E07, YE-01–YE-05), no sharing between courses. Next gate: the master project's pending curriculum decisions (D-01…D-06) remain with the curriculum owner. |
-| English manuscripts | **In progress — A01: 10 / 10; A02: 2 / 12 chapters** | A01 Volume I has ten initial English editorial packages; all await scholarly review. A02 Volume I has initial English packages for Chapters 01–02 (manuscript, teacher key, preliminary source register and two non-depictive SVGs each); Chapters 03–12 are not yet started in English. A02 references are online-locator-checked where stated in its master Batch 01, but printed-source collation, translation approval and qualified Aqeedah, Qur'an/Tafsir, Hadith, educational, editorial, accessibility and safeguarding reviews remain pending. No Qur'anic or Hadith text is quoted verbatim. |
+| English manuscripts | **In progress — A01: 10 / 10; A02: 3 / 12 chapters** | A01 Volume I has ten initial English editorial packages; all await scholarly review. A02 Volume I has initial English packages for Chapters 01–03 (manuscript, teacher key, preliminary source register and two non-depictive SVGs each); Chapters 04–12 are not yet started in English. A02 references are online-locator-checked where stated in its master Batch 01, but printed-source collation, translation approval and qualified Aqeedah, Qur'an/Tafsir, Hadith, educational, editorial, accessibility and safeguarding reviews remain pending. No Qur'anic or Hadith text is quoted verbatim. |
 | Religious-text translation | **Not started** | Charter constraint: Qur'anic and Hadith Arabic is carried verbatim; English renderings only from approved published translations, with attribution, under qualified scholarly review. Religious texts are never machine-translated. |
 | Reviews | **None recorded** | No scholarly, educational, editorial, accessibility or safeguarding review has begun in this edition. |
 | Web platform | **Not started** | This repository holds no website. The master platform's multilingual phase (its Phase 12) is not started. |
@@ -45,7 +45,7 @@ remains **In progress** or **Draft completed**.
 ## English course production detail
 
 | A01 | **10 / 10 initial packages** | Complete initial English package set; all ten chapters pending scholarly review. |
-| A02 | **2 / 12 initial packages** | Chapters 01–02 package sets created; Chapters 03–12 not yet started in English. Online locator checks are not printed-source or scholarly approval. |
+| A02 | **3 / 12 initial packages** | Chapters 01–03 package sets created; Chapters 04–12 not yet started in English. Online locator checks are not printed-source or scholarly approval. |
 
 ## Outline coverage by school
 

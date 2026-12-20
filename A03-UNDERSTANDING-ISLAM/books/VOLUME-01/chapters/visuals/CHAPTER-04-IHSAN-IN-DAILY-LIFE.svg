@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Ihsan in daily life</title>
+  <desc id="desc">An accessible, text-only educational infographic showing four settings for practising Ihsan: worship with attention and sincerity; study and work with honesty and care; relationships with justice and kindness; and self-correction with hope and responsibility. It states that good intention does not justify a harmful method, and Ihsan does not require abandoning rights.</desc>
+  <rect x="24" y="24" width="1152" height="772" rx="28" fill="#f7f8fa" stroke="#25384a" stroke-width="3"/>
+  <text x="600" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#172536">Ihsan in Daily Life</text>
+  <text x="600" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4a5a6a">Awareness, sincerity, care and responsible action</text>
+  <rect x="365" y="158" width="470" height="86" rx="18" fill="#18364e"/>
+  <text x="600" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">REMEMBER ALLAH</text>
+  <text x="600" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#e7eef4">Let awareness guide your purpose and conduct.</text>
+  <path d="M600 244 V278 M600 278 H300 V315 M600 278 V315 M600 278 H900 V315" fill="none" stroke="#8b9aa5" stroke-width="3" stroke-linecap="round"/>
+  <rect x="76" y="315" width="500" height="174" rx="20" fill="#e8eef7" stroke="#45658c" stroke-width="2.5"/>
+  <circle cx="125" cy="362" r="27" fill="#29466c"/>
+  <text x="125" y="370" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">1</text>
+  <text x="170" y="368" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#29466c">WORSHIP</text>
+  <text x="112" y="420" font-family="Arial, sans-serif" font-size="18" fill="#263445">Attention · sincerity · learning</text>
+  <text x="112" y="451" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Return attention gently when distracted.</text>
+  <rect x="624" y="315" width="500" height="174" rx="20" fill="#e9f2ec" stroke="#477657" stroke-width="2.5"/>
+  <circle cx="673" cy="362" r="27" fill="#28563a"/>
+  <text x="673" y="370" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">2</text>
+  <text x="718" y="368" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#28563a">STUDY AND WORK</text>
+  <text x="660" y="420" font-family="Arial, sans-serif" font-size="18" fill="#263445">Honesty · care · responsibility</text>
+  <text x="660" y="451" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Do your share and correct avoidable errors.</text>
+  <rect x="76" y="525" width="500" height="174" rx="20" fill="#f5eee2" stroke="#8b6c35" stroke-width="2.5"/>
+  <circle cx="125" cy="572" r="27" fill="#5b4520"/>
+  <text x="125" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">3</text>
+  <text x="170" y="578" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#5b4520">RELATIONSHIPS</text>
+  <text x="112" y="630" font-family="Arial, sans-serif" font-size="18" fill="#263445">Justice · kindness · respect for rights</text>
+  <text x="112" y="661" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Be fair; do not humiliate or harm.</text>
+  <rect x="624" y="525" width="500" height="174" rx="20" fill="#f1eaf6" stroke="#80618e" stroke-width="2.5"/>
+  <circle cx="673" cy="572" r="27" fill="#59416a"/>
+  <text x="673" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">4</text>
+  <text x="718" y="578" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#59416a">SELF-CORRECTION</text>
+  <text x="660" y="630" font-family="Arial, sans-serif" font-size="18" fill="#263445">Hope · repentance · steady improvement</text>
+  <text x="660" y="661" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Learn from a mistake and make amends.</text>
+  <rect x="112" y="730" width="976" height="42" rx="11" fill="#edf1f4" stroke="#c2ccd4" stroke-width="1.5"/>
+  <text x="600" y="757" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Good intention does not justify harm · Ihsan does not require abandoning rights.</text>
+</svg>

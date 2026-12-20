@@ -2,120 +2,107 @@
 
 **Chapter:** Introduction to Qira'at  
 **Register status:** Preliminary research register. No item is marked VERIFIED.  
-**Controlling source:** A04 Chapter 08 outline and course source framework in the Urdu-first master repository.  
-**Verification standard:** Religious reports and scholarly claims must be checked in the selected printed editions and reviewed by a qualified Qira'at scholar. Online research pages and abstracts are discovery aids; they do not replace the actual primary works.
+**Controlling sources:** A04 Chapter 08 outline in the Urdu-first master repository; consolidated A04 chapter outline; Source Verification Policy and Islamic Source and Scholarly Reference Framework.  
+**Verification standard:** Qur'anic locators must be collated against the selected printed Mushaf and approved translation. Hadith must be checked against the selected printed edition and appropriate commentary. Classical and academic sources require exact bibliographic collation. Qira'at terminology, criteria and reader lists require specialist review.
 
-## Claim and source map
+## Scope and claim map
 
-| Claim / teaching purpose | Source lead | What it supports | Status / limitation |
+| Claim / topic | Intended evidence | Intended use | Status / limitation |
 |---|---|---|---|
-| Qira'at are recognised transmitted modes of recitation | Ibn al-Jazari, *Al-Nashr*; Mustafa A. Shah, “Qirā’āt”; Yousef Wahb, 2022/2026 updated paper | Qira'at terminology, transmission and later formalisation | Online/metadata check; classical text and full source collation pending |
-| Seven readers associated with Ibn Mujahid | Ibn Mujahid, *Kitab al-Sab'ah*; Claude Gilliot, *The Cambridge Companion to the Qur'an* chapter | Seven-reader list and two famous transmitters for each | Secondary scholarly locators checked; edition and full scholarly review pending |
-| Ten canonical readers | Ibn al-Jazari, *Al-Nashr fi al-Qira'at al-'Ashr*; Cambridge Companion; Diyanet textbook | Three additions (Abu Ja'far, Ya'qub, Khalaf) and ten-reader framework | Online locator checked; full printed-source collation pending |
-| Three authenticity conditions | Ibn al-Jazari, *Al-Nashr*; Mustafa A. Shah, Brill Reference “Qirā’āt”; Yaqeen Institute paper | Sound chain, Uthmanic rasm and valid Arabic | Introductory summary; technical debate about transmission criteria requires specialist review |
-| Difference between seven Qira'at and seven Ahruf | Sahih al-Bukhari 4992; Claude Gilliot; SeekersGuidance 2023/2024; Yaqeen Institute | The Hadith report about Ahruf and the later history of Ibn Mujahid's seven | Hadith digital locator checked; meaning of Ahruf has multiple scholarly explanations |
-| Hafs from Asim and other current Riwayat | Fred Leemhuis, Cambridge Companion chapter; Yousef Wahb, Yaqeen Institute, updated 11 Dec 2026 | Hafs's broad spread; Nafi' through Warsh/Qalun in some North/West African regions; geographic variation over time | Historical explanation of current dominance remains complex; do not attribute it to one unsupported cause |
-| Difference between Qira'at and Tajwid | Ayman Abdullah Hamid Habis, PhD thesis, University of Edinburgh (1998); classical Tajwid manuals | Qira'at as transmitted reading systems vs Tajwid as correct performance of a reading | Academic thesis identified; classical manuals and applied teaching require specialist review |
-
-## Hadith locator
-
-Only one Hadith locator is included. It is used to identify the report about the seven Ahruf and to explain why the seven Ahruf should not be equated with the seven readers selected centuries later. No Arabic or translation wording is reproduced in the manuscript.
-
-| ID | Collection and locator | Narrator | Intended use | Verification status |
-|---|---|---|---|---|
-| H-A04-C08-01 | Sahih al-Bukhari, Kitab Fada'il al-Qur'an, chapter “The Qur'an was revealed to be recited in seven different ways”, Hadith 4992 (Sunnah.com digital numbering; Book 66, Hadith 14; older USC-MSA number Vol. 6, Book 61, Hadith 514 is deprecated) | Umar ibn al-Khattab | A report about Umar hearing Hisham ibn Hakim recite Surah al-Furqan differently and the Prophet ﷺ confirming both recitations; the report uses the term seven Ahruf | DIGITAL LOCATOR CHECKED — selected printed edition, numbering, translation and Hadith commentary review pending |
-
-**Hadith handling:** No wording is quoted. The chapter paraphrases only the report's broad point and uses it to distinguish the Ahruf discussion from Ibn Mujahid's later selection of seven readers. The project must collate the exact printed edition, identify the translator and confirm its numbering scheme before publication.
-
-## Names of the seven and ten readers
-
-### The seven readers commonly associated with Ibn Mujahid
-
-1. Nafi' al-Madani (Madinah)
-2. Ibn Kathir al-Makki (Makkah)
-3. Abu Amr al-Basri (Basrah)
-4. Ibn Amir ash-Shami (Damascus / Levant)
-5. Asim al-Kufi (Kufah)
-6. Hamzah al-Kufi (Kufah)
-7. Al-Kisa'i al-Kufi (Kufah)
-
-**Research leads:** Ibn Mujahid, *Kitab al-Sab'ah fi al-Qira'at*; Mustafa A. Shah, “Qirā’āt,” *Encyclopedia of Arabic Language and Linguistics*; Christopher Melchert, “Variant Qur'anic Readings Before and After Ibn Mujāhid” (2025).
-
-### The ten canonical readers and their famous transmitters
-
-| Reader | Transmitters (two famous rawis) |
-|---|---|
-| Nafi' | Qalun; Warsh |
-| Ibn Kathir | Al-Bazzi; Qunbul |
-| Abu Amr | Al-Duri; Al-Susi |
-| Ibn Amir | Hisham; Ibn Dhakwan |
-| Asim | Shu'bah; Hafs |
-| Hamzah | Khalaf; Khallad |
-| Al-Kisa'i | Abu al-Harith; Al-Duri |
-| Abu Ja'far | Ibn Wardan; Ibn Jammaz |
-| Ya'qub | Ruways; Rawh |
-| Khalaf al-'Ashir | Ishaq; Idris |
-
-**Important distinction:** Khalaf is a famous transmitter from Hamzah and is also a separate reader among the ten as Khalaf al-'Ashir. Al-Duri is a transmitter for both Abu Amr and al-Kisa'i. The reader's name must be stated when identifying the Riwayah.
-
-These twenty transmitters are the famous pairings in the standard teaching chart. The complete technical literature contains additional routes (*turuq*) and chains; this list is not every chain in the discipline.
-
-## Classical source leads
-
-Exact edition, editor, publisher, year, volume and page/section details must be entered after the actual printed books are inspected. No page numbers are inferred here.
-
-| ID | Work | Author | Intended research use | Status |
-|---|---|---|---|---|
-| CL-01 | *Al-Nashr fi al-Qira'at al-'Ashr* | Shams al-Din Ibn al-Jazari | Ten readings, chains, transmitters and conditions of authenticity | EDITION AND SECTION CHECK PENDING |
-| CL-02 | *Tayyibat al-Nashr fi al-Qira'at al-'Ashr* | Ibn al-Jazari | Mnemonic system for the ten readings; specialist use | EDITION AND COMMENTARY CHECK PENDING |
-| CL-03 | *Hirz al-Amani wa Wajh al-Tahani* (al-Shatibiyyah) | Al-Qasim al-Shatibi | Seven readings and their transmission | EDITION AND COMMENTARY CHECK PENDING |
-| CL-04 | *Al-Taysir fi al-Qira'at al-Sab'* | Abu Amr al-Dani | Seven readings and transmission | EDITION AND SECTION CHECK PENDING |
-| CL-05 | *Al-Itqan fi Ulum al-Qur'an* | Jalal al-Din al-Suyuti | Qira'at in the wider Qur'anic sciences | EDITION AND SECTION CHECK PENDING |
-| CL-06 | *Al-Burhan fi Ulum al-Qur'an* | Badr al-Din al-Zarkashi | Qira'at and related Qur'anic-sciences topics | EDITION AND SECTION CHECK PENDING |
-| CL-07 | *Kitab al-Sab'ah fi al-Qira'at* | Abu Bakr Ibn Mujahid | The seven readers and their transmitted readings | EDITION AND SECTION CHECK PENDING |
-
-## Academic and institutional leads
-
-1. **Mustafa A. Shah**, “Qirā’āt,” *Encyclopedia of Arabic Language and Linguistics*, Brill Reference Works. [Digital article copy](https://soas-repository.worktribe.com/OutputFile/434099). Discusses the history of qira'at, seven and ten readings, and acceptance criteria. Online copy and bibliographic locator identified; complete edition metadata and full scholarly review pending.
-
-2. **Yousef Wahb**, “Can the Qur'an Be Recited in Different Ways? The Meaning and Wisdom of Qira'at,” Yaqeen Institute for Islamic Research, published 13 April 2022; updated 11 December 2026. [Article](https://yaqeeninstitute.org/read/paper/can-the-quran-be-recited-in-different-ways-the-meaning-and-wisdom-of-qiraat). Useful for the seven and ten readers, the distinction between Qira'ah and Riwayah, three criteria, and current regional distribution. It is an accessible explanatory article, not a substitute for classical collation.
-
-3. **Claude Gilliot**, “Creation of a Fixed Text,” in Jane Dammen McAuliffe (ed.), *The Cambridge Companion to the Qur'an* (Cambridge University Press, 2006/2007 electronic copy). [Chapter PDF](https://courses.edx.org/asset-v1%3ANotreDameX%2BTH120.2x%2B1T2018%2Btype%40asset%2Bblock/ODL_TH1202x_M05_Gilliot_Chapter2_CreationOfAFixedText.pdf). Includes the seven readers, famous transmitters, three additional readers and the early 1923 Cairo edition. Bibliographic metadata and the chapter's interpretive framing require review.
-
-4. **Christopher Melchert**, “Variant Qur'anic Readings Before and After Ibn Mujāhid,” *Journal of the International Qur'anic Studies Association* 10, no. 1 (2025), 173–208, DOI 10.1515/jiqsa-2024-0012. [Open-access article](https://ora.ox.ac.uk/objects/uuid:dbe86048-e4aa-41ca-a0f5-488a770690b6/files/r2v23vw51d). Examines the development of seven-reader canonisation and cautions against a simplistic account of Ibn Mujahid's selection. Full article identified; specialist interpretation review pending.
-
-5. **Presidency of Religious Affairs of Türkiye (Diyanet)**, *Introduction to the Holy Qur'an 2*, 2nd edition, Ankara, 2017, ISBN 978-975-19-6444-1. [Institutional textbook PDF](https://dijital.diyanet.gov.tr/File/Download?id=5112&path=5112_1.pdf). High-school textbook summary of the ten readers and three conditions. It is an institutional educational source but not a substitute for the selected classical works.
-
-6. **Ayman Abdullah Hamid Habis**, *Emphatic Assimilation in Classical and Modern Standard Arabic: An Experimental Approach to Qur'anic Recitation*, PhD thesis, University of Edinburgh, 1998. [Thesis PDF](https://era.ed.ac.uk/server/api/core/bitstreams/48978e69-84ad-4b1c-aa2a-f73d459bef85/content). Includes separate sections on the emergence of the ten recitations and on Tajwid, with discussion of clear and hidden recitation mistakes. Academic thesis identified; the manuscript should use it only for its technical distinction, not as the primary authority for canonical status.
-
-## Editorial distinctions that must be preserved
-
-- The seven Ahruf in the Hadith are not identical to the seven readers selected by Ibn Mujahid.
-- The ten canonical readers are a recognised scholarly framework; the existence of a famous list does not mean no other early reader existed.
-- Qira'ah, Riwayah and Tariq refer to different levels of transmission.
-- Sound transmission, compatibility with the Uthmanic rasm and a valid Arabic basis work together; grammar alone cannot create a Qira'ah.
-- A Shadhdh reading is not automatically a fabricated report, although it is not a canonical reading for recitation as Qur'an.
-- A Tajwid mistake is not a new Qira'ah.
-- The current widespread use of Hafs from Asim should not be explained through a single unsupported political cause. The role of print editions and educational distribution is relevant, but the detailed history remains open to research.
+| Qur'anic recitation and measured reading | Qur'an 2:121; 73:4 | Introductory Qur'anic context | Locators identified; printed Mushaf/translation collation pending |
+| Qira'at as transmitted recitations | Classical Qira'at works, especially Ibn al-Jazari | Definition and transmission terminology | Work lead only; exact passage and edition pending |
+| Seven famous readers | Ibn Mujahid, *Kitab al-Sab'ah fi al-Qira'at* | Name the seven-reader selection | Bibliographic lead; list and context require specialist review |
+| Ten canonical readers | Ibn al-Jazari, *Al-Nashr fi al-Qira'at al-'Ashr* | Introduce the ten-reader tradition | Bibliographic lead; exact passage and edition pending |
+| Three conditions of acceptable reading | Classical Qira'at literature; specialist scholarship | Explain chain, Rasm and Arabic compatibility | Summary requires specialist review; wording differs across technical formulations |
+| Seven Ahruf distinction | Sahih al-Bukhari report(s) and classical commentary | Avoid conflating Ahruf with Ibn Mujahid's seven-reader selection | Exact report, numbering edition, wording and commentary pending |
+| Hafs from 'Asim distribution | Institutional and academic studies; publication/teaching history | Explain widespread use cautiously | Current regional examples are broad; detailed distribution not mapped |
+| Other living canonical Riwayat | Institutional teaching and academic sources | Give examples such as Warsh and Qalun | Regional claims require precise verification |
+| Qira'at versus Tajwid | Classical Qira'at and Tajwid works | Distinguish transmitted readings from performance mistakes | Introductory distinction; technical boundary requires review |
 
 ## Qur'anic locators
 
-No chapter-specific Qur'anic locator is used as direct proof of the technical criteria for canonical readings. The chapter's technical subject is documented through the Hadith report about the Ahruf and the scholarly discipline of Qira'at. The course-level Qur'anic anchors remain available in the master catalogue but should not be forced into the chapter where they do not directly establish its technical claims.
+No Qur'anic Arabic or translation wording is reproduced in the manuscript or answer key.
+
+| ID | Surah and Ayah | Intended use | Verification status |
+|---|---|---|---|
+| Q-A04-C08-01 | Al-Baqarah 2:121 | Recitation and following the revealed Book | LOCATOR IDENTIFIED — printed collation and context check pending |
+| Q-A04-C08-02 | Al-Muzzammil 73:4 | Measured/ordered recitation; context for recitation | LOCATOR IDENTIFIED — printed collation and Tafsir review pending |
+| Q-A04-C08-03 | Al-Qiyamah 75:16–19 | Revelation, reception and recitation context if needed | COURSE-LEVEL LOCATOR — not quoted; relevance to Qira'at must be justified before use |
+
+The wider A04 course-level anchors also include 2:2, 15:9, 17:9, 17:106 and 96:1–5. They are not automatically chapter-specific evidence for Qira'at. Include only if an editor identifies a precise claim they support and a scholar approves the context.
+
+## Hadith source lead
+
+| ID | Collection / lead | Intended use | Verification status |
+|---|---|---|---|
+| H-A04-C08-01 | Sahih al-Bukhari, Kitab Fada'il al-Qur'an; reports concerning revelation in seven Ahruf (digital locator lead: commonly indexed as Bukhari 4992) | Establish that Ahruf appears in Hadith reports; not to prove a simplistic equivalence with seven Qira'at | UNVERIFIED — confirm exact text, narrator, book/chapter, numbering in selected edition, translation and commentary |
+
+**Important:** The digital locator is a discovery lead only. Before use, confirm the exact report in the selected printed Sahih al-Bukhari edition, record its narrator, book/chapter, numbering system, text, translation, grading/commentarial notes and the scope of the intended claim. Do not quote the report from memory. The manuscript paraphrases the existence of the Ahruf discussion and includes no Hadith wording.
+
+## Classical Qira'at and Qur'anic-sciences works
+
+The following are research leads, not completed bibliographic citations. Exact editor, publisher, edition, year, volume and page/section must be recorded only after inspection of the actual book or a reliable facsimile.
+
+| ID | Work | Author | Intended use | Status |
+|---|---|---|---|---|
+| CL-01 | *Kitab al-Sab'ah fi al-Qira'at* | Abu Bakr Ibn Mujahid | Historical and technical basis for the famous seven-reader selection | EDITION / PASSAGE CHECK PENDING |
+| CL-02 | *Al-Nashr fi al-Qira'at al-'Ashr* | Shams al-Din Ibn al-Jazari | Ten canonical readings, transmission and technical conditions | EDITION / PASSAGE CHECK PENDING |
+| CL-03 | *Tayyibat al-Nashr fi al-Qira'at al-'Ashr* | Ibn al-Jazari | Later didactic presentation of the ten readings | EDITION / TEXT AND COMMENTARY CHECK PENDING |
+| CL-04 | *Al-Burhan fi 'Ulum al-Qur'an* | Badr al-Din al-Zarkashi | Broader Qur'anic sciences and recitation discussions | EDITION / SECTION CHECK PENDING |
+| CL-05 | *Al-Itqan fi 'Ulum al-Qur'an* | Jalal al-Din al-Suyuti | Broader Qur'anic sciences, Ahruf and Qira'at discussions | EDITION / SECTION CHECK PENDING |
+
+## Modern institutional and academic research leads
+
+Use these to orient bibliographic research; do not treat a general web page or abstract as a substitute for specialist classical-source collation.
+
+| ID | Institution / resource | Intended use | Status / limitation |
+|---|---|---|---|
+| AC-01 | Encyclopaedia of the Qur'an / Brill entries on readings and recitation | Scholarly orientation to Qira'at terminology and history | Exact article, author, edition and page data to be identified |
+| AC-02 | Oxford Islamic Studies / Oxford Reference materials on Qur'anic recitation | Introductory academic cross-check | Specific entry and bibliographic details pending |
+| AC-03 | University-based specialist Qira'at teaching materials and library catalogues | Cross-check reader names, transmitters and regional practice | Identify exact institution, author and dated resource before citation |
+| AC-04 | Academic studies of Qur'an printing and regional Mushaf distribution | Context for the spread of Hafs from 'Asim | Exact studies and supporting data must be selected; do not claim one cause |
+
+## Terminology control
+
+| Term | Working definition | Review note |
+|---|---|---|
+| Qira'ah | Recognised reading/recitation associated with an imam-reader | Specialist definition needed |
+| Qira'at | Plural of Qira'ah | Transliteration consistency required |
+| Qari | Reader; in technical usage an imam of recitation | Distinguish from generic skilled reciter |
+| Riwayah | Named transmission from a reader | Confirm technical level in selected reference |
+| Tariq | Route of transmission within a Riwayah | Detailed classification omitted from learner text |
+| Isnad | Chain of transmission | Do not apply Hadith terminology mechanically without specialist note |
+| Rasm | Written orthographic outline | Clarify conventions of early Mushaf script |
+| Ahruf | Term in Hadith reports about revelation in seven Ahruf | Interpretive question; do not equate automatically with Qira'at |
+| Tajwid | Discipline of correct performance and recitation rules | Full teaching belongs to Chapter 09 |
+
+## Editorial and scholarly caution log
+
+1. The three conditions of authenticity are a commonly stated summary. A specialist must confirm the precise formulation and explain how the conditions are applied in classical works.
+2. The expression “sound chain” is an introductory phrase; do not imply that Qira'at authentication is identical to Hadith grading.
+3. The seven famous readers are associated with Ibn Mujahid's selection. Do not imply that the selection invented the readings or that only seven transmitted readings existed.
+4. The ten-reader list requires name and transliteration verification. The learner manuscript names readers only, not the twenty famous transmitters or their routes.
+5. Seven Ahruf and seven Qira'at are distinct terms. The meaning of Ahruf and its relation to Qira'at and the Uthmanic Rasm are disputed specialist topics; the manuscript intentionally avoids a definitive theory.
+6. Hafs from 'Asim is widely used in many regions. Do not give a precise global share or claim universal use without reliable demographic evidence.
+7. Warsh, Qalun and other Riwayat are living traditions. Any claim about a country or region must be qualified, sourced and checked; distribution varies locally and over time.
+8. Distinguish an authorised reading difference from a mistake in articulation or Tajwid. Do not label an unfamiliar reading as erroneous without identification and specialist review.
 
 ## Outstanding verification and review checklist
 
-- [ ] Select and record the approved printed Mushaf and exact edition.
-- [ ] Collate Sahih al-Bukhari 4992 in the selected printed edition; record the numbering system, translator and commentary.
-- [ ] Have a qualified Hadith scholar review the use and context of the Ahruf report.
-- [ ] Have a qualified Qira'at scholar review the definitions, three authenticity conditions, the list of seven and ten readers, and the twenty famous transmitters.
-- [ ] Check the technical wording of Qira'ah, Riwayah, Tariq, Rasm, Isnad and Shadhdh against the selected classical books.
-- [ ] Confirm classical editions, editors, publishers, years and pages/sections by inspecting the actual printed books.
-- [ ] Review the article's current regional distribution and the qualified explanation of Hafs's modern spread.
-- [ ] Ensure examples distinguish canonical variants from ordinary Tajwid errors.
-- [ ] Have an educator review age suitability and the seven-reader identification activity.
-- [ ] Complete English-language, accessibility and safeguarding reviews.
-- [ ] Record reviewer names, dates, exact manuscript version and decisions before any source is marked VERIFIED or approved.
+- [ ] Select and record the exact printed Mushaf edition and approved Urdu translation.
+- [ ] Collate Qur'anic locators 2:121 and 73:4; decide whether 75:16–19 is genuinely needed for this chapter.
+- [ ] Verify the Ahruf Hadith in the selected printed collection and record narrator, book/chapter, numbering, wording, translation, grading/commentary and exact claim supported.
+- [ ] Inspect Ibn Mujahid's *Kitab al-Sab'ah* and record the exact edition and passage supporting the seven-reader list.
+- [ ] Inspect Ibn al-Jazari's *Al-Nashr* and record exact edition and passages for the ten readers, transmission terminology and authenticity criteria.
+- [ ] Have a qualified Qira'at scholar review the three conditions and their presentation.
+- [ ] Confirm the relationship and distinctions among Qira'ah, Riwayah and Tariq in the chosen specialist references.
+- [ ] Have a specialist review the treatment of seven Ahruf and seven Qira'at and ensure that no contested explanation is presented as settled consensus.
+- [ ] Verify the reader names, transliteration, and examples of Hafs, Warsh and Qalun against specialist references.
+- [ ] Identify academic studies supporting the historical and institutional spread of Hafs from 'Asim; remove causal claims not supported by selected evidence.
+- [ ] Have a qualified reciter review the Qira'at/Tajwid distinction and all classroom advice.
+- [ ] Complete educational, English-language, accessibility, safeguarding and publication review.
+- [ ] Record reviewer names, dates, exact manuscript version and decisions before any item is marked VERIFIED.
 
 ## Status
 
-All sources are preliminary leads. **No item is marked VERIFIED.** Digital locator checks and online explanatory pages do not replace printed-source collation, oral instruction or qualified Qira'at review. All review and publication gates remain open.
+All entries are preliminary source leads or locators. **No item is marked VERIFIED.** The register does not claim completed printed-source collation, hadith verification, current distribution research or scholarly endorsement. All review and publication gates remain open.

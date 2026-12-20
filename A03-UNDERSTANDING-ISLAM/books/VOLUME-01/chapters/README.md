@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 11–19 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–08 of 12 have initial English editorial packages. All human review gates remain open.
+**Status:** In progress — Chapters 01–09 of 12 have initial English editorial packages. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–08 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
 
@@ -21,7 +21,7 @@
 | 06 | Shariah: Divine Guidance for Human Life | [Manuscript](CHAPTER-06-SHARIAH-DIVINE-GUIDANCE-FOR-HUMAN-LIFE.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Five maqasid](visuals/CHAPTER-06-FIVE-MAQASID-OBJECTIVES.svg) · [Misconceptions comparison](visuals/CHAPTER-06-SHARIAH-MISCONCEPTIONS-COMPARISON.svg) | Initial English editorial package; all review gates open |
 | 07 | Fiqh: Understanding and Applying Islamic Law | [Manuscript](CHAPTER-07-FIQH-UNDERSTANDING-AND-APPLYING-ISLAMIC-LAW.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Five ruling categories](visuals/CHAPTER-07-FIVE-CATEGORIES-FIQH-RULINGS.svg) · [Shariah to Fiqh flow](visuals/CHAPTER-07-SHARIAH-TO-FIQH-FLOW.svg) | Initial English editorial package; all review gates open |
 | 08 | Why Do Sunni Muslims Follow Madhhabs? | [Manuscript](CHAPTER-08-WHY-SUNNI-MUSLIMS-FOLLOW-MADHHABS.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Four-school reference](visuals/CHAPTER-08-FOUR-SUNNI-SCHOOLS-REFERENCE.svg) · [Madhhab transmission network](visuals/CHAPTER-08-MADHHAB-TRANSMISSION-NETWORK.svg) | Initial English editorial package; all review gates open |
-| 09 | Introduction to the Hanafi School | — | — | — | — | Not started |
+| 09 | Introduction to the Hanafi School | [Manuscript](CHAPTER-09-INTRODUCTION-TO-THE-HANAFI-SCHOOL.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Hanafi timeline](visuals/CHAPTER-09-HANAFI-SCHOLARSHIP-TIMELINE.svg) · [Historical spread map](visuals/CHAPTER-09-HANAFI-HISTORICAL-SPREAD-MAP.svg) | Initial English editorial package; all review gates open |
 | 10 | Ijma, Qiyas and Islamic Legal Reasoning | — | — | — | — | Not started |
 | 11 | Worship, Ethics and Social Responsibility | — | — | — | — | Not started |
 | 12 | Islam as a Complete Way of Life | — | — | — | — | Not started |
@@ -31,6 +31,12 @@
 The five Chapter 01 files are initial English editorial resources. They preserve the six outcomes in the Urdu-first manuscript and the outline's purpose of opening the course by asking what it means to be a Muslim through belief, belonging and practice. The sequence covers the meaning of Muslim and Islam; Qur'anic guidance; the Hadith of Jibril as a learning map; Islam and its five pillars; Iman and the six articles; Ihsan and excellence in worship; the connection between religious practice and character; an introductory distinction between Shariah and Fiqh; the twelve-chapter A03 roadmap; reflection; age-adjusted activities for learners aged 11–13 and 14–19; comprehension questions; key concepts; and chapter-end References and Further Reading.
 
 The master scope/source plan identifies the online locators for Al 'Imran 3:19, Al-Baqarah 2:208, Sahih Muslim 8a and Sahih al-Bukhari 8. Al-Baqarah 2:177 is listed in the master Chapter 1 manuscript; an online locator check appears in the Chapter 3 source-plan section and its contextual use in Chapter 1 still needs qualified Tafsir review. Online locator checks are not printed-source collation, translation approval or scholarly sign-off. The chapter preserves the long-report caution for Sahih Muslim 8a and the Bukhari in-book numbering note for Sahih al-Bukhari 8. Both SVGs are original, non-depictive and include title/description accessibility metadata.
+
+## Chapter 09 package and review note
+
+The five Chapter 09 files are initial English editorial resources. The manuscript follows the outline's three topics: Imam Abu Hanifah and his students; the Hanafi method; and the school in history and South Asia. It explains the contributions of Abu Yusuf and al-Shaybani, introduces Ra'y, Qiyas and Istihsan carefully, distinguishes different types of Hanafi books and provides a responsible learning pathway. The historical spread map is explicitly schematic and not to scale.
+
+The source register contains biographical, bibliographical, methodology and South Asian legal-history reading leads. It includes no specific Qur'anic or Hadith locator because the chapter does not quote or build a claim on a particular passage or report. The Mughal-era *Fatawa-i-Hindiyya* is discussed as an important compendium, while the distinction between patronage and exclusive official legal status is preserved. Early textual attributions, historical details, Hanafi method and South Asian legal history remain subject to qualified review. Both SVGs include accessible titles and descriptions.
 
 ## Production state
 
@@ -124,7 +130,11 @@ The preliminary register records three Qur'anic locators, ten modern academic re
 | Chapter 08 teacher answer key | Initial teacher resource — educational review pending |
 | Chapter 08 source register | Preliminary Qur'anic locator and historical reading-lead register — full-text and specialist review pending |
 | Chapter 08 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 09–12 | Not started in the English edition |
+| Chapter 09 manuscript | Initial English editorial draft — scholarly and editorial review pending |
+| Chapter 09 teacher answer key | Initial teacher resource — educational review pending |
+| Chapter 09 source register | Preliminary historical, bibliographical, method and South Asian legal-history register — specialist review pending |
+| Chapter 09 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 10–12 | Not started in the English edition |
 | Printed-source collation | Pending selection of Mushaf, Kanz-ul-Iman and Hadith editions |
 | Qualified scholarly review | Not recorded |
 | Educational, English-language and safeguarding review | Not recorded |

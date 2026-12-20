@@ -16,9 +16,9 @@ This is not an advanced Aqeedah, Tafsir, Hadith authentication, Usul al-Fiqh or 
 
 ## English-edition production
 
-**Status: In progress — Chapters 01–06 of 12 have initial English editorial packages.**
+**Status: In progress — Chapters 01–07 of 12 have initial English editorial packages.**
 
-The first six packages each include an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. They are composed from the Urdu-first master chapters, their individual outlines and the A03 scope/source plan. They are not word-for-word translations.
+The first seven packages each include an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. They are composed from the Urdu-first master chapters, their individual outlines and the A03 scope/source plan. They are not word-for-word translations.
 
 The Urdu-first master workspace currently records first-draft manuscripts, separate answer keys and original SVG visuals for Chapters 01–10; Chapters 11–12 remain planned there. This master progress is source material for English work, not English-edition progress.
 
@@ -32,7 +32,7 @@ The Urdu-first master workspace currently records first-draft manuscripts, separ
 | 04 | The Meaning of Ihsan | Initial editorial package — pending review |
 | 05 | The Five Pillars of Islam | Initial editorial package — pending review |
 | 06 | Shariah: Divine Guidance for Human Life | Initial editorial package — pending review |
-| 07 | Fiqh: Understanding and Applying Islamic Rulings | Not started |
+| 07 | Fiqh: Understanding and Applying Islamic Law | Initial editorial package — pending review |
 | 08 | Why Do Sunni Muslims Follow Madhhabs? | Not started |
 | 09 | Introduction to the Hanafi School | Not started |
 | 10 | Ijma, Qiyas and Islamic Legal Reasoning | Not started |
@@ -81,9 +81,15 @@ The five Chapter 06 resources are initial English editorial materials: manuscrip
 
 The preliminary register records six Qur'anic locators, the al-Tabari Tafsir locator and academic reading leads on maqasid. It distinguishes the broader statement on hardship in Al-Hajj 22:78 from Al-Baqarah 2:185 in its fasting context. The chapter does not issue fatwas or authorise private enforcement. Printed-source collation, approved translations, full Tafsir, Usul al-Fiqh and qualified scholarly review remain pending.
 
+## Chapter 07 package
+
+The five Chapter 07 resources are initial English editorial materials: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (five broad categories of Fiqh rulings; Shariah-to-Fiqh flow). The adaptation follows the outline's three topics: from revelation to understanding; Shariah and Fiqh compared; and the world of Fiqh. It explains Fiqh as disciplined scholarly understanding of practical rulings, distinguishes it from Shariah and Usul al-Fiqh, introduces the Qur'an and Sunnah alongside Ijma and Qiyas, and describes why qualified scholars may differ. The five broad ruling categories are presented with school-specific caveats, including the Hanafi Fard/Wajib distinction and Makruh subdivisions. The ten-card activity is illustrative and does not authorise learners to issue rulings. Chapters 08, 09 and 10 and A08 retain their respective boundaries.
+
+The preliminary register records five Qur'anic and five Hadith locators, including four and two respectively checked in the Urdu-first master source plan. Additional references support the activity examples and are clearly marked as supplementary online checks. Bukhari 71 and Muslim 1037d are not presented as identical in their full wording. Printed-source collation, approved translations, contextual Tafsir, Hadith edition verification and qualified Hanafi/comparative Sunni review remain pending.
+
 ## Source and review status
 
-Chapter 01 cites three Qur'anic and two Hadith locators; Chapter 02 records six Qur'anic and two Hadith study locators. Chapter 03 records three Qur'anic locators and Sahih Muslim 8a, alongside doctrinal research leads. Chapter 04 records three Qur'anic locators (An-Nahl 16:90, Al-'Ankabut 29:69 and Al-Bayyinah 98:5) and three Hadith locators (Sahih Muslim 8a, Sahih al-Bukhari 1 and Sahih Muslim 1955a). The Urdu-first master source plan records initial online checks for these Chapter 04 references; the English register preserves the exact limits of each Hadith use. Chapter 05 records five Qur'anic locators (Al-Baqarah 2:43 and 2:183–185, Ali 'Imran 3:97, At-Tawbah 9:60 and Al-'Ankabut 29:45) and two Hadith locators (Sahih al-Bukhari 8 and Sahih Muslim 16a). The English register preserves the order variation and defers detailed Fiqh issues for qualified review. Chapter 06 records six Qur'anic locators (Al-Jathiyah 45:18, Ash-Shura 42:13, Al-Ma'idah 5:48, An-Nahl 16:90, Al-Hajj 22:78 and Al-Baqarah 2:185), an al-Tabari Tafsir locator and classical/academic maqasid reading leads. The register distinguishes master-source checks from additional online checks and preserves context and edition limits.
+Chapter 01 cites three Qur'anic and two Hadith locators; Chapter 02 records six Qur'anic and two Hadith study locators. Chapter 03 records three Qur'anic locators and Sahih Muslim 8a, alongside doctrinal research leads. Chapter 04 records three Qur'anic locators (An-Nahl 16:90, Al-'Ankabut 29:69 and Al-Bayyinah 98:5) and three Hadith locators (Sahih Muslim 8a, Sahih al-Bukhari 1 and Sahih Muslim 1955a). The Urdu-first master source plan records initial online checks for these Chapter 04 references; the English register preserves the exact limits of each Hadith use. Chapter 05 records five Qur'anic locators (Al-Baqarah 2:43 and 2:183–185, Ali 'Imran 3:97, At-Tawbah 9:60 and Al-'Ankabut 29:45) and two Hadith locators (Sahih al-Bukhari 8 and Sahih Muslim 16a). The English register preserves the order variation and defers detailed Fiqh issues for qualified review. Chapter 06 records six Qur'anic locators (Al-Jathiyah 45:18, Ash-Shura 42:13, Al-Ma'idah 5:48, An-Nahl 16:90, Al-Hajj 22:78 and Al-Baqarah 2:185), an al-Tabari Tafsir locator and classical/academic maqasid reading leads. The register distinguishes master-source checks from additional online checks and preserves context and edition limits. Chapter 07 records five Qur'anic locators (An-Nisa 4:59, 4:83 and 4:29; An-Nahl 16:43; At-Tawbah 9:122) and five Hadith locators (Sahih al-Bukhari 71 and Sahih Muslim 1037d as core references, plus Sahih Muslim 561a, Sahih al-Bukhari 5452, Sahih Muslim 560 and Sahih Muslim 102 as additional activity references). The Fard/Wajib distinction, five ruling categories and two disliked examples are marked for qualified Hanafi review.
 
 Online locator checks do not establish printed-source collation, exact translation approval or qualified scholarly review. The selected printed Mushaf, Kanz-ul-Iman and Hadith editions remain to be identified. The working Sunni/Hanafi orientation and South Asian Ahl-e-Sunnat/Barelvi heritage framing require qualified review and formal advisory ratification.
 

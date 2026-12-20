@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">A non-depictive context schematic for al-Isra</title>
+<desc id="desc">Two separate labelled boxes identify al-Masjid al-Haram in Makkah and al-Masjid al-Aqsa in Jerusalem. A conceptual connector refers to the night journey mentioned in Qur'an 17:1. It is not a geographical route, scale map or depiction of the unseen and does not portray the Prophet ﷺ.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f4ec"/><stop offset="1" stop-color="#e8edf1"/></linearGradient>
+ <style>.head{font-family:Arial,sans-serif;font-size:39px;font-weight:700;fill:#203040}.sub{font-family:Arial,sans-serif;font-size:23px;fill:#596875}.place{font-family:Arial,sans-serif;font-size:32px;font-weight:700;fill:#1e3a4b}.detail{font-family:Arial,sans-serif;font-size:23px;fill:#435b69}.note{font-family:Arial,sans-serif;font-size:19px;fill:#4e5962}</style>
+</defs>
+<rect x="0" y="0" width="1200" height="760" rx="30" fill="url(#bg)"/>
+<text x="600" y="72" text-anchor="middle" class="head">Al-Isra' — Qur'anic context</text>
+<text x="600" y="116" text-anchor="middle" class="sub">Surah al-Isra, verse 17:1</text>
+<rect x="72" y="180" width="420" height="250" rx="26" fill="#e8edf0" stroke="#71899a" stroke-width="3"/>
+<text x="282" y="235" text-anchor="middle" class="place">Makkah</text>
+<text x="282" y="290" text-anchor="middle" class="place">al-Masjid al-Haram</text>
+<text x="282" y="350" text-anchor="middle" class="detail">Starting place named in the verse</text>
+<rect x="708" y="180" width="420" height="250" rx="26" fill="#e9eee3" stroke="#8d9f81" stroke-width="3"/>
+<text x="918" y="235" text-anchor="middle" class="place">Jerusalem (al-Quds)</text>
+<text x="918" y="290" text-anchor="middle" class="place">al-Masjid al-Aqsa</text>
+<text x="918" y="350" text-anchor="middle" class="detail">Destination named in the verse</text>
+<path d="M520 305 L680 305" stroke="#526d7d" stroke-width="5" stroke-dasharray="10 12" fill="none"/>
+<text x="600" y="265" text-anchor="middle" class="detail">Night journey</text>
+<rect x="120" y="486" width="960" height="116" rx="22" fill="#203b53"/>
+<text x="600" y="533" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#ffffff">Purpose stated in the verse</text>
+<text x="600" y="574" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#e5edf2">To show the Messenger ﷺ some of Allah's signs</text>
+<text x="600" y="655" text-anchor="middle" class="note">Conceptual study aid — not a geographical map or reconstruction of the unseen.</text>
+<text x="600" y="690" text-anchor="middle" class="note">No measured distance, route, time or travel sequence is asserted.</text>
+</svg>

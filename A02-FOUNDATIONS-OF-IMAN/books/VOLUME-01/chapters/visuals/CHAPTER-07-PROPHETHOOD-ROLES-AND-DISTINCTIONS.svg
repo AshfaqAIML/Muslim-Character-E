@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">Finality of Prophethood: Understanding Important Distinctions</title>
+  <desc id="desc">A non-depictive comparison diagram. The top panel states that Muhammad is the final Prophet. A second panel explains that Isa was already a Prophet before Muhammad and that his future descent is not a new Prophethood. A lower panel distinguishes scholars, jurists, righteous people, reformers and renewers from Prophets while showing that teaching and religious learning continue.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.ink{fill:#172033;font-family:Arial,sans-serif}.muted{fill:#43516a;font-family:Arial,sans-serif}
+      .panel{fill:#fff;stroke:#c8d2e2;stroke-width:2}.main{fill:#e9efff;stroke:#647fbe;stroke-width:2}
+      .green{fill:#edf7f2;stroke:#6a9b82;stroke-width:2}.amber{fill:#fff5df;stroke:#bd9651;stroke-width:2}
+      .h1{font-size:33px;font-weight:700}.h2{font-size:23px;font-weight:700}.body{font-size:20px}.small{font-size:17px}
+      .line{stroke:#71809a;stroke-width:3;fill:none}
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#71809a"/></marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="860" rx="24"/>
+  <text class="ink h1" x="600" y="60" text-anchor="middle">Important Distinctions</text>
+  <text class="muted body" x="600" y="96" text-anchor="middle">Prophethood is final; service and learning continue</text>
+  <rect class="main" x="170" y="128" width="860" height="116" rx="18"/>
+  <text class="ink h2" x="600" y="171" text-anchor="middle">Muhammad ﷺ</text>
+  <text class="ink body" x="600" y="208" text-anchor="middle">The final Prophet and Messenger · no new Prophet after him</text>
+  <path class="line" d="M600 244 V284" marker-end="url(#arrow)"/>
+  <rect class="amber" x="170" y="292" width="860" height="136" rx="18"/>
+  <text class="ink h2" x="600" y="335" text-anchor="middle">Isa (Jesus), peace be upon him</text>
+  <text class="ink body" x="600" y="374" text-anchor="middle">His Prophethood was established before Muhammad ﷺ.</text>
+  <text class="muted small" x="600" y="404" text-anchor="middle">His future descent is not the beginning of a new Prophethood.</text>
+  <text class="ink h2" x="600" y="478" text-anchor="middle">Other roles after the final Prophet</text>
+  <path class="line" d="M600 428 V498"/>
+  <path class="line" d="M600 498 H175 V525"/>
+  <path class="line" d="M600 498 H1025 V525"/>
+  <path class="line" d="M600 498 V525"/>
+  <rect class="panel" x="50" y="530" width="350" height="142" rx="16"/>
+  <text class="ink h2" x="225" y="570" text-anchor="middle">Scholars and jurists</text>
+  <text class="muted small" x="225" y="608" text-anchor="middle">Teach, explain and study</text>
+  <text class="muted small" x="225" y="636" text-anchor="middle">the established sources</text>
+  <rect class="panel" x="425" y="530" width="350" height="142" rx="16"/>
+  <text class="ink h2" x="600" y="570" text-anchor="middle">Awliya and the righteous</text>
+  <text class="muted small" x="600" y="608" text-anchor="middle">Encourage goodness through</text>
+  <text class="muted small" x="600" y="636" text-anchor="middle">faith, character and service</text>
+  <rect class="panel" x="800" y="530" width="350" height="142" rx="16"/>
+  <text class="ink h2" x="975" y="570" text-anchor="middle">Reformers and renewers</text>
+  <text class="muted small" x="975" y="608" text-anchor="middle">Work to improve knowledge</text>
+  <text class="muted small" x="975" y="636" text-anchor="middle">and religious practice</text>
+  <path class="line" d="M225 672 V716 H600"/>
+  <path class="line" d="M600 672 V716"/>
+  <path class="line" d="M975 672 V716 H600"/>
+  <rect class="green" x="170" y="728" width="860" height="94" rx="18"/>
+  <text class="ink h2" x="600" y="767" text-anchor="middle">These roles are not Prophethood</text>
+  <text class="muted small" x="600" y="797" text-anchor="middle">Religious guidance continues through the Qur'an, Sunnah and qualified learning.</text>
+</svg>

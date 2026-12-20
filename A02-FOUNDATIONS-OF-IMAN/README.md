@@ -49,4 +49,4 @@ The English Chapter 01–06 manuscripts are educational adaptations composed fro
 
 Chapters 01–06 have preliminary source registers. Qur'anic and Hadith online locators for Chapters 01–04 are recorded as LOCATOR-CHECKED in master Batch 01; Chapter 05 locators are recorded in Batch 02; and Chapter 06's nine Qur'anic locators are LOCATOR-CHECKED in Batch 02. No Hadith is used as a primary proof in Chapter 06. Printed Mushaf and Kanz-ul-Iman collation, printed Hadith checks where applicable, specialist Aqeedah review, Qur'an/Tafsir review, Hadith review where applicable, educational review, English language review, accessibility review and safeguarding review remain pending. No part of this course is described as scholar-approved or published.
 
-**Master snapshot mirrored:** `8802cf06061ca3d2d59746da42ebb4bbd4c36a72` (20 December 2026). The Urdu-first master remains the controlling source if the repositories diverge.
+**Master snapshot mirrored:** `e03c58821be25a06182028630dddb240b950b03e` (20 December 2026). The Urdu-first master remains the controlling source if the repositories diverge.

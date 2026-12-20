@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (sixteenth delivery) — A02 Volume I: English Chapter 07
+
+- Added the seventh English editorial package for **A02 — The Foundations of Iman, Chapter 07: The Finality of Prophethood**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (finality source map; Prophethood roles and distinctions).
+- Composed an English educational adaptation from the Urdu-first master manuscript and A02 chapter outline. Preserved the seven learning objectives and sequence: the meaning of finality; Al-Ahzab 33:40; the reports in Sahih Muslim 2404a and Sahih al-Bukhari 3535; continuing scholarship after Prophethood; dreams and personal experiences; the future descent of Isa, peace be upon him; and respectful discussion.
+- **Source and doctrinal safeguards:** The one Qur'anic and four Hadith locators are recorded as LOCATOR-CHECKED in master Batch 02. This confirms online location and broad subject alignment only; printed Mushaf, Kanz-ul-Iman and Hadith-edition collation, interpretation approval and qualified scholarly review remain pending. The master note that Sahih Muslim 155b is a continuation/variant locator is preserved. No Arabic scripture, Hadith wording or unapproved translation is reproduced. The chapter distinguishes the return of Isa, peace be upon him, whose Prophethood was already established, from the beginning of a new Prophethood; no sectarian or individual judgement is introduced.
+- Updated the A02 Volume I chapter index, A02 course landing page, English progress dashboard, course status ledger, root README and changelog. A02 now has 7 of 12 initial English editorial packages (58.3%). All printed-source, scholarly, educational, language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (fifteenth delivery) — A02 Volume I: English Chapter 06
 
 - Added the sixth English editorial package for **A02 — The Foundations of Iman, Chapter 06: Why Did Humanity Need Prophethood?**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Prophethood shared mission map; reason and revelation flow).

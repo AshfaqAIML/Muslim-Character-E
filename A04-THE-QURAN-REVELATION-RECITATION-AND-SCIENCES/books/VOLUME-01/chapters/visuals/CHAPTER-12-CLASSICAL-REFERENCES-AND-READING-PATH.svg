@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Three reference works and a guided reading path in Qur'anic sciences</title>
+  <desc id="desc">A timeline-style reference list showing al-Zarkashi's medieval Al-Burhan fi Ulum al-Quran, al-Suyuti's medieval Al-Itqan fi Ulum al-Quran, and al-Zurqani's later modern-era Manahil al-Irfan fi Ulum al-Quran. A bottom pathway explains to learn the topic, ask its research question, read with a teacher, consult the reference and record the source.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}.card{fill:#fff;stroke:#314b69;stroke-width:2}.older{fill:#edf3f9;stroke:#466a8c;stroke-width:2}.later{fill:#f8f1e8;stroke:#9b7747;stroke-width:2}.h{font:700 25px Arial,sans-serif;fill:#192b40}.work{font:700 20px Arial,sans-serif;fill:#23364d}.body{font:17px Arial,sans-serif;fill:#33465c}.small{font:15px Arial,sans-serif;fill:#53667b}.step{fill:#eaf1e9;stroke:#5d7b59;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="24"/>
+  <text x="55" y="58" class="h">Major reference works in the study of Qur'anic sciences</text>
+  <text x="55" y="88" class="small">Read with a suitable teacher; bibliographic editions must be checked before citation.</text>
+
+  <rect class="older" x="55" y="135" width="340" height="250" rx="18"/>
+  <text x="80" y="177" class="h">Medieval reference</text>
+  <text x="80" y="222" class="work">Al-Burhan fi 'Ulum</text>
+  <text x="80" y="250" class="work">al-Qur'an</text>
+  <text x="80" y="292" class="body">Imam Badr al-Din</text>
+  <text x="80" y="318" class="body">al-Zarkashi</text>
+  <text x="80" y="354" class="small">d. 794 AH / 1392 CE</text>
+
+  <rect class="older" x="430" y="135" width="340" height="250" rx="18"/>
+  <text x="455" y="177" class="h">Medieval reference</text>
+  <text x="455" y="222" class="work">Al-Itqan fi 'Ulum</text>
+  <text x="455" y="250" class="work">al-Qur'an</text>
+  <text x="455" y="292" class="body">Imam Jalal al-Din</text>
+  <text x="455" y="318" class="body">al-Suyuti</text>
+  <text x="455" y="354" class="small">849–911 AH / 1445–1505 CE</text>
+
+  <rect class="later" x="805" y="135" width="340" height="250" rx="18"/>
+  <text x="830" y="177" class="h">Later reference work</text>
+  <text x="830" y="222" class="work">Manahil al-'Irfan fi</text>
+  <text x="830" y="250" class="work">'Ulum al-Qur'an</text>
+  <text x="830" y="292" class="body">Muhammad 'Abd al-'Azim</text>
+  <text x="830" y="318" class="body">al-Zurqani</text>
+  <text x="830" y="354" class="small">d. 1948 CE · modern-era scholar</text>
+
+  <rect class="card" x="55" y="415" width="1090" height="92" rx="16"/>
+  <text x="85" y="451" class="work">Why these works matter</text>
+  <text x="85" y="481" class="body">They organise many disciplines and preserve scholarly discussion; they are reference works, not a beginner's checklist.</text>
+
+  <text x="55" y="558" class="h">A responsible reading path</text>
+  <rect class="step" x="55" y="590" width="190" height="105" rx="14"/>
+  <text x="150" y="632" text-anchor="middle" class="work">1. Learn</text>
+  <text x="150" y="662" text-anchor="middle" class="small">the basic topic</text>
+  <path d="M249 642 H275" stroke="#60758c" stroke-width="3"/>
+  <path d="M267 635 L277 642 L267 649" stroke="#60758c" stroke-width="3" fill="none"/>
+
+  <rect class="step" x="285" y="590" width="190" height="105" rx="14"/>
+  <text x="380" y="632" text-anchor="middle" class="work">2. Ask</text>
+  <text x="380" y="662" text-anchor="middle" class="small">what it investigates</text>
+  <path d="M479 642 H505" stroke="#60758c" stroke-width="3"/>
+  <path d="M497 635 L507 642 L497 649" stroke="#60758c" stroke-width="3" fill="none"/>
+
+  <rect class="step" x="515" y="590" width="190" height="105" rx="14"/>
+  <text x="610" y="632" text-anchor="middle" class="work">3. Read</text>
+  <text x="610" y="662" text-anchor="middle" class="small">with a teacher</text>
+  <path d="M709 642 H735" stroke="#60758c" stroke-width="3"/>
+  <path d="M727 635 L737 642 L727 649" stroke="#60758c" stroke-width="3" fill="none"/>
+
+  <rect class="step" x="745" y="590" width="190" height="105" rx="14"/>
+  <text x="840" y="632" text-anchor="middle" class="work">4. Consult</text>
+  <text x="840" y="662" text-anchor="middle" class="small">the reference work</text>
+  <path d="M939 642 H965" stroke="#60758c" stroke-width="3"/>
+  <path d="M957 635 L967 642 L957 649" stroke="#60758c" stroke-width="3" fill="none"/>
+
+  <rect class="step" x="975" y="590" width="170" height="105" rx="14"/>
+  <text x="1060" y="632" text-anchor="middle" class="work">5. Record</text>
+  <text x="1060" y="662" text-anchor="middle" class="small">the source</text>
+</svg>

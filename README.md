@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_3_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_4_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -61,7 +61,7 @@ English manuscript production is in progress for A01, A02 and A03: A01 has ten o
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%); A03 Chapters 01–03 (3 / 12; 25%), initial editorial drafts pending review** |
+| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%); A03 Chapters 01–04 (4 / 12; 33.3%), initial editorial drafts pending review** |
 | Reviews | No scholarly, educational, editorial or safeguarding review recorded |
 | Web platform | None in this repository — the master platform's multilingual phase is not started |
 | Urdu master production (snapshot) | 18 workspaces · 215 of 232 initial chapter packages · 20 December 2026 |
@@ -231,15 +231,17 @@ A02 — The Foundations of Iman now has initial English chapter packages for Cha
 
 [Open the A02 English course index](./A02-FOUNDATIONS-OF-IMAN/README.md) · [Open the A02 Volume I chapter index](./A02-FOUNDATIONS-OF-IMAN/books/VOLUME-01/chapters/README.md)
 
-### English production — A03 in progress (3 of 12 initial packages; 25%)
+### English production — A03 in progress (4 of 12 initial packages; 33.3%)
 
-A03 — Understanding Islam now has initial English editorial packages for Chapters 01–03. Each package includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapter 01, **What Does It Mean to Be a Muslim?**, introduces the course map through Islam, Iman and Ihsan, the five pillars, and the introductory Shariah/Fiqh distinction while preserving the A01/A02/A08 boundaries.
+A03 — Understanding Islam now has initial English editorial packages for Chapters 01–04. Each package includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapter 01, **What Does It Mean to Be a Muslim?**, introduces the course map through Islam, Iman and Ihsan, the five pillars, and the introductory Shariah/Fiqh distinction while preserving the A01/A02/A08 boundaries.
 
 Chapter 02, **The Meaning of Islam**, follows the controlling outline's sequence: Islam as submission; the five pillars in outline; and submission in daily life. It explains why Islam should not be reduced to the single English word “peace”, discusses obedience with love and knowledge, introduces fitrah, and connects the pillars with daily, annual and lifelong rhythms and with choices, time, wealth and desires. Its two SVGs show the five-pillar structure and the pillars' life rhythms. It distinguishes submission to Allah from obedience to human authority and preserves the fuller treatment of the pillars for Chapter 05 and detailed rulings for A08.
 
 Chapter 03, **The Meaning of Iman**, follows the controlling outline's three topics: what Iman is; the six articles; and Islam and Iman together. It introduces inner affirmation, verbal confession, the six articles, the Hadith of Jibril, Qur'anic links between belief and conduct, and the relationship between Iman and responsible action. Its two SVGs provide an Islam–Iman Venn-style learning map and a text-only six-article infographic. The manuscript carefully distinguishes the commonly taught Hanafi-Maturidi account of tasdiq, iqrar and the fruits of deeds from other recognised Sunni formulations about Iman and its increase/decrease. It does not imply that deeds are optional and does not invite learners to judge anyone's inner faith. A02 remains the full course for detailed Aqeedah.
 
-Chapter 01 and Chapter 02 source cautions remain recorded in their package registers. Chapter 03's preliminary register records three Qur'anic locators and Sahih Muslim 8a, which the Urdu-first source plan marks as online locator-checked. It also records one academic study and two contemporary Hanafi explanatory answers as research leads; these are not final doctrinal proof. Printed Mushaf and Hadith collation, approved translations, contextual Tafsir and qualified Aqeedah review remain pending. The technical definition of Iman and increase/decrease language require specialist Hanafi-Maturidi review and fair representation of other Sunni formulations. The working Sunni/Hanafi orientation and South Asian Ahl-e-Sunnat/Barelvi framing remain pending formal advisory ratification. Printed-source, scholarly, educational, English-language, accessibility and safeguarding reviews remain open.
+Chapter 04, **The Meaning of Ihsan**, follows the outline's topics: the station of Ihsan; excellence in worship, study, work and relationships; and cultivating Ihsan. It introduces the Hadith of Jibril, muraqabah, intention, sincerity and self-correction, and links Ihsan with justice and respect for rights. Its two SVGs show the three connected dimensions of Islam, Iman and Ihsan, and ways to practise Ihsan in daily life. The chapter avoids imagining Allah as a physical form, fear-based self-monitoring or judging another person's sincerity. It does not use Ihsan to excuse injustice or surrender rights, and links forward to B03 — Tazkiyah without repeating that course.
+
+The source registers for Chapters 01–03 retain their individual source cautions. Chapter 04's preliminary register records three Qur'anic locators and three Hadith locators from the Urdu-first master source plan. It preserves the long-report context of Sahih Muslim 8a, the intention and migration context of Sahih al-Bukhari 1, and the specific slaughter context of Sahih Muslim 1955a. These online locator checks do not establish printed-source collation, approved translations, complete Tafsir review, Hadith edition collation or scholarly sign-off. The technical definition of Iman and increase/decrease language in Chapter 03 still require specialist Hanafi-Maturidi review. The working Sunni/Hanafi orientation and South Asian Ahl-e-Sunnat/Barelvi framing remain pending formal advisory ratification. Printed-source, scholarly, educational, English-language, accessibility and safeguarding reviews remain open.
 
 [Open the A03 English course index](./A03-UNDERSTANDING-ISLAM/README.md) · [Open the A03 Volume I chapter index](./A03-UNDERSTANDING-ISLAM/books/VOLUME-01/chapters/README.md)
 
@@ -278,7 +280,7 @@ or artwork.
 ---
 
   > **Project status.** The 41-course outline baseline is complete. A01 (10 / 10), A02
-> (12 / 12) and A03 (3 / 12) have initial English editorial packages, all pending the
+> (12 / 12) and A03 (4 / 12) have initial English editorial packages, all pending the
 > required reviews.
 > No review has been recorded, and nothing in this repository is published or
 > scholar-approved. The Urdu-first master repository remains the controlling project.

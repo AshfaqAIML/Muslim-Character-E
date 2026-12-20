@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (thirtieth delivery) — A03 Volume I: English Chapter 09
+
+- Added the ninth English editorial package for **A03 — Understanding Islam, Chapter 09: Introduction to the Hanafi School**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Hanafi scholarship timeline; schematic historical spread map).
+- Composed an English educational adaptation from the Urdu-first master Chapter 09, controlling outline and teacher key. Preserved the three outline topics: Imam Abu Hanifah and his students; the Hanafi method; and the school's history and South Asian influence. Covered the roles of Hammad ibn Abi Sulayman, Abu Yusuf and Muhammad al-Shaybani; Ra'y, Qiyas and Istihsan as technical methods; differences among early legal texts, manuals, commentaries, Usul works and Fatawa collections; and the gradual development of the school through generations.
+- **Historical and source safeguards:** Biographical anecdotes and family-origin reports are treated cautiously. The chapter does not characterise Ra'y as personal whim or Hanafi Fiqh as anti-Hadith. The South Asian map is schematic, not to scale or a single direct route. The spread into India through eastern Persian and Transoxianan scholarly networks is distinguished from later Mughal-era institutional support. The *Fatawa-i-Hindiyya / Fatawa-i-Alamgiri* is treated as an important Hanafi compendium, not proof that Hanafi law was the exclusive official system in every pre-colonial Indian state. The source register uses biographical scholarship, academic legal history, method studies and catalogue records; this chapter does not quote a specific Qur'anic passage or Hadith report. Printed-source collation and qualified Hanafi/South Asian legal-history review remain pending.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 9 of 12 initial English editorial packages (75%). Chapters 10–12 remain not started in English. All scholarly, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
 ## 20 December 2026 (twenty-ninth delivery) — A03 Volume I: English Chapter 08
 
 - Added the eighth English editorial package for **A03 — Understanding Islam, Chapter 08: Why Do Sunni Muslims Follow Madhhabs?**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (four-school reference table; Madhhab transmission network).

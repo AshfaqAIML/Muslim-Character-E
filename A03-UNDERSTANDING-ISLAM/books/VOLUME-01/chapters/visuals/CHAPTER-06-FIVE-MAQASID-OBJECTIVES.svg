@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+  <title id="title">Five commonly taught objectives in classical Maqasid discussions</title>
+  <desc id="desc">A non-depictive diagram with five connected panels arranged around a central label for Maqasid al-Shariah. The five panels are protection of religion, life, intellect, family and lineage, and property and wealth. Each panel gives a short educational example. A note states that this is a widely taught classical framework, not an exhaustive list or a mechanical tool for deciding legal cases.</desc>
+  <rect x="24" y="24" width="1152" height="812" rx="28" fill="#f7f8fa" stroke="#26384a" stroke-width="3"/>
+  <text x="600" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#172536">Five Commonly Taught Maqasid</text>
+  <text x="600" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4a5a6a">A classical introductory framework of essential interests</text>
+  <path d="M600 252 L340 385 L430 670 L770 670 L860 385 Z" fill="none" stroke="#9aa7b2" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="600" cy="480" r="122" fill="#18364e"/>
+  <text x="600" y="458" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">MAQASID</text>
+  <text x="600" y="493" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#e7eef4">Higher objectives</text>
+  <text x="600" y="523" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#e7eef4">of Shariah</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="420" y="158" width="360" height="124" rx="18" fill="#e8eef7" stroke="#45658c" stroke-width="2.5"/>
+    <text x="600" y="198" text-anchor="middle" font-size="25" font-weight="700" fill="#29466c">1 · RELIGION</text>
+    <text x="600" y="233" text-anchor="middle" font-size="17" fill="#263445">Faith, worship and religious life</text>
+    <text x="600" y="260" text-anchor="middle" font-size="15" fill="#34495e">Learn sound guidance and worship.</text>
+
+    <rect x="66" y="330" width="350" height="132" rx="18" fill="#e9f2ec" stroke="#477657" stroke-width="2.5"/>
+    <text x="241" y="372" text-anchor="middle" font-size="25" font-weight="700" fill="#28563a">2 · LIFE</text>
+    <text x="241" y="407" text-anchor="middle" font-size="17" fill="#263445">Human life and safety</text>
+    <text x="241" y="435" text-anchor="middle" font-size="15" fill="#34495e">Avoid unjust harm and protect safety.</text>
+
+    <rect x="784" y="330" width="350" height="132" rx="18" fill="#f5eee2" stroke="#8b6c35" stroke-width="2.5"/>
+    <text x="959" y="372" text-anchor="middle" font-size="25" font-weight="700" fill="#5b4520">3 · INTELLECT</text>
+    <text x="959" y="407" text-anchor="middle" font-size="17" fill="#263445">Reason and sound understanding</text>
+    <text x="959" y="435" text-anchor="middle" font-size="15" fill="#34495e">Value learning and sound judgement.</text>
+
+    <rect x="170" y="610" width="390" height="132" rx="18" fill="#f1eaf6" stroke="#80618e" stroke-width="2.5"/>
+    <text x="365" y="652" text-anchor="middle" font-size="24" font-weight="700" fill="#59416a">4 · FAMILY AND LINEAGE</text>
+    <text x="365" y="687" text-anchor="middle" font-size="17" fill="#263445">Family responsibilities and rights</text>
+    <text x="365" y="715" text-anchor="middle" font-size="15" fill="#34495e">Care for children and respect family rights.</text>
+
+    <rect x="640" y="610" width="390" height="132" rx="18" fill="#e8f0f2" stroke="#4c7784" stroke-width="2.5"/>
+    <text x="835" y="652" text-anchor="middle" font-size="24" font-weight="700" fill="#315d69">5 · PROPERTY AND WEALTH</text>
+    <text x="835" y="687" text-anchor="middle" font-size="17" fill="#263445">Lawful ownership and financial rights</text>
+    <text x="835" y="715" text-anchor="middle" font-size="15" fill="#34495e">Avoid fraud and return what is entrusted.</text>
+  </g>
+  <rect x="78" y="772" width="1044" height="44" rx="11" fill="#fff3dd" stroke="#c7a45e" stroke-width="1.5"/>
+  <text x="600" y="800" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#5c4827">Introductory framework · Not exhaustive · Not an automatic legal decision tool</text>
+</svg>

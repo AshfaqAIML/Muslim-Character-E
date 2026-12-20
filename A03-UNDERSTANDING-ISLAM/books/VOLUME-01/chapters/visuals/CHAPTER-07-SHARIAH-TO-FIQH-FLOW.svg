@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">From Shariah to Fiqh: a learning map</title>
+  <desc id="desc">A vertical flow diagram begins with Shariah as revealed guidance, identifies the Qur'an and Sunnah as foundational sources and Ijma and Qiyas as major topics in Sunni legal theory, then shows qualified scholarly study of language, context, evidence, legal principles and case facts. It leads to Fiqh as the disciplined understanding of practical rulings, then to learners seeking qualified guidance. A footer says this is a simplified map, not a universal step-by-step formula or permission to issue fatwas.</desc>
+  <rect x="24" y="24" width="1152" height="852" rx="28" fill="#f7f8fa" stroke="#26384a" stroke-width="3"/>
+  <text x="600" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#172536">From Shariah to Fiqh</text>
+  <text x="600" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4a5a6a">A simplified map of disciplined legal understanding</text>
+
+  <rect x="310" y="154" width="580" height="84" rx="18" fill="#18364e"/>
+  <text x="600" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">SHARIAH</text>
+  <text x="600" y="219" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#e7eef4">Allah's revealed guidance</text>
+
+  <path d="M600 238 V276" stroke="#607d8b" stroke-width="4"/>
+  <path d="M590 264 L600 278 L610 264" fill="none" stroke="#607d8b" stroke-width="4"/>
+
+  <rect x="92" y="286" width="1016" height="146" rx="20" fill="#ffffff" stroke="#b8c8d4" stroke-width="2"/>
+  <text x="600" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#19384d">FOUNDATIONAL SOURCES AND LEGAL-THEORY TOPICS</text>
+  <rect x="132" y="352" width="220" height="58" rx="12" fill="#e8eef7" stroke="#9fb4cd"/>
+  <rect x="376" y="352" width="220" height="58" rx="12" fill="#e8eef7" stroke="#9fb4cd"/>
+  <rect x="620" y="352" width="190" height="58" rx="12" fill="#f5eee2" stroke="#d0bd95"/>
+  <rect x="834" y="352" width="230" height="58" rx="12" fill="#f5eee2" stroke="#d0bd95"/>
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#29466c">
+    <text x="242" y="389">Qur'an</text>
+    <text x="486" y="389">Sunnah</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#5b4520">
+    <text x="715" y="389">Ijma</text>
+    <text x="949" y="389">Qiyas</text>
+  </g>
+  <path d="M600 432 V474" stroke="#607d8b" stroke-width="4"/>
+  <path d="M590 462 L600 476 L610 462" fill="none" stroke="#607d8b" stroke-width="4"/>
+
+  <rect x="180" y="486" width="840" height="146" rx="20" fill="#e9f2ec" stroke="#84aa91" stroke-width="2.5"/>
+  <text x="600" y="528" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#28563a">QUALIFIED SCHOLARLY STUDY</text>
+  <text x="600" y="568" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263445">Language · context · Hadith evidence · other proofs</text>
+  <text x="600" y="598" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263445">Legal principles · school tradition · actual facts</text>
+
+  <path d="M600 632 V674" stroke="#607d8b" stroke-width="4"/>
+  <path d="M590 662 L600 676 L610 662" fill="none" stroke="#607d8b" stroke-width="4"/>
+
+  <rect x="280" y="686" width="640" height="84" rx="18" fill="#29466c"/>
+  <text x="600" y="722" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">FIQH</text>
+  <text x="600" y="750" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#e7eef4">Disciplined understanding of practical rulings</text>
+
+  <path d="M600 770 V800" stroke="#607d8b" stroke-width="4"/>
+  <path d="M590 789 L600 803 L610 789" fill="none" stroke="#607d8b" stroke-width="4"/>
+  <rect x="110" y="810" width="980" height="48" rx="12" fill="#fff3dd" stroke="#c7a45e" stroke-width="1.5"/>
+  <text x="600" y="840" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#5c4827">Learners study and seek qualified guidance · Not a fatwa tool or a universal step-by-step formula</text>
+</svg>

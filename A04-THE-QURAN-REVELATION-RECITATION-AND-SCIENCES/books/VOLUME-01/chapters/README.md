@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 10–18 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–06 of 13 have initial English editorial packages. All human review gates remain open.
+**Status:** In progress — Chapters 01–07 of 13 have initial English editorial packages. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, subject ownership, source policy and review requirements. The English edition's consolidated A04 outline is a planning baseline, not a manuscript. Chapter 01 is an initial English educational draft based on its controlling outline and source framework because no Urdu master manuscript or teacher key was located.
 
@@ -19,7 +19,7 @@
 | 04 | Makki and Madani Revelation | [Manuscript](CHAPTER-04-MAKKI-AND-MADANI-REVELATION.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Two-column themes chart](visuals/CHAPTER-04-TWO-COLUMN-THEMES-CHART.svg) · [Phase timeline](visuals/CHAPTER-04-REVELATION-TIMELINE-WITH-PHASES.svg) | Initial English editorial package; all review gates open |
 | 05 | The Organisation of the Qur'an | [Manuscript](CHAPTER-05-THE-ORGANISATION-OF-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Mushaf structure](visuals/CHAPTER-05-MUSHAF-STRUCTURE-DIAGRAM.svg) · [Surah names card](visuals/CHAPTER-05-SURAH-NAMES-REFERENCE-CARD.svg) | Initial English editorial package; all review gates open |
 | 06 | Surahs, Ayahs and Major Themes | [Manuscript](CHAPTER-06-SURAHS-AYAHS-AND-MAJOR-THEMES.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Thematic mind-map](visuals/CHAPTER-06-THEMATIC-MIND-MAP.svg) · [Theme-to-Surah grid](visuals/CHAPTER-06-THEME-TO-SURAH-GRID.svg) | Initial English editorial package; all review gates open |
-| 07 | The Compilation and Preservation of the Qur'an | — | — | — | — | Not started |
+| 07 | The Compilation and Preservation of the Qur'an | [Manuscript](CHAPTER-07-THE-COMPILATION-AND-PRESERVATION-OF-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Preservation timeline](visuals/CHAPTER-07-PRESERVATION-TIMELINE.svg) · [Scribes and reciters](visuals/CHAPTER-07-SCRIBES-AND-RECITERS-DIAGRAM.svg) | Initial English editorial package; all review gates open |
 | 08 | Introduction to Qira'at | — | — | — | — | Not started |
 | 09 | Tajwid and Correct Recitation | — | — | — | — | Not started |
 | 10 | Translation, Tafsir and Tadabbur | — | — | — | — | Not started |
@@ -69,6 +69,12 @@ The five Chapter 06 assets form an initial English educational package from the 
 
 The preliminary register includes 22 Qur'anic locators, classical Tafsir and Qur'anic-sciences leads, and digital locator pages. No Hadith quotation was required for this chapter. Both original SVGs include accessible title and description metadata and depict no sacred persons or unseen realities. Printed-source collation, qualified specialist review, educational and publication gates remain pending.
 
+## Chapter 07 package and review note
+
+The five Chapter 07 assets form an initial English educational package from the controlling outline. The manuscript follows the three official topics and distinguishes the Abu Bakr collection from Uthman's later standardisation. It explains the role of memorisation, scribes, annual review, oral recitation, teacher-to-student chains and early manuscript research without treating any single item as complete proof of the entire history. The practical application is a timeline from the beginning of revelation to the standard Mushaf.
+
+The preliminary register includes five Qur'anic locators, three Sahih al-Bukhari locators, classical works and modern manuscript research. The Birmingham manuscript and Sana'a palimpsest are described with their evidential limits. Both SVGs include accessible title and description metadata and do not depict sacred persons or the unseen. All source collation and human review gates remain open.
+
 ## Production state
 
 | Deliverable | Current status |
@@ -77,7 +83,7 @@ The preliminary register includes 22 Qur'anic locators, classical Tafsir and Qur
 | Chapter 01 teacher answer key | Initial teacher resource — educational and safeguarding review pending |
 | Chapter 01 source register | Preliminary; online locators and reading leads recorded, printed-source collation pending |
 | Chapter 01 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 07–13 | Not started in the English edition |
+| Chapters 08–13 | Not started in the English edition |
 | Printed-source collation | Pending selection of Mushaf, approved Urdu translation and Hadith editions |
 | Qualified Qur'anic-sciences, Aqeedah and Hadith review | Not recorded |
 | Educational, English-language, accessibility and safeguarding review | Not recorded |

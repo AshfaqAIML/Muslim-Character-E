@@ -5,6 +5,17 @@ Dated record of every delivery to this repository. The Urdu-first
 changelog; this file records the English edition only.
 
 
+## 20 December 2026 (fortieth delivery) — A04 Volume I: English Chapter 07
+
+- Added the seventh initial English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 07: The Compilation and Preservation of the Qur'an**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (preservation timeline; scribes-and-reciters diagram).
+- Followed the controlling outline's three topics: preservation in the Prophet's ﷺ lifetime; compilation after the Prophet ﷺ; and evidence of preservation. The manuscript explains memorisation, scribal writing and annual review; distinguishes Abu Bakr's collection after Yamama from Uthman's later standardisation; and introduces teacher-to-student recitation, mass memorisation and early manuscript research.
+- **Source and editorial safeguards:** The register records five Qur'anic locators and three Sahih al-Bukhari locators (4986, 4987 and 4998) with digital numbering identified and printed-edition collation still pending. It records the Birmingham manuscript's parchment date (568–645 CE, 95.4% probability) without misrepresenting that as an ink date; and describes the Sana'a palimpsest's lower text as a distinct early witness without making one fragment stand for all manuscripts. No Qur'anic Arabic, approved-translation wording or Hadith wording is reproduced. Both SVGs include accessible title and description metadata and depict no sacred persons or unseen beings.
+- The Urdu-first A04 workspace remains planning-only, with course architecture and outlines but no Urdu Chapter 07 manuscript or teacher key. This English package is an initial educational draft based on the controlling outline, not a translation of a completed master chapter.
+- Updated the A04 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A04 now has 7 of 13 initial English packages (53.8%). Printed-source and Hadith-edition collation, specialist Qur'anic-sciences, Hadith and manuscript-history review, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
+---
+
+
 ## 20 December 2026 (thirty-ninth delivery) — A04 Volume I: English Chapter 06
 
 - Added the sixth initial English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 06: Surahs, Ayahs and Major Themes**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (thematic mind-map; theme-to-Surah grid).

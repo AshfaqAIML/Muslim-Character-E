@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="930" viewBox="0 0 1500 930" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Timeline of Qur'anic preservation and standardisation</title>
+<desc id="svgDesc">A non-depictive horizontal timeline showing revelation and oral and written preservation from around 610 to 632 CE, the annual and final-year review, Abu Bakr's collection after Yamama, custody of the collected sheets through Abu Bakr, Umar and Hafsa, and Uthman's standard copies distributed to regions around the middle of the seventh century. A lower note distinguishes later ongoing memorisation and manuscript transmission.</desc>
+<rect width="1500" height="930" rx="28" fill="#f7f8fb"/>
+<text x="750" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#1d2d44">Preservation: from revelation to the standard Mushaf</text>
+<text x="750" y="100" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#526176">A sequence of distinct stages • approximate dates where exact years are not fixed here</text>
+
+<line x1="140" y1="440" x2="1360" y2="440" stroke="#72849c" stroke-width="7" stroke-linecap="round"/>
+<g fill="#203b63">
+<circle cx="200" cy="440" r="15"/><circle cx="480" cy="440" r="15"/><circle cx="755" cy="440" r="15"/><circle cx="1040" cy="440" r="15"/><circle cx="1320" cy="440" r="15"/>
+</g>
+
+<g font-family="Arial,sans-serif">
+<rect x="70" y="165" width="260" height="220" rx="18" fill="#e7eef8" stroke="#bac9dc" stroke-width="2"/>
+<text x="200" y="205" text-anchor="middle" font-size="25" font-weight="700" fill="#203b63">c. 610–632 CE</text>
+<text x="200" y="248" text-anchor="middle" font-size="19" font-weight="700" fill="#29435f">Prophetic lifetime</text>
+<text x="200" y="290" text-anchor="middle" font-size="17" fill="#465970">Revelation recited</text>
+<text x="200" y="318" text-anchor="middle" font-size="17" fill="#465970">Memorised and taught</text>
+<text x="200" y="346" text-anchor="middle" font-size="17" fill="#465970">Written by scribes</text>
+<path d="M200 385 V425" stroke="#72849c" stroke-width="3"/>
+
+<rect x="350" y="500" width="260" height="205" rx="18" fill="#e8f2ed" stroke="#b7cdbf" stroke-width="2"/>
+<text x="480" y="542" text-anchor="middle" font-size="25" font-weight="700" fill="#245640">Final year</text>
+<text x="480" y="580" text-anchor="middle" font-size="18" font-weight="700" fill="#315b48">Annual review</text>
+<text x="480" y="620" text-anchor="middle" font-size="17" fill="#50695c">Hadith report describes</text>
+<text x="480" y="648" text-anchor="middle" font-size="17" fill="#50695c">two reviews that year</text>
+<text x="480" y="676" text-anchor="middle" font-size="15" fill="#50695c">Bukhari 4998 locator</text>
+<path d="M480 455 V500" stroke="#72849c" stroke-width="3"/>
+
+<rect x="625" y="165" width="260" height="220" rx="18" fill="#f5efe2" stroke="#dcc9a5" stroke-width="2"/>
+<text x="755" y="205" text-anchor="middle" font-size="25" font-weight="700" fill="#75521d">After Yamama</text>
+<text x="755" y="248" text-anchor="middle" font-size="19" font-weight="700" fill="#6b542c">Abu Bakr's collection</text>
+<text x="755" y="290" text-anchor="middle" font-size="17" fill="#65583f">Umar advises collection</text>
+<text x="755" y="318" text-anchor="middle" font-size="17" fill="#65583f">Zayd gathers written</text>
+<text x="755" y="346" text-anchor="middle" font-size="17" fill="#65583f">materials and reciter knowledge</text>
+<path d="M755 385 V425" stroke="#72849c" stroke-width="3"/>
+
+<rect x="910" y="500" width="260" height="205" rx="18" fill="#eeeaf6" stroke="#c8bddb" stroke-width="2"/>
+<text x="1040" y="542" text-anchor="middle" font-size="25" font-weight="700" fill="#59477a">Collected sheets</text>
+<text x="1040" y="580" text-anchor="middle" font-size="18" font-weight="700" fill="#65577c">Custody sequence</text>
+<text x="1040" y="620" text-anchor="middle" font-size="17" fill="#605873">Abu Bakr → Umar</text>
+<text x="1040" y="648" text-anchor="middle" font-size="17" fill="#605873">→ Hafsa</text>
+<text x="1040" y="676" text-anchor="middle" font-size="15" fill="#605873">Bukhari 4986 locator</text>
+<path d="M1040 455 V500" stroke="#72849c" stroke-width="3"/>
+
+<rect x="1190" y="165" width="260" height="220" rx="18" fill="#f2e9e9" stroke="#d9bebe" stroke-width="2"/>
+<text x="1320" y="205" text-anchor="middle" font-size="25" font-weight="700" fill="#784747">Mid-7th century</text>
+<text x="1320" y="248" text-anchor="middle" font-size="19" font-weight="700" fill="#764c4c">Uthman's standardisation</text>
+<text x="1320" y="290" text-anchor="middle" font-size="17" fill="#6e5959">Committee prepares copies</text>
+<text x="1320" y="318" text-anchor="middle" font-size="17" fill="#6e5959">Copies sent to regions</text>
+<text x="1320" y="346" text-anchor="middle" font-size="15" fill="#6e5959">Bukhari 4987 locator</text>
+<path d="M1320 385 V425" stroke="#72849c" stroke-width="3"/>
+</g>
+
+<rect x="120" y="755" width="1260" height="115" rx="20" fill="#203b63"/>
+<text x="750" y="799" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#ffffff">After standardisation: continuing oral and written transmission</text>
+<text x="750" y="838" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#e6edf7">Reciters • teachers • memorisation • manuscripts • study of Qira'at</text>
+<text x="750" y="902" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#526176">Abu Bakr's collection and Uthman's standard copies were two different stages with different purposes.</text>
+</svg>

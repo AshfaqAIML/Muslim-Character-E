@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">The structure of the Qur'an: Book, Surahs, Ayahs and reading aids</title>
+<desc id="svgDesc">A hierarchy showing the Qur'an as one Book divided into 114 named Surahs, each containing Ayahs. A note explains that verse numbering follows traditional counting conventions and that waqf signs are printed reading aids, not additional Ayahs.</desc>
+<rect width="1200" height="820" rx="28" fill="#f7f8fb"/>
+<text x="600" y="62" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#17243a">How a Mushaf is organised</text>
+<text x="600" y="98" text-anchor="middle" font-family="Arial" font-size="18" fill="#526176">One Qur'an • named Surahs • numbered Ayahs • reading aids</text>
+<rect x="350" y="140" width="500" height="104" rx="18" fill="#203b63"/>
+<text x="600" y="183" text-anchor="middle" font-family="Arial" font-size="28" font-weight="700" fill="#fff">THE QUR'AN</text>
+<text x="600" y="214" text-anchor="middle" font-family="Arial" font-size="18" fill="#e6edf8">One complete revealed Book</text>
+<path d="M600 244 V285 M260 285 H940 M260 285 V318 M600 285 V318 M940 285 V318" fill="none" stroke="#526b8e" stroke-width="4" stroke-linecap="round"/>
+<rect x="100" y="318" width="320" height="150" rx="18" fill="#e7eef8" stroke="#a9bdd8" stroke-width="2"/>
+<text x="260" y="362" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#203b63">Surah</text>
+<text x="260" y="399" text-anchor="middle" font-family="Arial" font-size="18" fill="#30425c">A named unit</text>
+<text x="260" y="432" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#203b63">114 Surahs</text>
+<rect x="440" y="318" width="320" height="150" rx="18" fill="#e7f2ef" stroke="#a8c9bd" stroke-width="2"/>
+<text x="600" y="362" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#1f5b4b">Ayah</text>
+<text x="600" y="399" text-anchor="middle" font-family="Arial" font-size="18" fill="#34594f">A verse / textual unit</text>
+<text x="600" y="432" text-anchor="middle" font-family="Arial" font-size="17" fill="#34594f">Ayahs belong within Surahs</text>
+<rect x="780" y="318" width="320" height="150" rx="18" fill="#f5efe2" stroke="#d6c29b" stroke-width="2"/>
+<text x="940" y="362" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#72501c">Mushaf aids</text>
+<text x="940" y="399" text-anchor="middle" font-family="Arial" font-size="18" fill="#665638">Numbers and pause signs</text>
+<text x="940" y="432" text-anchor="middle" font-family="Arial" font-size="17" fill="#665638">Help readers locate and recite</text>
+<path d="M260 468 V514 M600 468 V514 M940 468 V514" fill="none" stroke="#8798ad" stroke-width="3" stroke-linecap="round"/>
+<rect x="75" y="514" width="370" height="190" rx="18" fill="#fff" stroke="#c7d2e0" stroke-width="2"/>
+<text x="260" y="552" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#203b63">Surahs</text>
+<text x="260" y="590" text-anchor="middle" font-family="Arial" font-size="17" fill="#526176">Can be short or long</text>
+<text x="260" y="621" text-anchor="middle" font-family="Arial" font-size="17" fill="#526176">Each has a name and place</text>
+<text x="260" y="652" text-anchor="middle" font-family="Arial" font-size="17" fill="#526176">in the Mushaf sequence</text>
+<rect x="465" y="514" width="270" height="190" rx="18" fill="#fff" stroke="#c7d2e0" stroke-width="2"/>
+<text x="600" y="552" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#1f5b4b">Ayah counts</text>
+<text x="600" y="590" text-anchor="middle" font-family="Arial" font-size="17" fill="#526176">Traditional systems</text>
+<text x="600" y="621" text-anchor="middle" font-family="Arial" font-size="17" fill="#526176">may count verse endings</text>
+<text x="600" y="652" text-anchor="middle" font-family="Arial" font-size="17" fill="#526176">differently</text>
+<rect x="755" y="514" width="370" height="190" rx="18" fill="#fff" stroke="#c7d2e0" stroke-width="2"/>
+<text x="940" y="552" text-anchor="middle" font-family="Arial" font-size="21" font-weight="700" fill="#72501c">Pause signs</text>
+<text x="940" y="590" text-anchor="middle" font-family="Arial" font-size="17" fill="#526176">Guide stopping or continuing</text>
+<text x="940" y="621" text-anchor="middle" font-family="Arial" font-size="17" fill="#526176">Use the key in the Mushaf</text>
+<text x="940" y="652" text-anchor="middle" font-family="Arial" font-size="17" fill="#526176">being read</text>
+<rect x="145" y="742" width="910" height="48" rx="12" fill="#e9edf3"/>
+<text x="600" y="772" text-anchor="middle" font-family="Arial" font-size="17" fill="#33445b">Counting differences and reading aids do not mean that the Qur'anic wording is different.</text>
+</svg>

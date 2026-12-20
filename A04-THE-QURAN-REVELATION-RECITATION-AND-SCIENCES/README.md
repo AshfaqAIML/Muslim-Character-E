@@ -16,9 +16,9 @@ A04 owns Qur'anic revelation, text, preservation, structure, recitation and intr
 
 ## English-edition production
 
-**Status: In progress — Chapters 01–04 of 13 have initial English editorial packages (30.8%).**
+**Status: In progress — Chapters 01–05 of 13 have initial English editorial packages (38.5%).**
 
-Chapters 01–03 each have an English educational manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The English drafts are based on the controlling Urdu-first outlines, course architecture and source framework. The master A04 workspace is planning-only and no Urdu manuscripts or teacher answer keys for these chapters were located; these are not translations of completed master chapters. All human review and publication gates remain open.
+Chapters 01–05 each have an English educational manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The English drafts are based on the controlling Urdu-first outlines, course architecture and source framework. The master A04 workspace is planning-only and no Urdu manuscripts or teacher answer keys for these chapters were located; these are not translations of completed master chapters. All human review and publication gates remain open.
 
 ## Chapter sequence
 
@@ -28,7 +28,7 @@ Chapters 01–03 each have an English educational manuscript, separate teacher a
 | 02 | The Beginning of Revelation | [Manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-BEGINNING-OF-REVELATION.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Timeline](books/VOLUME-01/chapters/visuals/CHAPTER-02-FIRST-REVELATION-TIMELINE.svg) · [Al-'Alaq themes](books/VOLUME-01/chapters/visuals/CHAPTER-02-ALAQ-96-1-5-THEMES.svg) — initial editorial package; review pending |
 | 03 | Prophet Muhammad ﷺ and the Revelation | [Manuscript](books/VOLUME-01/chapters/CHAPTER-03-PROPHET-MUHAMMAD-AND-THE-REVELATION.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Teaching flow](books/VOLUME-01/chapters/visuals/CHAPTER-03-REVELATION-AND-TEACHING-FLOW.svg) · [Learning circle](books/VOLUME-01/chapters/visuals/CHAPTER-03-COMPANIONS-LEARNING-CIRCLE.svg) — initial editorial package; review pending |
 | 04 | Makki and Madani Revelation | [Manuscript](books/VOLUME-01/chapters/CHAPTER-04-MAKKI-AND-MADANI-REVELATION.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md) · [Themes chart](books/VOLUME-01/chapters/visuals/CHAPTER-04-TWO-COLUMN-THEMES-CHART.svg) · [Phase timeline](books/VOLUME-01/chapters/visuals/CHAPTER-04-REVELATION-TIMELINE-WITH-PHASES.svg) — initial editorial package; review pending |
-| 05 | The Organisation of the Qur'an | Not started |
+| 05 | The Organisation of the Qur'an | [Manuscript](books/VOLUME-01/chapters/CHAPTER-05-THE-ORGANISATION-OF-THE-QURAN.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md) · [Structure diagram](books/VOLUME-01/chapters/visuals/CHAPTER-05-MUSHAF-STRUCTURE-DIAGRAM.svg) · [Surah names card](books/VOLUME-01/chapters/visuals/CHAPTER-05-SURAH-NAMES-REFERENCE-CARD.svg) — initial editorial package; review pending |
 | 06 | Surahs, Ayahs and Major Themes | Not started |
 | 07 | The Compilation and Preservation of the Qur'an | Not started |
 | 08 | Introduction to Qira'at | Not started |
@@ -86,3 +86,10 @@ The preliminary source register records two Qur'anic anchors for gradual revelat
 The five Chapter 04 files form an initial English educational package based on the controlling outline. The manuscript follows all four official topics and includes the required six-Surah classification activity. It explains that the chronology-based definition is the one adopted, and that individual verses may differ from a Surah's overall classification. It uses Al-Isra 17:106 and Al-Furqan 25:32 to introduce gradual revelation and its wisdom.
 
 The two original SVGs are text-only resources: a two-column Makki/Madani themes chart and a timeline showing the Hijrah as the chronological boundary. Both include accessible title and description metadata and do not depict the Prophet ﷺ, angels, divine beings or the unseen. No Qur'anic Arabic or unapproved translation is quoted.
+
+
+## Chapter 05 package and review note
+
+The five Chapter 05 files form an initial English educational package based on the controlling outline's three topics: Surahs and Ayahs; the order is revealed; and Surah names and openings. The manuscript distinguishes Ayah placement within Surahs, Surah sequence in the Mushaf and the chronology of revelation. It explains traditional Ayah-counting differences as differences in verse division/numbering conventions, not different Qur'anic wording. It records the scholarly discussion about Surah sequence without claiming unanimity; introduces Surah names, the separated letters and the Basmalah with appropriate caution; and treats pause signs as Mushaf-specific reading aids.
+
+The preliminary source register includes five Qur'anic locators, classical Qur'anic-sciences reading leads and modern academic/explanatory sources. No chapter-specific Hadith is used because the outline's three topics can be introduced without adding an unneeded narration. Both original SVGs are non-depictive, text-based educational diagrams with accessible title and description metadata. Printed Mushaf and translation collation, edition-level bibliography checks, qualified Qur'anic-sciences and Tafsir review, educational, language, accessibility and safeguarding review remain pending. No approval or publication is claimed.

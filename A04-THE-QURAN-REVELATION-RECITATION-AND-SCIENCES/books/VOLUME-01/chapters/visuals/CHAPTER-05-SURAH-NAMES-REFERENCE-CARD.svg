@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Surah names and Mushaf sequence reference card</title>
+<desc id="svgDesc">Five Surah names with their numbers and common English renderings. A sequence band shows that the standard Mushaf opens with Al-Fatihah and closes with An-Nas; the first revealed passage is a different kind of chronological fact.</desc>
+<rect width="1200" height="820" rx="28" fill="#f8f8f5"/>
+<text x="600" y="62" text-anchor="middle" font-family="Arial" font-size="32" font-weight="700" fill="#21334b">Five Surah names to know</text>
+<text x="600" y="98" text-anchor="middle" font-family="Arial" font-size="18" fill="#5b6878">Names help us identify Surahs; they are not complete summaries of them.</text>
+<g font-family="Arial">
+<rect x="70" y="145" width="500" height="112" rx="18" fill="#e8eef8" stroke="#b4c3d8" stroke-width="2"/><circle cx="120" cy="201" r="27" fill="#203b63"/><text x="120" y="209" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">1</text><text x="170" y="190" font-size="25" font-weight="700" fill="#203b63">Al-Fatihah</text><text x="170" y="225" font-size="19" fill="#415571">The Opening</text>
+<rect x="630" y="145" width="500" height="112" rx="18" fill="#e8f1ee" stroke="#b3cfc3" stroke-width="2"/><circle cx="680" cy="201" r="27" fill="#245b4d"/><text x="680" y="209" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">2</text><text x="730" y="190" font-size="25" font-weight="700" fill="#245b4d">Al-Baqarah</text><text x="730" y="225" font-size="19" fill="#46675d">The Cow</text>
+<rect x="70" y="285" width="500" height="112" rx="18" fill="#f4eee3" stroke="#d7c5a5" stroke-width="2"/><circle cx="120" cy="341" r="27" fill="#77572b"/><text x="120" y="349" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">3</text><text x="170" y="330" font-size="25" font-weight="700" fill="#77572b">Aal 'Imran</text><text x="170" y="365" font-size="19" fill="#6b5a40">The Family of 'Imran</text>
+<rect x="630" y="285" width="500" height="112" rx="18" fill="#eeeaf6" stroke="#c6bbd9" stroke-width="2"/><circle cx="680" cy="341" r="27" fill="#574477"/><text x="680" y="349" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">18</text><text x="730" y="330" font-size="25" font-weight="700" fill="#574477">Al-Kahf</text><text x="730" y="365" font-size="19" fill="#655a78">The Cave</text>
+<rect x="350" y="425" width="500" height="112" rx="18" fill="#f3e9e9" stroke="#d6baba" stroke-width="2"/><circle cx="400" cy="481" r="27" fill="#784747"/><text x="400" y="489" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">114</text><text x="450" y="470" font-size="25" font-weight="700" fill="#784747">An-Nas</text><text x="450" y="505" font-size="19" fill="#705858">The People / Mankind</text>
+</g>
+<rect x="80" y="585" width="1040" height="150" rx="22" fill="#203b63"/>
+<text x="600" y="622" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#fff">THE STANDARD MUSHAF SEQUENCE</text>
+<rect x="130" y="645" width="345" height="58" rx="12" fill="#fff"/><text x="302" y="681" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#203b63">Opens: Al-Fatihah (1)</text>
+<path d="M490 674 H710 M695 661 L712 674 L695 687" fill="none" stroke="#d9e3f2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="725" y="645" width="345" height="58" rx="12" fill="#fff"/><text x="897" y="681" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#203b63">Closes: An-Nas (114)</text>
+<text x="600" y="782" text-anchor="middle" font-family="Arial" font-size="17" fill="#4d5d71">Mushaf order is not the same as the historical order of revelation.</text>
+</svg>

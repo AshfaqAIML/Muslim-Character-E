@@ -5,6 +5,17 @@ Dated record of every delivery to this repository. The Urdu-first
 changelog; this file records the English edition only.
 
 
+## 20 December 2026 (thirty-eighth delivery) — A04 Volume I: English Chapter 05
+
+- Added the fifth initial English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 05: The Organisation of the Qur'an**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Mushaf structure diagram; five-Surah names reference card).
+- Followed the controlling outline's three topics: Surahs and Ayahs; the order is revealed; and Surah names and openings. The manuscript distinguishes Ayah placement within a Surah, the Surah sequence in the Mushaf and the chronology of revelation. It explains traditional Ayah-counting differences as counting/numbering conventions rather than different Qur'anic wording, and introduces Surah names, al-Huruf al-Muqatta'at, the Basmalah and waqf signs with appropriate scholarly caution.
+- **Source and editorial safeguards:** The preliminary register records five Qur'anic locators, four classical source leads and modern academic/explanatory leads. No chapter-specific Hadith is used because none is needed for the outline's introductory topics. The Surah-order discussion records more than one scholarly explanation and does not claim unanimity; the manuscript does not assign a definitive speculative meaning to the separated letters or a single certain rationale for the Basmalah's absence before At-Tawbah. No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced. Both SVGs include accessible title and description metadata and depict no sacred persons or unseen beings.
+- The Urdu-first A04 workspace remains planning-only, with course architecture and chapter outlines but no Urdu manuscript or teacher key for Chapter 05. This English package is an initial educational draft based on the controlling outline, not a translation of a completed master chapter.
+- Updated the A04 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A04 now has 5 of 13 initial English packages (38.5%). Printed Mushaf/translation and classical-source collation, specialist Qur'anic-sciences and Tafsir review, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
+---
+
+
 
 
 ## 20 December 2026 (thirty-seventh delivery) — A04 Volume I: English Chapter 04

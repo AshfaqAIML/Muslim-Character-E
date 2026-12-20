@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (twenty-fifth delivery) — A03 Volume I: English Chapter 04
+
+- Added the fourth English editorial package for **A03 — Understanding Islam, Chapter 04: The Meaning of Ihsan**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Islam/Iman/Ihsan connected-dimensions staircase; Ihsan in daily life).
+- Composed an English educational adaptation from the Urdu-first master Chapter 04 and the controlling English outline. Preserved the outline's three topics: the station of Ihsan; excellence in worship, study, work and relationships; and cultivating Ihsan. Covered the Hadith of Jibril, muraqabah, intention, sincerity, justice, rights, riya, self-correction and age-adjusted activities for ages 11–13 and 14–19. Linked forward to B03 — Tazkiyah without duplicating its fuller course.
+- **Source and safeguarding controls:** Three Qur'anic locators and three Hadith locators are recorded from the master source plan. The manuscript notes that Sahih Muslim 8a is a long report containing the Hadith of Jibril section; Sahih al-Bukhari 1 is a report on intentions whose example concerns migration; and Sahih Muslim 1955a is confined to its specific context of humane conduct during slaughter. No uncollated Arabic or unapproved translation is reproduced. Muraqabah is not framed as a physical image of Allah, fear-based self-monitoring or judgement of others. Ihsan is not used to excuse injustice, abandon rights or accept abuse. Printed-source collation, approved translations, Tafsir, Hadith and qualified scholarly review remain pending.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 4 of 12 initial English editorial packages (33.3%). Chapters 05–12 remain not started in English. All scholarly, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
 ## 20 December 2026 (twenty-fourth delivery) — A03 Volume I: English Chapter 03
 
 - Added the third English editorial package for **A03 — Understanding Islam, Chapter 03: The Meaning of Iman**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Islam–Iman Venn map; six articles of Iman infographic).

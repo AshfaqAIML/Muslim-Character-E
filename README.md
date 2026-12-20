@@ -316,7 +316,7 @@ or artwork.
 ---
 
   > **Project status.** The 41-course outline baseline is complete. A01 (10 / 10), A02
-> (12 / 12), A03 (12 / 12) and A04 (9 / 13) have initial English editorial packages, all pending the
+> (12 / 12), A03 (12 / 12) and A04 (10 / 13) have initial English editorial packages, all pending the
 > required reviews.
 > No review has been recorded, and nothing in this repository is published or
 > scholar-approved. The Urdu-first master repository remains the controlling project.

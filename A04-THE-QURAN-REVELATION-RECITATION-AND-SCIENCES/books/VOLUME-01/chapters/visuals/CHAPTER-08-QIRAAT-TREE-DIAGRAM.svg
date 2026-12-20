@@ -1,65 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1220" viewBox="0 0 1600 1220" role="img" aria-labelledby="svgTitle svgDesc">
-<title id="svgTitle">Qira'at transmission tree: ten readers and twenty famous transmitters</title>
-<desc id="svgDesc">A non-depictive diagram showing a top-level label for Prophetic teaching, then the ten canonical Qari readers, each connected to two famous transmitters. It distinguishes the seven readers associated with Ibn Mujahid from the three additional readers and notes that further transmission routes exist beyond the twenty famous transmitters shown.</desc>
-<rect width="1600" height="1220" rx="28" fill="#f7f8fb"/>
-<text x="800" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#1f2d42">A reference tree of the ten canonical Qira'at</text>
-<text x="800" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#56657a">Reader (Qari) → two famous transmitters (rawis)</text>
-<rect x="540" y="130" width="520" height="82" rx="18" fill="#203b63"/>
-<text x="800" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#ffffff">Prophetic teaching and transmission</text>
-<path d="M800 212 V248 M160 248 H1440" fill="none" stroke="#8798ab" stroke-width="3" stroke-linecap="round"/>
-<g font-family="Arial,sans-serif">
-<g fill="#e6eef8" stroke="#adc0d8" stroke-width="2">
-<rect x="40" y="280" width="280" height="105" rx="14"/><rect x="350" y="280" width="280" height="105" rx="14"/>
-<rect x="660" y="280" width="280" height="105" rx="14"/><rect x="970" y="280" width="280" height="105" rx="14"/>
-<rect x="1280" y="280" width="280" height="105" rx="14"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1020" viewBox="0 0 1500 1020" role="img" aria-labelledby="title desc">
+<title id="title">Introductory map of the seven and ten canonical Qira'at readers</title>
+<desc id="desc">A non-depictive text-only diagram. It shows the seven famous readers associated with Ibn Mujahid's selection and the broader ten-reader canonical list, with Abu Ja'far, Ya'qub and Khalaf al-Ashir shown as the three additional readers. A lower note explains that a reader, a Riwayah and a Tariq are distinct levels of transmission and that this is not a full transmission-chain chart.</desc>
+<rect width="1500" height="1020" rx="28" fill="#f7f8fb"/>
+<text x="750" y="65" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#1e3554">Qira'at: the seven famous readers and the ten-reader tradition</text>
+<text x="750" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#53657a">An introductory reader map • not a complete chart of transmitters or routes</text>
+<rect x="90" y="145" width="1320" height="110" rx="20" fill="#e7eef8" stroke="#b9c9dc" stroke-width="2"/>
+<text x="750" y="188" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#203b63">The recognised Qira'at tradition</text>
+<text x="750" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#445a73">Transmitted recitations studied through established chains, the Uthmanic Rasm and Arabic language</text>
+<path d="M750 255 V290 H435 V320 M750 290 H1065 V320" fill="none" stroke="#74869c" stroke-width="4" stroke-linecap="round"/>
+<rect x="115" y="320" width="640" height="85" rx="17" fill="#eaf2ed" stroke="#bad0c1" stroke-width="2"/>
+<text x="435" y="355" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#245640">Seven famous readers</text>
+<text x="435" y="384" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#4c6759">Selection associated with Ibn Mujahid</text>
+<rect x="785" y="320" width="600" height="85" rx="17" fill="#f4eee2" stroke="#ddcba6" stroke-width="2"/>
+<text x="1085" y="355" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#75521d">Three additional readers</text>
+<text x="1085" y="384" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#69583a">Together these complete the ten-reader list</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g fill="#ffffff" stroke="#b8c6d6" stroke-width="2">
+<rect x="105" y="440" width="195" height="90" rx="14"/><rect x="320" y="440" width="195" height="90" rx="14"/><rect x="535" y="440" width="195" height="90" rx="14"/>
+<rect x="105" y="550" width="195" height="90" rx="14"/><rect x="320" y="550" width="195" height="90" rx="14"/><rect x="535" y="550" width="195" height="90" rx="14"/>
+<rect x="320" y="660" width="195" height="90" rx="14"/>
 </g>
-<g fill="#f1ecf8" stroke="#c7bdd9" stroke-width="2">
-<rect x="40" y="680" width="280" height="105" rx="14"/><rect x="350" y="680" width="280" height="105" rx="14"/>
-<rect x="660" y="680" width="280" height="105" rx="14"/><rect x="970" y="680" width="280" height="105" rx="14"/>
-<rect x="1280" y="680" width="280" height="105" rx="14"/>
+<g fill="#203b63" font-size="20" font-weight="700">
+<text x="202" y="478">1 · Nafi'</text><text x="417" y="478">2 · Ibn Kathir</text><text x="632" y="478">3 · Abu 'Amr</text>
+<text x="202" y="588">4 · Ibn 'Amir</text><text x="417" y="588">5 · 'Asim</text><text x="632" y="588">6 · Hamzah</text>
+<text x="417" y="698">7 · al-Kisa'i</text>
 </g>
-<g font-size="22" font-weight="700" fill="#24466f" text-anchor="middle">
-<text x="180" y="320">1. Nafi'</text><text x="180" y="351" font-size="16" font-weight="400">Madinah</text>
-<text x="490" y="320">2. Ibn Kathir</text><text x="490" y="351" font-size="16" font-weight="400">Makkah</text>
-<text x="800" y="320">3. Abu Amr</text><text x="800" y="351" font-size="16" font-weight="400">Basrah</text>
-<text x="1110" y="320">4. Ibn Amir</text><text x="1110" y="351" font-size="16" font-weight="400">Damascus / Levant</text>
-<text x="1420" y="320">5. Asim</text><text x="1420" y="351" font-size="16" font-weight="400">Kufah</text>
+<g fill="#596a7c" font-size="15">
+<text x="202" y="507">al-Madani</text><text x="417" y="507">al-Makki</text><text x="632" y="507">al-Basri</text>
+<text x="202" y="617">al-Shami</text><text x="417" y="617">al-Kufi</text><text x="632" y="617">al-Kufi</text>
+<text x="417" y="727">al-Kufi</text>
+</g></g>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g fill="#ffffff" stroke="#d2c2a2" stroke-width="2">
+<rect x="820" y="455" width="520" height="78" rx="14"/><rect x="820" y="555" width="520" height="78" rx="14"/><rect x="820" y="655" width="520" height="78" rx="14"/>
 </g>
-<g font-size="22" font-weight="700" fill="#5a4776" text-anchor="middle">
-<text x="180" y="720">6. Hamzah</text><text x="180" y="751" font-size="16" font-weight="400">Kufah</text>
-<text x="490" y="720">7. Al-Kisa'i</text><text x="490" y="751" font-size="16" font-weight="400">Kufah</text>
-<text x="800" y="720">8. Abu Ja'far</text><text x="800" y="751" font-size="16" font-weight="400">Madinah</text>
-<text x="1110" y="720">9. Ya'qub</text><text x="1110" y="751" font-size="16" font-weight="400">Basrah</text>
-<text x="1420" y="720">10. Khalaf al-'Ashir</text><text x="1420" y="751" font-size="16" font-weight="400">Kufah</text>
+<g font-size="21" font-weight="700" fill="#75521d">
+<text x="1080" y="487">8 · Abu Ja'far al-Madani</text><text x="1080" y="587">9 · Ya'qub al-Hadrami al-Basri</text><text x="1080" y="687">10 · Khalaf al-'Ashir</text>
 </g>
-<g stroke="#9aabc0" stroke-width="2.5" fill="none">
-<path d="M180 248 V280 M490 248 V280 M800 248 V280 M1110 248 V280 M1420 248 V280"/>
-<path d="M180 385 V425 M490 385 V425 M800 385 V425 M1110 385 V425 M1420 385 V425"/>
-<path d="M180 638 V680 M490 638 V680 M800 638 V680 M1110 638 V680 M1420 638 V680"/>
-</g>
-<g fill="#ffffff" stroke="#c7d3e1" stroke-width="2">
-<rect x="65" y="440" width="230" height="80" rx="12"/><rect x="375" y="440" width="230" height="80" rx="12"/>
-<rect x="685" y="440" width="230" height="80" rx="12"/><rect x="995" y="440" width="230" height="80" rx="12"/>
-<rect x="1305" y="440" width="230" height="80" rx="12"/>
-<rect x="65" y="840" width="230" height="80" rx="12"/><rect x="375" y="840" width="230" height="80" rx="12"/>
-<rect x="685" y="840" width="230" height="80" rx="12"/><rect x="995" y="840" width="230" height="80" rx="12"/>
-<rect x="1305" y="840" width="230" height="80" rx="12"/>
-</g>
-<g font-size="18" text-anchor="middle" fill="#34465e" font-weight="700">
-<text x="180" y="473">Qalun</text><text x="180" y="500" font-weight="400" font-size="16">Warsh</text>
-<text x="490" y="473">Al-Bazzi</text><text x="490" y="500" font-weight="400" font-size="16">Qunbul</text>
-<text x="800" y="473">Al-Duri</text><text x="800" y="500" font-weight="400" font-size="16">Al-Susi</text>
-<text x="1110" y="473">Hisham</text><text x="1110" y="500" font-weight="400" font-size="16">Ibn Dhakwan</text>
-<text x="1420" y="473">Shu'bah</text><text x="1420" y="500" font-weight="400" font-size="16">Hafs</text>
-<text x="180" y="873">Khalaf</text><text x="180" y="900" font-weight="400" font-size="16">Khallad</text>
-<text x="490" y="873">Abu al-Harith</text><text x="490" y="900" font-weight="400" font-size="16">Al-Duri</text>
-<text x="800" y="873">Ibn Wardan</text><text x="800" y="900" font-weight="400" font-size="16">Ibn Jammaz</text>
-<text x="1110" y="873">Ruways</text><text x="1110" y="900" font-weight="400" font-size="16">Rawh</text>
-<text x="1420" y="873">Ishaq</text><text x="1420" y="900" font-weight="400" font-size="16">Idris</text>
-</g>
-</g>
-<rect x="130" y="1000" width="1340" height="110" rx="18" fill="#e9edf3"/>
-<text x="800" y="1043" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#33445b">The first seven readers are the group associated with Ibn Mujahid.</text>
-<text x="800" y="1077" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#526176">Abu Ja'far, Ya'qub and Khalaf al-'Ashir complete the ten. Other routes (turuq) also exist.</text>
-<text x="800" y="1165" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#526176">Names and famous transmitters are a learning reference, not a substitute for oral study with a qualified teacher.</text>
+<g font-size="15" fill="#69583a"><text x="1080" y="515">Additional reader</text><text x="1080" y="615">Additional reader</text><text x="1080" y="715">Additional reader</text></g></g>
+<rect x="105" y="800" width="1290" height="150" rx="19" fill="#203b63"/>
+<text x="750" y="840" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ffffff">Keep the transmission levels distinct</text>
+<text x="750" y="884" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#e6edf7">Qira'ah = reading associated with a reader • Riwayah = named transmission • Tariq = route</text>
+<text x="750" y="919" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e6edf7">A complete technical chart also records transmitters and routes; consult a specialist source.</text>
+<text x="750" y="990" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#53657a">The seven famous readers are not the same subject as the seven Ahruf.</text>
 </svg>

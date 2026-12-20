@@ -35,6 +35,11 @@ The learner is not acting only because someone might praise them or catch them. 
 
 The Arabic word **Ihsan** is connected with doing good, acting well and bringing excellence to an action. In Islamic teaching, Ihsan is not simply feeling positive or appearing impressive. It means striving to worship Allah and conduct one's affairs with sincerity, attention, responsibility and good practice.
 
+
+## The station of Ihsan among the three dimensions
+
+The Hadith of Jibril presents questions about Islam, Iman and Ihsan within one connected teaching about religion. In this course, Ihsan is described as the **station of excellence**: it brings reverence, awareness, sincerity and care to worship and conduct. This language describes the quality towards which a believer strives; it is not a certificate of spiritual rank that one person can award to themselves or another. It does not make the foundations of Islam or Iman optional, and it does not divide the religion into separate parts. The three dimensions belong together.
+
 ## Ihsan in the Hadith of Jibril
 
 The Hadith of Jibril presents a central explanation of Ihsan. In the report, the Messenger of Allah ﷺ is asked about Islam, Iman and Ihsan. The answer about Ihsan teaches a person to worship Allah as though they see Him; if they do not see Him, they should know that He sees them.

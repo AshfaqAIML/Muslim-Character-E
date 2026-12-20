@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 10–18 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–12 of 13 have initial English editorial packages. All human review gates remain open.
+**Status:** In progress — Chapters 01–13 of 13 have initial English editorial packages. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, subject ownership, source policy and review requirements. The English edition's consolidated A04 outline is a planning baseline, not a manuscript. Chapter 01 is an initial English educational draft based on its controlling outline and source framework because no Urdu master manuscript or teacher key was located.
 
@@ -25,9 +25,15 @@
 | 10 | Translation, Tafsir and Tadabbur | [Manuscript](CHAPTER-10-TRANSLATION-TAFSIR-AND-TADABBUR.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Task ladder](visuals/CHAPTER-10-TRANSLATION-TAFSIR-TADABBUR-LADDER.svg) · [Tadabbur worksheet](visuals/CHAPTER-10-TADABBUR-WORKSHEET.svg) | Initial English editorial package; all review gates open |
 | 11 | Asbab al-Nuzul: Reasons for Revelation | [Manuscript](CHAPTER-11-ASBAB-AL-NUZUL-REASONS-FOR-REVELATION.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Occasion map](visuals/CHAPTER-11-OCCASION-TO-VERSE-MAP.svg) · [Report-checking guide](visuals/CHAPTER-11-REPORT-AUTHENTICITY-TRAFFIC-LIGHT.svg) | Initial English editorial package; all review gates open |
 | 12 | Introduction to the Sciences of the Qur'an | [Manuscript](CHAPTER-12-INTRODUCTION-TO-THE-SCIENCES-OF-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [Sciences map](visuals/CHAPTER-12-ULUM-AL-QURAN-MAP.svg) · [Reference path](visuals/CHAPTER-12-CLASSICAL-REFERENCES-AND-READING-PATH.svg) | Initial English editorial package; all review gates open |
-| 13 | Respect, Adab and Everyday Relationship With the Qur'an | — | — | — | — | Not started |
+| 13 | Respect, Adab and Everyday Relationship With the Qur'an | [Manuscript](CHAPTER-13-RESPECT-ADAB-AND-EVERYDAY-RELATIONSHIP-WITH-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | [Adab checklist](visuals/CHAPTER-13-ADAB-OF-THE-QURAN-CHECKLIST.svg) · [30-day wird tracker](visuals/CHAPTER-13-THIRTY-DAY-WIRD-TRACKER.svg) | Initial English editorial package; all review gates open |
 
-\n\n\n\n## Chapter 12 package and review note
+\n\n\n\n## Chapter 13 package and review note
+
+The five Chapter 13 files complete the initial English editorial package set for A04. The manuscript follows the controlling outline's three topics: Adab of the Book; a daily relationship; and from recitation to life. It covers cleanliness and a dignified setting, careful Mushaf handling, measured recitation, attentive listening, kindness towards Qur'an learners and memorisers, a realistic daily wird, a new-learning/revision cycle, family recitation and a passage-to-reflection-to-action routine. The practical application is a personal thirty-day recitation and reflection schedule.
+
+The preliminary register records five Qur'anic locators, one Sahih al-Bukhari 5027 digital locator concerning learning and teaching the Qur'an, and classical/educational leads including *Bahar-e-Shari'at*, al-Ghazali's *Ihya' 'Ulum al-Din* and al-Nawawi's *Al-Tibyan fi Adab Hamalat al-Qur'an*. It distinguishes general adab from legal rulings: physical Mushaf handling and the application of al-A'raf 7:204 in particular settings require qualified Hanafi Fiqh/Tafsir review. The two original non-depictive SVGs are an everyday adab checklist and a complete thirty-day habit tracker with accessible title and description metadata. No universal daily quota is imposed, missed days are not treated as failure, and no source is marked VERIFIED. Printed-source collation, specialist Hadith, Tafsir and Hanafi Fiqh review, educational, language, accessibility and safeguarding reviews remain pending. No approval or publication is claimed.
+
+## Chapter 12 package and review note
 
 The five Chapter 12 files form an initial English educational package based on the controlling outline's three topics: the map of the sciences; key terms introduced; and classical references. The manuscript groups the field into text/transmission/recitation, meaning/interpretation and language/style. It explains Muhkam and Mutashabih, Nasikh and Mansukh, and the chronology-based Makki/Madani distinction with explicit cautions against independent theological interpretation or abrogation claims. The practical application creates a one-page map with one sentence for each selected science.
 

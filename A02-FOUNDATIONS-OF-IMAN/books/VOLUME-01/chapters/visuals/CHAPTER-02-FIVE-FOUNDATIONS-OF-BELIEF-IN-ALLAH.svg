@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Five Foundations of Belief in Allah</title>
+  <desc id="desc">A non-depictive educational diagram placing Belief in Allah at the centre and arranging five connected learning dimensions around it: Allah's Lordship and creation, Oneness, worship belongs to Allah alone, perfect Names and Attributes, and Allah's incomparability with creation. Each item is text in a separate card. No figure, image or symbol represents Allah or the unseen.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f3ea"/><stop offset="1" stop-color="#e5eee8"/></linearGradient>
+    <style>
+      .head{font:700 42px Georgia,serif;fill:#183b35}.sub{font:20px Arial,sans-serif;fill:#536960}
+      .cardhead{font:700 23px Arial,sans-serif;fill:#183b35}.body{font:18px Arial,sans-serif;fill:#52645b}
+      .num{font:700 18px Arial,sans-serif;fill:#fff}.center{font:700 30px Georgia,serif;fill:#fff}
+      .line{stroke:#8da999;stroke-width:4;fill:none;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="1400" height="1000" rx="28" fill="url(#bg)"/>
+  <text x="700" y="72" text-anchor="middle" class="head">Belief in Allah</text>
+  <text x="700" y="112" text-anchor="middle" class="sub">Five connected learning dimensions · an introductory map, not a complete creed text</text>
+  <g class="line">
+    <path d="M700 440 L700 260"/><path d="M610 470 L390 355"/><path d="M790 470 L1010 355"/><path d="M620 555 L410 705"/><path d="M780 555 L990 705"/>
+  </g>
+  <circle cx="700" cy="500" r="112" fill="#285d4d" stroke="#a6bdae" stroke-width="8"/>
+  <text x="700" y="490" text-anchor="middle" class="center">Belief in</text><text x="700" y="530" text-anchor="middle" class="center">Allah</text>
+  <g>
+    <rect x="495" y="155" width="410" height="115" rx="22" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <circle cx="540" cy="212" r="24" fill="#477d68"/><text x="540" y="218" class="num" text-anchor="middle">1</text>
+    <text x="580" y="205" class="cardhead">Lordship and creation</text><text x="580" y="235" class="body">Allah is our Lord and Creator.</text>
+    <rect x="65" y="275" width="405" height="145" rx="22" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <circle cx="110" cy="322" r="24" fill="#5c7959"/><text x="110" y="328" class="num" text-anchor="middle">2</text>
+    <text x="150" y="330" class="cardhead">Oneness</text><text x="100" y="372" class="body">Allah is One and has</text><text x="100" y="399" class="body">no partner.</text>
+    <rect x="930" y="275" width="405" height="145" rx="22" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <circle cx="975" cy="322" r="24" fill="#5c7959"/><text x="975" y="328" class="num" text-anchor="middle">3</text>
+    <text x="1015" y="330" class="cardhead">Worship belongs to Allah</text><text x="965" y="372" class="body">Acts of worship are directed</text><text x="965" y="399" class="body">to Him alone.</text>
+    <rect x="65" y="650" width="405" height="145" rx="22" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <circle cx="110" cy="697" r="24" fill="#96754d"/><text x="110" y="703" class="num" text-anchor="middle">4</text>
+    <text x="150" y="705" class="cardhead">Perfect Names and Attributes</text><text x="100" y="747" class="body">Learn what revelation</text><text x="100" y="774" class="body">establishes about Allah.</text>
+    <rect x="930" y="650" width="405" height="145" rx="22" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <circle cx="975" cy="697" r="24" fill="#96754d"/><text x="975" y="703" class="num" text-anchor="middle">5</text>
+    <text x="1015" y="705" class="cardhead">Incomparable with creation</text><text x="965" y="747" class="body">Allah's perfection is not</text><text x="965" y="774" class="body">like created qualities.</text>
+  </g>
+  <rect x="135" y="850" width="1130" height="88" rx="20" fill="#e0eae2" stroke="#adc2b3" stroke-width="2"/>
+  <text x="700" y="885" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#183b35">Study the references in context and seek qualified guidance for detailed questions.</text>
+  <text x="700" y="914" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#6b5a46">Text-only learning map · no depiction of Allah, Prophets, angels or unseen realities.</text>
+</svg>

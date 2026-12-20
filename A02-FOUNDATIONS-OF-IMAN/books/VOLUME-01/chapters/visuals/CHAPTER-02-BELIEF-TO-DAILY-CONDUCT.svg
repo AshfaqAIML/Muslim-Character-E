@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="950" viewBox="0 0 1400 950" role="img" aria-labelledby="title desc">
+  <title id="title">From Belief in Allah to Everyday Conduct</title>
+  <desc id="desc">A non-depictive learning flow showing how belief in Allah can guide five areas of everyday conduct: worship, decisions, private choices, difficult times, and relationships and gratitude. A central text panel says belief should shape choices and character. The diagram is educational and does not depict Allah, Prophets or unseen beings.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f3ea"/><stop offset="1" stop-color="#e5eee8"/></linearGradient>
+    <style>
+      .head{font:700 42px Georgia,serif;fill:#183b35}.sub{font:20px Arial,sans-serif;fill:#536960}
+      .cardhead{font:700 22px Arial,sans-serif;fill:#183b35}.body{font:18px Arial,sans-serif;fill:#52645b}
+      .num{font:700 18px Arial,sans-serif;fill:#fff}.mid{font:700 27px Georgia,serif;fill:#fff}
+      .arrow{stroke:#8da999;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1400" height="950" rx="28" fill="url(#bg)"/>
+  <text x="700" y="72" text-anchor="middle" class="head">Belief Shapes Everyday Life</text>
+  <text x="700" y="112" text-anchor="middle" class="sub">Faith guides worship, choices and the way we treat others</text>
+  <rect x="430" y="165" width="540" height="130" rx="25" fill="#285d4d" stroke="#a6bdae" stroke-width="8"/>
+  <text x="700" y="218" text-anchor="middle" class="mid">Belief in Allah</text>
+  <text x="700" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#e5f0e8">Tawheed · Lordship · perfect Attributes</text>
+  <path d="M700 295 V345 M700 345 H245 V390 M700 345 H700 V390 M700 345 H1155 V390 M700 345 V680 M245 680 V725 M700 680 V725 M1155 680 V725" class="arrow"/>
+  <g>
+    <rect x="70" y="390" width="350" height="220" rx="22" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <circle cx="115" cy="438" r="24" fill="#477d68"/><text x="115" y="444" class="num" text-anchor="middle">1</text>
+    <text x="155" y="446" class="cardhead">In worship</text><text x="105" y="500" class="body">Direct worship to Allah</text><text x="105" y="528" class="body">and turn to Him in du'a.</text>
+    <text x="105" y="576" font-family="Arial,sans-serif" font-size="16" fill="#6b5a46">Reference: Al-An'am 6:102</text>
+    <rect x="525" y="390" width="350" height="220" rx="22" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <circle cx="570" cy="438" r="24" fill="#5c7959"/><text x="570" y="444" class="num" text-anchor="middle">2</text>
+    <text x="610" y="446" class="cardhead">In decisions</text><text x="560" y="500" class="body">Choose what is right,</text><text x="560" y="528" class="body">honest and responsible.</text><text x="560" y="576" font-family="Arial,sans-serif" font-size="16" fill="#6b5a46">Think before you act.</text>
+    <rect x="980" y="390" width="350" height="220" rx="22" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <circle cx="1025" cy="438" r="24" fill="#96754d"/><text x="1025" y="444" class="num" text-anchor="middle">3</text>
+    <text x="1065" y="446" class="cardhead">When alone</text><text x="1015" y="500" class="body">Remember that Allah</text><text x="1015" y="528" class="body">knows what is open and hidden.</text><text x="1015" y="576" font-family="Arial,sans-serif" font-size="16" fill="#6b5a46">Choose honesty.</text>
+    <rect x="70" y="725" width="575" height="150" rx="22" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <circle cx="115" cy="772" r="24" fill="#477d68"/><text x="115" y="778" class="num" text-anchor="middle">4</text>
+    <text x="155" y="780" class="cardhead">During difficulty</text><text x="105" y="824" class="body">Ask Allah for help, take lawful steps</text><text x="105" y="850" class="body">and keep fulfilling responsibilities.</text>
+    <rect x="755" y="725" width="575" height="150" rx="22" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <circle cx="800" cy="772" r="24" fill="#96754d"/><text x="800" y="778" class="num" text-anchor="middle">5</text>
+    <text x="840" y="780" class="cardhead">With people and blessings</text><text x="790" y="824" class="body">Respect others' rights, act fairly</text><text x="790" y="850" class="body">and use blessings responsibly.</text>
+  </g>
+  <text x="700" y="920" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#6b5a46">An educational application map · not a measure of anyone's sincerity or faith.</text>
+</svg>

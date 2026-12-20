@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (thirty-first delivery) — A03 Volume I: English Chapter 10
+
+- Added the tenth English editorial package for **A03 — Understanding Islam, Chapter 10: Ijma, Qiyas and Islamic Legal Reasoning**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (four-element Qiyas worksheet; foundations-and-legal-methods diagram).
+- Composed an English educational adaptation from the Urdu-first master Chapter 10, controlling outline and teacher key. Preserved the three outline topics: sources of derivation; a simple worked Qiyas illustration; and why legal method matters. Covered Usul al-Fiqh, Ijma, the distinction between consensus and an ordinary majority, explicit and tacit consensus, the four elements of Qiyas, the limits of analogy, Hanafi Istihsan and the need for qualified scholarship.
+- **Legal and source safeguards:** Tacit consensus is described as debated rather than undisputed. A contemporary Fiqh institution's resolution is not automatically labelled Ijma. The intoxicant worksheet is a terminology exercise only; direct Prophetic texts on intoxicants must be examined and no analogy-only ruling is claimed. Qur'anic locators 4:59, 4:83 and 59:2 retain their immediate contexts and are not presented as complete technical definitions. The register records five modern institutional/academic reading leads and six classical Usul reading leads; no Hadith report is quoted. Printed-source collation and qualified Sunni/Hanafi Usul review remain pending.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 10 of 12 initial English editorial packages (83.3%). Chapters 11–12 remain not started in English. All scholarly, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
 ## 20 December 2026 (thirtieth delivery) — A03 Volume I: English Chapter 09
 
 - Added the ninth English editorial package for **A03 — Understanding Islam, Chapter 09: Introduction to the Hanafi School**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Hanafi scholarship timeline; schematic historical spread map).

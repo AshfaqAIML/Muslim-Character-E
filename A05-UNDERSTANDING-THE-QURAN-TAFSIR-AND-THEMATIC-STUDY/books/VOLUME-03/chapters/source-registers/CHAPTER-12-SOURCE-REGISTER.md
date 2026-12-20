@@ -1,7 +1,7 @@
 # Chapter 12 — Preliminary Source Register
 **Accountability, Hope and the Hereafter**
 
-**Status:** Initial online Qur'an and Tafsir locator record. Printed-source collation and qualified review remain pending. Online locators reviewed in the Urdu-first master on 18 December 2026.
+**Status:** Initial online Qur'an and Tafsir locator record. No source is marked VERIFIED. Printed-source collation and qualified review remain pending. Online locators reviewed in the Urdu-first master on 18 December 2026.
 
 ## Source-use method
 

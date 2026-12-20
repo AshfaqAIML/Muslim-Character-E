@@ -18,6 +18,8 @@ A locator identifies where a source may be studied. It does not establish that t
 
 No source in this register is marked VERIFIED. No printed page, publisher, edition or translator is guessed.
 
+**Locator count:** Five Qur'anic locators and six distinct Hadith locators appear in this register. The Hadith register has five entries because H03 contains two parallel reports: Sahih Muslim 561a and Sahih al-Bukhari 5452. Four Qur'anic and two Hadith locators are master-checked; one Qur'anic and four Hadith locators are supplementary online checks for the English activity.
+
 ## Qur'anic study references
 
 | ID | Reference | Planned use | Locator | Evidence state | Remaining work |

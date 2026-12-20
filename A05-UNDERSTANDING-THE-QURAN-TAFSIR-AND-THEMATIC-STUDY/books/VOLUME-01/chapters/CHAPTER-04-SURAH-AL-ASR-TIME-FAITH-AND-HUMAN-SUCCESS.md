@@ -83,6 +83,10 @@ However, worldly achievements must remain subject to faith, honesty, justice, la
 
 ---
 
+### 1.5 Verse 3 — The exception and four connected qualities
+
+The third verse identifies the qualities that distinguish those who are not included in the general statement of loss: faith, righteous deeds, mutual counsel of truth and mutual counsel of patience. These are not four unrelated tasks. They work together as a way of belief, action, shared responsibility and steadfastness. The next section examines each quality in detail.
+
 ## Topic 2 — The four pillars of success
 
 The third verse describes four qualities together. They should not be separated into unrelated slogans. Faith gives action its direction; righteous action expresses faith; counsel of truth makes moral responsibility mutual; and counsel of patience helps people remain firm.

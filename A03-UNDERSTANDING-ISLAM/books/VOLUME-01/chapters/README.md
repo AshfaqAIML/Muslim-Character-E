@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 11–19 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–09 of 12 have initial English editorial packages. All human review gates remain open.
+**Status:** In progress — Chapters 01–10 of 12 have initial English editorial packages. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–08 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
 
@@ -22,7 +22,7 @@
 | 07 | Fiqh: Understanding and Applying Islamic Law | [Manuscript](CHAPTER-07-FIQH-UNDERSTANDING-AND-APPLYING-ISLAMIC-LAW.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Five ruling categories](visuals/CHAPTER-07-FIVE-CATEGORIES-FIQH-RULINGS.svg) · [Shariah to Fiqh flow](visuals/CHAPTER-07-SHARIAH-TO-FIQH-FLOW.svg) | Initial English editorial package; all review gates open |
 | 08 | Why Do Sunni Muslims Follow Madhhabs? | [Manuscript](CHAPTER-08-WHY-SUNNI-MUSLIMS-FOLLOW-MADHHABS.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Four-school reference](visuals/CHAPTER-08-FOUR-SUNNI-SCHOOLS-REFERENCE.svg) · [Madhhab transmission network](visuals/CHAPTER-08-MADHHAB-TRANSMISSION-NETWORK.svg) | Initial English editorial package; all review gates open |
 | 09 | Introduction to the Hanafi School | [Manuscript](CHAPTER-09-INTRODUCTION-TO-THE-HANAFI-SCHOOL.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Hanafi timeline](visuals/CHAPTER-09-HANAFI-SCHOLARSHIP-TIMELINE.svg) · [Historical spread map](visuals/CHAPTER-09-HANAFI-HISTORICAL-SPREAD-MAP.svg) | Initial English editorial package; all review gates open |
-| 10 | Ijma, Qiyas and Islamic Legal Reasoning | — | — | — | — | Not started |
+| 10 | Ijma, Qiyas and Islamic Legal Reasoning | [Manuscript](CHAPTER-10-IJMA-QIYAS-AND-ISLAMIC-LEGAL-REASONING.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Qiyas worksheet](visuals/CHAPTER-10-FOUR-ELEMENTS-QIYAS-WORKSHEET.svg) · [Foundations diagram](visuals/CHAPTER-10-FOUNDATIONS-AND-LEGAL-METHODS.svg) | Initial English editorial package; all review gates open |
 | 11 | Worship, Ethics and Social Responsibility | — | — | — | — | Not started |
 | 12 | Islam as a Complete Way of Life | — | — | — | — | Not started |
 
@@ -37,6 +37,12 @@ The master scope/source plan identifies the online locators for Al 'Imran 3:19, 
 The five Chapter 09 files are initial English editorial resources. The manuscript follows the outline's three topics: Imam Abu Hanifah and his students; the Hanafi method; and the school in history and South Asia. It explains the contributions of Abu Yusuf and al-Shaybani, introduces Ra'y, Qiyas and Istihsan carefully, distinguishes different types of Hanafi books and provides a responsible learning pathway. The historical spread map is explicitly schematic and not to scale.
 
 The source register contains biographical, bibliographical, methodology and South Asian legal-history reading leads. It includes no specific Qur'anic or Hadith locator because the chapter does not quote or build a claim on a particular passage or report. The Mughal-era *Fatawa-i-Hindiyya* is discussed as an important compendium, while the distinction between patronage and exclusive official legal status is preserved. Early textual attributions, historical details, Hanafi method and South Asian legal history remain subject to qualified review. Both SVGs include accessible titles and descriptions.
+
+## Chapter 10 package and review note
+
+The five Chapter 10 files are initial English editorial resources following the outline's three topics: sources of derivation; a simple worked Qiyas illustration; and why method matters. The manuscript distinguishes Ijma from a majority or a single institution's decision, explains explicit and tacit consensus with the latter's debated status, and teaches Qiyas through its four elements. The intoxicant worksheet is a structure-learning example only; direct Prophetic texts are acknowledged and no personal ruling is made. The two SVGs show the four Qiyas elements and a conceptual map of revealed foundations and legal methods. The latter is not an exhaustive source list or universal ranking.
+
+The preliminary register records three Qur'anic locators, five modern institutional/academic reading leads and six classical Usul reading leads. The Qur'anic contexts are preserved, and none is presented as a complete technical definition of Ijma or Qiyas. No Hadith report is quoted. The definition and conditions of Ijma, Ijma Sukuti, Qiyas, 'Illah and Hanafi Istihsan remain subject to specialist review. Both SVGs include accessible titles and descriptions.
 
 ## Production state
 
@@ -134,7 +140,11 @@ The preliminary register records three Qur'anic locators, ten modern academic re
 | Chapter 09 teacher answer key | Initial teacher resource — educational review pending |
 | Chapter 09 source register | Preliminary historical, bibliographical, method and South Asian legal-history register — specialist review pending |
 | Chapter 09 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 10–12 | Not started in the English edition |
+| Chapter 10 manuscript | Initial English editorial draft — scholarly and editorial review pending |
+| Chapter 10 teacher answer key | Initial teacher resource — educational review pending |
+| Chapter 10 source register | Preliminary Qur'anic locator, institutional/academic and classical Usul register — specialist review pending |
+| Chapter 10 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 11–12 | Not started in the English edition |
 | Printed-source collation | Pending selection of Mushaf, Kanz-ul-Iman and Hadith editions |
 | Qualified scholarly review | Not recorded |
 | Educational, English-language and safeguarding review | Not recorded |

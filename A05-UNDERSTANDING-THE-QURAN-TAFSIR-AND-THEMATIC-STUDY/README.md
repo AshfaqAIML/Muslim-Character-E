@@ -16,7 +16,7 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 ## English-edition production
 
-**Chapter 01 initial package committed**
+**Chapters 01–02 initial packages committed**
 
 **Status: In progress — 2 of 13 initial English editorial packages (15.4%).**
 
@@ -58,6 +58,12 @@ The master project currently organises the thirteen chapters into three proposed
 The working frame documented in the master project is Sunni, with a Hanafi framework and the project's South Asian Ahl-e-Sunnat/Barelvi scholarly heritage included where relevant. Formal scholarly-advisory ratification remains pending. The course does not present a single author or commentary as the sole representative of the entire Sunni scholarly tradition.
 
 The Urdu-first master project has first editorial drafts for all thirteen A05 chapters, each with a separate teacher answer key and source register. These drafts remain under source collation and specialist review. The English edition will use the relevant master manuscript and supporting records as its content controls while preserving the distinction between adaptation and approved translation.
+
+## Chapter 02 package and review note
+
+Chapter 02 is an initial English editorial adaptation of the Urdu-first master manuscript, teacher key, outline and source register. It introduces the names and status of al-Fatihah; its place in Salah; the seven-verse themes; and how to bring those themes into prayer and daily life. It distinguishes the Bukhari 4704 report from the separate Abu Dawud 1457 locator for the name Umm al-Kitab. It records Bukhari 756, Muslim 394a and Muslim 395a for prayer-recitation and the Hadith Qudsi explaining the Surah's devotional dialogue. It makes no independent ruling about the Imam, individual worshipper or follower; qualified Hanafi Fiqh review remains required. The seven-verse explanations are paraphrases, not quotations from Kanz-ul-Iman or another translation.
+
+The preliminary register records three Qur'anic locators (1:1–7, 15:87 and 4:69), five Hadith locators (Bukhari 4704 and 756; Muslim 394a and 395a; Abu Dawud 1457), six Ibn Kathir commentary locators and further classical reading leads. Abu Dawud 1457's online display of al-Albani's grading is recorded separately and is not treated as the project's final grading decision. Printed editions, page references, Basmala/verse-numbering collation and specialist Tafsir, Hadith and Hanafi Fiqh review remain pending. The two original non-depictive SVGs show the Surah's three-part learning structure and a seven-verse meaning card; both include accessible title and description metadata. No approval or publication is claimed.
 
 ## Review and publication gates
 

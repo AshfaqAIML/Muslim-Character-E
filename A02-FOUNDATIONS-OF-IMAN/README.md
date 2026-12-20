@@ -15,11 +15,11 @@ A01 owns the devotional and introductory treatment of knowing Allah, Tawheed, se
 
 ## English-edition production
 
-**Status: In progress — 7 / 12 chapters.**
+**Status: In progress — 8 / 12 chapters.**
 
-Chapters 01–07 have initial English editorial packages: each includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 08–12 do not yet have English chapter packages.
+Chapters 01–08 have initial English editorial packages: each includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 09–12 do not yet have English chapter packages.
 
-The English Chapter 01–06 manuscripts are educational adaptations composed from the existing Urdu-first master drafts and A02 course architecture. They are not word-for-word translations of religious texts. No Qur'anic or Hadith wording or unapproved translation is reproduced. The edition's open translation decision ED-03 and the master A02 printed-source lock remain unresolved.
+The English Chapter 01–08 manuscripts are educational adaptations composed from the existing Urdu-first master drafts and A02 course architecture. They are not word-for-word translations of religious texts. No Qur'anic or Hadith wording or unapproved translation is reproduced. The edition's open translation decision ED-03 and the master A02 printed-source lock remain unresolved.
 
 ## Chapter sequence
 
@@ -32,7 +32,7 @@ The English Chapter 01–06 manuscripts are educational adaptations composed fro
 | 05 | Belief in the Prophets and Messengers | Initial editorial package — pending scholarly review |
 | 06 | Why Did Humanity Need Prophethood? | Initial editorial package — pending scholarly review |
 | 07 | The Finality of Prophethood | Initial editorial package — pending scholarly review |
-| 08 | Belief in the Last Day | Not yet started |
+| 08 | Belief in the Last Day | Initial editorial package — pending scholarly review |
 | 09 | Death, Barzakh, Resurrection and Accountability | Not yet started |
 | 10 | Jannah and Jahannam | Not yet started |
 | 11 | Divine Decree and Human Responsibility | Not yet started |
@@ -47,6 +47,6 @@ The English Chapter 01–06 manuscripts are educational adaptations composed fro
 
 ## Review and publication status
 
-Chapters 01–07 have preliminary source registers. Qur'anic and Hadith locators for Chapters 01–04 are recorded as LOCATOR-CHECKED in master Batch 01; Chapter 05, Chapter 06 and Chapter 07 locators are recorded in Batch 02. Chapter 06 uses Qur'anic sources only and does not add a Hadith as primary proof. Chapter 07 has one Qur'anic and four Hadith locators recorded as LOCATOR-CHECKED; this confirms online location and broad subject alignment only. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation, specialist Aqeedah review, Qur'an/Tafsir review, Hadith review, educational review, English language review, accessibility review and safeguarding review remain pending. No part of this course is described as scholar-approved or published.
+Chapters 01–08 have preliminary source registers. Qur'anic and Hadith locators for Chapters 01–04 are recorded as LOCATOR-CHECKED in master Batch 01; Chapters 05–08 are recorded in Batch 02. Chapter 06 uses Qur'anic sources only and does not add a Hadith as primary proof. Chapter 07 has one Qur'anic and four Hadith locators, while Chapter 08 has eleven Qur'anic and four Hadith locators recorded as LOCATOR-CHECKED. This confirms online location and broad subject alignment only. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation, specialist Aqeedah review, Qur'an/Tafsir review, Hadith review, educational review, English language review, accessibility review and safeguarding review remain pending. No part of this course is described as scholar-approved or published.
 
 **Master snapshot mirrored:** `1f29573b13639b31ddbf4ef0875340ff53b8eddc` (20 December 2026). The Urdu-first master remains the controlling source if the repositories diverge.

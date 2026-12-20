@@ -27,6 +27,12 @@
 | 12 | Introduction to the Sciences of the Qur'an | — | — | — | — | Not started |
 | 13 | Respect, Adab and Everyday Relationship With the Qur'an | — | — | — | — | Not started |
 
+## Chapter 08 package and review note
+
+The five Chapter 08 files form an initial English educational package based on the controlling outline's three topics: what the Qira'at are; the conditions of authenticity; and Qira'at today. The manuscript defines Qira'ah, Qari, Riwayah and Tariq; names the seven readers associated with Ibn Mujahid and the ten canonical readers; distinguishes the seven famous Qira'at from the seven Ahruf; explains the three commonly stated authenticity conditions; and differentiates a recognised Riwayah from a Tajwid mistake. Hafs from Asim is described as widely used, while other living canonical Riwayat and broad regional examples are acknowledged with explicit limits.
+
+The source register records two chapter-specific Qur'anic locators, one unverified Hadith discovery lead concerning Ahruf, five classical reading leads and four modern research categories. Both original non-depictive SVGs include accessible title and description metadata. The reader chart is introductory and does not replace a complete specialist chart of transmitters and routes. Printed-source collation, Hadith commentary, specialist Qira'at review, educational, language, accessibility and safeguarding reviews remain pending. No approval or publication is claimed.
+
 ## Chapter 01 package and review note
 
 The five Chapter 01 files form an initial English educational package based on the controlling outline. The manuscript follows the three official topics: the word of Allah; Kalam and its related categories; and the Book in a believer's life. It introduces the Qur'an as Allah's revealed speech sent to Prophet Muhammad ﷺ, the revelation through Jibril in clear Arabic, the preservation theme, the difference between Qur'an, Hadith Qudsi and Hadith Nabawi, and the Qur'an's role in guidance, recitation, memorisation and teaching.

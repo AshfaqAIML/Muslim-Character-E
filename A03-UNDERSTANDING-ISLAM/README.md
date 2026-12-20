@@ -16,9 +16,9 @@ This is not an advanced Aqeedah, Tafsir, Hadith authentication, Usul al-Fiqh or 
 
 ## English-edition production
 
-**Status: In progress — Chapter 01 of 12 has an initial English editorial package.**
+**Status: In progress — Chapters 01–02 of 12 have initial English editorial packages.**
 
-The first package includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. It is composed from the Urdu-first master Chapter 1, its outline and the A03 scope/source plan. It is not a word-for-word translation.
+The first two packages each include an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. They are composed from the Urdu-first master chapters, their individual outlines and the A03 scope/source plan. They are not word-for-word translations.
 
 The Urdu-first master workspace currently records first-draft manuscripts, separate answer keys and original SVG visuals for Chapters 01–10; Chapters 11–12 remain planned there. This master progress is source material for English work, not English-edition progress.
 
@@ -27,7 +27,7 @@ The Urdu-first master workspace currently records first-draft manuscripts, separ
 | Chapter | Official title | English-edition status |
 |---:|---|---|
 | 01 | What Does It Mean to Be a Muslim? | Initial editorial package — pending review |
-| 02 | The Meaning of Islam | Not started |
+| 02 | The Meaning of Islam | Initial editorial package — pending review |
 | 03 | The Meaning of Iman | Not started |
 | 04 | The Meaning of Ihsan | Not started |
 | 05 | The Five Pillars of Islam | Not started |
@@ -46,6 +46,10 @@ The Urdu-first master workspace currently records first-draft manuscripts, separ
 - [Controlling Urdu-first master course workspace](https://github.com/AshfaqAIML/Muslim-Character/tree/main/courses/A03-UNDERSTANDING-ISLAM)
 - [English-edition progress dashboard](../progress-status/README.md)
 - [Course status ledger](../progress-status/09-progress-tracking/course-status.md)
+
+## Chapter 02 package
+
+The five Chapter 02 resources are an initial English editorial package: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (five pillars structure; pillars and life-rhythm calendar). The adaptation follows the Chapter 02 outline's sequence: Islam as submission; the five pillars in outline; and submission in daily life. It distinguishes submission to Allah from obedience to human authority, avoids reducing Islam to the single word “peace”, and treats fitrah as an introductory concept requiring specialist review. Detailed pillar rulings remain in A08; the fuller five-pillar course treatment remains in Chapter 05. Qur'anic and Hadith references are recorded as preliminary locators, not printed-source collation or scholarly approval.
 
 ## Scope boundaries and course relationships
 

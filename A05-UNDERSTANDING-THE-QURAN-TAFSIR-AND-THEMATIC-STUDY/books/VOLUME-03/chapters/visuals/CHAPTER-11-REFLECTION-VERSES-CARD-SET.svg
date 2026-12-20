@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1050" viewBox="0 0 1200 1050" role="img" aria-labelledby="title desc">
+  <title id="title">Five Qur'anic invitations to reflection</title>
+  <desc id="desc">Five educational cards: An-Nisa 4:82, reflection on the Qur'an; Muhammad 47:24, a warning against neglecting reflection; al-Rum 30:8, reflection on the self and creation; al-Ghashiyah 88:17–20, observation of creation; and al-A'raf 7:184, careful consideration of a message. Each card offers a distinct direction for study.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#e7edf4"/></linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#18364b"/><stop offset="1" stop-color="#295c68"/></linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#17324d" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="1200" height="1050" rx="30" fill="url(#bg)"/>
+  <rect x="30" y="30" width="1140" height="150" rx="24" fill="url(#head)"/>
+  <text x="600" y="93" fill="#ffffff" font-size="43" font-family="sans-serif" font-weight="700" text-anchor="middle">Five Qur'anic Invitations to Reflection</text>
+  <text x="600" y="140" fill="#dce9ed" font-size="22" font-family="sans-serif" text-anchor="middle">Chapter 11 — Knowledge, Reflection and Reason</text>
+  <g filter="url(#shadow)">
+    <rect x="55" y="215" width="520" height="215" rx="22" fill="#ffffff"/>
+    <rect x="625" y="215" width="520" height="215" rx="22" fill="#ffffff"/>
+    <rect x="55" y="460" width="520" height="215" rx="22" fill="#ffffff"/>
+    <rect x="625" y="460" width="520" height="215" rx="22" fill="#ffffff"/>
+    <rect x="340" y="705" width="520" height="215" rx="22" fill="#ffffff"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle">
+    <circle cx="105" cy="260" r="27" fill="#d9eee9"/><text x="105" y="269" font-size="24" fill="#145b52">1</text>
+    <text x="315" y="284" font-size="34" font-weight="700" fill="#17324d">Reflect on the Qur'an</text>
+    <text x="315" y="342" font-size="22" fill="#475569">Consider the text and its connections</text>
+    <text x="315" y="390" font-size="22" fill="#16645b">An-Nisa 4:82</text>
+
+    <circle cx="675" cy="260" r="27" fill="#d9eee9"/><text x="675" y="269" font-size="24" fill="#145b52">2</text>
+    <text x="885" y="284" font-size="34" font-weight="700" fill="#17324d">Neglecting reflection</text>
+    <text x="885" y="342" font-size="22" fill="#475569">A warning about failing to ponder</text>
+    <text x="885" y="390" font-size="22" fill="#16645b">Muhammad 47:24</text>
+
+    <circle cx="105" cy="505" r="27" fill="#e5e5f7"/><text x="105" y="514" font-size="24" fill="#514b86">3</text>
+    <text x="315" y="529" font-size="34" font-weight="700" fill="#17324d">Reflect on self and creation</text>
+    <text x="315" y="587" font-size="22" fill="#475569">Consider existence and purpose</text>
+    <text x="315" y="635" font-size="22" fill="#514b86">Al-Rum 30:8</text>
+
+    <circle cx="675" cy="505" r="27" fill="#e5e5f7"/><text x="675" y="514" font-size="24" fill="#514b86">4</text>
+    <text x="885" y="529" font-size="34" font-weight="700" fill="#17324d">Observe the created world</text>
+    <text x="885" y="587" font-size="22" fill="#475569">The camel, sky, mountains and earth</text>
+    <text x="885" y="635" font-size="22" fill="#514b86">Al-Ghashiyah 88:17–20</text>
+
+    <circle cx="390" cy="750" r="27" fill="#f7e8d8"/><text x="390" y="759" font-size="24" fill="#8a5725">5</text>
+    <text x="600" y="774" font-size="34" font-weight="700" fill="#17324d">Consider a message carefully</text>
+    <text x="600" y="832" font-size="22" fill="#475569">Examine the claim and its messenger</text>
+    <text x="600" y="880" font-size="22" fill="#8a5725">Al-A'raf 7:184</text>
+  </g>
+  <text x="600" y="982" fill="#64748b" font-size="18" font-family="sans-serif" text-anchor="middle">Educational reference card — read each passage in its full context and consult recognised Tafsir.</text>
+</svg>

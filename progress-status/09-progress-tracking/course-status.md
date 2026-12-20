@@ -8,8 +8,8 @@ governs. Live master status:
 [progress-status/README.md](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/README.md).
 
 **English manuscript status: In progress for A01; not started for the other 40
-courses.** A01 Volume I has initial English editorial packages for Chapters 01–07
-(7 of 10) — all pending scholarly review, all source leads UNVERIFIED, no Qur'anic or
+courses.** A01 Volume I has initial English editorial packages for Chapters 01–08
+(8 of 10) — all pending scholarly review, all source leads UNVERIFIED, no Qur'anic or
 Hadith text quoted verbatim. The Urdu numbers below describe source material
 available for future English work — not English progress.
 
@@ -17,7 +17,7 @@ available for future English work — not English progress.
 
 | Course | Title | Outline baseline | Urdu master packages | English manuscripts |
 |---|---|---|---|---|
-| A01 | Knowing Allah | Committed | None — planned | **In progress — Ch 01–07 initial editorial packages (7 / 10)** |
+| A01 | Knowing Allah | Committed | None — planned | **In progress — Ch 01–08 initial editorial packages (8 / 10)** |
 | A02 | Foundations of Iman | Committed | 12 / 12 — draft completed | Not started |
 | A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | Not started |
 | A04 | The Quran: Revelation, Recitation and Sciences | Committed | None — planned | Not started |

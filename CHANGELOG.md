@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (seventh delivery) — A01 Volume I: English Chapter 08
+
+- Added the initial English editorial package for **A01 — Knowing Allah, Chapter 08: Mercy, Gratitude, Hope and Love of Allah**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (heart-to-actions diagram; five-blessing gratitude wheel).
+- Preserved the master's purpose, three topics, learning objectives, key questions and practical application. The manuscript covers Allah's mercy, repentance, gratitude in heart/speech/deed, balanced hope and reverent fear, love through obedience and remembrance, and mercy in Prophetic teaching.
+- **Source and safeguarding safeguards:** Qur'anic passages and Hadith are cited by locator only; no Arabic scripture, Hadith wording or word-for-word translation is reproduced. The connected context of Qur'an 39:53–55 is preserved. Hope is not permission to persist in wrongdoing; forgiveness is not a requirement to remain in danger. Private reflection is optional and is never graded for sincerity. All source leads remain UNVERIFIED pending printed-edition collation and qualified review.
+- Updated the A01 volume index, English progress dashboard, course status ledger, root README and changelog. A01 now has 8 of 10 initial English editorial packages. Chapters 01–08 remain pending scholarly review; Chapters 09–10 remain planned. No review, approval or publication is claimed.
+
 ## 20 December 2026 (sixth delivery) — A01 Volume I: English Chapter 07
 
 - Added the initial English editorial package for **A01 — Knowing Allah, Chapter 07: Why Were Human Beings Created?**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (creation-to-purpose flow diagram; amanah and responsibility illustration).

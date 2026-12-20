@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">From Mercy to Actions</title>
+  <desc id="desc">An original non-depictive flow diagram. Five connected panels show receiving and learning about Allah's mercy, returning through repentance, practising gratitude, expressing love through obedience and remembrance, and showing mercy and good conduct in daily life. A note states that hope is not permission to continue wrongdoing and mercy does not require remaining in danger.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f2e8"/><stop offset="1" stop-color="#e6eee8"/></linearGradient>
+    <style>
+      .head{font:700 40px Georgia,serif;fill:#183b35}.sub{font:20px Arial,sans-serif;fill:#51675f}
+      .step{font:700 23px Georgia,serif;fill:#183b35}.body{font:18px Arial,sans-serif;fill:#354c44}
+      .ref{font:16px Arial,sans-serif;fill:#725e49}.box{fill:#fffdf8;stroke:#b9cbbd;stroke-width:2}
+      .arrow{stroke:#5d8873;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .num{font:700 22px Arial,sans-serif;fill:white}
+    </style>
+  </defs>
+  <rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+  <text x="600" y="66" class="head" text-anchor="middle">From Mercy to Actions</text>
+  <text x="600" y="106" class="sub" text-anchor="middle">How a believer's response can shape daily life</text>
+  <rect x="120" y="142" width="960" height="112" rx="22" class="box"/>
+  <circle cx="180" cy="198" r="28" fill="#477d68"/><text x="180" y="206" class="num" text-anchor="middle">1</text>
+  <text x="232" y="187" class="step">Receive and learn about Allah's mercy</text>
+  <text x="232" y="222" class="body">Study revealed sources with hope, context and qualified guidance.</text>
+  <text x="1035" y="222" class="ref" text-anchor="end">7:156 · 21:107</text>
+  <path d="M600 255 L600 292 M585 278 L600 294 L615 278" class="arrow"/>
+  <rect x="120" y="304" width="960" height="112" rx="22" class="box"/>
+  <circle cx="180" cy="360" r="28" fill="#477d68"/><text x="180" y="368" class="num" text-anchor="middle">2</text>
+  <text x="232" y="349" class="step">Return through repentance</text>
+  <text x="232" y="384" class="body">Seek forgiveness, stop wrongdoing and repair harm where possible.</text>
+  <text x="1035" y="384" class="ref" text-anchor="end">39:53–55 · 3:135</text>
+  <path d="M600 417 L600 454 M585 440 L600 456 L615 440" class="arrow"/>
+  <rect x="120" y="466" width="960" height="112" rx="22" class="box"/>
+  <circle cx="180" cy="522" r="28" fill="#477d68"/><text x="180" y="530" class="num" text-anchor="middle">3</text>
+  <text x="232" y="511" class="step">Practise gratitude</text>
+  <text x="232" y="546" class="body">Recognise blessings, thank Allah and people, use gifts responsibly.</text>
+  <text x="1035" y="546" class="ref" text-anchor="end">2:152 · 14:7</text>
+  <path d="M600 579 L600 616 M585 602 L600 618 L615 602" class="arrow"/>
+  <rect x="120" y="628" width="960" height="112" rx="22" class="box"/>
+  <circle cx="180" cy="684" r="28" fill="#477d68"/><text x="180" y="692" class="num" text-anchor="middle">4</text>
+  <text x="232" y="673" class="step">Show love through guidance and remembrance</text>
+  <text x="232" y="708" class="body">Follow the Messenger ﷺ, make du'a and remember Allah.</text>
+  <text x="1035" y="708" class="ref" text-anchor="end">3:31–32 · 2:152</text>
+  <path d="M600 741 L600 778 M585 764 L600 780 L615 764" class="arrow"/>
+  <rect x="120" y="790" width="960" height="78" rx="20" fill="#f1e6d6" stroke="#d6bd9d" stroke-width="2"/>
+  <circle cx="180" cy="829" r="25" fill="#8c6545"/><text x="180" y="837" class="num" text-anchor="middle">5</text>
+  <text x="232" y="824" class="step">Let mercy and good conduct reach others</text>
+  <text x="232" y="852" class="body">Be kind and fair; never use forgiveness to excuse harm.</text>
+  <text x="600" y="892" class="ref" text-anchor="middle">Teaching summary only · not a Qur'anic translation, tafsir or measure of sincerity</text>
+</svg>

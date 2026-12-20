@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_7_of_10-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_8_of_10-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01: seven of ten initial editorial chapter packages exist (Chapters 01–07), pending scholarly review. The other 40 course manuscripts remain not started.
+English manuscript production is in progress for A01: eight of ten initial editorial chapter packages exist (Chapters 01–08), pending scholarly review. The other 40 course manuscripts remain not started.
 
 ---
 
@@ -61,7 +61,7 @@ English manuscript production is in progress for A01: seven of ten initial edito
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 Chapters 01–07 (7 / 10), initial editorial drafts pending scholarly review** |
+| English manuscripts | **In progress — A01 Chapters 01–08 (8 / 10), initial editorial drafts pending scholarly review** |
 | Reviews | No scholarly, educational, editorial or safeguarding review recorded |
 | Web platform | None in this repository — the master platform's multilingual phase is not started |
 | Urdu master production (snapshot) | 18 workspaces · 215 of 232 initial chapter packages · 20 December 2026 |
@@ -218,9 +218,9 @@ its own documents.
 | YE — Young Explorers editions | 5 | 5 / 5 |
 | **Total** | **41** | **41 / 41** |
 
-### English production — A01 in progress (7 of 10 initial packages)
+### English production — A01 in progress (8 of 10 initial packages)
 
-English chapter packages now exist for A01 Volume I, Chapters 01–07, each with a manuscript, teacher answer key, preliminary source register and two non-depictive SVG visuals. All remain initial editorial drafts pending scholarly review. The Urdu master's production state (18 workspaces, 215 of 232 initial
+English chapter packages now exist for A01 Volume I, Chapters 01–08, each with a manuscript, teacher answer key, preliminary source register and two non-depictive SVG visuals. All remain initial editorial drafts pending scholarly review. The Urdu master's production state (18 workspaces, 215 of 232 initial
 chapter packages at the 20 December 2026 snapshot) is recorded per course in the
 [course status ledger](./progress-status/09-progress-tracking/course-status.md) — that
 is source material for future English work, not English progress.

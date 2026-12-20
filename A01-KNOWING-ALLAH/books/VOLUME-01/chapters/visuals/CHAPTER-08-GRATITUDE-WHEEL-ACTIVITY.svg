@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">My Gratitude Wheel</title>
+  <desc id="desc">An original printable activity sheet with a central Gratitude label surrounded by five numbered blessing spaces. Each space has room to write or draw one blessing and one act of thankfulness. A lower instruction panel explains that examples may be ordinary, fictional or private and that learners must not compare their blessings.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f2e8"/><stop offset="1" stop-color="#e7eee8"/></linearGradient>
+    <style>
+      .head{font:700 40px Georgia,serif;fill:#183b35}.sub{font:19px Arial,sans-serif;fill:#536b62}
+      .label{font:700 21px Georgia,serif;fill:#23463b}.body{font:17px Arial,sans-serif;fill:#40564d}
+      .small{font:15px Arial,sans-serif;fill:#6c5b49}.card{fill:#fffdf8;stroke:#b7cbbd;stroke-width:2}
+      .line{stroke:#6b8e7a;stroke-width:3;fill:none}.num{font:700 22px Arial,sans-serif;fill:white}
+    </style>
+  </defs>
+  <rect width="1200" height="920" rx="28" fill="url(#bg)"/>
+  <text x="600" y="66" class="head" text-anchor="middle">My Gratitude Wheel</text>
+  <text x="600" y="105" class="sub" text-anchor="middle">Five blessings · five acts of thankfulness · choose what you wish to share</text>
+  <circle cx="600" cy="460" r="115" fill="#e4eee5" stroke="#5b826d" stroke-width="4"/>
+  <text x="600" y="444" class="label" text-anchor="middle">SHUKR</text>
+  <text x="600" y="478" class="body" text-anchor="middle">Gratitude</text>
+  <text x="600" y="508" class="small" text-anchor="middle">Heart · speech · deed</text>
+  <path d="M600 345 L600 275 M700 403 L760 367 M668 557 L724 628 M532 557 L476 628 M500 403 L440 367" class="line"/>
+  <rect x="385" y="145" width="430" height="145" rx="18" class="card"/>
+  <circle cx="425" cy="185" r="24" fill="#477d68"/><text x="425" y="193" class="num" text-anchor="middle">1</text>
+  <text x="465" y="192" class="label">A blessing I recognise</text>
+  <text x="415" y="235" class="body">I am thankful for:</text><path d="M560 240 L780 240" class="line" opacity=".55"/>
+  <text x="415" y="270" class="body">My act of thankfulness:</text><path d="M630 275 L780 275" class="line" opacity=".55"/>
+  <rect x="820" y="285" width="340" height="170" rx="18" class="card"/>
+  <circle cx="860" cy="325" r="24" fill="#477d68"/><text x="860" y="333" class="num" text-anchor="middle">2</text>
+  <text x="900" y="332" class="label">A blessing I recognise</text>
+  <text x="850" y="375" class="body">I am thankful for:</text><path d="M850 393 L1128 393" class="line" opacity=".55"/>
+  <text x="850" y="425" class="body">My thankfulness:</text><path d="M1005 431 L1128 431" class="line" opacity=".55"/>
+  <rect x="690" y="620" width="470" height="170" rx="18" class="card"/>
+  <circle cx="730" cy="660" r="24" fill="#477d68"/><text x="730" y="668" class="num" text-anchor="middle">3</text>
+  <text x="770" y="667" class="label">A blessing I recognise</text>
+  <text x="720" y="710" class="body">I am thankful for:</text><path d="M720 728 L1128 728" class="line" opacity=".55"/>
+  <text x="720" y="760" class="body">My act of thankfulness:</text><path d="M940 766 L1128 766" class="line" opacity=".55"/>
+  <rect x="40" y="620" width="470" height="170" rx="18" class="card"/>
+  <circle cx="80" cy="660" r="24" fill="#477d68"/><text x="80" y="668" class="num" text-anchor="middle">4</text>
+  <text x="120" y="667" class="label">A blessing I recognise</text>
+  <text x="70" y="710" class="body">I am thankful for:</text><path d="M70 728 L478 728" class="line" opacity=".55"/>
+  <text x="70" y="760" class="body">My act of thankfulness:</text><path d="M290 766 L478 766" class="line" opacity=".55"/>
+  <rect x="40" y="285" width="340" height="170" rx="18" class="card"/>
+  <circle cx="80" cy="325" r="24" fill="#477d68"/><text x="80" y="333" class="num" text-anchor="middle">5</text>
+  <text x="120" y="332" class="label">A blessing I recognise</text>
+  <text x="70" y="375" class="body">I am thankful for:</text><path d="M70 393 L348 393" class="line" opacity=".55"/>
+  <text x="70" y="425" class="body">My thankfulness:</text><path d="M225 431 L348 431" class="line" opacity=".55"/>
+  <rect x="65" y="820" width="1070" height="72" rx="17" fill="#f2e8d9" stroke="#d5bc9d" stroke-width="2"/>
+  <text x="95" y="849" class="label">Use the wheel safely</text>
+  <text x="95" y="876" class="small">Choose ordinary blessings. Draw, write, use a fictional example or keep answers private. Do not compare blessings or disclose personal circumstances.</text>
+  <text x="600" y="911" class="small" text-anchor="middle">Original worksheet · no sacred personages or unseen realities depicted · meaning does not depend on colour</text>
+</svg>

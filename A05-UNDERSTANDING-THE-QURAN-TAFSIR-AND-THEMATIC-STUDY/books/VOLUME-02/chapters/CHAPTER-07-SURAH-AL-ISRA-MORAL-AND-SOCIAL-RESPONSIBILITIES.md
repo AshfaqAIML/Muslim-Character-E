@@ -3,6 +3,8 @@
 
 **Learner level:** Intermediate–Advanced · **Target age:** 14–25; adult edition  
 **Prerequisite:** A04 recommended; A05 Chapters 01–06 recommended  
+**Companion teacher answer key:** [Chapter 07 Answer Key](answer-keys/CHAPTER-07-ANSWER-KEY.md)  
+**Preliminary source record:** [Chapter 07 Source Register](source-registers/CHAPTER-07-SOURCE-REGISTER.md)  
 **Edition:** Initial English editorial adaptation of the Urdu-first master manuscript, outline, teacher key and source register  
 **Status:** First editorial draft; printed-source collation and qualified Tafsir, Hanafi Fiqh and educational review pending
 

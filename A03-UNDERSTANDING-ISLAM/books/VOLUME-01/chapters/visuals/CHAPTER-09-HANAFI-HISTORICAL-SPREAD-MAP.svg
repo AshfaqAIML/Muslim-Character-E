@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">Schematic map of the historical spread of Hanafi scholarship</title>
+  <desc id="desc">A schematic, not-to-scale map of broad regions associated with Hanafi scholarship. It begins with Kufa in Iraq, shows early Abbasid-era scholarly activity in Iraq and the movement of learning through eastern Persian and Transoxianan regions, including Khurasan, Bukhara and Samarkand, and then into India, including Lahore and Delhi as illustrative South Asian centres. Separate callouts identify later Ottoman-era adoption in Anatolia and the seventeenth-century Mughal-era Fatawa-i-Hindiyya compilation in South Asia. Arrows represent broad scholarly circulation, not one exact route, compulsory migration or a single state-directed event.</desc>
+  <rect width="1200" height="920" rx="28" fill="#f5f7f8"/>
+  <rect x="28" y="24" width="1144" height="112" rx="22" fill="#173b56"/>
+  <text x="600" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">The Historical Spread of Hanafi Scholarship</text>
+  <text x="600" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#dbe8ee">A schematic map of broad scholarly corridors and later institutional settings</text>
+
+  <rect x="52" y="166" width="1096" height="520" rx="22" fill="#eaf0ed" stroke="#bccac4" stroke-width="2"/>
+  <path d="M115 345 L175 255 L270 230 L360 252 L425 225 L530 243 L620 210 L720 238 L820 260 L895 245 L980 290 L1065 330 L1090 420 L1040 500 L965 548 L840 535 L770 590 L645 570 L545 600 L440 560 L350 570 L270 520 L170 485 L120 420 Z" fill="#d9e5df" stroke="#a6b9af" stroke-width="2"/>
+  <path d="M270 230 L355 250 L420 225 L530 243 L620 210 L720 238 L820 260 L895 245 L980 290" fill="none" stroke="#b4c7bd" stroke-width="2" stroke-dasharray="8 8"/>
+
+  <g font-family="Arial, sans-serif">
+    <text x="230" y="220" text-anchor="middle" font-size="20" font-weight="700" fill="#4f6671">ANATOLIA</text>
+    <text x="472" y="214" text-anchor="middle" font-size="20" font-weight="700" fill="#4f6671">IRAQ / PERSIA</text>
+    <text x="752" y="214" text-anchor="middle" font-size="20" font-weight="700" fill="#4f6671">TRANSOXIANA</text>
+    <text x="1010" y="267" text-anchor="middle" font-size="20" font-weight="700" fill="#4f6671">SOUTH ASIA</text>
+
+    <path d="M420 390 C500 340 560 320 640 325 S790 340 850 400" stroke="#356e83" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M835 390 C890 405 930 440 975 480" stroke="#356e83" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M565 350 C590 310 650 290 690 300" stroke="#356e83" stroke-width="7" fill="none" stroke-linecap="round" stroke-dasharray="12 10"/>
+    <path d="M260 300 C310 300 355 330 405 365" stroke="#8a6c3e" stroke-width="5" fill="none" stroke-dasharray="10 9"/>
+
+    <circle cx="420" cy="390" r="11" fill="#173b56" stroke="#ffffff" stroke-width="3"/>
+    <text x="396" y="426" text-anchor="middle" font-size="20" font-weight="700" fill="#233847">Kufa</text>
+    <text x="396" y="450" text-anchor="middle" font-size="15" fill="#4c5e69">Iraq · early teaching circle</text>
+
+    <circle cx="475" cy="335" r="9" fill="#173b56" stroke="#ffffff" stroke-width="3"/>
+    <text x="484" y="310" text-anchor="start" font-size="18" font-weight="700" fill="#233847">Baghdad</text>
+    <text x="484" y="332" text-anchor="start" font-size="14" fill="#4c5e69">Abbasid-era scholarly and judicial setting</text>
+
+    <circle cx="615" cy="324" r="9" fill="#356e83" stroke="#ffffff" stroke-width="3"/>
+    <text x="614" y="292" text-anchor="middle" font-size="18" font-weight="700" fill="#233847">Khurasan / Eastern Persia</text>
+
+    <circle cx="730" cy="320" r="9" fill="#356e83" stroke="#ffffff" stroke-width="3"/>
+    <text x="730" y="289" text-anchor="middle" font-size="18" font-weight="700" fill="#233847">Bukhara</text>
+    <circle cx="785" cy="355" r="9" fill="#356e83" stroke="#ffffff" stroke-width="3"/>
+    <text x="808" y="359" text-anchor="start" font-size="18" font-weight="700" fill="#233847">Samarkand</text>
+    <text x="760" y="402" text-anchor="middle" font-size="14" fill="#4c5e69">Transoxianan learning networks</text>
+
+    <circle cx="900" cy="435" r="9" fill="#356e83" stroke="#ffffff" stroke-width="3"/>
+    <text x="900" y="414" text-anchor="middle" font-size="18" font-weight="700" fill="#233847">Lahore</text>
+    <circle cx="980" cy="490" r="9" fill="#356e83" stroke="#ffffff" stroke-width="3"/>
+    <text x="1007" y="510" text-anchor="start" font-size="18" font-weight="700" fill="#233847">Delhi</text>
+    <text x="965" y="546" text-anchor="middle" font-size="15" fill="#4c5e69">Illustrative South Asian centres</text>
+
+    <circle cx="260" cy="300" r="9" fill="#8a6c3e" stroke="#ffffff" stroke-width="3"/>
+    <text x="245" y="276" text-anchor="middle" font-size="18" font-weight="700" fill="#6d532d">Anatolia</text>
+    <text x="245" y="328" text-anchor="middle" font-size="14" fill="#6d532d">Later Ottoman adoption</text>
+  </g>
+
+  <rect x="62" y="710" width="510" height="130" rx="18" fill="#e7eef4" stroke="#58758d" stroke-width="2"/>
+  <text x="317" y="748" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#24445f">MUGHAL-ERA SOUTH ASIA</text>
+  <text x="317" y="783" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#344b5d">Fatawa-i-Hindiyya / Fatawa-i-Alamgiri</text>
+  <text x="317" y="812" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#536577">A major 17th-century Hanafi compendium</text>
+
+  <rect x="592" y="710" width="546" height="130" rx="18" fill="#f5eee2" stroke="#9a7c4b" stroke-width="2"/>
+  <text x="865" y="748" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#684f2e">IMPORTANT HISTORICAL CAUTION</text>
+  <text x="865" y="783" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#344b5d">Patronage, popularity and exclusive legal status</text>
+  <text x="865" y="810" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#344b5d">are different historical claims.</text>
+
+  <text x="600" y="882" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526574">Not to scale · broad circulation only · not a single route or one state-directed event</text>
+</svg>

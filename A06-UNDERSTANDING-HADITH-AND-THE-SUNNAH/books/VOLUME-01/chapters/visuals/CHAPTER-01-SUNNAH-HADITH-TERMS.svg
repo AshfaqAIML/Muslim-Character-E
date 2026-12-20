@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">Sunnah and Hadith: related terms</title>
+<desc id="desc">An original text-based diagram comparing the Prophetic way and guidance, called Sunnah, with transmitted reports about Prophetic statements, actions, approvals or descriptions, called Hadith. A central note explains their close relationship and warns that each report requires source, chain, text and meaning investigation.</desc>
+<rect width="1400" height="900" fill="#f5f4ef"/>
+<rect x="35" y="30" width="1330" height="840" rx="28" fill="#fff" stroke="#d4d0c5" stroke-width="3"/>
+<text x="700" y="95" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#1f2937">Sunnah and Hadith</text>
+<text x="700" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#64748b">Two closely related terms — not interchangeable in every discipline</text>
+<rect x="90" y="210" width="535" height="260" rx="24" fill="#e8f0ea" stroke="#4e7960" stroke-width="4"/>
+<text x="357" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#24543a">SUNNAH</text>
+<text x="357" y="340" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#334155">The Prophetic way, teaching</text>
+<text x="357" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#334155">and guidance</text>
+<text x="357" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#475569">A religious model for the community</text>
+<rect x="775" y="210" width="535" height="260" rx="24" fill="#e9eef7" stroke="#58759b" stroke-width="4"/>
+<text x="1042" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#294968">HADITH</text>
+<text x="1042" y="340" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#334155">A transmitted report attributed</text>
+<text x="1042" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#334155">to the Messenger ﷺ</text>
+<text x="1042" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#475569">Statement · action · approval · description</text>
+<path d="M625 335 H775" stroke="#64748b" stroke-width="5"/>
+<path d="M755 320 L775 335 L755 350" fill="none" stroke="#64748b" stroke-width="5"/>
+<path d="M775 375 H625" stroke="#64748b" stroke-width="3"/>
+<path d="M645 362 L625 375 L645 388" fill="none" stroke="#64748b" stroke-width="3"/>
+<rect x="145" y="535" width="1110" height="150" rx="22" fill="#fbf3e5" stroke="#ad8548" stroke-width="4"/>
+<text x="700" y="590" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#72501f">Hadith reports are a principal means of transmitting knowledge of the Sunnah</text>
+<text x="700" y="635" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#6b5a3e">But each report requires careful attention to source, chain, text, context and meaning.</text>
+<rect x="145" y="730" width="1110" height="90" rx="18" fill="#f0edf6" stroke="#8272a4" stroke-width="3"/>
+<text x="700" y="785" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#51416e">Research questions: Original source? Chain? Text? Responsible interpretation?</text>
+</svg>

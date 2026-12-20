@@ -5,225 +5,259 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I · **Academic level:** Foundation II–Intermediate  
 **Target learners:** 10–18 years  
-**Status:** Initial English editorial draft — printed-source collation, specialist Qur'anic-sciences and Qira'at review, educational review, language review and publication approval remain pending.  
+**Status:** Initial English editorial draft — printed-source collation, specialist Qira'at and Qur'anic-sciences review, Hadith review, educational review, language review and publication approval remain pending.  
 **Working scholarly orientation:** Sunni; Hanafi framework, with the project's South Asian Ahl-e-Sunnat/Barelvi scholarly heritage documented where relevant. Formal scholarly-advisory ratification remains pending.
 
-> **Editorial note:** The Urdu-first A04 workspace contains course architecture and chapter outlines, but no Urdu manuscript or teacher answer key for this chapter. This English chapter is an initial educational draft based on the controlling outline and source framework, not a translation of a completed master chapter. No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced.
+> **Editorial note:** The Urdu-first A04 workspace contains the course architecture and chapter outline, but no completed Urdu manuscript or teacher answer key for this chapter. This English text is an initial educational draft based on the controlling outline and source framework; it is not a translation of a completed master manuscript. No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced. Technical claims and source leads require specialist verification.
 
-> **Scope note:** This chapter introduces the recognised transmitted recitations, their readers and transmitters, the traditional criteria used to assess a reading, and the current distribution of selected riwayat. It does not teach the practical sound-by-sound rules of Tajwid (Chapter 09) or train a learner to recite a new riwayah. Correct recitation must be learned orally from a qualified teacher.
+> **Scope note:** This chapter introduces Qira'at and the terminology needed to understand the recognised recitation tradition. It is not a practical Tajwid manual, a full technical study of transmission chains, or a comparative specialist monograph. Chapter 09 owns Tajwid practice; qualified teachers should guide actual recitation. The chapter does not adjudicate specialist disputes or present simplified history as exhaustive.
 
 ## Learning objectives
 
 By the end of this chapter, learners should be able to:
 
-- Define *Qira'at* as recognised, transmitted modes of Qur'anic recitation.
-- Explain the difference between a *Qari* (reader), a *Riwayah* (transmission from a reader) and a *Tariq* (a more specific transmission route).
-- Name the seven readers made widely known through Ibn Mujahid's work.
-- Recognise the ten canonical readers and understand that each is associated with two famous transmitters in the standard teaching system.
-- Explain the three familiar conditions used by scholars when assessing an acceptable Qira'ah.
-- Distinguish the seven Qira'at associated with Ibn Mujahid from the seven Ahruf mentioned in a Prophetic report.
-- Describe why Hafs from Asim is widely used today and recognise other established riwayat in parts of the Muslim world.
-- Distinguish a transmitted Qira'ah from a reciter's mistake in applying Tajwid.
-- Treat the recognised recitations with respect and avoid turning technical differences into controversy.
+- Define Qira'at as recognised, transmitted forms of Qur'anic recitation.
+- Distinguish a Qira'ah, a Qari, a Riwayah and a Tariq at an introductory level.
+- Explain the three commonly stated conditions used by scholars to assess an acceptable Qira'ah.
+- Name the seven readers associated with the famous seven-reader selection and recognise that the canonical tradition includes ten readers.
+- Distinguish the seven Qira'at from the reports about seven Ahruf.
+- Explain why Hafs from Asim is widely used in many regions while other canonical Riwayat remain in use.
+- Distinguish an authorised transmitted reading from an individual recitation mistake.
+- Approach differences in recitation with reverence, accuracy and sound source-checking rather than controversy.
 
 ## A question to begin with
 
-Muslims in different parts of the world may hear Qur'anic recitation that sounds different from the recitation they usually hear. A learner may notice a difference in a vowel, the length of a sound or the form of a word. It is natural to ask whether the reader has made a mistake.
+Muslims across the world recite the Qur'an, and learners may notice that a teacher, recording or printed Mushaf from another region does not always show precisely the same vowels, pronunciation details or reading forms that they know. What explains this?
 
-Sometimes a person has made a mistake. But some differences belong to recognised, transmitted modes of recitation known as **Qira'at**. These are not improvisations, personal preferences or mistakes. They are studied through carefully transmitted teaching traditions.
+The subject that studies the recognised transmitted forms of Qur'anic recitation is called **Qira'at**. It is a specialised Islamic discipline concerned with how the Qur'an is recited through established lines of transmission. It is not permission for a reader to alter words, choose sounds casually or create a new reading.
 
-A **Qira'ah** (plural: *Qira'at*) is a recognised way of reciting the Qur'an transmitted through its learned authorities. The word is related to recitation and reading. The discipline of Qira'at records how these readings are transmitted and where their forms differ.
+A useful first distinction is this: the Qur'an is one revelation, while the recognised Qira'at are transmitted ways of reciting its text within the learned tradition. Their study requires careful attention to transmission, the written Mushaf tradition and the Arabic language.
 
-Two questions guide this chapter:
+This chapter answers two questions:
 
-- What are the Qira'at and what makes one authentic?
-- Why do most Mushafs today follow Hafs from Asim?
+- What are the Qira'at, and what makes a reading acceptable?
+- Why do many Mushafs today follow Hafs from Asim?
 
 ## Topic 01 — What the Qira'at are
 
-### Transmitted recitation, not personal invention
+### The meaning of Qira'at
 
-The Prophet Muhammad ﷺ taught the Qur'an by reciting it and teaching it to the Companions. The recitation tradition continued through teachers and students. Later specialist readers learned from earlier authorities, compared what they had received and taught consistent methods of recitation to their own students.
+The Arabic word **Qira'at** is the plural of *Qira'ah*, meaning a reading or recitation. In Qur'anic studies, it refers to recognised forms of reciting the Qur'an that have been transmitted and studied through established scholarly chains.
 
-A reading named after a famous Qari does not mean that the Qari invented a new Qur'an or chose words according to personal preference. The name identifies a recognised teaching tradition associated with that reader. Its authority depends on transmission and the scholarly conditions discussed later in this chapter.
+A **Qira'ah** is a recognised reading associated with an imam-reader. A **Qari** is a reader or reciter; in this technical context, it often means one of the recognised imams of recitation. A **Riwayah** is a transmission associated with a reader through a named transmitter. A **Tariq** is a route or line through which a Riwayah is transmitted in the technical literature.
 
-The Qira'at include differences in features such as vowel sounds, articulation, lengthening, assimilation and, in some places, the form of a word. These differences are recorded and taught as part of established recitation traditions. A learner should not imitate a different reading after hearing a short clip or seeing a social-media post. Learning a riwayah requires a qualified teacher and a consistent method.
+These terms describe related but different levels:
 
-### Three useful terms: Qari, Riwayah and Tariq
+- **Qira'ah:** the reading associated with a recognised reader.
+- **Qari:** the imam-reader.
+- **Riwayah:** a named transmission from that reader, commonly associated with a principal transmitter.
+- **Tariq:** a more specific route of transmission within the Riwayah tradition.
 
-These three terms describe different levels in the teaching and transmission structure:
+For example, the familiar expression **Hafs 'an 'Asim** means the Riwayah of Hafs from the Qira'ah of Asim. Hafs is the transmitter; Asim is the reader. It is not the name of a separate Qur'an.
 
-- **Qari** (plural: *Qurra'*): a recognised reader who is an authority in a particular Qira'ah.
-- **Riwayah** (plural: *Riwayat*): a transmission associated with a named student or transmitter of that reader. For example, the familiar expression **Hafs from Asim** identifies Hafs as the transmitter and Asim as the reader.
-- **Tariq** (plural: *Turuq*): a more specific route through later transmitters from a Riwayah. Specialist books record these routes and their precise conditions.
+The terminology can be technical, and specialists may explain the classification in greater detail. At this level, learners should remember the relationship without trying to master every chain or route.
 
-In everyday speech, people often say that they read “Hafs” or “Warsh”. More precisely, they are usually referring to a Riwayah: Hafs from Asim, or Warsh from Nafi. The Qira'ah is associated with the reader; the Riwayah identifies a major transmission from that reader.
+### Rooted in Prophetic teaching and transmission
 
-A learner does not need to memorise all the technical routes at this stage. It is enough to understand that a recitation has a documented teaching history and that a label such as “Hafs” is not the name of a separate Qur'an.
+Muslims understand Qur'anic recitation as received through the Prophet Muhammad ﷺ, who recited and taught the revelation to his Companions. The Companions learned from him, recited to others, and passed on what they had learned. Later generations preserved recitation through teachers, students and carefully maintained chains.
 
-### The seven well-known readers
+The Qira'at discipline records and studies this inherited transmission. A reading is not accepted simply because it sounds eloquent, seems convenient, or appears in a modern recording. Its status depends on recognised scholarly criteria and its place in the transmitted tradition.
 
-In the fourth century after Hijrah, the scholar Abu Bakr Ibn Mujahid (d. 324 AH / 936 CE) brought wide attention to seven prominent readers and their recitations in his work commonly known as *Kitab al-Sab'ah* (The Seven).
+The Qur'an itself commands recitation and describes the revelation as recited and taught. Relevant Qur'anic passages for further study include Al-Baqarah 2:121 and Al-Muzzammil 73:4. Their wording and context should be read in the selected Mushaf and approved translation, with a teacher or reliable Tafsir where needed. These references do not, by themselves, provide a technical list of the Qira'at.
 
-The seven readers, in the common disciplinary order, are:
+### The seven famous readers
 
-1. **Nafi' al-Madani** — associated with Madinah.
-2. **Ibn Kathir al-Makki** — associated with Makkah.
-3. **Abu Amr al-Basri** — associated with Basrah.
-4. **Ibn Amir ash-Shami** — associated with Damascus and the Levant.
-5. **Asim al-Kufi** — associated with Kufah.
-6. **Hamzah al-Kufi** — associated with Kufah.
-7. **Al-Kisa'i al-Kufi** — associated with Kufah.
+The famous selection of seven readers is associated with the work of the scholar Ibn Mujahid (d. 324 AH). The following names are conventionally presented in introductory Qira'at charts. Their names are given here as a learning list, not as a substitute for studying their biographies, chains or technical methods.
 
-These names are the seven readers associated with Ibn Mujahid's influential selection. They are not the only Qur'an teachers or reciters who existed in early Muslim history. Earlier scholarship recorded more reading traditions, and later specialists recognised three additional readers within the canonical ten.
+| No. | Reader (Imam) | Common introductory form |
+|---:|---|---|
+| 1 | Nafi' al-Madani | Nafi' |
+| 2 | Ibn Kathir al-Makki | Ibn Kathir |
+| 3 | Abu 'Amr al-Basri | Abu 'Amr |
+| 4 | Ibn 'Amir al-Shami | Ibn 'Amir |
+| 5 | 'Asim al-Kufi | 'Asim |
+| 6 | Hamzah al-Kufi | Hamzah |
+| 7 | al-Kisa'i al-Kufi | al-Kisa'i |
+
+The label “the seven” refers to this particular scholarly selection. It does not mean that only seven recitations were ever transmitted, nor that the number seven in this title is identical to the seven Ahruf mentioned in Hadith reports.
 
 ### The ten canonical readers
 
-Later Qira'at scholarship included three more readers, bringing the well-known canonical set to ten:
+A broader canonical list includes ten readers. In addition to the seven above, the commonly presented ten-reader list includes:
 
-8. **Abu Ja'far al-Madani** — associated with Madinah.
-9. **Ya'qub al-Hadrami** — associated with Basrah.
-10. **Khalaf al-'Ashir** — associated with Kufah.
+| No. | Additional reader | Common introductory form |
+|---:|---|---|
+| 8 | Abu Ja'far al-Madani | Abu Ja'far |
+| 9 | Ya'qub al-Hadrami al-Basri | Ya'qub |
+| 10 | Khalaf al-'Ashir | Khalaf |
 
-The ten-reader framework was further systematised in the specialist tradition, especially through the work of Ibn al-Jazari (d. 833 AH / 1429 CE), *Al-Nashr fi al-Qira'at al-'Ashr*. Each of the ten readers has two especially famous transmitters in the standard teaching system. The Qira'at tree diagram gives a visual reference to the ten readers and their twenty well-known transmitters.
+The technical literature also names two famous transmitters for each reader and records their routes. This chapter does not attempt to list every transmitter or Tariq. A reference chart should be checked against a specialist work and a qualified teacher before it is used as a complete technical guide.
 
-This is a learning map, not a complete chart of every teacher, chain or transmission route. The discipline contains more detail than can be covered in a foundation chapter.
+It is important not to turn the existence of ten canonical readings into the claim that Muslims possess ten unrelated Qur'ans. The subject concerns recognised recitation traditions of the Qur'anic revelation, with their transmitted features and scholarly conditions. Their relationship to the Uthmanic written outline is part of the discipline.
 
-### Do not confuse the seven Qira'at with the seven Ahruf
+### Seven Qira'at and seven Ahruf are not the same expression
 
-A well-known report in Sahih al-Bukhari describes Umar ibn al-Khattab hearing Hisham ibn Hakim recite Surah Al-Furqan in a way different from the recitation Umar had learned. The Prophet ﷺ confirmed both recitations in the report and mentioned that the Qur'an had been revealed in seven **Ahruf**.
+A frequent misunderstanding is to assume that the “seven Qira'at” selected by Ibn Mujahid are simply the “seven Ahruf” mentioned in authentic Hadith reports. These are distinct technical discussions.
 
-The term **Ahruf** is the plural of *Harf*. Muslim scholars have offered several explanations of what the seven Ahruf mean. Their precise interpretation is a specialist question and should not be reduced to a single oversimplified definition.
+The term **Ahruf** appears in Hadith reports about the Qur'an being revealed in seven Ahruf. Scholars have discussed the meaning of the term and how the reports relate to the history of recitation. There are multiple scholarly explanations; this chapter does not present one disputed explanation as universally settled.
 
-The seven Ahruf are **not** the same thing as the seven famous readers selected by Ibn Mujahid centuries later. The numbers are the same, but the terms refer to different discussions:
+The seven famous Qira'at, by contrast, refer to the seven readers gathered in Ibn Mujahid's well-known selection. The canonical Qira'at tradition is commonly taught through ten readers. The matching number in two labels must not be mistaken for proof that the terms mean the same thing.
 
-- The report of the seven Ahruf belongs to the Prophetic period and the discussion of the modes in which revelation was taught.
-- The seven Qira'at commonly called “the Seven” are the recognised reading systems associated with seven specialist readers in a later scholarly compilation.
-- The canonical ten Qira'at include those seven and three additional readers accepted in the later specialist tradition.
+A learner can remember the difference in a simple way:
 
-The historical and theological relationship between the Ahruf and the canonical Qira'at is discussed in specialist works. This chapter only establishes the important point that the two expressions must not be treated as identical.
+- **Seven Ahruf:** a subject in Hadith reports and scholarly explanations about revelation and recitation.
+- **Seven famous Qira'at:** a later scholarly selection of seven recognised readers.
+- **Ten canonical Qira'at:** the wider canonical reader tradition commonly taught in specialist works.
+
+The exact relationship between Ahruf, the Uthmanic Rasm and the canonical readings is a specialist topic. Students should not repeat slogans or social-media claims about it without a reliable scholarly source.
 
 ## Topic 02 — The conditions of authenticity
 
-### Why are conditions necessary?
+### Why scholars set conditions
 
-The existence of a difference in pronunciation does not automatically make it a valid Qira'ah. A recitation must have a reliable history of transmission and must meet the recognised scholarly conditions. Otherwise, a person's preferred pronunciation or an unsupported report could be wrongly presented as part of the Qur'an.
+A discipline that preserves recitation must be able to distinguish a recognised transmitted reading from an error, a weakly supported report or an invented form. Classical scholars therefore discussed conditions for an acceptable Qira'ah.
 
-Classical Qira'at scholarship developed criteria to distinguish established readings from irregular or rejected forms. A familiar summary, systematised in the writings of Ibn al-Jazari and other specialists, gives three conditions.
+A commonly stated summary identifies three conditions:
 
-### The three familiar conditions
+1. The reading has a sound chain of transmission.
+2. It agrees with the Uthmanic written outline (Rasm) in at least one recognised Mushaf copy, even if the agreement is understood through the conventions of early Arabic writing.
+3. It is compatible with sound Arabic language and grammar.
 
-**Sound transmission (isnad)**
+These are not three unrelated boxes that a learner can use to certify a new reading independently. Their application requires technical knowledge of transmission, Qur'anic orthography and Arabic language. The conditions should be studied in their classical context and with specialist guidance.
 
-The reading must be transmitted through a reliable chain of authorities reaching back to the Prophet ﷺ. A Qira'ah is not accepted simply because a person can pronounce it or because it appears in an old book. Its transmission must be assessed by the specialists of the discipline.
+### Sound transmission
 
-**Conformity with the Uthmanic written outline (rasm)**
+A **chain of transmission** (*Isnad*) identifies the people through whom a reading or report has been passed. In Qira'at, the chain is assessed within the discipline's methods. A reading cannot be established merely by finding one person who recites it or by seeing it in an online video.
 
-The reading must be compatible with the written consonantal outline of at least one of the standard Mushafs associated with Uthman's standardisation. The term **rasm** refers to the written form or outline of the text. The early script did not display all the vowel signs in the same way as modern fully vocalised Mushafs, so the written outline could accommodate more than one transmitted reading in places where its form allowed it.
+Scholars study the continuity and reliability of transmission and the recognised teaching line. A student should therefore learn from a qualified teacher who can identify the Riwayah being taught and correct errors in practice.
 
-**Conformity with Arabic**
+The phrase “sound chain” in a school-level summary is not permission to apply Hadith grading rules mechanically to Qira'at. The two disciplines are related in their concern for transmission but have their own technical methods and specialist literature.
 
-The reading must have a valid basis in Arabic usage and grammar, even if that basis is found in one recognised aspect of the language. This condition does not mean that personal grammatical preference can create a Qira'ah. Arabic conformity works together with the sound chain and compatibility with the Uthmanic rasm.
+### Agreement with the Uthmanic Rasm
 
-These three conditions are considered together. A person must not select only the condition that seems convenient and ignore the others.
+**Rasm** means the written outline or orthographic form of the Qur'anic text. The phrase **Uthmanic Rasm** refers to the written form associated with the standardisation of Mushaf copies during the caliphate of Uthman ibn Affan.
 
-### What if a reading does not meet the conditions?
+The early written script did not use all the marks familiar in modern printed Mushafs. It is therefore important not to judge the Rasm by expecting every later vowel sign or dot to appear in the earliest written form. The scholarly condition is about conformity with the recognised Uthmanic written tradition, understood through its orthographic conventions.
 
-Specialists use the term **Shadhdh** for a reading that is irregular or does not meet the conditions required for canonical Qur'anic recitation. A Shadhdh reading may be preserved in books of language, history or Tafsir as an item for scholarly study. That does not make it a canonical reading to be recited as the Qur'an in worship.
+In the classical formulation, agreement with the Rasm in at least one of the standard Mushaf copies is sufficient for this condition. Specialists assess that agreement; a young learner should not attempt to decide it by comparing isolated spellings on the internet.
 
-The word Shadhdh should not be carelessly translated as “fabricated” in every case. A reported non-canonical reading may have a historical record but still not qualify for canonical recitation. A fabricated attribution is a more serious problem: it is a claim made without a trustworthy basis. Both must be kept separate from the recognised ten.
+### Compatibility with Arabic
 
-### A useful comparison
+A recognised reading must also be compatible with sound Arabic usage and grammar. This does not mean that a reader may invent a form because it appears grammatically possible. Rather, the reading is examined within the Arabic language and the transmitted evidence.
 
-| Category | What it means | How a learner should treat it |
-|---|---|---|
-| Canonical Qira'ah | A recognised transmitted reading meeting the scholarly conditions | Learn through a qualified teacher |
-| Riwayah | A major transmission from a named Qari | Use its specific Mushaf and teaching method |
-| Shadhdh reading | An irregular/non-canonical reading preserved in some scholarly records | Do not recite it as a canonical Qur'anic reading |
-| Fabricated attribution | A reading or statement falsely attributed without reliable evidence | Reject the unsupported claim |
-| Recitation mistake | An error made by a reader while attempting a recognised Riwayah | Correct it with a qualified Tajwid teacher |
+Arabic grammar is a tool for understanding the reading, not a licence to override reliable transmission. A technical explanation may involve dialect, morphology, syntax, pronunciation or established usage. Such analysis belongs with qualified specialists.
+
+### What if a form does not meet the conditions?
+
+A form that lacks the required support must not be presented as a canonical Qira'ah. A learner may encounter an error, a mistaken quotation, an unfamiliar accent, or a reading that needs specialist explanation. These situations should not all be labelled in the same way.
+
+A **mistake in recitation** may arise when someone mispronounces a word, changes a vowel unintentionally, omits a letter or applies a rule incorrectly. A mistake is not transformed into a Qira'ah simply because a person repeats it.
+
+A **fabricated or unsupported attribution** is a claim that a reading belongs to a recognised imam or transmission without sound evidence. It should not be circulated as religious knowledge.
+
+A reading that differs from the one a learner knows is not automatically an error. It may belong to another recognised Riwayah or Tariq. The correct response is to identify the reading and ask a qualified teacher, not to accuse the reciter or imitate the sound without learning its rules.
 
 ## Topic 03 — Qira'at today
 
-### Hafs from Asim
+### Hafs from 'Asim and its widespread use
 
-The Riwayah of **Hafs from Asim** is the most widely encountered printed and taught recitation in many parts of the world today. It is widely used in South Asia, including India and Pakistan, and in much of the eastern Muslim world.
+Many Qur'anic Mushafs used in India and in a wide region extending across parts of the Middle East and beyond follow the Riwayah of Hafs from 'Asim. It is widely taught and used in recordings, schools and printed copies in many communities.
 
-The name identifies two levels of the transmission: Hafs is the well-known transmitter, and Asim is the Qari. A Mushaf marked “Hafs” is therefore more precisely a Mushaf printed according to the Riwayah of Hafs from Asim.
+Its widespread modern use has historical and institutional dimensions, including printing, education, distribution and the development of widely shared teaching materials. The exact history differs by region and should not be reduced to one cause or one date.
 
-Its widespread use today reflects a long history of teaching and transmission as well as the reach of modern printed Mushafs and educational distribution. The early twentieth-century Cairo edition helped spread the Hafs text in print. However, modern scholarship does not support reducing the entire history of Hafs's current dominance to one simple political decision or one single cause.
+The fact that a learner commonly encounters Hafs does not mean that all Muslims everywhere use it. Other canonical Riwayat continue to be read and taught in different parts of the Muslim world, including traditions associated with Warsh from Nafi' and Qalun from Nafi', among others.
 
-### Other established recitations in the Muslim world
+A learner should identify the Riwayah of the Mushaf or teacher being followed. Printed copies and recordings may state the Riwayah on the cover, title page, introductory note or accompanying metadata.
 
-Other recognised Riwayat remain part of living Qur'anic teaching traditions. Examples include:
+### Other recitations in the Muslim world
 
-- **Warsh from Nafi':** widely used in parts of North and West Africa, including Morocco and Algeria, and in some other regions.
-- **Qalun from Nafi':** used in places including Libya and Tunisia.
-- **Hafs from Asim:** widespread across much of the East, including India and Pakistan.
+The canonical tradition is not confined to one modern printed format. Recognised Riwayat have living communities and teaching institutions. Regional practice may reflect longstanding scholarly centres, local teaching lineages and publication history.
 
-These are examples, not an exhaustive map. Regional practice can vary, and the distribution of readings has changed over time. The existence of another recognised Riwayah does not make the local Hafs Mushaf wrong, nor does a Hafs reader have grounds to dismiss another canonical recitation.
+Examples often discussed in introductory study include:
+
+- **Warsh from Nafi':** associated with established recitation traditions in parts of North and West Africa.
+- **Qalun from Nafi':** also transmitted in parts of North Africa, including Libya and neighbouring areas.
+- **Hafs from 'Asim:** widespread in many regions, including South Asia and numerous countries beyond it.
+- **Al-Duri from Abu 'Amr** and other transmissions: studied and used in particular teaching communities.
+
+These examples are broad orientation only. Geographic distribution changes over time and is not uniform within national borders. The existence of a Riwayah in a region does not mean every mosque, teacher or Mushaf there uses it. This chapter makes no claim to provide a complete map of present-day practice.
 
 ### Reverence and accuracy, not controversy
 
-The Qira'at are studied to preserve and understand transmitted recitation, not to create arguments between communities. A learner should:
+Qira'at should be approached as a scholarly discipline for preserving and understanding the transmitted recitation of the Qur'an. Differences should be studied accurately and respectfully.
 
-- Respect the recognised readings and the people who teach them.
-- Avoid declaring an unfamiliar canonical Riwayah wrong simply because it sounds different.
-- Avoid mixing features from different Riwayat without instruction.
-- Use a Mushaf that identifies the Riwayah being studied.
-- Learn recitation from a qualified teacher who can listen, correct and assess the learner.
-- Ask for a source when someone claims that a new or unusual pronunciation is a canonical Qira'ah.
+Learners should follow these principles:
 
-A short audio clip, an online comment or a social-media graphic is not sufficient proof that a reading is canonical.
+- Learn the Riwayah taught by a qualified teacher and use a Mushaf prepared for that Riwayah.
+- Do not mix forms from different Riwayat in one recitation unless a qualified teacher is explicitly teaching the relevant technical method.
+- Do not correct another person publicly on the basis of an unfamiliar reading.
+- Do not assume that a recording or social-media clip is correctly labelled.
+- Ask which Qira'ah, Riwayah and Tariq are being demonstrated when a technical difference is discussed.
+- Keep the distinction between authorised recitation, Tajwid rules and accidental mistakes clear.
 
-### Qira'at and Tajwid mistakes are not the same
+Respect does not mean avoiding questions. A learner may ask for evidence, terminology and explanation. The goal is careful knowledge rather than argument.
 
-**Qira'at** concerns recognised transmitted reading systems and the differences recorded within them. **Tajwid** concerns the correct performance of recitation: articulation, sound qualities, lengthening, assimilation, stopping and related rules.
+### Distinguishing a Qira'ah from a Tajwid mistake
 
-A learner who shortens a required length, pronounces a letter from the wrong articulation point or makes an unintended vowel error has made a recitation mistake. That mistake does not become a new Qira'ah. Equally, a valid Qira'ah is not a mistake simply because its sound differs from the Riwayah a learner knows.
+**Tajwid** is the discipline of reciting the Qur'an with correct articulation and recitation rules. It includes matters such as the points of articulation of letters, their characteristics, elongation, nasalisation and rules affecting pronunciation. Chapter 09 studies Tajwid more fully.
 
-This chapter introduces the distinction only. Chapter 09 teaches Tajwid and correct recitation in more detail. Learners should not attempt to change their recitation pattern without qualified instruction.
+A **Qira'ah** is a recognised transmitted reading. A **Tajwid mistake** is an error in applying the correct recitation. The two should never be confused.
+
+For example, a learner may hear a vowel or word-form difference that belongs to a recognised Riwayah. That should not be called a mistake simply because it differs from the learner's own Mushaf. On the other hand, mispronouncing a letter or applying an elongation incorrectly is not a new Riwayah.
+
+A practical way to distinguish the questions is:
+
+- “Which transmitted reading is this?” is a Qira'at question.
+- “Was the letter articulated correctly?” is a Tajwid question.
+- “Was this form attributed to the right reader and transmission?” is a source and transmission question.
+
+A teacher may need to consider all three, but a learner should not collapse them into one judgement.
 
 ## Practical application — Name the seven and locate the ten
 
-Complete these tasks using the list in this chapter and the Qira'at tree diagram:
+Complete the following learning task:
 
-1. Write the names of the seven readers associated with Ibn Mujahid's selection.
-2. Circle the three additional readers included in the canonical ten.
-3. Choose the reader Asim and identify the two famous transmitters associated with him: Shu'bah and Hafs.
-4. Find Nafi' and identify his two famous transmitters: Qalun and Warsh.
-5. Add a note explaining that a Qari, a Riwayah and a Tariq are different levels in the transmission structure.
+1. Memorise or use the reference table to name the seven readers associated with Ibn Mujahid's selection.
+2. Locate a reliable chart of the ten canonical readers in a recognised Qira'at reference or a specialist teaching resource.
+3. Add the three additional readers to your notes: Abu Ja'far, Ya'qub and Khalaf al-'Ashir.
+4. For each reader, record one of the two famous transmitters only after checking a specialist source or teacher-approved chart.
+5. Write a short explanation of why “seven Qira'at” and “seven Ahruf” are not interchangeable expressions.
+6. Identify the Riwayah named on a Mushaf used in your classroom or home, where that information is available. Do not infer a Riwayah from the country or language alone.
 
-Do not try to perform a different Riwayah from a written chart. The chart is for identification and study; actual recitation requires a teacher.
+The activity is a reference and identification exercise. It does not ask learners to perform a new recitation, judge another person's reading or certify a chain.
 
 ## Key questions
 
 **What are the Qira'at and what makes one authentic?**
 
-The Qira'at are recognised, transmitted systems of Qur'anic recitation associated with specialist readers. The familiar three conditions are a sound chain of transmission, compatibility with the Uthmanic written outline and a valid basis in Arabic. These conditions work together. A personal pronunciation or unsupported report is not a canonical Qira'ah.
+Qira'at are recognised forms of Qur'anic recitation transmitted through established scholarly lines. A commonly stated summary requires sound transmission, agreement with the Uthmanic Rasm in at least one recognised Mushaf copy, and compatibility with sound Arabic. These conditions are applied through specialist knowledge; a learner should not certify a reading independently.
 
-**Why do most Mushafs today follow Hafs from Asim?**
+**Why do most Mushafs today follow Hafs from 'Asim?**
 
-Hafs from Asim became very widespread through established teaching traditions and the distribution of printed Mushafs, including influential early twentieth-century editions. It is especially familiar in India, Pakistan and much of the eastern Muslim world. The modern history of its global dominance is complex and should not be attributed to one unverified cause. Other recognised readings continue to be used in North and West Africa and elsewhere.
+Hafs from 'Asim became widely used through a combination of regional teaching traditions, printing, education and distribution of Mushafs and learning materials. It is not the only recognised Riwayah. Other canonical transmissions remain in use and are taught in different regions and institutions.
 
 ## Review and reflection
 
-- Why is a recognised transmitted reading different from a pronunciation chosen by an individual?
-- Why must a Qira'ah meet all the scholarly conditions rather than only one?
-- What is the difference between a Qari and a Riwayah?
-- Why should you not call an unfamiliar canonical reading a mistake?
-- How can a learner show respect when hearing a Riwayah different from the one usually recited?
+- Why is a recognised Qira'ah different from an individual recitation mistake?
+- What is the difference between a Qari, a Riwayah and a Tariq?
+- Why should a learner avoid confusing the seven famous Qira'at with the seven Ahruf?
+- What should you do when you hear a recitation that differs from the one you usually follow?
+- Why is a qualified teacher important when learning a Riwayah?
 
-A learner may answer in general terms. No one should be asked to disclose private religious experiences or to demonstrate a recitation they have not studied.
+A learner may answer generally or use a fictional classroom example. No one should be asked to disclose private devotional experiences or to judge another learner's religious standing.
 
 ## A note for the next chapter
 
-This chapter introduced the recognised Qira'at, their readers and transmitters, and the criteria for assessing their authenticity. The next chapter, **Tajwid and Correct Recitation**, focuses on the practical rules that help a learner pronounce and recite the Qur'an properly. Qira'at and Tajwid are related, but they are not interchangeable subjects.
+This chapter has introduced the recognised readings and the conditions scholars use when discussing their authenticity. The next chapter studies **Tajwid and Correct Recitation**: how letters are articulated and how recitation rules are applied. Qira'at identifies a transmitted reading; Tajwid teaches the correct performance of recitation.
 
 ## References and further reading
 
-The preliminary source register identifies a Hadith locator for the report about the seven Ahruf, scholarly works on the seven and ten Qira'at, the three conditions of authenticity, the names of the readers and transmitters, and modern research on the distribution of Riwayat.
+The preliminary source register lists a Qur'anic locator for recitation, one Hadith discovery lead concerning Ahruf, classical Qira'at works and modern institutional or academic research leads. These records are not a completed bibliography and no item is marked VERIFIED.
 
-No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced. Hadith numbering refers to the digital locator identified in the source register; its print-edition numbering and commentary require collation. The three conditions are presented as an introductory summary and require specialist review before publication.
+The central classical reading lead is Ibn al-Jazari's *Al-Nashr fi al-Qira'at al-'Ashr*, a specialist work on the ten readings. Ibn Mujahid's *Kitab al-Sab'ah fi al-Qira'at* is a principal historical lead for the famous seven-reader selection. Al-Zarkashi's *Al-Burhan fi 'Ulum al-Qur'an* and al-Suyuti's *Al-Itqan fi 'Ulum al-Qur'an* are broader Qur'anic-sciences leads. Exact editions, editors, publishers, years, volumes and sections must be recorded only after inspection of the actual books.
 
-**Review status:** Initial English editorial draft. Printed-source and Hadith-edition collation, specialist Qur'anic-sciences and Qira'at review, educational and safeguarding review, English-language review, accessibility review and publication approval remain pending.
+Before publication, the project must verify all Qur'anic locators against the selected Mushaf; identify and check the exact Hadith report, numbering edition and commentary used for the Ahruf discussion; collate classical source passages; verify names and technical terminology; and obtain specialist review of the authenticity criteria, seven/ten reader lists, Hafs distribution summary and regional examples.
+
+No Qur'anic Arabic, published translation or Hadith wording is reproduced. Online sources may assist discovery but do not replace printed-source collation or qualified review.
+
+**Review status:** Initial English editorial draft. Printed-source collation, specialist Qira'at and Qur'anic-sciences review, Hadith review, educational and safeguarding review, English-language review, accessibility review and publication approval remain pending.

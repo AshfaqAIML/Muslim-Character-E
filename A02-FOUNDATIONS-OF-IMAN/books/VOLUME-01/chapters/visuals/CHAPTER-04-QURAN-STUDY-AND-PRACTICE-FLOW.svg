@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">From revelation to understanding and practice</title>
+  <desc id="desc">A non-depictive educational flowchart. It separates the revealed Arabic Qur'an, a translation that conveys meaning, tafsir as scholarly explanation, teacher-led learning, and thoughtful practice. A note reminds learners that a translation is not the Arabic Qur'an and an original classroom explanation must not be falsely attributed to a named translation.</desc>
+  <rect x="24" y="24" width="1152" height="672" rx="28" fill="#f8f9fb" stroke="#26334a" stroke-width="3"/>
+  <text x="600" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#18243a">Read, understand, learn and practise</text>
+  <text x="600" y="121" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#40516b">Keep the source categories clear</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="80" y="170" width="1040" height="92" rx="18" fill="#e5edf8" stroke="#58718f" stroke-width="2"/>
+    <text x="600" y="208" font-size="27" font-weight="700" fill="#162d4a">1. The revealed Arabic Qur'an</text>
+    <text x="600" y="240" font-size="19" fill="#40516b">The original revealed text</text>
+    <path d="M600 263 V295" fill="none" stroke="#56667c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M588 285 L600 300 L612 285" fill="none" stroke="#56667c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="310" width="500" height="110" rx="18" fill="#edf2e8" stroke="#71855b" stroke-width="2"/>
+    <text x="330" y="350" font-size="26" font-weight="700" fill="#293d22">2. Translation</text>
+    <text x="330" y="385" font-size="18" fill="#4c6540">Conveys meaning in another language</text>
+    <rect x="620" y="310" width="500" height="110" rx="18" fill="#f0eaf7" stroke="#806799" stroke-width="2"/>
+    <text x="870" y="350" font-size="26" font-weight="700" fill="#3d2855">3. Tafsir</text>
+    <text x="870" y="385" font-size="18" fill="#644c7d">Scholarly explanation and interpretation</text>
+    <path d="M330 421 V452 H600 V480" fill="none" stroke="#56667c" stroke-width="3"/>
+    <path d="M870 421 V452 H600 V480" fill="none" stroke="#56667c" stroke-width="3"/>
+    <path d="M588 469 L600 484 L612 469" fill="none" stroke="#56667c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="490" width="840" height="80" rx="18" fill="#f7eee2" stroke="#a17a4f" stroke-width="2"/>
+    <text x="600" y="525" font-size="25" font-weight="700" fill="#56391f">4. Learn with a qualified teacher</text>
+    <text x="600" y="552" font-size="18" fill="#7b5b3b">Check the source, context, translation and explanation</text>
+    <path d="M600 571 V594" fill="none" stroke="#56667c" stroke-width="4"/>
+    <path d="M588 584 L600 599 L612 584" fill="none" stroke="#56667c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="608" width="840" height="58" rx="16" fill="#dce7e8" stroke="#42666a" stroke-width="2"/>
+    <text x="600" y="645" font-size="23" font-weight="700" fill="#183c40">5. Reflect and practise reliable guidance</text>
+  </g>
+</svg>

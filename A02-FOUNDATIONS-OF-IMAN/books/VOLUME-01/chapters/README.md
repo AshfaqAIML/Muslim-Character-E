@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — complete single-volume core textbook  
 **Target learners:** 11–18 years · Foundation II–Intermediate  
-**Status:** In progress — 3 / 12 chapters. Chapters 01–03 have initial English editorial packages. Chapters 04–12 have not yet been started in English. All human review gates remain open.
+**Status:** In progress — 4 / 12 chapters. Chapters 01–04 have initial English editorial packages. Chapters 05–12 have not yet been started in English. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. The English Chapter 01 is composed from the current Urdu-first first draft and course architecture as an educational adaptation; it does not reproduce religious texts or unapproved translations.
 
@@ -16,7 +16,7 @@
 | 01 | What Is Iman? | [Manuscript](CHAPTER-01-WHAT-IS-IMAN.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Six articles of Iman](visuals/CHAPTER-01-SIX-ARTICLES-OF-IMAN.svg) · [Iman / Islam / Ihsan](visuals/CHAPTER-01-IMAN-ISLAM-IHSAN-COMPARISON.svg) | Initial English editorial package; all review gates open |
 | 02 | Belief in Allah | [Manuscript](CHAPTER-02-BELIEF-IN-ALLAH.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Five foundations map](visuals/CHAPTER-02-FIVE-FOUNDATIONS-OF-BELIEF-IN-ALLAH.svg) · [Belief to daily conduct](visuals/CHAPTER-02-BELIEF-TO-DAILY-CONDUCT.svg) | Initial English editorial package; all review gates open |
 | 03 | Belief in the Angels | [Manuscript](CHAPTER-03-BELIEF-IN-THE-ANGELS.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Source-based learning map](visuals/CHAPTER-03-ANGELS-SOURCE-BASED-LEARNING-MAP.svg) · [Responsibilities source guide](visuals/CHAPTER-03-ANGEL-RESPONSIBILITIES-SOURCE-GUIDE.svg) | Initial English editorial package; all review gates open |
-| 04 | Belief in the Revealed Books | — | — | — | — | Not yet started |
+| 04 | Belief in the Revealed Books | [Manuscript](CHAPTER-04-BELIEF-IN-THE-REVEALED-BOOKS.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Named Books and scrolls](visuals/CHAPTER-04-REVELATION-NAMED-BOOKS-MAP.svg) · [Qur'an study flow](visuals/CHAPTER-04-QURAN-STUDY-AND-PRACTICE-FLOW.svg) | Initial English editorial package; all review gates open |
 | 05 | Belief in the Prophets and Messengers | — | — | — | — | Not yet started |
 | 06 | Why Did Humanity Need Prophethood? | — | — | — | — | Not yet started |
 | 07 | The Finality of Prophethood | — | — | — | — | Not yet started |
@@ -38,6 +38,10 @@ The five Chapter 02 files are initial English editorial resources. They preserve
 
 The five Chapter 03 files are initial English editorial resources. They preserve the master draft's eight learning objectives and section sequence: the existence and creation of angels; why belief in angels is part of Iman; selected characteristics; the account of Adam and the angels; the distinction between angels and Iblis; the responsibilities assigned to angels; the relationship between angels and human beings; and the effect of belief on daily life. The package includes the original activities, glossary, Chapter 04 preview and the required References and Further Reading section. Qur'anic and Hadith wording is not quoted or translated. The eleven Qur'anic and four Hadith locators are recorded as LOCATOR-CHECKED in master Batch 01; printed-source and scholarly checks remain pending. The transmission details for Sahih Muslim 2700a and the route for Sahih al-Bukhari 4857 are preserved. The chapter does not invent angel names or duties, claim a personal name from As-Sajdah 32:11, invite takfir, or depict angels. Both SVGs are original text-only learning aids with accessibility title/description metadata.
 
+## Chapter 04 package and review note
+
+The five Chapter 04 files are initial English editorial resources. They preserve the master draft's seven learning objectives and sequence: revelation and belief in revealed Books; the Torah, Gospel, Zabur and Scrolls of Ibrahim and Musa; belief in all original revelation; the Qur'an's status and preservation; gradual revelation; translation and tafsir distinctions; and respectful conduct toward people of other faiths. The package includes the master-aligned five learning activities, glossary, Chapter 05 preview and References and Further Reading. Qur'anic and Hadith wording is not quoted or translated. The fourteen Qur'anic, four supplementary contextual and two Hadith locators are recorded as LOCATOR-CHECKED in master Batch 01; printed-source collation and qualified scholarly review remain pending. The contextual passages on concealment or alteration are explicitly restricted to contextual tafsir and are not used for blanket claims about every person or text. Both SVGs are original, non-depictive, text-based learning aids with title/description accessibility metadata.
+
 ## Production state
 
 | Item | State |
@@ -54,7 +58,11 @@ The five Chapter 03 files are initial English editorial resources. They preserve
 | Chapter 03 answer key | Initial teacher resource — pending educational review |
 | Chapter 03 source register | Online locators LOCATOR-CHECKED in master Batch 01; printed-source checks pending |
 | Chapter 03 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 04–12 | Not yet started in the English edition |
+| Chapter 04 manuscript | Initial English editorial draft — pending scholarly review |
+| Chapter 04 answer key | Initial teacher resource — pending educational review |
+| Chapter 04 source register | Online locators LOCATOR-CHECKED in master Batch 01; printed-source checks pending |
+| Chapter 04 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 05–12 | Not yet started in the English edition |
 | Qur'an/Tafsir, Hadith and Aqeedah review | Not started |
 | Printed Mushaf, Kanz-ul-Iman and Hadith edition collation | Pending source selection and physical comparison |
 | Educational, language, accessibility and safeguarding review | Not started |

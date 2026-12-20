@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (thirteenth delivery) — A02 Volume I: English Chapter 04
+
+- Added the fourth English editorial package for **A02 — The Foundations of Iman, Chapter 04: Belief in the Revealed Books**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (named Books and scrolls map; Qur'an study and practice flow).
+- Composed an English educational adaptation from the Urdu-first master manuscript and A02 course architecture. Preserved the seven learning objectives and chapter sequence: revelation; belief in all original revelations; the Torah, Gospel, Zabur and Scrolls of Ibrahim and Musa; the Qur'an's status and preservation; gradual revelation; translation and tafsir distinctions; and practical, respectful conduct.
+- **Source and safeguarding safeguards:** The fourteen Qur'anic, four supplementary contextual and two Hadith locators are recorded as LOCATOR-CHECKED in master Batch 01; selected printed Mushaf, Kanz-ul-Iman and Hadith-edition collation remain pending. No Arabic scripture, Hadith wording or unapproved translation is reproduced. The passages concerning concealment or alteration are restricted to contextual study with tafsir and are not used to make blanket claims about every person or text. The chapter avoids sectarian or interfaith insults and does not invent historical or textual details.
+- Updated the A02 Volume I chapter index, A02 course landing page, English progress dashboard, course status ledger, root README and changelog. A02 now has 4 of 12 initial English editorial packages. All printed-source, scholarly, educational, language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (twelfth delivery) — A02 Volume I: English Chapter 03
 
 - Added the third English editorial package for **A02 — The Foundations of Iman, Chapter 03: Belief in the Angels**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (source-based learning map; responsibilities source guide).

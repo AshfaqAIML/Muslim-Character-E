@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Tafsir sources and scholarly tools</title>
+  <desc id="desc">An educational relationship diagram showing Qur'anic passages, the Prophetic Sunnah, reports from the Companions and Successors, and scholarly tools such as Arabic language, context, Qira'at, Hadith criticism and principles of interpretation. The bands are not an automatic sequence or a substitute for checking each source.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}.card{fill:#fff;stroke:#354b64;stroke-width:2}.one{fill:#e8f0e9;stroke:#5c8166;stroke-width:2}.two{fill:#e9eff7;stroke:#637d9e;stroke-width:2}.three{fill:#f7f0e3;stroke:#a4834d;stroke-width:2}.four{fill:#f0edf6;stroke:#8b79a9;stroke-width:2}.h{font:700 25px Arial,sans-serif;fill:#1f3248}.body{font:18px Arial,sans-serif;fill:#30445b}.small{font:15px Arial,sans-serif;fill:#53667a}.line{stroke:#64788d;stroke-width:3;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="820" rx="24"/>
+  <text class="h" x="60" y="58">Sources and tools in the study of Tafsir</text>
+  <text class="small" x="60" y="88">A learning relationship map — not a rigid formula for every verse.</text>
+
+  <rect class="one" x="180" y="125" width="840" height="110" rx="18"/>
+  <text class="h" x="600" y="169" text-anchor="middle">1. The Qur'an</text>
+  <text class="body" x="600" y="201" text-anchor="middle">Read the verse in its passage and compare related Qur'anic passages.</text>
+
+  <path class="line" d="M600 235 V265"/>
+  <path class="line" d="M590 255 L600 267 L610 255"/>
+
+  <rect class="two" x="180" y="275" width="840" height="110" rx="18"/>
+  <text class="h" x="600" y="319" text-anchor="middle">2. The Prophetic Sunnah</text>
+  <text class="body" x="600" y="351" text-anchor="middle">Study Prophetic explanation and practice; verify each report and its relevance.</text>
+
+  <path class="line" d="M600 385 V415"/>
+  <path class="line" d="M590 405 L600 417 L610 405"/>
+
+  <rect class="three" x="180" y="425" width="840" height="115" rx="18"/>
+  <text class="h" x="600" y="469" text-anchor="middle">3. Early transmitted explanations</text>
+  <text class="body" x="600" y="501" text-anchor="middle">Companions, Successors and early scholars — check attribution, chain and context.</text>
+
+  <path class="line" d="M600 540 V570"/>
+  <path class="line" d="M590 560 L600 572 L610 560"/>
+
+  <rect class="four" x="90" y="580" width="1020" height="165" rx="18"/>
+  <text class="h" x="600" y="620" text-anchor="middle">4. Scholarly tools and disciplined reasoning</text>
+  <text class="body" x="170" y="660">Arabic language · Grammar · Rhetoric · Qira'at · Context</text>
+  <text class="body" x="170" y="694">Asbab al-Nuzul · Hadith criticism · Usul al-Tafsir · Fiqh where relevant</text>
+  <text class="small" x="170" y="726">Use only the tools relevant to the question; keep technical claims within qualified scholarship.</text>
+
+  <text class="small" x="600" y="785" text-anchor="middle">The source bands express important relationships, not a mechanical hierarchy or automatic authentication.</text>
+</svg>

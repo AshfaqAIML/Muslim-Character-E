@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Four central themes of Surah al-Ikhlas</title>
+  <desc id="desc">A non-depictive educational diagram with four sections: al-Ahad, absolute divine oneness; al-Samad, divine perfection and independence while creation turns to Allah in need; the negation of offspring and parentage; and the negation of any equal or counterpart. The diagram is a study aid, not a translation or a complete theological treatment.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f3e9"/><stop offset="1" stop-color="#e8efec"/></linearGradient>
+    <style>
+      .h{font-family:Arial,sans-serif;font-size:40px;font-weight:700;fill:#173d36}
+      .sub{font-family:Arial,sans-serif;font-size:22px;fill:#576862}
+      .ttl{font-family:Arial,sans-serif;font-size:30px;font-weight:700;fill:#173d36}
+      .body{font-family:Arial,sans-serif;font-size:22px;fill:#293c37}
+      .ref{font-family:Arial,sans-serif;font-size:20px;font-weight:700;fill:#fff}
+      .foot{font-family:Arial,sans-serif;font-size:18px;fill:#5c6a65}
+    </style>
+  </defs>
+  <rect width="1400" height="900" rx="34" fill="url(#bg)"/>
+  <text x="700" y="78" class="h" text-anchor="middle">Surah al-Ikhlas — four central themes</text>
+  <text x="700" y="119" class="sub" text-anchor="middle">From affirming divine perfection to rejecting every comparison</text>
+  <g>
+    <rect x="75" y="175" width="590" height="245" rx="28" fill="#fff" stroke="#94b6a7" stroke-width="3"/>
+    <rect x="75" y="175" width="590" height="60" rx="24" fill="#496f60"/>
+    <text x="370" y="215" class="ref" text-anchor="middle">Verse 112:1</text>
+    <text x="370" y="292" class="ttl" text-anchor="middle">Al-Ahad — absolute oneness</text>
+    <text x="370" y="340" class="body" text-anchor="middle">No partner, peer or equal</text>
+    <text x="370" y="380" class="body" text-anchor="middle">Affirming divine uniqueness</text>
+  </g>
+  <g>
+    <rect x="735" y="175" width="590" height="245" rx="28" fill="#fff" stroke="#bca477" stroke-width="3"/>
+    <rect x="735" y="175" width="590" height="60" rx="24" fill="#927346"/>
+    <text x="1030" y="215" class="ref" text-anchor="middle">Verse 112:2</text>
+    <text x="1030" y="292" class="ttl" text-anchor="middle">Al-Samad — complete independence</text>
+    <text x="1030" y="340" class="body" text-anchor="middle">Creation turns to Allah in need</text>
+    <text x="1030" y="380" class="body" text-anchor="middle">He is not dependent upon creation</text>
+  </g>
+  <g>
+    <rect x="75" y="465" width="590" height="245" rx="28" fill="#fff" stroke="#9db5c7" stroke-width="3"/>
+    <rect x="75" y="465" width="590" height="60" rx="24" fill="#51758e"/>
+    <text x="370" y="505" class="ref" text-anchor="middle">Verse 112:3</text>
+    <text x="370" y="582" class="ttl" text-anchor="middle">No offspring or parentage</text>
+    <text x="370" y="630" class="body" text-anchor="middle">Rejects created lineage and birth</text>
+    <text x="370" y="670" class="body" text-anchor="middle">The Creator is not a created being</text>
+  </g>
+  <g>
+    <rect x="735" y="465" width="590" height="245" rx="28" fill="#fff" stroke="#c49b9b" stroke-width="3"/>
+    <rect x="735" y="465" width="590" height="60" rx="24" fill="#895c5c"/>
+    <text x="1030" y="505" class="ref" text-anchor="middle">Verse 112:4</text>
+    <text x="1030" y="582" class="ttl" text-anchor="middle">No equal or counterpart</text>
+    <text x="1030" y="630" class="body" text-anchor="middle">Nothing is comparable or equal to Allah</text>
+    <text x="1030" y="670" class="body" text-anchor="middle">Divine incomparability</text>
+  </g>
+  <rect x="160" y="755" width="1080" height="80" rx="22" fill="#173d36"/>
+  <text x="700" y="805" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#fff">Central lesson: Allah is unique, independent and without equal</text>
+  <text x="700" y="875" text-anchor="middle" class="foot">Educational diagram — not the full Qur'anic text or a translation</text>
+</svg>

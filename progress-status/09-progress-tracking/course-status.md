@@ -12,7 +12,7 @@ courses.** A01 Volume I has initial English editorial packages for Chapters 01�
 (10 of 10), all pending scholarly review. A02 Volume I has initial English editorial
 packages for Chapters 01–12 (12 of 12); its initial package set is complete, with all
 human review gates pending. A03 Volume I has initial English editorial packages for
-Chapters 01–08 (8 of 12); Chapters 09–12 are not started in English. Chapter 08 records three Qur'anic locators, ten modern academic reading leads and four classical/legal reading leads. Its source use is historical and educational, not a fatwa or conclusive proof for a universal school obligation; full-text and specialist review remain pending. Online locator
+Chapters 01–09 (9 of 12); Chapters 10–12 are not started in English. Chapter 08 records three Qur'anic locators, ten modern academic reading leads and four classical/legal reading leads; its historical and Taqlid discussion remains introductory. Chapter 09 uses historical and bibliographical sources only, with no specific Qur'anic or Hadith locator. Its biography, textual attributions, Ra'y/Qiyas/Istihsan and South Asian legal-history explanations remain subject to qualified review. The Mughal-era *Fatawa-i-Hindiyya* is not treated as proof of exclusive official status across all pre-colonial India. Online article and catalogue checks are not printed-source collation or scholarly approval. Online locator
 checks are not printed-source collation or scholarly approval. The A03 Urdu master
 workspace has 10 of 12 first drafts, separate answer keys and SVGs; that is source
 material for English work, not English progress. The Urdu numbers below describe source
@@ -24,7 +24,7 @@ material available for English work — not English progress.
 |---|---|---|---|---|
 | A01 | Knowing Allah | Committed | None — planned | **In progress — Ch 01–10 initial editorial packages (10 / 10)** |
 | A02 | Foundations of Iman | Committed | 12 / 12 — draft completed | **Initial English package set complete — Ch 01–12 (12 / 12); all review gates pending** |
-| A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | **In progress — Chapters 01–08 initial English editorial packages (8 / 12)** |
+| A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | **In progress — Chapters 01–09 initial English editorial packages (9 / 12)** |
 | A04 | The Quran: Revelation, Recitation and Sciences | Committed | None — planned | Not started |
 | A05 | Understanding the Quran: Tafsir and Thematic Study | Committed | 13 / 13 | Not started |
 | A06 | Understanding Hadith and the Sunnah | Committed | 14 / 14 | Not started |

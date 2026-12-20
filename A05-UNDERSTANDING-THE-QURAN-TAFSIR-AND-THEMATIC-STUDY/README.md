@@ -16,11 +16,11 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 ## English-edition production
 
-**Chapters 01–08 initial packages committed**
+**Chapters 01–09 initial packages committed**
 
-**Status: In progress — 8 of 13 initial English editorial packages (61.5%).**
+**Status: In progress — 9 of 13 initial English editorial packages (69.2%).**
 
-Chapters 01–08 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All eight are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
+Chapters 01–09 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All nine are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
 
 ## Course structure
 
@@ -31,7 +31,7 @@ The master project currently organises the thirteen chapters into three proposed
 | I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–04 initial English packages created |
 | II | Prophets, communities, ethics and society | 05–08 | Chapters 05–08 initial English packages created |
 | III | Thematic Tafsir and contemporary application | 09–13 | Not started |
-| **Total** | | **13** | **8 / 13 initial English packages (61.5%)** |
+| **Total** | | **13** | **9 / 13 initial English packages (69.2%)** |
 
 **Curriculum note:** The volume allocation is an editorial proposal in the master architecture and remains subject to curriculum-owner ratification. The official chapter titles and numbering remain controlled by the Master Curriculum Catalogue.
 
@@ -47,12 +47,12 @@ The master project currently organises the thirteen chapters into three proposed
 | 06 | Surah Luqman: Wisdom and Family Education | [Manuscript](books/VOLUME-02/chapters/CHAPTER-06-SURAH-LUQMAN-WISDOM-AND-FAMILY-EDUCATION.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md) · [Luqman's counsel ladder](books/VOLUME-02/chapters/visuals/CHAPTER-06-LUQMAN-COUNSEL-LADDER.svg) · [Parent-child conversation guide](books/VOLUME-02/chapters/visuals/CHAPTER-06-PARENT-CHILD-CONVERSATION-GUIDE.svg) — initial English editorial package; review pending |
 | 07 | Surah al-Isra: Moral and Social Responsibilities | [Manuscript](books/VOLUME-02/chapters/CHAPTER-07-SURAH-AL-ISRA-MORAL-AND-SOCIAL-RESPONSIBILITIES.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md) · [Ten ethical teaching groups](books/VOLUME-02/chapters/visuals/CHAPTER-07-AL-ISRA-ETHICAL-CHARGES.svg) · [Isra context schematic](books/VOLUME-02/chapters/visuals/CHAPTER-07-ISRA-CONTEXT-SCHEMATIC.svg) — initial English editorial package; review pending |
 | 08 | Surah al-Rahman: Mercy, Gratitude and Creation | [Manuscript](books/VOLUME-02/chapters/CHAPTER-08-SURAH-AR-RAHMAN-MERCY-GRATITUDE-AND-CREATION.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Blessings catalogue](books/VOLUME-02/chapters/visuals/CHAPTER-08-BLESSINGS-CATALOGUE.svg) · [Surah structure diagram](books/VOLUME-02/chapters/visuals/CHAPTER-08-SURAH-STRUCTURE.svg) — initial English editorial package; review pending |
-| 09–13 | Volume III — Thematic Tafsir and contemporary application | Not started |
+| 09–13 | Volume III — Thematic Tafsir and contemporary application | Chapter 09 initial package created; Chapters 10–13 not started |
 
 ## Chapter and volume indexes
 
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
-- [Volume II chapter index](books/VOLUME-02/chapters/README.md)
+- [Volume II chapter index](books/VOLUME-02/chapters/README.md)\n- [Volume III chapter index](books/VOLUME-03/chapters/README.md)
 - [Master A05 course architecture](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/COURSE-ARCHITECTURE_v1.0.md)
 - [Master A05 course outline](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/chapters_outline.md)
 - [Master A05 completion status](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/A05-COMPLETION-STATUS_v1.0.md)
@@ -78,6 +78,14 @@ Chapter 07 is an initial English editorial adaptation of the Urdu-first master m
 The ten ethical groups are explicitly identified as an editorial teaching arrangement, not a canonical numbered list. The groups cover Tawhid; parents; relatives and people in need; financial moderation; children's right to life; chastity; sanctity of life and justice; orphan property and commitments; honest trade; and knowledge ethics and humility. The chapter gives safeguards against private violence or punishment under verse 17:33, does not decide contemporary medical or reproductive questions from 17:31, keeps detailed Zakat, guardianship, Qisas and commercial rulings for qualified Hanafi Fiqh review, and labels digital verification as a contemporary application of 17:36.
 
 The preliminary source register has eleven Qur'anic locator entries and four Tafsir reading leads: Ibn Kathir, Khazain al-'Irfan, al-Qurtubi (opening verse only) and Sayyid Qutb (thematic comparison). **No individual Hadith is used or quoted**; the master deliberately leaves the detailed Isra' and Mi'raj reports unretold until a report-level collation is made. The two original non-depictive SVGs show the ten ethical teaching groups and a context schematic identifying the two locations named in 17:1 without asserting a measured route or portraying the Prophet ﷺ or the unseen. No source is marked VERIFIED; printed collation and specialist Tafsir, Hanafi Fiqh and educational review remain pending.
+
+## Chapter 09 package and review note
+
+Chapter 09 is an initial English editorial adaptation of the Urdu-first master manuscript, separate teacher answer key, outline, source register and two visual plans. It follows the official title, **Qur'anic Guidance on Prophets and Human History**, and preserves the chapter's focus on the shared foundation of Tawhid; the purposes and contextual presentation of Qur'anic narratives; differences between Qur'anic arrangement and historical chronology; Makkan and Madinan tendencies as general observations rather than rigid rules; selected accounts of Nuh, Hud, Salih, Shu'ayb, Musa, Ibrahim and Yusuf; *Sunnat Allah*; the selected list of Prophets named in the Qur'an; and the responsibilities of the Ummah today.
+
+The preliminary register contains sixteen Qur'anic locator records and six Tafsir / methodological reading leads. **No individual Hadith is quoted or used as proof**, matching the master register. Online resources remain locator aids, not proof of printed-edition collation. The study framework is an educational aid rather than a universal historical formula. The list of 25 names follows the master teaching map and is not an exhaustive census; Dhul-Kifl's precise identity and classification remain a matter for exegetical review. The chapter does not label present-day disasters, conflicts or political outcomes as specific divine punishment. E01 is linked only as a planning-stage historical course, not a completed teaching resource.
+
+The two original text-and-shape SVGs show a four-part reading framework and a non-geographic, non-genealogical name grouping. Neither depicts Allah, a Prophet, an angel or an unseen event. No source is marked VERIFIED. Printed-source collation and qualified Tafsir, Aqidah, historical-method, English-language, educational, accessibility and safeguarding review remain pending.
 
 ## Chapter 08 package and review note
 
@@ -113,7 +121,7 @@ The preliminary register records three Qur'anic locators (1:1–7, 15:87 and 4:6
 
 ## Review and publication gates
 
-The following remain open for Chapters 01–08 and across the English edition:
+The following remain open for Chapters 01–09 and across the English edition:
 
 - selected printed Mushaf and translation edition;
 - exact printed editions and page references for Tafsir works;

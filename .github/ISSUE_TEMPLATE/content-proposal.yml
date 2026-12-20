@@ -1,0 +1,30 @@
+name: Content or curriculum proposal
+description: Propose a new course, chapter, workbook, or curriculum improvement for the English edition.
+title: "[Proposal]: "
+labels: ["curriculum", "needs-triage"]
+body:
+  - type: input
+    id: course_id
+    attributes:
+      label: Course or book ID
+      description: Use an existing stable ID or write "new proposal".
+      placeholder: A01
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Explain the educational purpose and intended learner.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or evidence
+      description: Provide traceable references; do not paste unverified AI-generated citations as confirmed sources. Note whether the Urdu-first master repository already covers this item.
+  - type: textarea
+    id: review
+    attributes:
+      label: Human review needed
+      description: Identify scholarly, educational, language or safeguarding review required.

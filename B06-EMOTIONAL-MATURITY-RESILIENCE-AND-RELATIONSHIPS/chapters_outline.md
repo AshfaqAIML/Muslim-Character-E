@@ -311,7 +311,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce emotio
 ---
 
 
-**Chapter 02 production note — 19 December 2026:** The five-file initial editorial package is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Heart-Mind-Body Diagram SVG and Pause Practice Card SVG. The heart–mind–body model is explicitly a limited teaching aid, not a medical explanation or universal scholarly schema. The “piece of flesh” report is discussed in the context of lawful, unlawful and doubtful matters. The Sunnah supplication is paraphrased by meaning; the Sahih Muslim online numbering variation 2654/2655 is flagged for print-edition reconciliation. No learner is asked to expose private thoughts or personal conflicts. All religious and academic leads remain UNVERIFIED; qualified scholarly, psychology/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. B06 first-draft progress: **3/12 packages; 6/24 SVG visuals**. **Next: Chapter 04 — Fear, Hope and Worry.**
+**Chapter 02 production note — 19 December 2026:** The five-file initial editorial package is committed: Urdu-first manuscript, separate teacher answer key, preliminary source register, Heart-Mind-Body Diagram SVG and Pause Practice Card SVG. The heart–mind–body model is explicitly a limited teaching aid, not a medical explanation or universal scholarly schema. The “piece of flesh” report is discussed in the context of lawful, unlawful and doubtful matters. The Sunnah supplication is paraphrased by meaning; the Sahih Muslim online numbering variation 2654/2655 is flagged for print-edition reconciliation. No learner is asked to expose private thoughts or personal conflicts. All religious and academic leads remain UNVERIFIED; qualified scholarly, psychology/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. B06 first-draft progress: **5/12 packages; 10/24 SVG visuals**. **Next: Chapter 04 — Fear, Hope and Worry.**
 
 ### Chapter 03 — Anger and Self-Control
 
@@ -406,7 +406,7 @@ Why it belongs here: the chapter carries its part's purpose — introduce emotio
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Emotions in Balance (opening chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file editorial package committed; source and human review gates remain open.
 
 **Educational purpose**
 
@@ -489,7 +489,7 @@ Why it belongs here: the chapter carries its part's purpose — manage anger, an
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Emotions in Balance (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial five-file editorial package committed; all source and human review gates remain open.
 
 **Educational purpose**
 
@@ -561,6 +561,10 @@ Why it belongs here: the chapter carries its part's purpose — manage anger, an
 - Cross-references to preserve: none recorded in this course's architecture.
 - Current production state: manuscript — Not started; source collation — Not started; scholarly review — Not started; educational review — Not started; editorial review — Not started; publication — Not started.
 
+**Initial package update — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVGs (Mourning Path Map; Support Presence Guide) are committed. The manuscript treats grief as a human experience compatible with patience, uses the Prophetic example of Ibrahim's death and the Qur'anic account of Ya'qub's sorrow with context, avoids a universal grief-stage sequence or fixed deadline, and provides consent-based support guidance. The practical task may use a fictional situation; personal disclosure is not required. Funeral fiqh and inheritance require qualified local advice. All source leads remain UNVERIFIED pending printed-edition collation and qualified specialist review.
+
+**Initial package update — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVGs (Mourning Path Map; Support Presence Guide) are committed. The manuscript treats grief as a human experience compatible with patience, uses the Prophetic example of Ibrahim's death and the Qur'anic account of Ya'qub's sorrow with context, avoids a universal grief-stage sequence or fixed deadline, and provides consent-based support guidance. The practical task may use a fictional situation; personal disclosure is not required. Funeral fiqh and inheritance require qualified local advice. All source leads remain UNVERIFIED pending printed-edition collation and qualified specialist review.
+
 ---
 
 ### Chapter 06 — Self-Respect and Healthy Boundaries
@@ -572,7 +576,7 @@ Why it belongs here: the chapter carries its part's purpose — manage anger, an
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Emotions in Balance (mid-part chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial editorial package committed; source collation and qualified review pending.
 
 **Educational purpose**
 
@@ -655,7 +659,7 @@ Why it belongs here: the chapter carries its part's purpose — manage anger, an
 - Volume assignment: Volume I — Complete single-volume core textbook (chapter-to-volume allocation is a proposal, decision D-03 open).
 - Part assignment: Part 2 — Emotions in Balance (closing chapter; proposed grouping, decision D-04 open).
 - Target learner: 11–25.
-- Current chapter status: Planned — Outline Only.
+- Current chapter status: Initial Urdu-first editorial package committed; source collation and qualified review pending.
 
 **Educational purpose**
 
@@ -1323,3 +1327,93 @@ Current production state of this course: Chapters 01–02 of 12 have initial fiv
 ---
 
 **End of B06 Consolidated Chapters Outline — Version 1.0 (19 December 2026).**
+
+**Production update — 19 December 2026:** The Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVGs (Fear Sorting Table; Control Circle Worksheet) are committed. The chapter distinguishes protective fear from catastrophic worry not supported by current evidence, while preserving appropriate fear of genuine danger. Qur'anic hope/fear balance and mercy reports are handled with context. The “two wings” expression is a teaching metaphor, not Hadith. The worry activity is not a clinical test; persistent or impairing worry can merit professional help. India's Tele-MANAS 14416 contact information remains a publication-time recheck item. All listed sources remain UNVERIFIED; qualified Tafsir/Hadith, Sunni Hanafi/Ahl-e-Sunnat, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open.
+
+
+## Production update — Chapter 06
+
+**Initial editorial package committed — 19 December 2026:** Chapter 06 — *Self-Respect and Healthy Boundaries* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original SVG visuals (Boundary Ladder Diagram; Boundary Scripts Card). B06 first-draft progress is **6/12 chapter packages and 12/24 planned SVG visuals**. The package follows the approved three-topic outline: human dignity and self-respect versus pride; mutual boundaries around time, body, possessions, privacy and values; and a low-risk response ladder of state, restate, distance and involve. The ladder is a modern teaching framework, not a Prophetic sequence or universal legal procedure. In abuse, threats, coercion, exploitation or a power imbalance, learners are not instructed to confront the person; safety and trusted support take priority. The practical task may use a fictional or low-risk scenario and does not require personal disclosure.
+
+Qur'anic research lead: Al-Isra 17:70. Hadith research leads: Sahih al-Bukhari 10 and 6018; Sahih Muslim 2564a and 2998a,b; Nawawi 40 Hadith 32 (trace to primary sources). Digital discovery locators are recorded in the chapter source register, but every source remains **UNVERIFIED** pending selected printed-edition collation, approved Urdu translation, tafsir/sharh and qualified human review. The current digital service locators are discovery aids only and must be rechecked before publication. B01 (self-respect versus pride) and B06 Chapter 09 (forgiveness without accepting abuse) are cross-referenced without duplicating their full scopes.
+
+The B06 chapter index and course README now link the complete package. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review where religious interpretation is involved, educational/psychological and safeguarding review, Urdu/Arabic proofing, editorial and accessibility checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next B06 task:** Chapter 07 — *Empathy and Understanding Others*.
+
+
+## Production update — Chapter 07
+
+### B06 — Chapter 07 initial editorial package committed — 19 December 2026
+
+Chapter 07 — *Empathy and Understanding Others* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Empathy Three-Lens Card; Perspective Worksheet). B06 first-draft progress is **7/12 chapter packages and 14/24 planned SVG visuals**. The package follows the approved three-topic outline: Prophetic attentiveness (including the Abu Umayr report as a source lead), the Ansar's preference of others in Qur'an 59:9, and empathy toward difficult people without approving wrongdoing. The three-step “know, feel, act” model and three-lens exercise are modern teaching frameworks, not Prophetic formulas. The Qur'anic verse is treated in its historical context and not as a demand for self-neglect. Empathy does not require agreement, forgiveness, reconciliation, continued access or tolerating abuse. The applied exercise can use a fictional or low-risk scenario and does not require personal disclosure.
+
+Source leads include Qur'an 59:9; Sahih al-Bukhari 6129; and Sunan Abi Dawud 4969 (related Abu Umayr report). Digital locators are discovery aids only. Every source remains **UNVERIFIED** pending selected printed-edition collation, approved Urdu translation, tafsir/sharh, Hadith grading/context and qualified human review. The source register explicitly flags the need to verify whether the child's sadness is stated in the report variant or commentary before presenting that detail as explicit wording.
+
+The B06 chapter index, course README, consolidated chapter outline, course outline document, architecture, book specification, pending-work record and central progress dashboard have been updated. Qualified Sunni Hanafi/Ahl-e-Sunnat scholarly review, educational/psychological review, Urdu/Arabic proofreading, editorial, accessibility and safeguarding checks remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next B06 task:** Chapter 08 — *Communication and Conflict Resolution*.
+
+
+### Chapter 08 — Communication and Conflict Resolution
+
+**Chapter identity:** Official chapter 08; title retained exactly from the Master Curriculum Catalogue and individual outline. Target learners 11–25. Proposed Part 3 and Volume I allocations remain D-04/D-03 proposals, not approved decisions.
+
+**Educational purpose:** Teach communication and conflict resolution skills.
+
+**Learning objectives:** Present the Islamic communication standard; train clean speech and listening in conflict; resolve conflicts with a restorative process.
+
+**Detailed content structure (controlling individual outline):**
+
+*Topic 01 — The communication standard*
+- Truth with kindness as the base (cross-reference B02 for detailed adab)
+- No name-calling, mockery or contempt
+- The face-to-face rule: no triangulation, with a safety exception for trusted adults, safeguarding personnel and trained mediators where direct contact is unsafe or power is unequal
+
+*Topic 02 — In conflict*
+- The soft answer's turning away wrath
+- I-statements replacing you-attacks
+- Time-out called with a return time, where safe and mutually workable
+
+*Topic 03 — Resolution process*
+- Each side heard fully; needs named
+- Repentance and repair where wrong
+- Agreement written small and specific
+
+**Key questions:** What is the I-statement formula? What are conflict's clean rules?
+
+**Practical application:** Use the resolution process on one real low-stakes conflict. A fictional case is an acceptable alternative; no personal disclosure is required.
+
+**Visual resources:** Conflict rules poster; Resolution process steps.
+
+**Evidence leads:** Qur'an 3:159, 41:34–36, 49:11–12 and, where justified, 17:53/2:83. Hadith leads include the reports “speak good or remain silent” and “people are safe from one's tongue and hand,” traced from Riyad as-Salihin locators to Bukhari/Muslim. These are research leads only. No Qur'anic or Hadith text may be quoted until verified against selected printed sources, approved Urdu translation and tafsir/sharh. Contemporary evidence on active listening, I-statements, de-escalation and restorative practice requires qualified educational/psychological review.
+
+**Teaching and safeguarding controls:** Distinguish ordinary disagreement from bullying, coercion, harassment, threats, abuse and power imbalance. Do not assume equal blame. Do not require direct face-to-face contact, mediation, forgiveness or reconciliation where safety is uncertain. A purposeful time-out should include a return time only where safe; in danger, leave and seek trusted help. The I-statement, time-out and mini-agreement are modern educational tools, not religious formulas.
+
+**Production state — initial package committed:** Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs. All source leads remain UNVERIFIED. Scholarly, educational/psychological, Urdu/Arabic, editorial, accessibility and safeguarding review remain open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 09 — Forgiveness Without Accepting Abuse.**
+
+### Chapter 09 production update — initial package committed
+
+Chapter 09 — *Forgiveness Without Accepting Abuse* — now has an Urdu-first manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Forgiveness and Safety Matrix; Private Reflection Page). The package preserves the controlling outline's three topics: the virtue of pardon; the distinctions between forgiveness, optional reconciliation and safety; and a voluntary process of naming harm and feelings, deciding at one's own pace, making du'a and seeking support. Qur'an 3:134 is treated as a research lead to be read with the full passage and selected tafsir. The conquest of Makkah is a Seerah research lead; no popular dialogue is quoted as verbatim without source verification.
+
+The manuscript distinguishes forgiveness, reconciliation, trust, apology, repair, legal/financial rights and safety. It does not require forgiveness, renewed contact, withdrawal of a complaint or reconciliation. The private reflection activity may use a fictional or low-risk example and must not be collected or graded. All Qur'anic, Hadith, Seerah, classical and contemporary sources remain UNVERIFIED. Scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding review gates remain open. D-03 and D-04 remain curriculum-owner decisions. **Next: Chapter 10 — Resilience and Seeking Support.**
+
+## B06 — Chapter 10 initial editorial package — 19 December 2026
+
+Chapter 10 — *Resilience and Seeking Support* — now has its five-file initial package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Resilience Stack Diagram SVG and Helper Map Worksheet SVG. B06 first-draft progress is **10/12 initial packages and 20/24 planned SVG visuals**. The manuscript follows the approved three-topic outline: the four-layer teaching aid (faith, meaning, skills, people); a personal plan with daily maintenance and early-warning signs; and help-seeking with a helper map and barriers addressed. The four-layer stack is a modern educational framework, not a clinical instrument or Prophetic formula. Early-warning signs are not diagnoses; persistent, severe or impairing concerns warrant qualified assessment. The plan is optional and private, and fictional examples are acceptable. Immediate danger, abuse or safeguarding concerns require safety and appropriate urgent support; a worksheet must never delay help. Qur'anic, Hadith, classical and contemporary research leads remain UNVERIFIED pending printed-source collation and qualified review. D-03 and D-04 remain curriculum-owner decisions. Scholarly, psychological/educational, Urdu/Arabic, editorial, accessibility and safeguarding gates remain open. No scholarly, clinical or publication approval is implied.
+
+**Next: Chapter 11 — Mental Health Literacy and Professional Help.**
+
+
+## B06 — Chapter 11 initial editorial package — 20 December 2026
+
+Chapter 11 — *Mental Health Literacy and Professional Help* — now has its five-file initial package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Mental Health Literacy Card SVG and Personal Help Resources Template SVG. B06 first-draft progress is **11/12 initial packages and 22/24 planned SVG visuals**. The manuscript follows the approved three-topic outline: mental health in an Islamic ethical frame and early Muslim scholarship; recognising when self-help is insufficient, warning signs, crisis resources and family response; and combining qualified spiritual and professional help, including culturally responsive professional selection and the distinct roles of medication, therapy and worship. Warning signs are educational examples, not diagnostic criteria. The personal help card is private and optional; local contacts must be verified against current official sources for the actual delivery location. Immediate danger requires urgent local help and must never be delayed for a worksheet or class activity. No medication should be started, stopped or shared on a teacher's or peer's advice. All Qur'anic, Hadith, classical, historical and contemporary research leads remain UNVERIFIED. Qualified scholarly, clinical/psychological, educational, Urdu/Arabic, editorial, accessibility and safeguarding review remains open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied.
+
+**Next: Chapter 12 — Building Supportive Muslim Communities.**
+
+
+## B06 — Chapter 12 initial editorial package — 20 December 2026
+
+Chapter 12 — *Building Supportive Muslim Communities* — now has its five-file initial package: Urdu-first manuscript, separate teacher answer key, preliminary source register, Community Support Network Map SVG and Inclusive Community Action Plan SVG. B06 has **12/12 initial chapter packages and 24/24 planned SVG visuals**. The chapter follows the controlling three-topic outline: the community ecosystem (mosque, study circle and family); the three circles (safe people, mentors/peers and those one supports); and the builder's commitment (welcoming, checking in, inclusion, service and appropriate referral). The circles map is private and flexible; no learner is required to disclose names or personal circumstances. Support is consent-based and bounded; peers and teachers are not substitutes for qualified clinical, legal or safeguarding services. Abuse, exploitation, harassment or immediate danger must be handled through appropriate safety and safeguarding pathways, not forced confrontation or mediation.
+
+Qur'anic research leads include al-Ma'idah 5:2, al-Hujurat 49:10–13 and al-Nisa 4:36. Hadith and classical works are recorded as research leads only. Every source entry remains **UNVERIFIED** pending selected printed-source collation, approved Urdu translation, tafsir/sharh, exact Hadith wording and grading where applicable, and qualified review. Specialist Sunni Hanafi/Ahl-e-Sunnat scholarly, educational/psychological, Urdu/Arabic, editorial, accessibility and safeguarding reviews remain open. D-03 and D-04 remain curriculum-owner decisions. No scholarly, clinical or publication approval is implied. Completion of 12 initial packages is not publication clearance.

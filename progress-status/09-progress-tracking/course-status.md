@@ -1,0 +1,96 @@
+# Course Status Ledger — English Edition
+
+**Snapshot basis:** master repository commit `3d668ed0`, 20 December 2026.
+**Urdu master package counts** were taken by direct file inspection of the master
+workspaces (chapter manuscript plus separate teacher answer key present); the master's
+central dashboard can lag workspace records — where they differ, workspace evidence
+governs. Live master status:
+[progress-status/README.md](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/README.md).
+
+**English manuscript status: Not started for all 41 courses.** No English chapter
+manuscript exists in this repository. The Urdu numbers below describe source material
+available for future English work — not English progress.
+
+## School A — Foundations of Islam and Muslim Identity
+
+| Course | Title | Outline baseline | Urdu master packages | English manuscripts |
+|---|---|---|---|---|
+| A01 | Knowing Allah | Committed | None — planned | Not started |
+| A02 | Foundations of Iman | Committed | 12 / 12 — draft completed | Not started |
+| A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | Not started |
+| A04 | The Quran: Revelation, Recitation and Sciences | Committed | None — planned | Not started |
+| A05 | Understanding the Quran: Tafsir and Thematic Study | Committed | 13 / 13 | Not started |
+| A06 | Understanding Hadith and the Sunnah | Committed | 14 / 14 | Not started |
+| A07 | The Life of Prophet Muhammad ﷺ: Seerah and Shama'il | Committed | 16 / 16 | Not started |
+| A08 | Hanafi Fiqh: Worship and Everyday Muslim Practice | Committed | 15 / 15 | Not started |
+
+## School B — Character, Spirituality and Personal Development
+
+| Course | Title | Outline baseline | Urdu master packages | English manuscripts |
+|---|---|---|---|---|
+| B01 | Akhlaq: The Islamic Science of Good Character | Committed | 14 / 14 | Not started |
+| B02 | Adab: Manners, Etiquette and Islamic Social Conduct | Committed | 13 / 13 | Not started |
+| B03 | Tazkiyah: Purification of the Heart and Soul | Committed | 14 / 14 | Not started |
+| B04 | Worship and Spiritual Discipline | Committed | 12 / 12 | Not started |
+| B05 | Developing a Muslim Identity: Youth, Purpose and Adulthood | Committed | 12 / 12 | Not started |
+| B06 | Emotional Maturity, Resilience and Relationships | Committed — synced to master `3d668ed0` | 12 / 12 | Not started |
+
+## School C — Muslim Family and Relationships
+
+| Course | Title | Outline baseline | Urdu master packages | English manuscripts |
+|---|---|---|---|---|
+| C01 | Marriage in Islam: Purpose, Preparation and Partnership | Committed — synced to master `3d668ed0` | 12 / 12 | Not started |
+| C02 | Married Life: Rights, Responsibilities and Mutual Respect | Committed | 5 / 13 — in progress | Not started |
+| C03 | Parenting in Islam: Raising Children with Knowledge and Mercy | Committed | None — planned | Not started |
+| C04 | Mothers and Fathers and Their Responsibilities | Committed | None — planned | Not started |
+| C05 | Children, Adolescents and Family Tarbiyah | Committed | None — planned | Not started |
+| C06 | Muslim Women: Knowledge, Faith, Scholarship and Society | Committed | None — planned | Not started |
+| C07 | Muslim Men: Character, Responsibility and Contribution | Committed | None — planned | Not started |
+
+## School D — Islam and the Modern World
+
+| Course | Title | Outline baseline | Urdu master packages | English manuscripts |
+|---|---|---|---|---|
+| D01 | The Islamic Worldview and Modern Life | Committed | None — planned | Not started |
+| D02 | Islam, Science and the Pursuit of Knowledge | Committed | None — planned | Not started |
+| D03 | Islamic Philosophy, Logic and Critical Thinking | Committed | None — planned | Not started |
+| D04 | Questions of Faith: Doubts, Atheism, Secularism and Modern Ideologies | Committed | None — planned | Not started |
+| D05 | The Digital Muslim: Social Media, AI, Gaming and Online Ethics | Committed | None — planned | Not started |
+| D06 | Contemporary Ethical Questions: Technology, Environment and Human Life | Committed | None — planned | Not started |
+| D07 | Work, Wealth, Economics and Social Justice in Islam | Committed | None — planned | Not started |
+| D08 | Comparative Religion and Respectful Dialogue | Committed | None — planned | Not started |
+
+## School E — Islamic Civilisation, Leadership and the Future
+
+| Course | Title | Outline baseline | Urdu master packages | English manuscripts |
+|---|---|---|---|---|
+| E01 | Islamic History: The Prophetic Era and the Rashidun Caliphate | Committed | None — planned | Not started |
+| E02 | Islamic History: Dynasties, Regions and the Development of Muslim Societies | Committed | None — planned | Not started |
+| E03 | Islamic History in South Asia: Scholars, Societies and Institutions | Committed | None — planned | Not started |
+| E04 | Islamic Civilisation: Knowledge, Institutions, Arts and Achievements | Committed | None — planned | Not started |
+| E05 | Muslim Scholars and Intellectual Heritage: Men and Women of Knowledge | Committed | None — planned | Not started |
+| E06 | Islamic Leadership: Governance, Justice and Public Responsibility | Committed | None — planned | Not started |
+| E07 | Building the Future: Service, Innovation and Responsibility | Committed | None — planned | Not started |
+
+## Young Explorers pathway editions (ages 7–10)
+
+| Course | Title | Outline baseline | Urdu master packages | English manuscripts |
+|---|---|---|---|---|
+| YE-01 | My First Journey to Knowing Allah | Committed | 12 / 12 child edition (plus a 21-chapter original source set) | Not started |
+| YE-02 | The Beautiful Stories of the Prophets | Committed — planned-only reference; no chapter list exists, none may be invented | None — planned | Not started |
+| YE-03 | My Beloved Prophet Muhammad ﷺ | Committed | 12 / 12 | Not started |
+| YE-04 | Discovering Islam: My First Islamic Beliefs | Committed | 12 / 12 | Not started |
+| YE-05 | The Good Muslim: Manners and Beautiful Character | Committed | 5 / 12 — in progress | Not started |
+
+## Notes
+
+- Every outline document states on its face that it is a consolidated planning
+  document — not a manuscript, not scholarly approval, not a publication release.
+- Urdu master package counts are **initial chapter packages** (manuscript + separate
+  answer key). Completion of an initial set is not publication; every master
+  workstream still owes printed-source collation and its review gates.
+- The master records an open A01/A02 title-mapping discrepancy and open curriculum
+  decisions D-01…D-06; see the master's
+  [status reconciliation](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/00-project-foundation/STATUS-RECONCILIATION.md).
+- When this ledger is next reconciled, record the new master commit here and update
+  the changelog.

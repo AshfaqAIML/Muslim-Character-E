@@ -1,0 +1,95 @@
+# Progress and Status Dashboard — English Edition
+
+**Last reconciled:** 20 December 2026
+**Overall status:** The 41-course outline baseline is complete. No English manuscript,
+review or publication is recorded in this repository. The Urdu-first master repository
+remains the controlling project.
+
+This dashboard is the navigation and status index of the English edition. A listed
+title, outline or draft does not by itself mean that a course, book or reference is
+complete, approved, verified or published. Statuses below describe the evidence
+currently present in this repository.
+
+## Status definitions
+
+| Status | Meaning |
+|---|---|
+| **Planned** | An intended work item is recorded, but substantive work has not started. |
+| **Not started** | No work artifact or activity is recorded yet. |
+| **In progress** | Work is underway; required deliverables or review gates remain. |
+| **Draft completed** | A draft artifact or draft set exists; approval and publication are not implied. |
+| **Under scholarly review** | A qualified human scholarly review is actively documented. |
+| **Under educational review** | An educator's review is actively documented. |
+| **Under editorial review** | A language or editorial review is actively documented. |
+| **Approved** | The required human decision and evidence are recorded. |
+| **Published** | A versioned public release is recorded. |
+| **Archived** | Retained for history or audit, and not an active instruction. |
+
+No artifact is labelled as under review, approved, verified or published unless the
+repository contains evidence for that state. Where work is merely awaiting review, it
+remains **In progress** or **Draft completed**.
+
+## Current status by workstream
+
+| Workstream | Status | Evidence and next gate |
+|---|---|---|
+| Outline baseline | **Complete — 41 / 41** | One `chapters_outline.md` planning document per course folder (A01–A08, B01–B06, C01–C07, D01–D08, E01–E07, YE-01–YE-05), no sharing between courses. Next gate: the master project's pending curriculum decisions (D-01…D-06) remain with the curriculum owner. |
+| English manuscripts | **Not started** | No English chapter manuscript, answer key or assessment exists in this repository. |
+| Religious-text translation | **Not started** | Charter constraint: Qur'anic and Hadith Arabic is carried verbatim; English renderings only from approved published translations, with attribution, under qualified scholarly review. Religious texts are never machine-translated. |
+| Reviews | **None recorded** | No scholarly, educational, editorial, accessibility or safeguarding review has begun in this edition. |
+| Web platform | **Not started** | This repository holds no website. The master platform's multilingual phase (its Phase 12) is not started. |
+| Community and governance | **Not started** | No governance or safeguarding record specific to this edition exists yet; the master project's policies apply by inheritance. |
+
+## Outline coverage by school
+
+| School group | Courses | Outline documents | Coverage |
+|---|:---:|:---:|---|
+| A — Foundations of Islam and Muslim Identity | 8 | 8 | `██████████ 100%` |
+| B — Character, Spirituality and Personal Development | 6 | 6 | `██████████ 100%` |
+| C — Muslim Family and Relationships | 7 | 7 | `██████████ 100%` |
+| D — Islam and the Modern World | 8 | 8 | `██████████ 100%` |
+| E — Islamic Civilisation, Leadership and the Future | 7 | 7 | `██████████ 100%` |
+| YE — Young Explorers editions | 5 | 5 | `██████████ 100%` |
+| **Total** | **41** | **41** | **`██████████ 100%`** |
+
+Notes: YE-02's outline is an honest planned-only reference — no chapter list exists
+for that edition and none may be invented. The B06 and C01 outline documents were
+synchronised to the master's latest state (commit `3d668ed0`) when this repository was
+founded; they record the Urdu workspaces' per-chapter production progress.
+
+## Urdu master production — informational snapshot
+
+The table below records the state of the controlling Urdu project so English planning
+knows what source material exists. It is **not** English progress.
+
+**Snapshot: master commit `3d668ed0`, 20 December 2026 — 18 workspaces with chapter
+drafts, 215 of 232 planned initial chapter packages (`█████████▎░ 93%`).**
+Counts were taken by direct file inspection of the master workspaces; the master's
+central dashboard can lag individual workspace records — where they differ, the
+workspace evidence governs. Live status:
+[master dashboard](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/README.md).
+
+| School | Urdu master state at the snapshot |
+|---|---|
+| A — Foundations | Complete initial sets: A02 12/12, A05 13/13, A06 14/14, A07 16/16, A08 15/15; A03 paused at 10/12; A01 and A04 planned (outline documents only — the master's workstream table maps A01's pathway edition to YE-01; the master also records an open A01/A02 title-mapping discrepancy). |
+| B — Character | Complete initial sets: B01 14/14, B02 13/13, B03 14/14, B04 12/12, B05 12/12, B06 12/12. |
+| C — Family | C01 12/12; C02 5/13 (in progress); C03–C07 planned. |
+| D — Modern World | All planned — no manuscripts. |
+| E — Civilisation | All planned — no manuscripts. |
+| YE — Young Explorers | YE-01 12/12 child edition; YE-03 12/12; YE-04 12/12; YE-05 5/12; YE-02 planned with no chapter list. |
+
+Per-course detail: [course status ledger](./09-progress-tracking/course-status.md).
+First-draft completion in the master is **not** publication — every master workstream
+still owes printed-source collation and its scholarly, educational, editorial,
+accessibility and safeguarding review gates.
+
+## Navigation
+
+| Directory / file | Contents |
+|---|---|
+| [00 — Project foundation](./00-project-foundation/) | The English edition charter — purpose, scope, editorial rules, open decisions |
+| [09 — Progress tracking](./09-progress-tracking/) | The per-course status ledger (all 41 courses) |
+| [../CHANGELOG.md](../CHANGELOG.md) | Dated record of every delivery to this repository |
+| [../README.md](../README.md) | The English edition project home |
+| Course outline folders (repository root) | 41 folders, each holding its course's `chapters_outline.md` |
+| [Master repository](https://github.com/AshfaqAIML/Muslim-Character) | The controlling Urdu-first project — architecture, manuscripts, platform |

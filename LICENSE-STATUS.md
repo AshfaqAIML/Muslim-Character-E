@@ -1,0 +1,3 @@
+# Licensing Status
+
+No open-source or content reuse licence has been granted for this repository at this stage. Public visibility on GitHub does not itself grant permission to reproduce, adapt or commercially publish the educational outlines, manuscripts, translations or artwork. The same position holds for the Urdu-first master repository ([Muslim-Character](https://github.com/AshfaqAIML/Muslim-Character)) from which this edition's outline baseline was transferred. The project owner should select and document an appropriate licence after reviewing ownership, source-text rights, translation permissions, image terms and contributor agreements.

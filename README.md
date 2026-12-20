@@ -1,0 +1,266 @@
+# The Muslim Generation
+
+**Muslim Character — English Edition · Knowing Allah · Living Islam · Building the Future**
+
+> The English-edition repository of the Muslim Character curriculum project. It carries
+> the consolidated chapter-outline planning baseline for all 41 courses — the 36 parent
+> courses A01–E07 and the five Young Explorers editions YE-01–YE-05 — transferred
+> verbatim from the Urdu-first master project, ready to anchor future English
+> textbook production.
+
+[![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-not_started-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![Status](https://img.shields.io/badge/status-planning_baseline-3178c6)](./CHANGELOG.md)
+[![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
+
+**Urdu-first master repository:** <https://github.com/AshfaqAIML/Muslim-Character> ·
+**Master progress dashboard:** [progress-status/README.md](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/README.md) ·
+**Production site:** <https://muslim-character.vercel.app>
+
+---
+
+## Contents
+
+1. [About this edition](#about-this-edition)
+2. [The edition at a glance](#the-edition-at-a-glance)
+3. [Educational architecture](#educational-architecture)
+4. [What an outline document contains](#what-an-outline-document-contains)
+5. [The honesty principle](#the-honesty-principle)
+6. [Relationship to the master repository](#relationship-to-the-master-repository)
+7. [Repository map](#repository-map)
+8. [Progress](#progress)
+9. [Documentation index](#documentation-index)
+10. [Contributing and licence](#contributing-and-licence)
+
+---
+
+## About this edition
+
+The Muslim Generation is an Islamic education programme built around one conviction: the
+next generation deserves **beautiful, verifiable Islamic education**. The programme runs
+in two coordinated repositories:
+
+- **The Urdu-first master repository** ([Muslim-Character](https://github.com/AshfaqAIML/Muslim-Character))
+  — the controlling project. It holds the curriculum architecture, the Urdu manuscript
+  production line (18 active course workspaces, 215 of 232 planned initial chapter
+  packages at the 20 December 2026 snapshot) and the deployed Next.js reading platform.
+- **This English-edition repository** (Muslim-Character-E) — the English wing of the
+  programme. It currently holds the complete **consolidated chapter-outline planning
+  baseline**: one `chapters_outline.md` document per course, 41 in total, carried from
+  the master project so that English textbook production can begin from the same
+  approved chapter structures, titles and source frameworks.
+
+No English manuscript exists yet. Every workstream beyond the outline baseline is
+**Not started**, and this repository says so plainly.
+
+---
+
+## The edition at a glance
+
+| Dimension | Current state |
+| --- | --- |
+| Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
+| Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
+| Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
+| English manuscripts | **None — English production not started** |
+| Reviews | No scholarly, educational, editorial or safeguarding review recorded |
+| Web platform | None in this repository — the master platform's multilingual phase is not started |
+| Urdu master production (snapshot) | 18 workspaces · 215 of 232 initial chapter packages · 20 December 2026 |
+
+---
+
+## Educational architecture
+
+Content follows one flexible hierarchy, from the whole programme down to a single lesson:
+
+```mermaid
+flowchart LR
+    P["Programme"] --> S["School<br/>(A–E)"] --> C["Parent course<br/>(36 planned)"] --> PA["Pathway<br/>(5 learner contexts)"] --> B["Book<br/>core textbook or pathway edition"] --> V["Volume"] --> U["Unit"] --> CH["Chapter"] --> L["Lesson"]
+```
+
+### The five schools
+
+| School | Focus | Courses | Outline baseline |
+| :---: | --- | :---: | --- |
+| **A** | Foundations of Islam and Muslim Identity | 8 | Committed — A01–A08 |
+| **B** | Character, Spirituality and Personal Development | 6 | Committed — B01–B06 |
+| **C** | Muslim Family and Relationships | 7 | Committed — C01–C07 |
+| **D** | Islam and the Modern World | 8 | Committed — D01–D08 |
+| **E** | Islamic Civilisation, Leadership and the Future | 7 | Committed — E01–E07 |
+| **YE** | Young Explorers pathway editions (ages 7–10) | 5 | Committed — YE-01–YE-05 |
+
+### The five learner pathways
+
+Every parent course is adapted into age-appropriate editions through the pathway layer:
+
+```mermaid
+flowchart LR
+    subgraph SCHOOLS["Five schools — 36 parent courses"]
+        direction TB
+        A["A — Foundations of Islam and Muslim Identity (8)"]
+        B["B — Character, Spirituality and Personal Development (6)"]
+        C["C — Muslim Family and Relationships (7)"]
+        D["D — Islam and the Modern World (8)"]
+        E["E — Islamic Civilisation, Leadership and the Future (7)"]
+    end
+    subgraph PATHWAYS["Five learner pathways"]
+        direction TB
+        YE["Young Explorers · ages 7–10<br/>familiarity, affection, simple habits"]
+        GM["Growing Muslims · ages 11–13<br/>identity and reliable foundations"]
+        MT["Muslim Teens · ages 14–17<br/>informed identity and reasoning"]
+        YA["Young Adult Muslims · ages 18–24<br/>deeper study, adult responsibilities"]
+        AF["Adult and Family Education · 25+<br/>family learning, responsible practice"]
+    end
+    SCHOOLS <-- "pathway editions" --> PATHWAYS
+```
+
+Full definitions live in the master repository:
+[learner pathways](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/01-curriculum-architecture/LEARNER_PATHWAYS.md) ·
+[master curriculum catalogue](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md)
+
+---
+
+## What an outline document contains
+
+Each of the 41 course folders holds one consolidated planning document,
+`chapters_outline.md`, with the same anatomy:
+
+| Section | Contents |
+| --- | --- |
+| A. Document control | Version, preparation date, status line, exact source documents consulted |
+| B. Course identity | Catalogue description (verbatim), academic positioning, mapped pathway editions |
+| C. Objectives and outcomes | Educational objectives and learning outcomes, verbatim from the catalogue |
+| D. Volume architecture | Proposed textbook volumes with specification references |
+| E. Complete course structure | Parts, volumes and the full chapter map |
+| F. Chapter-by-chapter outline | Every chapter: identity, objectives, topics/subtopics, key questions, application |
+| G–N | Source and evidence framework · cross-course boundaries · language requirements · accuracy requirements · safeguarding · assessment · production checklist · pending decisions |
+
+The documents are planning references — **not manuscripts, not scholarly approval, and
+not publication releases**.
+
+---
+
+## The honesty principle
+
+This edition inherits the master project's non-negotiable honesty rules:
+
+- No book is presented as published, and no manuscript is described as
+  scholar-approved, unless a linked review record documents it.
+- Courses without content appear as clearly-labelled planned placeholders — nothing is
+  invented to fill a gap (YE-02, for example, honestly records that no chapter list
+  exists for that edition and none may be invented).
+- Religious quotations are carried verbatim from recorded source locators — never
+  generated. Evidence-status labels (UNVERIFIED / NEEDS-SCHOLAR-REVIEW / VERIFIED /
+  REJECTED / RECHECK-REQUIRED) govern every source lead.
+- English renderings of Qur'an and Hadith may only come from approved published
+  translations, with attribution, under qualified scholarly review. **Religious texts
+  are never machine-translated.**
+- The educational orientation remains a responsible Sunni Hanafi and South Asian
+  Ahl-e-Sunnat one, faithful to the master project.
+
+---
+
+## Relationship to the master repository
+
+| Question | Answer |
+| --- | --- |
+| Which repository controls curriculum decisions? | The Urdu-first [master repository](https://github.com/AshfaqAIML/Muslim-Character) — catalogue, architecture, decisions D-01…D-06, reviews |
+| What does this repository hold? | The 41-course outline baseline and the English edition's own records |
+| How is the baseline kept current? | The outline documents are dated snapshots of the master's living documents; re-synchronisations are recorded in the [changelog](./CHANGELOG.md) |
+| Where does Urdu manuscript production live? | In the master's [`courses/`](https://github.com/AshfaqAIML/Muslim-Character/tree/main/courses) workspaces — 18 active at the snapshot date |
+| Where is the website? | The master's [`website/`](https://github.com/AshfaqAIML/Muslim-Character/tree/main/website) — deployed at [muslim-character.vercel.app](https://muslim-character.vercel.app); this edition has no platform yet |
+
+The full governance position is recorded in the
+[edition charter](./progress-status/00-project-foundation/EDITION-CHARTER.md).
+
+---
+
+## Repository map
+
+```text
+muslim-character-e/
+├─ A01-… through E07-…            # 36 parent-course outline folders
+│  └─ chapters_outline.md         # the consolidated planning document (one per course)
+├─ YE-01-… through YE-05-…        # 5 Young Explorers pathway-edition outline folders
+├─ chapters-outline-generator/    # One-shot parse → generate → audit pipeline behind the B03–E07 outline documents
+├─ scripts/                       # Catalogue data and generator/audit scripts behind the outline baseline
+├─ progress-status/               # English edition operations and records
+│  ├─ README.md                   # Progress and status dashboard
+│  ├─ 00-project-foundation/      # Edition charter — purpose, rules, open decisions
+│  └─ 09-progress-tracking/       # Per-course status ledger
+├─ .github/                       # Pull-request and issue templates
+├─ CHANGELOG.md                   # Dated record of every delivery
+├─ CONTRIBUTING.md                # Contribution standards and checklist
+├─ LICENSE-STATUS.md              # Rights and reuse position
+├─ AGENTS.md                      # Working rules for automated assistants
+└─ README.md
+```
+
+The two tooling folders are **verbatim mirrors of the master repository's pipeline**
+at the founding snapshot (`3d668ed0`, unchanged at the master's `ba420875` state).
+Their paths and audit targets follow the master's `courses/` workspace layout, so they
+run inside a master checkout; here they preserve the provenance of how the 41-document
+baseline was generated and audited, ready to be adapted if this edition ever regenerates
+its own documents.
+
+---
+
+## Progress
+
+### Outline baseline — 41 of 41 courses `██████████ 100%`
+
+| School group | Courses | Outline documents |
+| --- | :---: | :---: |
+| A — Foundations of Islam and Muslim Identity | 8 | 8 / 8 |
+| B — Character, Spirituality and Personal Development | 6 | 6 / 6 |
+| C — Muslim Family and Relationships | 7 | 7 / 7 |
+| D — Islam and the Modern World | 8 | 8 / 8 |
+| E — Islamic Civilisation, Leadership and the Future | 7 | 7 / 7 |
+| YE — Young Explorers editions | 5 | 5 / 5 |
+| **Total** | **41** | **41 / 41** |
+
+### English production — not started `░░░░░░░░░░ 0%`
+
+No English chapter manuscript, answer key, assessment or review record exists in this
+repository. The Urdu master's production state (18 workspaces, 215 of 232 initial
+chapter packages at the 20 December 2026 snapshot) is recorded per course in the
+[course status ledger](./progress-status/09-progress-tracking/course-status.md) — that
+is source material for future English work, not English progress.
+
+---
+
+## Documentation index
+
+| Document | Contents |
+| --- | --- |
+| [Progress and status dashboard](./progress-status/README.md) | Current status, workstreams, outline coverage, master snapshot |
+| [Edition charter](./progress-status/00-project-foundation/EDITION-CHARTER.md) | Purpose, scope, editorial rules, open decisions |
+| [Course status ledger](./progress-status/09-progress-tracking/course-status.md) | All 41 courses — outline baseline, Urdu master snapshot, English status |
+| [Changelog](./CHANGELOG.md) | Dated record of every delivery |
+| [Contributing](./CONTRIBUTING.md) | Contribution standards and checklist |
+| [Licence status](./LICENSE-STATUS.md) | Rights and reuse position |
+| [Outline generator](./chapters-outline-generator/README.md) | How the B03–E07 consolidated outline documents were generated and audited |
+| Master — [progress dashboard](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/README.md) | The controlling project's live status |
+| Master — [curriculum catalogue](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/01-curriculum-architecture/catalogue/MASTER_CURRICULUM_CATALOGUE_v1.0.md) | The 36-course curriculum definition |
+| Master — [course directory](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/README.md) | Active Urdu manuscript workspaces |
+
+---
+
+## Contributing and licence
+
+Contributions must protect scholarly accuracy, learner dignity and source traceability.
+Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) before opening an issue or pull request:
+use stable course and reference IDs, keep every religious or historical claim traceable
+to an identifiable source, and never label content approved or published without the
+recorded review evidence.
+
+**Licence:** no open-source or content-reuse licence has been granted at this stage —
+see [`LICENSE-STATUS.md`](./LICENSE-STATUS.md). Public visibility does not grant
+permission to reproduce, adapt or commercially publish the manuscripts, translations
+or artwork.
+
+---
+
+> **Project status.** The 41-course outline baseline is complete. No English manuscript
+> exists, no review has been recorded, and nothing in this repository is published or
+> scholar-approved. The Urdu-first master repository remains the controlling project.

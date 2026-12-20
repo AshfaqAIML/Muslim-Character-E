@@ -9,7 +9,7 @@ governs. Live master status:
 
 **English manuscript status: In progress for A01; not started for the other 40
 courses.** A01 Volume I has initial English editorial packages for Chapters 01–07
-(6 of 10) — all pending scholarly review, all source leads UNVERIFIED, no Qur'anic or
+(7 of 10) — all pending scholarly review, all source leads UNVERIFIED, no Qur'anic or
 Hadith text quoted verbatim. The Urdu numbers below describe source material
 available for future English work — not English progress.
 

@@ -68,9 +68,8 @@ Chapter 10's five files are initial English editorial resources and complete the
 | Item | State |
 |---|---|
 | Chapters 01–10 manuscripts | Initial English editorial drafts — pending scholarly review |
-| Chapters 01–03 answer keys and registers | Initial teacher/research resources; all leads UNVERIFIED |
-| Chapters 01–03 visuals | Six original non-depictive SVGs, English-labelled, accessibility descriptions included |
-| Chapters 01–10 answer keys, source registers and visuals | Initial teacher/research resources and original non-depictive SVGs; all source leads UNVERIFIED |
+| Chapters 01–10 answer keys and source registers | Initial teacher/research resources; all source leads UNVERIFIED |
+| Chapters 01–10 visuals | Twenty original non-depictive SVGs, English-labelled, accessibility descriptions included |
 | Scholarly, educational, language, accessibility, safeguarding reviews | Not started for any chapter |
 | Publication | Not started |
 

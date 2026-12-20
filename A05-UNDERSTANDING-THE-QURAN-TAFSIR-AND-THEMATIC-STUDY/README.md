@@ -16,11 +16,11 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 ## English-edition production
 
-**Chapters 01–12 initial packages committed**
+**All 13 initial packages committed**
 
-**Status: In progress — 12 of 13 initial English editorial packages (92.3%).**
+**Status: In progress — 13 of 13 initial English editorial packages (100%).**
 
-Chapters 01–12 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All twelve are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
+Chapters 01–13 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All twelve are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
 
 ## Course structure
 
@@ -30,8 +30,8 @@ The master project currently organises the thirteen chapters into three proposed
 |---|---|---:|---|
 | I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–04 initial English packages created |
 | II | Prophets, communities, ethics and society | 05–08 | Chapters 05–08 initial English packages created |
-| III | Thematic Tafsir and contemporary application | 09–13 | Chapters 09–12 initial English packages created; Chapter 13 not started |
-| **Total** | | **13** | **12 / 13 initial English packages (92.3%)** |
+| III | Thematic Tafsir and contemporary application | 09–13 | Chapters 09–13 initial English packages created |
+| **Total** | | **13** | **13 / 13 initial English packages (100%)** |
 
 **Curriculum note:** The volume allocation is an editorial proposal in the master architecture and remains subject to curriculum-owner ratification. The official chapter titles and numbering remain controlled by the Master Curriculum Catalogue.
 
@@ -51,7 +51,7 @@ The master project currently organises the thirteen chapters into three proposed
 | 10 | Justice, Mercy and Human Dignity | [Manuscript](books/VOLUME-03/chapters/CHAPTER-10-JUSTICE-MERCY-AND-HUMAN-DIGNITY.md) · [Answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md) · [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md) · [Justice texts reference card](books/VOLUME-03/chapters/visuals/CHAPTER-10-JUSTICE-TEXTS-REFERENCE-CARD.svg) · [Justice and mercy diagram](books/VOLUME-03/chapters/visuals/CHAPTER-10-JUSTICE-MERCY-BALANCE-DIAGRAM.svg) — initial English editorial package; review pending |
 | 11 | Knowledge, Reflection and Reason | [Manuscript](books/VOLUME-03/chapters/CHAPTER-11-KNOWLEDGE-REFLECTION-AND-REASON.md) · [Answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md) · [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md) · [Reflection verses card set](books/VOLUME-03/chapters/visuals/CHAPTER-11-REFLECTION-VERSES-CARD-SET.svg) · [Qur'anic questioning method](books/VOLUME-03/chapters/visuals/CHAPTER-11-QURANIC-QUESTIONING-METHOD.svg) — initial English editorial package; review pending |
 | 12 | Accountability, Hope and the Hereafter | [Manuscript](books/VOLUME-03/chapters/CHAPTER-12-ACCOUNTABILITY-HOPE-AND-THE-HEREAFTER.md) · [Answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) · [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md) · [Hereafter terms glossary](books/VOLUME-03/chapters/visuals/CHAPTER-12-HEREAFTER-TERMS-GLOSSARY.svg) · [Fear and hope balance](books/VOLUME-03/chapters/visuals/CHAPTER-12-FEAR-HOPE-BALANCE.svg) — initial English editorial package; review pending |
-| 13 | Building a Qur'an-Centred Life | Not started |
+| 13 | Building a Qur'an-Centred Life | [Manuscript](books/VOLUME-03/chapters/CHAPTER-13-BUILDING-A-QURAN-CENTRED-LIFE.md) · [Answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-13-ANSWER-KEY.md) · [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-13-SOURCE-REGISTER.md) · [Programme planner](books/VOLUME-03/chapters/visuals/CHAPTER-13-QURAN-CENTRED-PROGRAMME-PLANNER.svg) · [Course synthesis poster](books/VOLUME-03/chapters/visuals/CHAPTER-13-COURSE-SYNTHESIS-POSTER.svg) — initial package; review pending |
 
 ## Chapter and volume indexes
 

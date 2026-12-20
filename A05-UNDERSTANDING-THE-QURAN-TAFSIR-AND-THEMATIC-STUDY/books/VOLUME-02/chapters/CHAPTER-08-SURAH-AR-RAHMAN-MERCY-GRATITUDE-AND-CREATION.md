@@ -11,6 +11,8 @@
 
 > **Text and translation note:** This chapter does not reproduce the complete Arabic text of Surah al-Rahman or quote a published translation. Verse explanations are original educational paraphrases, not quotations from Kanz-ul-Iman or another translator. The selected Mushaf, translation and Tafsir editions require formal collation. Where the chapter mentions Kanz-ul-Iman's interpretive rendering of 55:2, it identifies a translation approach without quoting its wording.
 
+**Hadith boundary:** No individual Hadith report is quoted or used as evidentiary proof in this chapter. Its teaching points are anchored in the Qur'anic passages and identified Tafsir reading leads. Reports found within a commentator's wider discussion have not been imported as independent proof. Any future addition must be collated at report level, including wording, collection, variant, grading and the selected printed reference.
+
 ---
 
 ## What you will learn

@@ -6,6 +6,7 @@
 **Companion teacher answer key:** [Chapter 08 Answer Key](answer-keys/CHAPTER-08-ANSWER-KEY.md)  
 **Preliminary source record:** [Chapter 08 Source Register](source-registers/CHAPTER-08-SOURCE-REGISTER.md)  
 **Edition:** Initial English editorial adaptation of the Urdu-first master manuscript, outline, teacher key and source register  
+**Study range:** Surah al-Rahman 55:1–78  
 **Status:** First editorial draft; printed-source collation and qualified Tafsir, Aqidah and educational review pending
 
 > **Text and translation note:** This chapter does not reproduce the complete Arabic text of Surah al-Rahman or quote a published translation. Verse explanations are original educational paraphrases, not quotations from Kanz-ul-Iman or another translator. The selected Mushaf, translation and Tafsir editions require formal collation. Where the chapter mentions Kanz-ul-Iman's interpretive rendering of 55:2, it identifies a translation approach without quoting its wording.
@@ -43,7 +44,7 @@ The blessings in this Surah are not limited to food, wealth or worldly comfort. 
 
 ### 1.1 Surah al-Rahman: name, structure and central message
 
-Surah al-Rahman is the fifty-fifth Surah of the Qur'an and contains 78 verses. This chapter studies the whole Surah thematically. It does not attempt a word-for-word translation or a complete lexical commentary on every verse.
+Surah al-Rahman is the fifty-fifth Surah of the Qur'an and contains 78 verses. This chapter studies the whole Surah thematically, from verse 55:1 through verse 55:78. It does not attempt a word-for-word translation or a complete lexical commentary on every verse.
 
 For ease of study, the Surah can be followed through seven broad sections:
 
@@ -286,7 +287,7 @@ Choose thirty blessings in your own life. The following list can help you begin;
 29. The opportunity to repent and improve after a mistake.
 30. Hope in the Hereafter, reward and the promise of Paradise.
 
-Your own list may include other blessings based on your circumstances, experience and needs.
+Your own list may include other blessings based on your circumstances, experience and needs. Do not require learners to disclose private family, health or financial circumstances in class; the exercise is for personal reflection, not public confession or monitoring.
 
 ### How to complete the reflection
 

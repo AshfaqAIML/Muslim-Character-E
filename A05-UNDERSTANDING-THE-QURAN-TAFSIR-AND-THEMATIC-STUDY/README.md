@@ -16,11 +16,11 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 ## English-edition production
 
-**Chapters 01–03 initial packages committed**
+**Chapters 01–04 initial packages committed**
 
-**Status: In progress — 3 of 13 initial English editorial packages (23.1%).**
+**Status: In progress — 4 of 13 initial English editorial packages (30.8%).**
 
-Chapters 01–03 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All three are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
+Chapters 01–04 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All four are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
 
 ## Course structure
 
@@ -28,10 +28,10 @@ The master project currently organises the thirteen chapters into three proposed
 
 | Volume | Working theme | Chapters | English-edition status |
 |---|---|---:|---|
-| I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–03 initial English packages created; Chapter 04 not started |
+| I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–04 initial English packages created |
 | II | Prophets, communities, ethics and society | 05–08 | Not started |
 | III | Thematic Tafsir and contemporary application | 09–13 | Not started |
-| **Total** | | **13** | **3 / 13 initial English packages (23.1%)** |
+| **Total** | | **13** | **4 / 13 initial English packages (30.8%)** |
 
 **Curriculum note:** The volume allocation is an editorial proposal in the master architecture and remains subject to curriculum-owner ratification. The official chapter titles and numbering remain controlled by the Master Curriculum Catalogue.
 
@@ -42,7 +42,7 @@ The master project currently organises the thirteen chapters into three proposed
 | 01 | How to Approach the Tafsir of the Qur'an | [Manuscript](books/VOLUME-01/chapters/CHAPTER-01-HOW-TO-APPROACH-TAFSIR.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Tafsir source map](books/VOLUME-01/chapters/visuals/CHAPTER-01-TAFSIR-SOURCE-RELATIONSHIP.svg) · [Classical Tafsir map](books/VOLUME-01/chapters/visuals/CHAPTER-01-CLASSICAL-TAFSIR-COMPARISON-MAP.svg) — initial English editorial package; review pending |
 | 02 | Surah al-Fatihah: The Foundation of Guidance | [Manuscript](books/VOLUME-01/chapters/CHAPTER-02-SURAH-AL-FATIHAH-FOUNDATION-OF-GUIDANCE.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Structure diagram](books/VOLUME-01/chapters/visuals/CHAPTER-02-AL-FATIHAH-STRUCTURE.svg) · [Seven-verse meaning card](books/VOLUME-01/chapters/visuals/CHAPTER-02-AL-FATIHAH-SEVEN-VERSE-MEANING-CARD.svg) — initial English editorial package; review pending |
 | 03 | Surah al-Ikhlas: The Oneness of Allah | [Manuscript](books/VOLUME-01/chapters/CHAPTER-03-SURAH-AL-IKHLAS-ONENESS-OF-ALLAH.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Tawheed concept diagram](books/VOLUME-01/chapters/visuals/CHAPTER-03-TAWHEED-CONCEPT-DIAGRAM.svg) · [One-third Hadith explainer](books/VOLUME-01/chapters/visuals/CHAPTER-03-ONE-THIRD-HADITH-EXPLAINER.svg) — initial English editorial package; review pending |
-| 04 | Surah al-Asr: Time, Faith and Human Success | Not started |
+| 04 | Surah al-Asr: Time, Faith and Human Success | [Manuscript](books/VOLUME-01/chapters/CHAPTER-04-SURAH-AL-ASR-TIME-FAITH-AND-HUMAN-SUCCESS.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md) · [Four pillars diagram](books/VOLUME-01/chapters/visuals/CHAPTER-04-FOUR-PILLARS-OF-SUCCESS.svg) · [Weekly time audit worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-04-WEEKLY-TIME-AUDIT-WORKSHEET.svg) — initial English editorial package; review pending |
 | 05–08 | Volume II — Prophets, communities, ethics and society | Not started |
 | 09–13 | Volume III — Thematic Tafsir and contemporary application | Not started |
 
@@ -59,6 +59,12 @@ The working frame documented in the master project is Sunni, with a Hanafi frame
 
 The Urdu-first master project has first editorial drafts for all thirteen A05 chapters, each with a separate teacher answer key and source register. These drafts remain under source collation and specialist review. The English edition will use the relevant master manuscript and supporting records as its content controls while preserving the distinction between adaptation and approved translation.
 
+## Chapter 04 package and review note
+
+Chapter 04 is an initial English editorial adaptation of the Urdu-first master manuscript, teacher key, outline and source register. It follows the three outline topics: the oath of time; the four pillars of faith, righteous action, mutual counsel of truth and mutual counsel of patience; and practical application. The chapter distinguishes Qur'anic meaning from the related Bukhari 6412 report about health and free time, which is not treated as the verse's translation or the only Tafsir. It discusses a scholarly appreciation attributed to Imam al-Shafi'i without reproducing a direct quotation, and omits a Shah Wali Allah attribution because no exact primary source and page were established.
+
+The source register records four Qur'anic locator entries for 103:1–3 and the relevant commentary layers; Bukhari 6412; the Abu Madinah al-Darimi athar; and Ibn Kathir, al-Tabari, al-Qurtubi and Ma'arif al-Qur'an reading leads. The athar is not called a Prophetic Hadith. Its source-number discrepancy is recorded: current digital references identify Abu Dawud's *Kitab al-Zuhd* no. 417, while the Urdu master record also carries no. 402 in one list. It is not in *Sunan Abi Dawud*. The separate comments of al-Haythami, al-Albani and al-Dhahabi are preserved and specialist Hadith review remains pending. The two original non-depictive SVGs show the four connected qualities and a blank weekly time-audit worksheet. The worksheet is an educational planning tool, not a prescribed ritual, spiritual score or measure of another person's faith. No source is marked VERIFIED; print collation and specialist Tafsir, Aqidah and Hadith review remain pending.
+
 ## Chapter 03 package and review note
 
 Chapter 03 is an initial English editorial adaptation of the Urdu-first master manuscript, teacher key, outline and source register. It explains the four-verse statement of Tawhid through al-Ahad, al-Samad, the negation of offspring and parentage, and the negation of any equal or counterpart. It discusses the one-third virtue using Bukhari 5013 and 5015, Muslim 811a–b and Tirmidhi 2900; explains the subject-matter division into Tawhid, rulings and narratives as a teaching framework rather than Hadith wording; and makes clear that the virtue does not replace study of the whole Qur'an. It also records the Quba Imam report (Tirmidhi 2901) and the bedtime practice (Bukhari 5017), without converting an individual's practice into a universal legal rule.
@@ -73,7 +79,7 @@ The preliminary register records three Qur'anic locators (1:1–7, 15:87 and 4:6
 
 ## Review and publication gates
 
-The following remain open for Chapters 01–03 and across the English edition:
+The following remain open for Chapters 01–04 and across the English edition:
 
 - selected printed Mushaf and translation edition;
 - exact printed editions and page references for Tafsir works;

@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 10–18 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–11 of 13 have initial English editorial packages. All human review gates remain open.
+**Status:** In progress — Chapters 01–12 of 13 have initial English editorial packages. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, subject ownership, source policy and review requirements. The English edition's consolidated A04 outline is a planning baseline, not a manuscript. Chapter 01 is an initial English educational draft based on its controlling outline and source framework because no Urdu master manuscript or teacher key was located.
 
@@ -24,10 +24,16 @@
 | 09 | Tajwid and Correct Recitation | [Manuscript](CHAPTER-09-TAJWID-AND-CORRECT-RECITATION.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Articulation points](visuals/CHAPTER-09-ARTICULATION-POINTS-DIAGRAM.svg) · [Tajwid rules](visuals/CHAPTER-09-TAJWID-RULES-REFERENCE-TABLE.svg) | Initial English editorial package; all review gates open |
 | 10 | Translation, Tafsir and Tadabbur | [Manuscript](CHAPTER-10-TRANSLATION-TAFSIR-AND-TADABBUR.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Task ladder](visuals/CHAPTER-10-TRANSLATION-TAFSIR-TADABBUR-LADDER.svg) · [Tadabbur worksheet](visuals/CHAPTER-10-TADABBUR-WORKSHEET.svg) | Initial English editorial package; all review gates open |
 | 11 | Asbab al-Nuzul: Reasons for Revelation | [Manuscript](CHAPTER-11-ASBAB-AL-NUZUL-REASONS-FOR-REVELATION.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Occasion map](visuals/CHAPTER-11-OCCASION-TO-VERSE-MAP.svg) · [Report-checking guide](visuals/CHAPTER-11-REPORT-AUTHENTICITY-TRAFFIC-LIGHT.svg) | Initial English editorial package; all review gates open |
-| 12 | Introduction to the Sciences of the Qur'an | — | — | — | — | Not started |
+| 12 | Introduction to the Sciences of the Qur'an | [Manuscript](CHAPTER-12-INTRODUCTION-TO-THE-SCIENCES-OF-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [Sciences map](visuals/CHAPTER-12-ULUM-AL-QURAN-MAP.svg) · [Reference path](visuals/CHAPTER-12-CLASSICAL-REFERENCES-AND-READING-PATH.svg) | Initial English editorial package; all review gates open |
 | 13 | Respect, Adab and Everyday Relationship With the Qur'an | — | — | — | — | Not started |
 
-\n\n\n\n## Chapter 11 package and review note
+\n\n\n\n## Chapter 12 package and review note
+
+The five Chapter 12 files form an initial English educational package based on the controlling outline's three topics: the map of the sciences; key terms introduced; and classical references. The manuscript groups the field into text/transmission/recitation, meaning/interpretation and language/style. It explains Muhkam and Mutashabih, Nasikh and Mansukh, and the chronology-based Makki/Madani distinction with explicit cautions against independent theological interpretation or abrogation claims. The practical application creates a one-page map with one sentence for each selected science.
+
+The preliminary source register records four Qur'anic locators, no chapter-specific Hadith, three major reference works (*Al-Burhan* by al-Zarkashi, *Al-Itqan* by al-Suyuti and *Manahil al-'Irfan* by al-Zurqani), and academic/methodological leads. It distinguishes al-Zurqani as a modern-era scholar rather than a medieval author. The two original non-depictive SVGs show an introductory sciences map and a reference-work reading path; both include accessible title and description metadata. Printed Mushaf and translation collation, selected-edition bibliographic checks, qualified Qur'anic-sciences/Tafsir and Hanafi Usul review, educational, language, accessibility and safeguarding review remain pending. No source is marked VERIFIED and no approval or publication is claimed.
+
+## Chapter 11 package and review note
 
 The five Chapter 11 files form an initial English educational package based on the controlling outline's three topics: what Asbab al-Nuzul are; how occasions guide meaning; and caution and method. The manuscript defines occasions of revelation as transmitted reports connected with a question, event or situation; explains why not every verse has a specific reported occasion; distinguishes the historical event from the scope of a passage's wording; and teaches learners not to accept popular stories without source and chain checks. The practical application follows the change of the Qiblah through al-Baqarah 2:142–150 and al-Bara' ibn 'Azib's report in Sahih al-Bukhari 399 (Sunnah.com digital numbering).
 

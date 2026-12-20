@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Everyday adab checklist for a learner of the Qur'an</title>
+  <desc id="desc">A respectful, non-depictive checklist organised into four parts: prepare a clean place and self; handle the Mushaf carefully; recite and listen attentively; and honour learners and teachers through patience and kind correction. A note says legal rulings about touching the physical Mushaf and specific listening settings need qualified Hanafi guidance.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}.card{fill:#fff;stroke:#314b69;stroke-width:2}.panel{fill:#eef3f8;stroke:#496987;stroke-width:2}.green{fill:#eff5ed;stroke:#5b8055;stroke-width:2}.h{font:700 26px Arial,sans-serif;fill:#1c3047}.body{font:19px Arial,sans-serif;fill:#2e4359}.small{font:16px Arial,sans-serif;fill:#52657a}.check{fill:none;stroke:#426d4c;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="24"/>
+  <text x="55" y="58" class="h">Everyday adab — a learner's checklist</text>
+  <text x="55" y="90" class="small">Respect is shown through preparation, care, attention and good character.</text>
+
+  <rect class="card" x="55" y="130" width="530" height="235" rx="18"/>
+  <text x="88" y="177" class="h">1. Prepare</text>
+  <path class="check" d="M88 221 l9 9 18 -21"/><text x="130" y="230" class="body">Choose a clean, suitable place.</text>
+  <path class="check" d="M88 267 l9 9 18 -21"/><text x="130" y="276" class="body">Keep hands and study materials clean.</text>
+  <path class="check" d="M88 313 l9 9 18 -21"/><text x="130" y="322" class="body">Settle yourself and focus.</text>
+
+  <rect class="card" x="615" y="130" width="530" height="235" rx="18"/>
+  <text x="648" y="177" class="h">2. Handle with care</text>
+  <path class="check" d="M648 221 l9 9 18 -21"/><text x="690" y="230" class="body">Keep the Mushaf safe and clean.</text>
+  <path class="check" d="M648 267 l9 9 18 -21"/><text x="690" y="276" class="body">Turn pages gently; do not damage them.</text>
+  <path class="check" d="M648 313 l9 9 18 -21"/><text x="690" y="322" class="body">Put it away respectfully.</text>
+
+  <rect class="green" x="55" y="395" width="530" height="235" rx="18"/>
+  <text x="88" y="442" class="h">3. Recite and listen</text>
+  <path class="check" d="M88 486 l9 9 18 -21"/><text x="130" y="495" class="body">Recite carefully, without rushing.</text>
+  <path class="check" d="M88 532 l9 9 18 -21"/><text x="130" y="541" class="body">Follow teacher-guided Tajwid.</text>
+  <path class="check" d="M88 578 l9 9 18 -21"/><text x="130" y="587" class="body">Listen attentively and avoid mockery.</text>
+
+  <rect class="green" x="615" y="395" width="530" height="235" rx="18"/>
+  <text x="648" y="442" class="h">4. Honour learners</text>
+  <path class="check" d="M648 486 l9 9 18 -21"/><text x="690" y="495" class="body">Correct gently and patiently.</text>
+  <path class="check" d="M648 532 l9 9 18 -21"/><text x="690" y="541" class="body">Encourage effort, not competition.</text>
+  <path class="check" d="M648 578 l9 9 18 -21"/><text x="690" y="587" class="body">Join learning with good character.</text>
+
+  <rect class="panel" x="55" y="655" width="1090" height="70" rx="16"/>
+  <text x="85" y="684" class="small">Fiqh note: Learn the ruling on touching a physical Mushaf and the details of listening in specific settings</text>
+  <text x="85" y="708" class="small">from a qualified Hanafi teacher. This checklist is an adab aid, not a legal ruling chart.</text>
+</svg>

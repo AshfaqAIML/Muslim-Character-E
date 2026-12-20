@@ -2,6 +2,7 @@
 ## Surah al-Asr: Time, Faith and Human Success
 
 **Register version:** 1.0  
+**Research date:** 20 December 2026  
 **Status:** Initial online locator, claim-fit and caution record adapted from the Urdu-first master source register. Printed-edition collation and specialist Tafsir, Hadith and Aqidah review remain pending. No source is marked VERIFIED for final publication.
 
 ## Source-use policy

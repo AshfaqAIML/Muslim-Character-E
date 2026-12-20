@@ -16,11 +16,11 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 ## English-edition production
 
-**Chapters 01–05 initial packages committed**
+**Chapters 01–06 initial packages committed**
 
-**Status: In progress — 5 of 13 initial English editorial packages (38.5%).**
+**Status: In progress — 6 of 13 initial English editorial packages (46.2%).**
 
-Chapters 01–05 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All five are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
+Chapters 01–06 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All six are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
 
 ## Course structure
 
@@ -29,9 +29,9 @@ The master project currently organises the thirteen chapters into three proposed
 | Volume | Working theme | Chapters | English-edition status |
 |---|---|---:|---|
 | I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–04 initial English packages created |
-| II | Prophets, communities, ethics and society | 05–08 | Chapter 05 initial English package created; Chapters 06–08 not started |
+| II | Prophets, communities, ethics and society | 05–08 | Chapters 05–06 initial English packages created; Chapters 07–08 not started |
 | III | Thematic Tafsir and contemporary application | 09–13 | Not started |
-| **Total** | | **13** | **4 / 13 initial English packages (30.8%)** |
+| **Total** | | **13** | **6 / 13 initial English packages (46.2%)** |
 
 **Curriculum note:** The volume allocation is an editorial proposal in the master architecture and remains subject to curriculum-owner ratification. The official chapter titles and numbering remain controlled by the Master Curriculum Catalogue.
 
@@ -44,7 +44,7 @@ The master project currently organises the thirteen chapters into three proposed
 | 03 | Surah al-Ikhlas: The Oneness of Allah | [Manuscript](books/VOLUME-01/chapters/CHAPTER-03-SURAH-AL-IKHLAS-ONENESS-OF-ALLAH.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Tawheed concept diagram](books/VOLUME-01/chapters/visuals/CHAPTER-03-TAWHEED-CONCEPT-DIAGRAM.svg) · [One-third Hadith explainer](books/VOLUME-01/chapters/visuals/CHAPTER-03-ONE-THIRD-HADITH-EXPLAINER.svg) — initial English editorial package; review pending |
 | 04 | Surah al-Asr: Time, Faith and Human Success | [Manuscript](books/VOLUME-01/chapters/CHAPTER-04-SURAH-AL-ASR-TIME-FAITH-AND-HUMAN-SUCCESS.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md) · [Four pillars diagram](books/VOLUME-01/chapters/visuals/CHAPTER-04-FOUR-PILLARS-OF-SUCCESS.svg) · [Weekly time audit worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-04-WEEKLY-TIME-AUDIT-WORKSHEET.svg) — initial English editorial package; review pending |
 | 05 | Surah al-Hujurat: Society, Manners and Brotherhood | [Manuscript](books/VOLUME-02/chapters/CHAPTER-05-SURAH-AL-HUJURAT-SOCIETY-MANNERS-AND-BROTHERHOOD.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md) · [Social ethics code](books/VOLUME-02/chapters/visuals/CHAPTER-05-SOCIAL-ETHICS-CODE.svg) · [News verification workflow](books/VOLUME-02/chapters/visuals/CHAPTER-05-VERIFY-NEWS-FLOWCHART.svg) — initial English editorial package; review pending |
-| 06 | Surah Luqman: Wisdom and Family Education | Not started |
+| 06 | Surah Luqman: Wisdom and Family Education | [Manuscript](books/VOLUME-02/chapters/CHAPTER-06-SURAH-LUQMAN-WISDOM-AND-FAMILY-EDUCATION.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md) · [Luqman's counsel ladder](books/VOLUME-02/chapters/visuals/CHAPTER-06-LUQMAN-COUNSEL-LADDER.svg) · [Parent-child conversation guide](books/VOLUME-02/chapters/visuals/CHAPTER-06-PARENT-CHILD-CONVERSATION-GUIDE.svg) — initial English editorial package; review pending |
 | 07 | Surah al-Isra: Moral and Social Responsibilities | Not started |
 | 08 | Surah al-Rahman: Mercy, Gratitude and Creation | Not started |
 | 09–13 | Volume III — Thematic Tafsir and contemporary application | Not started |
@@ -62,6 +62,14 @@ The master project currently organises the thirteen chapters into three proposed
 The working frame documented in the master project is Sunni, with a Hanafi framework and the project's South Asian Ahl-e-Sunnat/Barelvi scholarly heritage included where relevant. Formal scholarly-advisory ratification remains pending. The course does not present a single author or commentary as the sole representative of the entire Sunni scholarly tradition.
 
 The Urdu-first master project has first editorial drafts for all thirteen A05 chapters, each with a separate teacher answer key and source register. These drafts remain under source collation and specialist review. The English edition will use the relevant master manuscript and supporting records as its content controls while preserving the distinction between adaptation and approved translation.
+
+## Chapter 06 package and review note
+
+Chapter 06 is an initial English editorial adaptation of the Urdu-first master manuscript, teacher key, outline and source register. It follows the three official topics: the gift of wisdom; the counsel to the son; and principles for parents. It studies Qur'an 31:12–19 in sequence: wisdom and gratitude; Tawhid; parents' rights and the limit of obedience; accountability; prayer, promoting good and patience; humility; and moderation in walking and speech.
+
+The manuscript retains the reported disagreement about Luqman's identity and records Ibn Kathir's attribution of the non-Prophet view to the majority. It balances kindness to parents with the limit on obeying a demand to disobey Allah. The mustard-seed example is not converted into a physical calculation; verse 17 does not grant private coercive authority. “Conversation before command” is labelled an educational application, not literal verse wording or a universal method. The three Hadith locators are Bukhari 893 (responsibility for those under one's care), Bukhari 5997 (mercy towards children) and Muslim 2593 (gentleness). They support those ethical themes but are not presented as a complete parenting method.
+
+The preliminary register records six Qur'anic locator entries across 31:12–19, three Hadith locators and Ibn Kathir online commentary locators, with further classical and South Asian Tafsir reading leads. It also records the cross-course relationship with C03, which remains planning architecture and chapter outlines only. The two original non-depictive SVGs show the seven-step sequence of Luqman's counsel and an age-sensitive parent-child conversation guide. The latter is explicitly marked as a modern educational application, not a Qur'anic command or a clinical parenting protocol. No source is marked VERIFIED; printed collation and specialist Tafsir, Aqidah, Hadith, Fiqh and educational review remain pending.
 
 ## Chapter 05 package and review note
 
@@ -89,7 +97,7 @@ The preliminary register records three Qur'anic locators (1:1–7, 15:87 and 4:6
 
 ## Review and publication gates
 
-The following remain open for Chapters 01–05 and across the English edition:
+The following remain open for Chapters 01–06 and across the English edition:
 
 - selected printed Mushaf and translation edition;
 - exact printed editions and page references for Tafsir works;

@@ -4,19 +4,27 @@
 **Book:** *Understanding the Qur'an: A Guided Journey Through Its Teachings and Message*  
 **Volume:** III — Thematic Tafsir and contemporary application (proposed allocation)  
 **Target learners:** 14–25 · Intermediate–Advanced  
-**Status:** English production started — Chapter 09 has an initial five-file editorial package; Chapters 10–13 are not started in the English edition. The volume allocation remains subject to curriculum-owner ratification.
+**Status:** English production started — Chapters 09–10 have initial five-file editorial packages; Chapters 11–13 are not started in the English edition. The volume allocation remains subject to curriculum-owner ratification.
 
-**Controlling sources:** The Urdu-first master repository controls course identity, official titles and order, chapter scope, source policy, scholarly orientation and review requirements. The English Chapter 09 package is an editorial adaptation of the Urdu-first manuscript, separate answer key, outline, source register and visual plans; it is not an approved translation.
+**Controlling sources:** The Urdu-first master repository controls course identity, official titles and order, chapter scope, source policy, scholarly orientation and review requirements. The English Chapter 09 and Chapter 10 packages are editorial adaptations of their Urdu-first manuscripts, separate answer keys, outlines, source registers and visual plans; they are not approved translations.
 
 ## Chapter index
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | English-edition status |
 |---:|---|---|---|---|---|---|
 | 09 | Qur'anic Guidance on Prophets and Human History | [Manuscript](CHAPTER-09-QURANIC-GUIDANCE-ON-PROPHETS-AND-HUMAN-HISTORY.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Prophetic study pattern](visuals/CHAPTER-09-PROPHETIC-STUDY-PATTERN.svg) · [Prophets named in the Qur'an](visuals/CHAPTER-09-PROPHETS-NAMED-IN-QURAN-STUDY-MAP.svg) | Initial English editorial package; source and specialist review pending |
-| 10 | Justice, Mercy and Human Dignity | — | — | — | — | Not started |
+| 10 | Justice, Mercy and Human Dignity | [Chapter 10 manuscript](CHAPTER-10-JUSTICE-MERCY-AND-HUMAN-DIGNITY.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Justice texts reference card](visuals/CHAPTER-10-JUSTICE-TEXTS-REFERENCE-CARD.svg) · [Justice and mercy diagram](visuals/CHAPTER-10-JUSTICE-MERCY-BALANCE-DIAGRAM.svg) | Initial English editorial package; source and specialist review pending |
 | 11 | Knowledge, Reflection and Reason | — | — | — | — | Not started |
 | 12 | Accountability, Hope and the Hereafter | — | — | — | — | Not started |
 | 13 | Building a Qur'an-Centred Life | — | — | — | — | Not started |
+
+## Chapter 10 package and review note
+
+Chapter 10 adapts the Urdu-first master on justice even under personal interest or hostility; human dignity and the protection of life, property and vulnerable people; and mercy, *ihsan*, forgiveness and reform. Its scholarship-allocation case study applies the principles of impartial criteria, conflict-of-interest disclosure, fact-checking, dignity, restoration and accountability.
+
+The preliminary register records fourteen Qur'anic locator entries and six interpretive notes, with Ibn Kathir online locators and additional classical / South Asian Tafsir works retained as future reading leads. **No specific Hadith is quoted or used as proof.** The manuscript does not reproduce published translation wording. The two original SVGs are a six-principle reference card and a conceptual justice/mercy framework; neither is a legal code or Fiqh ruling.
+
+Important safeguards remain explicit: forgiveness is not forced on a person who has been harmed; continuing harm and safety are addressed first; Qur'an 17:33 is not private enforcement authority; and the specific legal context of *qisas* in 2:178–179 requires qualified Hanafi Fiqh review and competent lawful authorities. Qur'an 2:185 is confined to the context of fasting concessions. No source is marked VERIFIED; printed collation and qualified Tafsir, Aqidah, Hanafi Fiqh, language, educational and accessibility review remain pending.
 
 ## Chapter 09 package and review note
 
@@ -30,5 +38,5 @@ The two original non-depictive SVGs contain only labels and shapes. One presents
 
 ## Volume III review status
 
-The English package set for Chapter 09 is an initial editorial adaptation, not an approved translation. Printed Mushaf and translation collation, Tafsir edition checks, specialist Tafsir / Aqidah / historical-method review, English editing, educational review, visual accessibility and publication approval remain pending. Chapters 10–13 have not started in the English edition.
+Chapters 09 and 10 are initial English editorial adaptations, not approved translations. Printed Mushaf and translation collation, Tafsir edition checks, specialist Tafsir / Aqidah / Fiqh / historical-method review, English editing, educational review, visual accessibility and publication approval remain pending. Chapters 11–13 have not started in the English edition.
 

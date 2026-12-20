@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 10–18 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–05 of 13 have initial English editorial packages. All human review gates remain open.
+**Status:** In progress — Chapters 01–06 of 13 have initial English editorial packages. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, subject ownership, source policy and review requirements. The English edition's consolidated A04 outline is a planning baseline, not a manuscript. Chapter 01 is an initial English educational draft based on its controlling outline and source framework because no Urdu master manuscript or teacher key was located.
 
@@ -18,7 +18,7 @@
 | 03 | Prophet Muhammad ﷺ and the Revelation | [Manuscript](CHAPTER-03-PROPHET-MUHAMMAD-AND-THE-REVELATION.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Teaching flow](visuals/CHAPTER-03-REVELATION-AND-TEACHING-FLOW.svg) · [Companions' learning circle](visuals/CHAPTER-03-COMPANIONS-LEARNING-CIRCLE.svg) | Initial English editorial package; all review gates open |
 | 04 | Makki and Madani Revelation | [Manuscript](CHAPTER-04-MAKKI-AND-MADANI-REVELATION.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Two-column themes chart](visuals/CHAPTER-04-TWO-COLUMN-THEMES-CHART.svg) · [Phase timeline](visuals/CHAPTER-04-REVELATION-TIMELINE-WITH-PHASES.svg) | Initial English editorial package; all review gates open |
 | 05 | The Organisation of the Qur'an | [Manuscript](CHAPTER-05-THE-ORGANISATION-OF-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Mushaf structure](visuals/CHAPTER-05-MUSHAF-STRUCTURE-DIAGRAM.svg) · [Surah names card](visuals/CHAPTER-05-SURAH-NAMES-REFERENCE-CARD.svg) | Initial English editorial package; all review gates open |
-| 06 | Surahs, Ayahs and Major Themes | — | — | — | — | Not started |
+| 06 | Surahs, Ayahs and Major Themes | [Manuscript](CHAPTER-06-SURAHS-AYAHS-AND-MAJOR-THEMES.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Thematic mind-map](visuals/CHAPTER-06-THEMATIC-MIND-MAP.svg) · [Theme-to-Surah grid](visuals/CHAPTER-06-THEME-TO-SURAH-GRID.svg) | Initial English editorial package; all review gates open |
 | 07 | The Compilation and Preservation of the Qur'an | — | — | — | — | Not started |
 | 08 | Introduction to Qira'at | — | — | — | — | Not started |
 | 09 | Tajwid and Correct Recitation | — | — | — | — | Not started |
@@ -63,6 +63,12 @@ The five Chapter 05 assets form an initial English educational package from the 
 
 The preliminary register records five Qur'anic locators and classical, academic and explanatory source leads. No Hadith is inserted because none is necessary for the chapter's introductory purpose. Both original SVGs include accessible title and description metadata and do not depict sacred persons or the unseen. Source collation, qualified review and all publication gates remain pending.
 
+## Chapter 06 package and review note
+
+The five Chapter 06 assets form an initial English educational package from the controlling outline. The manuscript covers themes of guidance, themes of life and the creation of a representative thematic map. It links Tawheed, worship, Prophethood, the unseen, justice, family, society and community order with selected Surahs and Ayah locators. It makes clear that themes overlap and appear across Makki and Madani Surahs, and that the map is not a substitute for Tafsir.
+
+The preliminary register includes 22 Qur'anic locators, classical Tafsir and Qur'anic-sciences leads, and digital locator pages. No Hadith quotation was required for this chapter. Both original SVGs include accessible title and description metadata and depict no sacred persons or unseen realities. Printed-source collation, qualified specialist review, educational and publication gates remain pending.
+
 ## Production state
 
 | Deliverable | Current status |
@@ -71,7 +77,7 @@ The preliminary register records five Qur'anic locators and classical, academic 
 | Chapter 01 teacher answer key | Initial teacher resource — educational and safeguarding review pending |
 | Chapter 01 source register | Preliminary; online locators and reading leads recorded, printed-source collation pending |
 | Chapter 01 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 06–13 | Not started in the English edition |
+| Chapters 07–13 | Not started in the English edition |
 | Printed-source collation | Pending selection of Mushaf, approved Urdu translation and Hadith editions |
 | Qualified Qur'anic-sciences, Aqeedah and Hadith review | Not recorded |
 | Educational, English-language, accessibility and safeguarding review | Not recorded |

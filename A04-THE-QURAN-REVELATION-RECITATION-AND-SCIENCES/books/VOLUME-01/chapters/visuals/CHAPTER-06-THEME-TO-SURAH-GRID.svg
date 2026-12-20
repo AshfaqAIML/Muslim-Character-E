@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1040" viewBox="0 0 1400 1040" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Theme-to-Surah reference grid</title>
+<desc id="svgDesc">A seven-row grid links major Qur'anic themes with representative Surahs and sample verse references: Tawheed and worship, Prophethood and stories, the unseen and Hereafter, character and justice, family and society, and law and community order. It is a selection rather than an exclusive classification.</desc>
+<rect width="1400" height="1040" rx="28" fill="#f7f8fb"/>
+<text x="700" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#1e2d43">Theme-to-Surah reference grid</text>
+<text x="700" y="96" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#526176">Representative starting points • confirm references in the selected Mushaf</text>
+<rect x="65" y="135" width="1270" height="68" rx="12" fill="#203b63"/>
+<text x="95" y="177" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">THEME</text><text x="475" y="177" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">REPRESENTATIVE SURAHS</text><text x="1000" y="177" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">SAMPLE LOCATORS</text>
+<g font-family="Arial,sans-serif">
+<rect x="65" y="218" width="1270" height="98" rx="12" fill="#e7eef8"/><text x="95" y="259" font-size="19" font-weight="700" fill="#24466f">Tawheed &amp; worship</text><text x="475" y="259" font-size="18" fill="#34465d">Al-Ikhlas • Al-An'am • Adh-Dhariyat</text><text x="1000" y="259" font-size="18" fill="#34465d">112:1–4 • 51:56</text>
+<rect x="65" y="329" width="1270" height="98" rx="12" fill="#fff"/><text x="95" y="370" font-size="19" font-weight="700" fill="#24466f">Prophethood &amp; stories</text><text x="475" y="370" font-size="18" fill="#34465d">Al-Anbiya • Yusuf • Al-Qasas • Aal 'Imran</text><text x="1000" y="370" font-size="18" fill="#34465d">21:25 • 12:3–6 • 28:3–13</text>
+<rect x="65" y="440" width="1270" height="98" rx="12" fill="#e7eef8"/><text x="95" y="481" font-size="19" font-weight="700" fill="#24466f">Unseen &amp; Hereafter</text><text x="475" y="481" font-size="18" fill="#34465d">Al-Baqarah • At-Tahrim • Az-Zalzalah • Al-Qiyamah</text><text x="1000" y="481" font-size="18" fill="#34465d">2:3–4 • 2:25 • 66:6 • 99:7–8</text>
+<rect x="65" y="551" width="1270" height="98" rx="12" fill="#fff"/><text x="95" y="592" font-size="19" font-weight="700" fill="#285b43">Character &amp; justice</text><text x="475" y="592" font-size="18" fill="#34465d">An-Nahl • An-Nisa • Al-Ma'idah • Al-Hujurat</text><text x="1000" y="592" font-size="18" fill="#34465d">16:90 • 4:135 • 5:8</text>
+<rect x="65" y="662" width="1270" height="98" rx="12" fill="#e8f2ed"/><text x="95" y="703" font-size="19" font-weight="700" fill="#285b43">Family &amp; society</text><text x="475" y="703" font-size="18" fill="#34465d">Al-Isra • Ar-Rum • An-Nisa • Al-Hujurat • Luqman</text><text x="1000" y="703" font-size="18" fill="#34465d">17:23–24 • 30:21 • 49:10–13</text>
+<rect x="65" y="773" width="1270" height="98" rx="12" fill="#fff"/><text x="95" y="814" font-size="19" font-weight="700" fill="#285b43">Law &amp; community order</text><text x="475" y="814" font-size="18" fill="#34465d">Al-Baqarah • An-Nisa • Al-Ma'idah</text><text x="1000" y="814" font-size="18" fill="#34465d">2:183 • 2:282 • 5:1</text>
+</g>
+<rect x="120" y="915" width="1160" height="72" rx="14" fill="#e9edf3"/>
+<text x="700" y="946" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#33445b">Themes appear across Makki and Madani Surahs.</text>
+<text x="700" y="972" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#526176">A Surah may contain several subjects. The grid is a learning aid, not an exclusive classification or Tafsir.</text>
+</svg>

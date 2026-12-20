@@ -5,6 +5,17 @@ Dated record of every delivery to this repository. The Urdu-first
 changelog; this file records the English edition only.
 
 
+## 20 December 2026 (thirty-ninth delivery) — A04 Volume I: English Chapter 06
+
+- Added the sixth initial English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 06: Surahs, Ayahs and Major Themes**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (thematic mind-map; theme-to-Surah grid).
+- Followed the controlling outline's three topics: themes of guidance; themes of life; and building the map. The manuscript surveys Tawheed and worship, Prophethood and Prophetic stories, the unseen and the Hereafter, character and justice, family and society, and law and community order. It shows that themes appear across Makki and Madani Surahs and that one Surah may contain several subjects. The practical activity creates a poster linking themes to representative Surahs and locators.
+- **Source and editorial safeguards:** The preliminary register records 22 Qur'anic locators, seven classical Tafsir/Qur'anic-sciences reading leads and digital locator pages. No chapter-specific Hadith is used because it is not needed for the thematic survey. The map is expressly representative, not exhaustive Tafsir; legal examples are not presented as rulings; and no Arabic scripture, Hadith wording or unapproved translation is reproduced. Both SVGs include accessible title and description metadata and depict no sacred persons or unseen realities.
+- The Urdu-first A04 workspace remains planning-only, with course architecture and outlines but no Urdu Chapter 06 manuscript or teacher key. This English package is an initial educational draft based on the controlling outline, not a translation of a completed master chapter.
+- Updated the A04 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A04 now has 6 of 13 initial English packages (46.2%). Printed Mushaf/translation and Tafsir collation, specialist Qur'anic-sciences review, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
+---
+
+
 ## 20 December 2026 (thirty-eighth delivery) — A04 Volume I: English Chapter 05
 
 - Added the fifth initial English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 05: The Organisation of the Qur'an**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Mushaf structure diagram; five-Surah names reference card).

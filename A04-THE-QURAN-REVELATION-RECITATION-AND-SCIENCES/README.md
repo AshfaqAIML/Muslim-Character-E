@@ -16,9 +16,9 @@ A04 owns Qur'anic revelation, text, preservation, structure, recitation and intr
 
 ## English-edition production
 
-**Status: In progress — Chapters 01–02 of 13 have initial English editorial packages (15.4%).**
+**Status: In progress — Chapters 01–03 of 13 have initial English editorial packages (23.1%).**
 
-Chapter 01 includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. It was drafted from the controlling Urdu-first outline, course architecture and source framework. No Urdu A04 manuscript or teacher answer key was located; this is not a translation of a completed master chapter. All human review and publication gates remain open.
+Chapters 01–03 each have an English educational manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The English drafts are based on the controlling Urdu-first outlines, course architecture and source framework. The master A04 workspace is planning-only and no Urdu manuscripts or teacher answer keys for these chapters were located; these are not translations of completed master chapters. All human review and publication gates remain open.
 
 ## Chapter sequence
 
@@ -26,7 +26,7 @@ Chapter 01 includes an English educational adaptation, separate teacher answer k
 |---:|---|---|
 | 01 | What Is the Qur'an? | Initial editorial package — pending review |
 | 02 | The Beginning of Revelation | [Manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-BEGINNING-OF-REVELATION.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Timeline](books/VOLUME-01/chapters/visuals/CHAPTER-02-FIRST-REVELATION-TIMELINE.svg) · [Al-'Alaq themes](books/VOLUME-01/chapters/visuals/CHAPTER-02-ALAQ-96-1-5-THEMES.svg) — initial editorial package; review pending |
-| 03 | Prophet Muhammad ﷺ and the Revelation | Not started |
+| 03 | Prophet Muhammad ﷺ and the Revelation | [Manuscript](books/VOLUME-01/chapters/CHAPTER-03-PROPHET-MUHAMMAD-AND-THE-REVELATION.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Teaching flow](books/VOLUME-01/chapters/visuals/CHAPTER-03-REVELATION-AND-TEACHING-FLOW.svg) · [Learning circle](books/VOLUME-01/chapters/visuals/CHAPTER-03-COMPANIONS-LEARNING-CIRCLE.svg) — initial editorial package; review pending |
 | 04 | Makki and Madani Revelation | Not started |
 | 05 | The Organisation of the Qur'an | Not started |
 | 06 | Surahs, Ayahs and Major Themes | Not started |
@@ -55,7 +55,7 @@ Chapter 01 includes an English educational adaptation, separate teacher answer k
 
 ## Source and review status
 
-Chapter 01's preliminary register records eleven Qur'anic locators, three Hadith reports and separate reading leads on Hadith Qudsi definitions and classical Qur'anic sciences. Chapter 02's register records four Qur'anic locators, four Hadith locators and two classical Tafsir reading leads. Its chronology note distinguishes the first revealed passage, al-'Alaq 96:1–5, from the later resumption described in Bukhari 4 and reports using “first Surah” wording. Online locator checks are not printed-source collation, approved translation selection, complete Tafsir/Hadith review or scholarly approval.
+Chapter 01's preliminary register records eleven Qur'anic locators, three Hadith reports and separate reading leads on Hadith Qudsi definitions and classical Qur'anic sciences. Chapter 02's register records four Qur'anic locators, four Hadith locators and two classical Tafsir reading leads, with a chronology distinction between the first revealed passage and a later resumption. Chapter 03's register records five Qur'anic locators, seven Hadith locators and two classical reading leads. It distinguishes the Qur'an, Sunnah, Hadith and Tafsir, and flags Sahih Muslim 746 for direct numbering confirmation in the selected edition. Online locator checks do not establish printed-source collation, approved translation selection, complete Tafsir/Hadith review or scholarly approval.
 
 The project has not yet locked the printed Mushaf, approved Urdu translation or Hadith editions for this English course. No Qur'anic Arabic or unapproved translation is reproduced in the Chapter 01 manuscript. All chapters require specialist Qur'anic-sciences review; Hadith references require Hadith review; educational, English-language, accessibility and safeguarding reviews are also open. No self-approval or publication is claimed.
 
@@ -64,3 +64,11 @@ The project has not yet locked the printed Mushaf, approved Urdu translation or 
 The manuscript follows the three official topics: the word of Allah; Kalam and its related categories; and the Book in a believer's life. It explains revelation through Jibril, the Arabic Qur'anic text, the preservation theme, the distinctions between Qur'an, Hadith Qudsi and Hadith Nabawi, and the Qur'an's place in guidance, recitation, memorisation and daily life. It is introductory and does not attempt advanced Kalam, detailed Tafsir, compilation history, Qira'at or Tajwid.
 
 The two SVGs are a text-only abstract revelation-flow diagram and a comparison table. Both carry accessible title and description metadata. The diagram does not depict Allah, Jibril or the Prophet ﷺ.
+
+## Chapter 03 package and review note
+
+The five Chapter 03 files form an initial English educational package based on the controlling outline. The manuscript follows the three official topics: the bearer of revelation; teacher and living Tafsir; and following the recited and the taught. It covers selected modes of revelation, the Prophet's ﷺ careful reception and recitation, his teaching role, the companions' learning and transmission, and introductory examples of how the Sunnah explains Qur'anic guidance.
+
+The preliminary source register records five Qur'anic locators, seven Hadith locators and two classical reading leads. Hadith numbering and translation details remain open for printed-edition collation; Sahih Muslim 746 is explicitly flagged for direct confirmation. The manuscript uses Bukhari 631 and Muslim 1297 as introductory examples of the Prophet's teaching through practice, without attempting detailed Fiqh rulings.
+
+The two original SVGs are text-only educational diagrams: a conceptual revelation-and-teaching flow and a companions' learning circle. Both include title, description and image-role metadata. Neither depicts Allah, Jibril, the Prophet ﷺ, companions or the unseen. No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced.

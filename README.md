@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_2_of_13-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_3_of_13-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01, A02 and A03: A01 has ten of ten initial packages; A02 has twelve of twelve; A03 has twelve of twelve; A04 has two of thirteen. All remain initial editorial drafts pending the required reviews. The other 37 course manuscripts remain not started.
+English manuscript production is in progress for A01, A02 and A03: A01 has ten of ten initial packages; A02 has twelve of twelve; A03 has twelve of twelve; A04 has three of thirteen. All remain initial editorial drafts pending the required reviews. The other 37 course manuscripts remain not started.
 
 ---
 
@@ -61,7 +61,7 @@ English manuscript production is in progress for A01, A02 and A03: A01 has ten o
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%); A03 Chapters 01–12 (12 / 12; 100%); A04 Chapters 01–02 (2 / 13; 15.4%), initial editorial drafts pending review** |
+| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%); A03 Chapters 01–12 (12 / 12; 100%); A04 Chapters 01–03 (3 / 13; 23.1%), initial editorial drafts pending review** |
 | Reviews | No scholarly, educational, editorial or safeguarding review recorded |
 | Web platform | None in this repository — the master platform's multilingual phase is not started |
 | Urdu master production (snapshot) | 18 workspaces · 215 of 232 initial chapter packages · 20 December 2026 |
@@ -272,18 +272,15 @@ The Chapter 12 preliminary register records six Qur'anic locators and three Hadi
 [Open the A03 English course index](./A03-UNDERSTANDING-ISLAM/README.md) · [Open the A03 Volume I chapter index](./A03-UNDERSTANDING-ISLAM/books/VOLUME-01/chapters/README.md)
 
 
-### English production — A04 in progress (2 of 13 initial packages; 15.4%)
+### English production — A04 in progress (3 of 13 initial packages; 23.1%)
 
-A04 — The Qur'an: Revelation, Recitation and Sciences has initial English editorial packages for Chapters 01 and 02. Each includes a manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs. Chapter 02, **The Beginning of Revelation**, follows the controlling outline's three topics: the cave of Hira; the first passages; and the first lessons of the message. It presents the first revealed passage as al-'Alaq 96:1–5, describes Khadijah's reassurance through the qualities recorded in the Hadith, and introduces learning, humility and supportive conduct.
+A04 — The Qur'an: Revelation, Recitation and Sciences now has initial English editorial packages for Chapters 01–03. Each includes a manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs. Chapter 03, **Prophet Muhammad ﷺ and the Revelation**, follows the controlling outline's three topics: the bearer of revelation; teacher and living Tafsir; and following the recited and the taught. It explains selected modes of revelation, the Prophet's ﷺ reception and recitation of the Qur'an, his teaching and explanatory role, the companions' learning, and introductory ways the Sunnah explains or demonstrates Qur'anic guidance.
 
-The Chapter 02 source register records four Qur'anic locators, four Hadith locators and two classical Tafsir reading leads. It carefully distinguishes the first revealed passage from the later stage connected with al-Muddaththir 74:1–5 after a pause. The Chapter 01 package records eleven Qur'anic locators and three Hadith reports, plus separate Hadith Qudsi and classical-sciences reading leads. The diagrams are text-only and do not depict Allah, Jibril, the Prophet ﷺ or the unseen. No Qur'anic Arabic, Hadith wording or unapproved translation is quoted.
+The Chapter 03 source register records five Qur'anic locators, seven Hadith locators and two classical reading leads. It distinguishes Qur'an, Sunnah, Hadith and Tafsir, uses Bukhari 631 and Muslim 1297 as introductory examples of Prophetic teaching through practice, and flags Sahih Muslim 746 for direct numbering confirmation in the selected edition. Chapters 01 and 02 retain their own source and chronology cautions. The diagrams are text-only and accessible; they do not depict Allah, Jibril, the Prophet ﷺ, companions or the unseen. No Qur'anic Arabic, Hadith wording or unapproved translation is quoted.
 
 The Urdu-first A04 workspace contains course architecture and chapter outlines only; no Urdu manuscripts or teacher keys for these chapters were located. The English packages are initial drafts from the controlling outlines, not translations. Printed-source collation, approved translation selection, specialist Qur'anic-sciences, Aqeedah, Seerah and Hadith review, educational, English-language, accessibility and safeguarding review remain pending.
 
 [Open the A04 English course index](./A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES/README.md) · [Open the A04 Volume I chapter index](./A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES/books/VOLUME-01/chapters/README.md)
-
-
-
 ---
 
 ## Documentation index

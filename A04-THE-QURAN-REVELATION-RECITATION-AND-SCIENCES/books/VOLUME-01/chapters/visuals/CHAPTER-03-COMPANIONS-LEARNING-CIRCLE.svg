@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Companions' learning circle for Qur'an study</title>
+<desc id="desc">A text-only non-depictive learning circle. A central Qur'anic learning panel connects with listening, recitation, memorisation and revision, asking and receiving explanation, and practising guidance. A lower panel lists the four companions named in Sahih al-Bukhari 4999 as people from whom the Qur'an should be learned: Abdullah ibn Mas'ud, Salim, Mu'adh and Ubayy ibn Ka'b. No people or historical scene are depicted.</desc>
+<rect width="1200" height="720" rx="28" fill="#f7f8fc"/>
+<text x="60" y="62" fill="#18233a" font-family="Arial,sans-serif" font-size="30" font-weight="700">Companions' learning circle</text>
+<text x="60" y="98" fill="#53627a" font-family="Arial,sans-serif" font-size="18">Recitation, listening, teaching and practice • A04, Chapter 03</text>
+<g stroke="#95a5bb" stroke-width="4" fill="none"><path d="M600 355 L300 215"/><path d="M600 355 L900 215"/><path d="M600 355 L300 475"/><path d="M600 355 L900 475"/><path d="M600 430 L600 535"/></g>
+<rect x="435" y="285" width="330" height="145" rx="24" fill="#203f67"/>
+<text x="600" y="335" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700">Qur'anic learning</text>
+<text x="600" y="371" text-anchor="middle" fill="#e7edf7" font-family="Arial,sans-serif" font-size="17">Learn with a teacher</text>
+<text x="600" y="399" text-anchor="middle" fill="#e7edf7" font-family="Arial,sans-serif" font-size="15">Check, practise and teach</text>
+<g font-family="Arial,sans-serif">
+<rect x="95" y="150" width="340" height="125" rx="18" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="265" y="196" text-anchor="middle" fill="#20314d" font-size="22" font-weight="700">Listening</text><text x="265" y="231" text-anchor="middle" fill="#53627a" font-size="17">Hear recitation carefully</text>
+<rect x="765" y="150" width="340" height="125" rx="18" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="935" y="196" text-anchor="middle" fill="#20314d" font-size="22" font-weight="700">Recitation</text><text x="935" y="231" text-anchor="middle" fill="#53627a" font-size="17">Read with accuracy and care</text>
+<rect x="95" y="430" width="340" height="125" rx="18" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="265" y="476" text-anchor="middle" fill="#20314d" font-size="22" font-weight="700">Revision and memory</text><text x="265" y="511" text-anchor="middle" fill="#53627a" font-size="17">Repeat, review and retain</text>
+<rect x="765" y="430" width="340" height="125" rx="18" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="935" y="476" text-anchor="middle" fill="#20314d" font-size="22" font-weight="700">Explanation and questions</text><text x="935" y="511" text-anchor="middle" fill="#53627a" font-size="17">Ask a qualified teacher</text>
+<rect x="260" y="565" width="680" height="98" rx="18" fill="#e7edf5" stroke="#c4d0e0" stroke-width="2"/>
+<text x="600" y="598" text-anchor="middle" fill="#20314d" font-size="20" font-weight="700">Four companions named as Qur'an teachers (Bukhari 4999)</text>
+<text x="600" y="631" text-anchor="middle" fill="#34445e" font-size="16">Abdullah ibn Mas'ud • Salim • Mu'adh • Ubayy ibn Ka'b</text>
+</g>
+<text x="60" y="695" fill="#66748a" font-family="Arial,sans-serif" font-size="13">Text-based learning diagram only — no companions, Prophet ﷺ or historical scene is depicted; the report does not describe a literal circular arrangement.</text>
+</svg>

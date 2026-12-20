@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 10–18 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–02 of 13 have initial English editorial packages. All human review gates remain open.
+**Status:** In progress — Chapters 01–03 of 13 have initial English editorial packages. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, subject ownership, source policy and review requirements. The English edition's consolidated A04 outline is a planning baseline, not a manuscript. Chapter 01 is an initial English educational draft based on its controlling outline and source framework because no Urdu master manuscript or teacher key was located.
 
@@ -15,7 +15,7 @@
 |---:|---|---|---|---|---|---|
 | 01 | What Is the Qur'an? | [Manuscript](CHAPTER-01-WHAT-IS-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Revelation chain](visuals/CHAPTER-01-REVELATION-CHAIN-DIAGRAM.svg) · [Qur'an/Hadith comparison](visuals/CHAPTER-01-QURAN-HADITH-QUDSI-HADITH-COMPARISON.svg) | Initial English editorial package; all review gates open |
 | 02 | The Beginning of Revelation | [Manuscript](CHAPTER-02-THE-BEGINNING-OF-REVELATION.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Timeline](visuals/CHAPTER-02-FIRST-REVELATION-TIMELINE.svg) · [Al-'Alaq themes](visuals/CHAPTER-02-ALAQ-96-1-5-THEMES.svg) | Initial English editorial package; all review gates open |
-| 03 | Prophet Muhammad ﷺ and the Revelation | — | — | — | — | Not started |
+| 03 | Prophet Muhammad ﷺ and the Revelation | [Manuscript](CHAPTER-03-PROPHET-MUHAMMAD-AND-THE-REVELATION.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Teaching flow](visuals/CHAPTER-03-REVELATION-AND-TEACHING-FLOW.svg) · [Companions' learning circle](visuals/CHAPTER-03-COMPANIONS-LEARNING-CIRCLE.svg) | Initial English editorial package; all review gates open |
 | 04 | Makki and Madani Revelation | — | — | — | — | Not started |
 | 05 | The Organisation of the Qur'an | — | — | — | — | Not started |
 | 06 | Surahs, Ayahs and Major Themes | — | — | — | — | Not started |
@@ -40,6 +40,14 @@ The two original SVGs provide an abstract text-only revelation flow and a compar
 The five Chapter 02 files form an initial English educational package based on the controlling outline. The manuscript follows the three official topics: the cave of Hira; the first passages; and the first lessons of the message. It describes the report of Aisha رضي الله عنها, the first revealed passage al-'Alaq 96:1–5, Khadijah's reassurance and the importance of knowledge, humility and support.
 
 The preliminary source register records four Qur'anic locators, four Hadith locators and two classical Tafsir reading leads. It distinguishes the first revealed passage from the later al-Muddaththir 74:1–5 stage after a pause. The two original SVGs are text-only and accessible; neither depicts Allah, Jibril, the Prophet ﷺ or the unseen. No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced.
+
+## Chapter 03 package and review note
+
+The five Chapter 03 files form an initial English educational package based on the controlling outline. The manuscript follows the three official topics: the bearer of revelation; teacher and living Tafsir; and following the recited and the taught. It explains selected modes of revelation, the Prophet's ﷺ reception and recitation, the Messenger's teaching mission, the companions' learning, and five introductory ways the Sunnah explains or demonstrates Qur'anic guidance.
+
+The preliminary source register records five Qur'anic locators, seven Hadith locators and two classical reading leads. It distinguishes Qur'an, Sunnah, Hadith and Tafsir. Sahih Muslim 746 remains a reference lead whose exact numbering must be verified against the selected edition. Printed-source collation and qualified review remain pending.
+
+The two original SVGs provide a text-only revelation-and-teaching flow and a conceptual companions' learning circle. Both include accessible title and description metadata. Neither depicts Allah, Jibril, the Prophet ﷺ, companions or the unseen. No Qur'anic Arabic, Hadith wording or unapproved translation is quoted.
 
 ## Production state
 

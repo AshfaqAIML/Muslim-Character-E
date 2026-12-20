@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+<title id="title">Surah al-Rahman — a catalogue of blessings</title>
+<desc id="desc">A non-depictive five-part educational summary of Surah al-Rahman: Qur'anic guidance and human faculties; cosmic order and the balance; the earth and food; seas and travel; and accountability, guidance and the Hereafter. It is a study aid, not Qur'anic wording or a complete Tafsir.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f5ee"/><stop offset="1" stop-color="#e7edf0"/></linearGradient>
+ <style>.head{font-family:Arial,sans-serif;font-size:42px;font-weight:700;fill:#243342}.sub{font-family:Arial,sans-serif;font-size:23px;fill:#5b6873}.topic{font-family:Arial,sans-serif;font-size:30px;font-weight:700}.ref{font-family:Arial,sans-serif;font-size:21px}.detail{font-family:Arial,sans-serif;font-size:22px}.note{font-family:Arial,sans-serif;font-size:18px}</style>
+</defs>
+<rect width="1200" height="1500" rx="32" fill="url(#bg)"/>
+<text x="600" y="78" text-anchor="middle" class="head">Surah al-Rahman — a catalogue of blessings</text>
+<text x="600" y="124" text-anchor="middle" class="sub">Qur'an 55:1–78 · Mercy, gratitude and creation</text>
+<rect x="110" y="166" width="980" height="106" rx="24" fill="#274a5b"/>
+<text x="600" y="210" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#ffffff">Foundation: Al-Rahman — guidance and mercy</text>
+<text x="600" y="246" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#e0edf0">Teaching of the Qur'an, human creation and expression</text>
+<g>
+ <rect x="110" y="312" width="980" height="174" rx="22" fill="#e7eef0" stroke="#9ab1bb" stroke-width="2"/>
+ <text x="1020" y="360" text-anchor="end" class="topic" fill="#254452">1 — Guidance and human faculties</text><text x="170" y="360" text-anchor="start" class="ref" fill="#4b6570">55:1–4</text>
+ <text x="1020" y="406" text-anchor="end" class="detail" fill="#365661">Qur'an, knowledge, creation, expression and understanding</text>
+ <text x="1020" y="446" text-anchor="end" class="note" fill="#536d76">Blessing includes guidance and understanding, not existence alone.</text>
+ <rect x="110" y="512" width="980" height="174" rx="22" fill="#eef0e5" stroke="#abb69a" stroke-width="2"/>
+ <text x="1020" y="560" text-anchor="end" class="topic" fill="#35452d">2 — Cosmic order and the balance</text><text x="170" y="560" text-anchor="start" class="ref" fill="#5c6b4a">55:5–9</text>
+ <text x="1020" y="606" text-anchor="end" class="detail" fill="#485b3b">Sun, moon, vegetation, justice and measurement</text>
+ <text x="1020" y="646" text-anchor="end" class="note" fill="#5b6b4d">The order of creation also reminds people of their duty to uphold justice.</text>
+ <rect x="110" y="712" width="980" height="174" rx="22" fill="#f1eadd" stroke="#c9b899" stroke-width="2"/>
+ <text x="1020" y="760" text-anchor="end" class="topic" fill="#59462d">3 — The earth and food</text><text x="170" y="760" text-anchor="start" class="ref" fill="#7a6141">55:10–18</text>
+ <text x="1020" y="806" text-anchor="end" class="detail" fill="#715a3a">Earth, fruits, dates, grain, plants and creation</text>
+ <text x="1020" y="846" text-anchor="end" class="note" fill="#7a6548">The means of provision are opportunities for gratitude and responsibility.</text>
+ <rect x="110" y="912" width="980" height="174" rx="22" fill="#e7edf3" stroke="#a5b7c8" stroke-width="2"/>
+ <text x="1020" y="960" text-anchor="end" class="topic" fill="#2e4359">4 — The seas and travel</text><text x="170" y="960" text-anchor="start" class="ref" fill="#506a80">55:19–25</text>
+ <text x="1020" y="1006" text-anchor="end" class="detail" fill="#3c566d">Water, boundaries, pearls, coral and ships</text>
+ <text x="1020" y="1046" text-anchor="end" class="note" fill="#536d80">Knowledge, industry and travel are blessings and trusts.</text>
+ <rect x="110" y="1112" width="980" height="174" rx="22" fill="#efe7ec" stroke="#c2aeba" stroke-width="2"/>
+ <text x="1020" y="1160" text-anchor="end" class="topic" fill="#53384c">5 — Accountability and the Hereafter</text><text x="170" y="1160" text-anchor="start" class="ref" fill="#76556e">55:26–78</text>
+ <text x="1020" y="1206" text-anchor="end" class="detail" fill="#674b60">Mortality, judgment, warnings, two pairs of Gardens and praise</text>
+ <text x="1020" y="1246" text-anchor="end" class="note" fill="#765c70">Mercy gives hope; accountability invites gratitude and improvement.</text>
+</g>
+<rect x="110" y="1324" width="980" height="102" rx="22" fill="#274a5b"/>
+<text x="600" y="1368" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#ffffff">The recurring question: which favour of your Lord will you deny?</text>
+<text x="600" y="1404" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#e0edf0">The two groups are commonly identified as jinn and humankind; the question invites gratitude and accountability.</text>
+<text x="600" y="1465" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#66737a">Educational summary only — not Qur'anic text or a complete Tafsir.</text>
+</svg>

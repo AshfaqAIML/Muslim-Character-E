@@ -47,7 +47,7 @@ remains **In progress** or **Draft completed**.
 
 | A01 | **10 / 10 initial packages** | Complete initial English package set; all ten chapters pending scholarly review. |
 | A02 | **12 / 12 initial packages (100%)** | Chapters 01–12 package sets created; all human review gates remain open. See the A02 course index for the chapter-level source and review notes. |
-| A03 | **1 / 12 initial packages (8.3%)** | Chapter 01 package created. Three Qur'anic and two Hadith references appear in the preliminary source register; online locator checks are not printed-source collation or scholarly approval. Chapters 03–12 remain not started in English. |
+| A03 | **2 / 12 initial packages (16.7%)** | Chapters 01–02 have initial English packages. Chapter 01 records three Qur'anic and two Hadith locators; Chapter 02 records six Qur'anic and two Hadith study locators. Locator records are not printed-source collation, translation approval or scholarly sign-off. Chapters 03–12 remain not started in English. |
 
 ## Outline coverage by school
 

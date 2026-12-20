@@ -4,9 +4,9 @@
 **Book:** *Understanding the Qur'an: A Guided Journey Through Its Teachings and Message*  
 **Volume:** III — Thematic Tafsir and contemporary application (proposed allocation)  
 **Target learners:** 14–25 · Intermediate–Advanced  
-**Status:** English production started — Chapters 09–10 have initial five-file editorial packages; Chapters 11–13 are not started in the English edition. The volume allocation remains subject to curriculum-owner ratification.
+**Status:** English production started — Chapters 09–11 have initial five-file editorial packages; Chapters 12–13 are not started in the English edition. The volume allocation remains subject to curriculum-owner ratification.
 
-**Controlling sources:** The Urdu-first master repository controls course identity, official titles and order, chapter scope, source policy, scholarly orientation and review requirements. The English Chapter 09 and Chapter 10 packages are editorial adaptations of their Urdu-first manuscripts, separate answer keys, outlines, source registers and visual plans; they are not approved translations.
+**Controlling sources:** The Urdu-first master repository controls course identity, official titles and order, chapter scope, source policy, scholarly orientation and review requirements. The English Chapter 09, Chapter 10 and Chapter 11 packages are editorial adaptations of their Urdu-first manuscripts, separate answer keys, outlines, source registers and visual plans; they are not approved translations.
 
 ## Chapter index
 
@@ -14,9 +14,17 @@
 |---:|---|---|---|---|---|---|
 | 09 | Qur'anic Guidance on Prophets and Human History | [Manuscript](CHAPTER-09-QURANIC-GUIDANCE-ON-PROPHETS-AND-HUMAN-HISTORY.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Prophetic study pattern](visuals/CHAPTER-09-PROPHETIC-STUDY-PATTERN.svg) · [Prophets named in the Qur'an](visuals/CHAPTER-09-PROPHETS-NAMED-IN-QURAN-STUDY-MAP.svg) | Initial English editorial package; source and specialist review pending |
 | 10 | Justice, Mercy and Human Dignity | [Chapter 10 manuscript](CHAPTER-10-JUSTICE-MERCY-AND-HUMAN-DIGNITY.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Justice texts reference card](visuals/CHAPTER-10-JUSTICE-TEXTS-REFERENCE-CARD.svg) · [Justice and mercy diagram](visuals/CHAPTER-10-JUSTICE-MERCY-BALANCE-DIAGRAM.svg) | Initial English editorial package; source and specialist review pending |
-| 11 | Knowledge, Reflection and Reason | — | — | — | — | Not started |
+| 11 | Knowledge, Reflection and Reason | [Chapter 11 manuscript](CHAPTER-11-KNOWLEDGE-REFLECTION-AND-REASON.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Reflection verses card set](visuals/CHAPTER-11-REFLECTION-VERSES-CARD-SET.svg) · [Qur'anic questioning method](visuals/CHAPTER-11-QURANIC-QUESTIONING-METHOD.svg) | Initial English editorial package; source and specialist review pending |
 | 12 | Accountability, Hope and the Hereafter | — | — | — | — | Not started |
 | 13 | Building a Qur'an-Centred Life | — | — | — | — | Not started |
+
+## Chapter 11 package and review note
+
+Chapter 11 is an initial English editorial adaptation of the Urdu-first master manuscript, separate teacher answer key, outline, source register and two visual plans. It preserves the three official topics: the Book's invitation to knowledge and reflection; the relationship of reason, revelation and evidence; and the distinction between blind imitation, informed learning and Ibrahim's question in 2:260. It studies 96:1–5, 58:11, Qur'anic questions and observation (4:82; 47:24; 30:8; 88:17–20; 7:184; 29:20; 3:190–191), responsible information use (17:36), ancestral imitation (2:170), listening and choosing the best (39:18), and the original context of asking the People of Remembrance (16:43–44; 21:7).
+
+The preliminary source register records fifteen Qur'anic locator entries and a set of Tafsir / interpretive context notes. **No individual Hadith is quoted or used as independent evidence**, matching the Urdu-first master. Ibn Kathir web pages are recorded as online locator aids; printed Tafsir and Mushaf editions have not been collated and no source is marked VERIFIED. The manuscript does not quote published translation wording. It keeps the immediate context of 16:43 / 21:7 explicit, does not extend 2:170 to all family custom or qualified scholarly following, and does not describe Ibrahim's question in 2:260 as doubt or denial. Science-related examples do not present provisional claims as certain or force a scientific theory into a verse. Personal *tadabbur* is not presented as formal Tafsir or a fatwa.
+
+The two original, non-depictive SVGs show five Qur'anic invitations to reflection and a six-stage responsible study process. Both carry accessible title and description metadata; the method diagram is explicitly an introductory teaching aid, not a formal Usul al-Tafsir standard. Qualified Tafsir, Aqidah / Usul, English-language, educational and accessibility review remains pending.
 
 ## Chapter 10 package and review note
 
@@ -38,5 +46,5 @@ The two original non-depictive SVGs contain only labels and shapes. One presents
 
 ## Volume III review status
 
-Chapters 09 and 10 are initial English editorial adaptations, not approved translations. Printed Mushaf and translation collation, Tafsir edition checks, specialist Tafsir / Aqidah / Fiqh / historical-method review, English editing, educational review, visual accessibility and publication approval remain pending. Chapters 11–13 have not started in the English edition.
+Chapters 09, 10 and 11 are initial English editorial adaptations, not approved translations. Printed Mushaf and translation collation, Tafsir edition checks, specialist Tafsir / Aqidah / Fiqh / historical-method review, English editing, educational review, visual accessibility and publication approval remain pending. Chapters 12–13 have not started in the English edition.
 

@@ -1,3 +1,12 @@
+## 20 December 2026 — A06 Volume I: English Chapter 01
+
+- Began the English editorial adaptation of **A06 — Understanding Hadith and the Sunnah** with **Chapter 01: Why the Sunnah Matters**.
+- Added the five-file package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (Sunnah/Hadith terminology; Qur'anic authority learning flow).
+- Adapted the Urdu-first outline, manuscript, teacher key and source register. The register carries three Qur'anic locators (4:59, 4:80, 16:44) and two Sahih al-Bukhari digital locators (7280, 631). English meanings are original paraphrases; no published translation is represented as quoted.
+- Preserved the distinction between the authority of the Sunnah and the authentication, interpretation and legal application of an individual report. Learners are not invited to issue independent Hadith gradings or derive detailed prayer rulings from one report.
+- Added the A06 course README and Volume I chapter index; updated the progress dashboard, course-status ledger and root README. A06 English production is **1 / 14 initial packages**. The master Urdu-first set is already 14/14, but English adaptation is a separate workstream.
+- Printed-source collation, qualified Hadith, Tafsir/Aqidah and Hanafi review, language, educational, accessibility and safeguarding gates remain pending. The proposed volume/parts grouping remains subject to curriculum-owner ratification. No scholarly approval or publication is claimed.
+
 ## 20 December 2026 (final A05 delivery) — Volume III: English Chapter 13
 
 - Added the five-file initial English editorial package for **A05 — Building a Qur'an-Centred Life**: learner manuscript, separate teacher answer key, preliminary source register, adjustable 90-day programme planner SVG and six-practice course synthesis poster SVG.

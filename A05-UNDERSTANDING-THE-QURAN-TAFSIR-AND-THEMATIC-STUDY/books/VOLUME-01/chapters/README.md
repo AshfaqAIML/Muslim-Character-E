@@ -4,9 +4,9 @@
 **Book:** *Understanding the Qur'an: A Guided Journey Through Its Teachings and Message*  
 **Volume:** I — Foundational Surahs and Qur'anic worldview (proposed allocation)  
 **Target learners:** 14–25 · Intermediate–Advanced  
-**Status:** In progress — Chapters 01–02 have initial English editorial packages; Chapters 03–04 not started. The volume allocation remains subject to curriculum-owner ratification.
+**Status:** In progress — Chapters 01–03 have initial English editorial packages; Chapter 04 not started. The volume allocation remains subject to curriculum-owner ratification.
 
-**Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, source policy, scholarly orientation and review requirements. The English Chapter 01–02 packages are adaptations based on the Urdu-first manuscripts and supporting records, not claims of approved translations.
+**Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, source policy, scholarly orientation and review requirements. The English Chapter 01–03 packages are adaptations based on the Urdu-first manuscripts and supporting records, not claims of approved translations.
 
 ## Chapter index
 
@@ -14,8 +14,14 @@
 |---:|---|---|---|---|---|---|
 | 01 | How to Approach the Tafsir of the Qur'an | [Manuscript](CHAPTER-01-HOW-TO-APPROACH-TAFSIR.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Tafsir source map](visuals/CHAPTER-01-TAFSIR-SOURCE-RELATIONSHIP.svg) · [Classical Tafsir map](visuals/CHAPTER-01-CLASSICAL-TAFSIR-COMPARISON-MAP.svg) | Initial English editorial package; source and scholarly review pending |
 | 02 | Surah al-Fatihah: The Foundation of Guidance | [Manuscript](CHAPTER-02-SURAH-AL-FATIHAH-FOUNDATION-OF-GUIDANCE.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Structure diagram](visuals/CHAPTER-02-AL-FATIHAH-STRUCTURE.svg) · [Seven-verse meaning card](visuals/CHAPTER-02-AL-FATIHAH-SEVEN-VERSE-MEANING-CARD.svg) | Initial English editorial package; source and specialist review pending |
-| 03 | Surah al-Ikhlas: The Oneness of Allah | — | — | — | — | Not started |
+| 03 | Surah al-Ikhlas: The Oneness of Allah | [Manuscript](CHAPTER-03-SURAH-AL-IKHLAS-ONENESS-OF-ALLAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Tawheed concept diagram](visuals/CHAPTER-03-TAWHEED-CONCEPT-DIAGRAM.svg) · [One-third Hadith explainer](visuals/CHAPTER-03-ONE-THIRD-HADITH-EXPLAINER.svg) | Initial English editorial package; source and specialist review pending |
 | 04 | Surah al-Asr: Time, Faith and Human Success | — | — | — | — | Not started |
+
+## Chapter 03 package and review note
+
+Chapter 03 is an initial English editorial adaptation of the Urdu-first master manuscript, teacher key, outline and source register. It explains the four-verse statement of Tawhid through al-Ahad, al-Samad, the negation of offspring and parentage, and the negation of any equal or counterpart. It discusses the one-third virtue using Bukhari 5013 and 5015, Muslim 811a–b and Tirmidhi 2900; explains the subject-matter division into Tawhid, rulings and narratives as a teaching framework rather than Hadith wording; and makes clear that the virtue does not replace study of the whole Qur'an. It also records the Quba Imam report (Tirmidhi 2901) and the bedtime practice (Bukhari 5017), without converting an individual's practice into a universal legal rule.
+
+The preliminary register records four Qur'anic locators (112:1–4, 42:11, 6:101 and 19:88–95), six Hadith locators (Bukhari 5013, 5015 and 5017; Muslim 811a–b; Tirmidhi 2900–2901), three Ibn Kathir / Ma'ariful Qur'an / Tustari commentary leads and further classical reading. It separates Abu 'Isa al-Tirmidhi's route-specific grading phrases from later digital grade labels, and leaves route comparison and specialist review open. The meaning of al-Samad, the one-third equivalence, divine-attribute language and reported revelation contexts require qualified Sunni/Hanafi Aqidah, Tafsir and Hadith review. No full Qur'anic Arabic, published translation or Hadith matn is reproduced. The two non-depictive SVGs explain the four themes and the one-third virtue, with accessible title and description metadata. No source is marked VERIFIED; printed collation and human review remain pending.
 
 ## Chapter 02 package and review note
 

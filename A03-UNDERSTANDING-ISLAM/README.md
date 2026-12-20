@@ -16,9 +16,9 @@ This is not an advanced Aqeedah, Tafsir, Hadith authentication, Usul al-Fiqh or 
 
 ## English-edition production
 
-**Status: In progress — Chapters 01–04 of 12 have initial English editorial packages.**
+**Status: In progress — Chapters 01–05 of 12 have initial English editorial packages.**
 
-The first four packages each include an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. They are composed from the Urdu-first master chapters, their individual outlines and the A03 scope/source plan. They are not word-for-word translations.
+The first five packages each include an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. They are composed from the Urdu-first master chapters, their individual outlines and the A03 scope/source plan. They are not word-for-word translations.
 
 The Urdu-first master workspace currently records first-draft manuscripts, separate answer keys and original SVG visuals for Chapters 01–10; Chapters 11–12 remain planned there. This master progress is source material for English work, not English-edition progress.
 
@@ -30,7 +30,7 @@ The Urdu-first master workspace currently records first-draft manuscripts, separ
 | 02 | The Meaning of Islam | Initial editorial package — pending review |
 | 03 | The Meaning of Iman | Initial editorial package — pending review |
 | 04 | The Meaning of Ihsan | Initial editorial package — pending review |
-| 05 | The Five Pillars of Islam | Not started |
+| 05 | The Five Pillars of Islam | Initial editorial package — pending review |
 | 06 | Shariah: Divine Guidance for Human Life | Not started |
 | 07 | Fiqh: Understanding and Applying Islamic Rulings | Not started |
 | 08 | Why Do Sunni Muslims Follow Madhhabs? | Not started |
@@ -69,9 +69,15 @@ The source register records three Qur'anic and three Hadith locators. It notes t
 - **A05 — Tafsir and Thematic Study / A06 — Hadith and Sunnah:** A03 uses foundational source locators but does not replace specialist Qur'anic or Hadith sciences.
 - Personal religious questions requiring a ruling must be referred to a qualified scholar or recognised Hanafi authority.
 
+## Chapter 05 package
+
+The five Chapter 05 resources are an initial English editorial package: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (pillar-to-faculty map; Muslim-year calendar). The adaptation follows the outline's three topics: the pillars as an integrated system; what each pillar teaches; and the Muslim year. It maps the heart, body, time and wealth across Shahadah, Salah, Zakat, Sawm and Hajj, while noting that these faculties overlap. It preserves the order variation between Sahih al-Bukhari 8 and Sahih Muslim 16a without suggesting different pillars. Jumu'ah is clearly identified as a weekly rhythm, not a sixth pillar. Detailed Fiqh rulings on Zakat, fasting, prayer and Hajj are deferred to A08; private financial and medical circumstances are not assessed.
+
+The preliminary register records five Qur'anic and two Hadith locators checked in the Urdu-first master source plan. It preserves the fasting concessions context of Al-Baqarah 2:184–185, the ability condition in Ali 'Imran 3:97 and the list-order difference between Bukhari 8 and Muslim 16a. Printed-source collation, approved translations, Tafsir and qualified Hanafi Fiqh review remain pending.
+
 ## Source and review status
 
-Chapter 01 cites three Qur'anic and two Hadith locators; Chapter 02 records six Qur'anic and two Hadith study locators. Chapter 03 records three Qur'anic locators and Sahih Muslim 8a, alongside doctrinal research leads. Chapter 04 records three Qur'anic locators (An-Nahl 16:90, Al-'Ankabut 29:69 and Al-Bayyinah 98:5) and three Hadith locators (Sahih Muslim 8a, Sahih al-Bukhari 1 and Sahih Muslim 1955a). The Urdu-first master source plan records initial online checks for these Chapter 04 references; the English register preserves the exact limits of each Hadith use.
+Chapter 01 cites three Qur'anic and two Hadith locators; Chapter 02 records six Qur'anic and two Hadith study locators. Chapter 03 records three Qur'anic locators and Sahih Muslim 8a, alongside doctrinal research leads. Chapter 04 records three Qur'anic locators (An-Nahl 16:90, Al-'Ankabut 29:69 and Al-Bayyinah 98:5) and three Hadith locators (Sahih Muslim 8a, Sahih al-Bukhari 1 and Sahih Muslim 1955a). The Urdu-first master source plan records initial online checks for these Chapter 04 references; the English register preserves the exact limits of each Hadith use. Chapter 05 records five Qur'anic locators (Al-Baqarah 2:43 and 2:183–185, Ali 'Imran 3:97, At-Tawbah 9:60 and Al-'Ankabut 29:45) and two Hadith locators (Sahih al-Bukhari 8 and Sahih Muslim 16a). The English register preserves the order variation and defers detailed Fiqh issues for qualified review.
 
 Online locator checks do not establish printed-source collation, exact translation approval or qualified scholarly review. The selected printed Mushaf, Kanz-ul-Iman and Hadith editions remain to be identified. The working Sunni/Hanafi orientation and South Asian Ahl-e-Sunnat/Barelvi heritage framing require qualified review and formal advisory ratification.
 

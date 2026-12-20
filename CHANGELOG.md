@@ -5,6 +5,15 @@ Dated record of every delivery to this repository. The Urdu-first
 changelog; this file records the English edition only.
 
 
+
+## 20 December 2026 (fourth delivery) — A01 Volume I: English Chapter 05
+
+- Added the initial English editorial package for **A01 — Knowing Allah, Chapter 05: Allah's Attributes: Knowledge, Power, Mercy and Wisdom**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (a comparison table of Divine attributes and human limits, and a diagram for holding belief with respect).
+- Preserved the master's official chapter title, purpose, objectives, three topic areas, key questions and practical reflection. The manuscript treats knowledge, power and will, mercy, wisdom, the Creator–creation distinction and *bilā kayf* at an introductory level.
+- **Aqeedah and safeguarding safeguards:** the technical account of the attributes, their eternity, divine will and human agency is explicitly referred for specialist Sunni Hanafi-Maturidi review. The discussion of Qur'an 2:216 is tied to its specific context and expressly not used as a universal explanation of suffering. No learner is asked to disclose personal hardship; fictional reflections are accepted.
+- **Source caution:** Qur'anic and Hadith passages are cited by locator only. No Arabic scripture, word-for-word translation or purported Prophetic wording is reproduced. All source leads remain UNVERIFIED pending printed-edition collation and qualified review.
+- Updated the A01 volume index, English progress dashboard, course status ledger, root README and changelog. A01 now has 5 of 10 initial English editorial packages. Chapters 01–05 remain pending scholarly review; Chapters 06–10 remain planned. No review, approval or publication is claimed.
+
 ## 20 December 2026 (third delivery) — A01 Volume I: English Chapter 04
 
 - Added the initial English editorial package for **A01 — Knowing Allah, Chapter 04: Allah's Beautiful Names: Knowing Him Through His Names**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG learning visuals (a ten-Name study card and a du'a learning sequence).

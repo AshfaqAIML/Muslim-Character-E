@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">Holding belief about Divine Attributes with respect</title>
+<desc id="desc">A non-depictive four-step educational diagram. It directs learners to read revelation in context, affirm Allah's perfection, avoid comparison and imagined modality, and respond with humility and responsible conduct. A final note distinguishes sincere questions from claims to know the unseen manner.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f0e7"/><stop offset="1" stop-color="#e7eee9"/></linearGradient>
+<style>
+.h{font:700 34px Georgia,serif;fill:#183b35}.sub{font:18px Arial,sans-serif;fill:#526761}
+.step{font:700 23px Georgia,serif;fill:#183b35}.body{font:18px Arial,sans-serif;fill:#354b45}
+.note{font:16px Arial,sans-serif;fill:#704a33}.card{fill:#fffdf8;stroke:#bdcec3;stroke-width:2}
+.arrow{stroke:#52786b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style></defs>
+<rect width="1200" height="860" rx="28" fill="url(#bg)"/>
+<text x="600" y="68" class="h" text-anchor="middle">Holding Belief with Respect</text>
+<text x="600" y="105" class="sub" text-anchor="middle">A simple guide to learning about Allah's attributes</text>
+
+<rect x="210" y="150" width="780" height="125" rx="20" class="card"/>
+<circle cx="265" cy="212" r="29" fill="#315d50"/><text x="265" y="220" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#fff">1</text>
+<text x="320" y="198" class="step">Read revelation in its context</text>
+<text x="320" y="234" class="body">Use the selected Mushaf, reliable translation and qualified tafsir.</text>
+
+<path d="M600 275 V325" class="arrow"/><path d="M587 310 L600 325 L613 310" class="arrow"/>
+<rect x="210" y="325" width="780" height="125" rx="20" class="card"/>
+<circle cx="265" cy="387" r="29" fill="#315d50"/><text x="265" y="395" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#fff">2</text>
+<text x="320" y="373" class="step">Affirm Allah's perfection</text>
+<text x="320" y="409" class="body">Knowledge, power, mercy and wisdom belong to Him perfectly.</text>
+
+<path d="M600 450 V500" class="arrow"/><path d="M587 485 L600 500 L613 485" class="arrow"/>
+<rect x="210" y="500" width="780" height="125" rx="20" class="card"/>
+<circle cx="265" cy="562" r="29" fill="#315d50"/><text x="265" y="570" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#fff">3</text>
+<text x="320" y="548" class="step">Avoid likeness and imagined “how”</text>
+<text x="320" y="584" class="body">Tanzih and bila kayf: Allah is unlike creation; don't invent a form.</text>
+
+<path d="M600 625 V675" class="arrow"/><path d="M587 660 L600 675 L613 660" class="arrow"/>
+<rect x="210" y="675" width="780" height="105" rx="20" fill="#e2ece5" stroke="#91ae9d" stroke-width="2"/>
+<circle cx="265" cy="727" r="29" fill="#315d50"/><text x="265" y="735" text-anchor="middle" font-family="Arial" font-size="23" font-weight="700" fill="#fff">4</text>
+<text x="320" y="713" class="step">Respond with humility and responsibility</text>
+<text x="320" y="749" class="body">Learn, act justly, seek help and avoid judging hidden intentions.</text>
+
+<text x="600" y="824" class="note" text-anchor="middle">Sincere questions are welcome; claiming to know the unseen manner of an attribute is not.</text>
+</svg>

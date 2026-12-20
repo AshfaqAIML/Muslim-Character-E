@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Divine attributes and human limits — teaching comparison</title>
+<desc id="desc">A non-depictive comparison table with four rows: knowledge, power, mercy and wisdom. It contrasts the perfect attributes belonging to Allah with the limited and created human qualities. A footer warns that the table compares limits, not likeness.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f0e7"/><stop offset="1" stop-color="#e7eee9"/></linearGradient>
+<style>
+.h{font:700 34px Georgia,serif;fill:#183b35}.sub{font:18px Arial,sans-serif;fill:#526761}
+.head{font:700 20px Arial,sans-serif;fill:#fff}.rowh{font:700 22px Georgia,serif;fill:#183b35}
+.body{font:18px Arial,sans-serif;fill:#354b45}.small{font:16px Arial,sans-serif;fill:#704a33}
+.grid{stroke:#c8d3ca;stroke-width:2}.cell{fill:#fffdf8}.left{fill:#e3ede6}.right{fill:#f5ece1}
+</style></defs>
+<rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+<text x="600" y="68" class="h" text-anchor="middle">Divine Attributes and Human Limits</text>
+<text x="600" y="104" class="sub" text-anchor="middle">A learning comparison — Allah is unlike creation</text>
+<rect x="55" y="145" width="1090" height="68" rx="12" fill="#315d50"/>
+<text x="115" y="187" class="head">Attribute</text>
+<text x="365" y="187" class="head">Allah's attribute — perfect</text>
+<text x="790" y="187" class="head">Human quality — limited</text>
+<g>
+<rect x="55" y="225" width="1090" height="135" class="cell grid"/>
+<rect x="55" y="225" width="250" height="135" class="left grid"/>
+<rect x="305" y="225" width="420" height="135" class="cell grid"/>
+<rect x="725" y="225" width="420" height="135" class="right grid"/>
+<text x="80" y="282" class="rowh">Knowledge</text>
+<text x="330" y="266" class="body"><tspan x="330" dy="0">Complete; not acquired through</tspan><tspan x="330" dy="27">learning or corrected by new</tspan><tspan x="330" dy="27">information.</tspan></text>
+<text x="750" y="266" class="body"><tspan x="750" dy="0">Learned gradually; partial,</tspan><tspan x="750" dy="27">dependent on information and</tspan><tspan x="750" dy="27">sometimes mistaken.</tspan></text>
+
+<rect x="55" y="360" width="1090" height="135" class="cell grid"/>
+<rect x="55" y="360" width="250" height="135" class="left grid"/>
+<rect x="305" y="360" width="420" height="135" class="cell grid"/>
+<rect x="725" y="360" width="420" height="135" class="right grid"/>
+<text x="80" y="417" class="rowh">Power</text>
+<text x="330" y="401" class="body"><tspan x="330" dy="0">Perfect; not weakened, exhausted</tspan><tspan x="330" dy="27">or dependent on assistance.</tspan></text>
+<text x="750" y="401" class="body"><tspan x="750" dy="0">Limited by bodies, tools, time,</tspan><tspan x="750" dy="27">health and circumstances.</tspan></text>
+
+<rect x="55" y="495" width="1090" height="135" class="cell grid"/>
+<rect x="55" y="495" width="250" height="135" class="left grid"/>
+<rect x="305" y="495" width="420" height="135" class="cell grid"/>
+<rect x="725" y="495" width="420" height="135" class="right grid"/>
+<text x="80" y="552" class="rowh">Mercy</text>
+<text x="330" y="536" class="body"><tspan x="330" dy="0">Perfect and befitting Allah;</tspan><tspan x="330" dy="27">not a passing mood or a need.</tspan></text>
+<text x="750" y="536" class="body"><tspan x="750" dy="0">A created response that can be</tspan><tspan x="750" dy="27">incomplete or inconsistent.</tspan></text>
+
+<rect x="55" y="630" width="1090" height="135" class="cell grid"/>
+<rect x="55" y="630" width="250" height="135" class="left grid"/>
+<rect x="305" y="630" width="420" height="135" class="cell grid"/>
+<rect x="725" y="630" width="420" height="135" class="right grid"/>
+<text x="80" y="687" class="rowh">Wisdom</text>
+<text x="330" y="671" class="body"><tspan x="330" dy="0">Perfect; no event is outside</tspan><tspan x="330" dy="27">Allah's knowledge and wisdom.</tspan></text>
+<text x="750" y="671" class="body"><tspan x="750" dy="0">Judgement uses limited facts</tspan><tspan x="750" dy="27">and may be corrected later.</tspan></text>
+</g>
+<rect x="80" y="800" width="1040" height="58" rx="12" fill="#f6e9d8" stroke="#d7b99b" stroke-width="2"/>
+<text x="600" y="836" class="small" text-anchor="middle">This table compares limits, not likeness. Allah is not a greater or stronger version of a human being.</text>
+</svg>

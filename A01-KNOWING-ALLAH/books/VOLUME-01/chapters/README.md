@@ -4,7 +4,7 @@
 **Course:** A01 — Knowing Allah: The Creator, His Greatness and Our Purpose  
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I of 1 — complete single-volume core textbook (allocation remains the open editorial proposal D-03 in the master project)  
-**Status:** Chapters 01–04 have initial English editorial packages. Chapters 05–10 are planned — no manuscript exists yet. Source collation and all human review gates remain open for every chapter.
+**Status:** Chapters 01–05 have initial English editorial packages. Chapters 06–10 are planned — no manuscript exists yet. Source collation and all human review gates remain open for every chapter.
 
 **Controlling outline:** the course's consolidated chapters outline ([../../../chapters_outline.md](../../../chapters_outline.md)) carried from the Urdu-first master repository; chapter titles, topics, subtopics, key questions and practical applications are verbatim from that outline. This is the English edition: English is the working language; religious texts are cited by reference with teaching-language explanation until the approved printed editions and translation are locked (edition charter decision ED-03).
 
@@ -16,7 +16,7 @@
 | 02 | Why Does the Universe Exist? | [Manuscript](CHAPTER-02-WHY-DOES-THE-UNIVERSE-EXIST.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Starfield-to-atom scale](visuals/CHAPTER-02-STARFIELD-TO-ATOM-SCALE.svg) · [Creation's signs table](visuals/CHAPTER-02-CREATION-SIGNS-TABLE.svg) | Initial English editorial package; all source and review gates open |
 | 03 | The Oneness of Allah: Understanding Tawheed | [Manuscript](CHAPTER-03-THE-ONENESS-OF-ALLAH-UNDERSTANDING-TAWHEED.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Three dimensions of Tawheed](visuals/CHAPTER-03-TAWHEED-THREE-DIMENSIONS-DIAGRAM.svg) · [Shahadah card](visuals/CHAPTER-03-SHAHADAH-CARD.svg) | Initial English editorial package; all source and review gates open |
 | 04 | Allah's Beautiful Names: Knowing Him Through His Names | [Manuscript](CHAPTER-04-ALLAHS-BEAUTIFUL-NAMES-KNOWING-HIM-THROUGH-HIS-NAMES.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Ten Names study card](visuals/CHAPTER-04-TEN-NAMES-STUDY-CARD.svg) · [Calling upon Allah guide](visuals/CHAPTER-04-CALLING-UPON-ALLAH-BY-HIS-NAMES.svg) | Initial English editorial package; all source and review gates open |
-| 05 | Allah's Attributes: Knowledge, Power, Mercy and Wisdom | — planned | — | — | — | Not started |
+| 05 | Allah's Attributes: Knowledge, Power, Mercy and Wisdom | [Manuscript](CHAPTER-05-ALLAHS-ATTRIBUTES-KNOWLEDGE-POWER-MERCY-AND-WISDOM.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Divine attributes and human limits](visuals/CHAPTER-05-DIVINE-ATTRIBUTES-AND-HUMAN-LIMITS.svg) · [Attributes held with respect](visuals/CHAPTER-05-ATTRIBUTES-HELD-WITH-RESPECT.svg) | Initial English editorial package; all source and review gates open |
 | 06 | Signs of Allah in the Universe and Within Ourselves | — planned | — | — | — | Not started |
 | 07 | Why Were Human Beings Created? | — planned | — | — | — | Not started |
 | 08 | Mercy, Gratitude, Hope and Love of Allah | — planned | — | — | — | Not started |
@@ -39,14 +39,18 @@ Chapter 03's five files are initial editorial resources. Tawheed is presented as
 
 Chapter 04's five files are initial English editorial resources. Qur'anic and Hadith passages are cited by locator only; no Arabic scripture or word-for-word translation is reproduced. The ten-Name study card uses provisional classroom glosses, not approved translations or a definitive list. Sahih al-Bukhari 2736 and Sahih Muslim 2677 are registered as leads for the core ninety-nine-Names report; the appended enumeration in Jami al-Tirmidhi 3507 is separately flagged for Hadith-critical review. All entries remain UNVERIFIED pending printed-edition collation and qualified review.
 
+## Chapter 05 package and review note
+
+Chapter 05's five files are initial English editorial resources. Qur'anic and Hadith passages are cited by locator only; no Arabic scripture or word-for-word translation is reproduced. Its central topics—knowledge, power, mercy, wisdom, will, human choice and *bilā kayf*—are introductory and require specialist Aqeedah review. The discussion of Qur'an 2:216 remains tied to its specific context and must not be used to explain every hardship. Both visuals are original and non-depictive. All source entries remain UNVERIFIED pending printed-edition collation and qualified review.
+
 ## Production state of this volume
 
 | Item | State |
 |---|---|
-| Chapters 01–04 manuscripts | Initial English editorial drafts — pending scholarly review |
+| Chapters 01–05 manuscripts | Initial English editorial drafts — pending scholarly review |
 | Chapters 01–03 answer keys and registers | Initial teacher/research resources; all leads UNVERIFIED |
 | Chapters 01–03 visuals | Six original non-depictive SVGs, English-labelled, accessibility descriptions included |
-| Chapters 05–10 | Planned — outline only, not started |
+| Chapters 06–10 | Planned — outline only, not started |
 | Scholarly, educational, language, accessibility, safeguarding reviews | Not started for any chapter |
 | Publication | Not started |
 

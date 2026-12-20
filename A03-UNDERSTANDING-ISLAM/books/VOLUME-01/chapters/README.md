@@ -5,9 +5,9 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 11–19 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–05 of 12 have initial English editorial packages. All human review gates remain open.
+**Status:** In progress — Chapters 01–06 of 12 have initial English editorial packages. All human review gates remain open.
 
-**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–05 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
+**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–06 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
 
 ## Chapter index
 
@@ -18,7 +18,7 @@
 | 03 | The Meaning of Iman | [Manuscript](CHAPTER-03-THE-MEANING-OF-IMAN.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Islam and Iman](visuals/CHAPTER-03-ISLAM-IMAN-VENN.svg) · [Six articles of Iman](visuals/CHAPTER-03-SIX-ARTICLES-IMAN.svg) | Initial English editorial package; all review gates open |
 | 04 | The Meaning of Ihsan | [Manuscript](CHAPTER-04-THE-MEANING-OF-IHSAN.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Three dimensions](visuals/CHAPTER-04-THREE-DIMENSIONS-ISLAM-IMAN-IHSAN.svg) · [Ihsan in daily life](visuals/CHAPTER-04-IHSAN-IN-DAILY-LIFE.svg) | Initial English editorial package; all review gates open |
 | 05 | The Five Pillars of Islam | [Manuscript](CHAPTER-05-THE-FIVE-PILLARS-OF-ISLAM.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Pillar-to-faculty map](visuals/CHAPTER-05-PILLAR-TO-FACULTY-MAP.svg) · [Muslim year calendar](visuals/CHAPTER-05-MUSLIM-YEAR-CALENDAR.svg) | Initial English editorial package; all review gates open |
-| 06 | Shariah: Divine Guidance for Human Life | — | — | — | — | Not started |
+| 06 | Shariah: Divine Guidance for Human Life | [Manuscript](CHAPTER-06-SHARIAH-DIVINE-GUIDANCE-FOR-HUMAN-LIFE.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Five maqasid](visuals/CHAPTER-06-FIVE-MAQASID-OBJECTIVES.svg) · [Misconceptions comparison](visuals/CHAPTER-06-SHARIAH-MISCONCEPTIONS-COMPARISON.svg) | Initial English editorial package; all review gates open |
 | 07 | Fiqh: Understanding and Applying Islamic Rulings | — | — | — | — | Not started |
 | 08 | Why Do Sunni Muslims Follow Madhhabs? | — | — | — | — | Not started |
 | 09 | Introduction to the Hanafi School | — | — | — | — | Not started |
@@ -73,6 +73,12 @@ The five Chapter 05 files are initial English editorial resources. They preserve
 
 The preliminary source register records five Qur'anic and two Hadith locators checked in the Urdu-first master source plan. It preserves the full context of fasting concessions, the ability condition for Hajj and the order variation between the Hadith reports. Online checks do not establish printed-source collation, approved translations, complete Tafsir review, Hanafi Fiqh approval or scholarly sign-off. Both SVGs include title and description accessibility metadata.
 
+## Chapter 06 package and review note
+
+The five Chapter 06 files are initial English editorial resources. They follow the outline's three topics: what Shariah means; the goals of Shariah; and misconceptions addressed. The manuscript introduces the linguistic background without presenting it as a complete technical definition, maps the broad fields of divine guidance, distinguishes Shariah and Fiqh provisionally, and introduces the five commonly taught necessities in the classical maqasid framework. It carefully avoids turning maqasid into an automatic legal formula or authorising private enforcement. The two original SVGs show the five objectives and a misconception-versus-balanced-teaching comparison.
+
+The preliminary register records six Qur'anic locators, an al-Tabari Tafsir locator and classical/academic reading leads. It preserves the different contexts of Al-Hajj 22:78 and Al-Baqarah 2:185, marks supplementary checks separately from the Urdu-first master source plan, and does not invent printed editions or page references. Printed-source collation, approved translations, Tafsir, Usul al-Fiqh and scholarly review remain pending.
+
 ## Production state
 
 | Deliverable | Current status |
@@ -94,7 +100,11 @@ The preliminary source register records five Qur'anic and two Hadith locators ch
 | Chapter 05 teacher answer key | Initial teacher resource — educational review pending |
 | Chapter 05 source register | Preliminary locator register — printed-source and Fiqh review pending |
 | Chapter 05 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 06–12 | Not started in the English edition |
+| Chapter 06 manuscript | Initial English editorial draft — scholarly and editorial review pending |
+| Chapter 06 teacher answer key | Initial teacher resource — educational review pending |
+| Chapter 06 source register | Preliminary locator and reading-lead register — printed-source and specialist review pending |
+| Chapter 06 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 07–12 | Not started in the English edition |
 | Printed-source collation | Pending selection of Mushaf, Kanz-ul-Iman and Hadith editions |
 | Qualified scholarly review | Not recorded |
 | Educational, English-language and safeguarding review | Not recorded |

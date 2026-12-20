@@ -1,3 +1,10 @@
+## 20 December 2026 (final A05 delivery) — Volume III: English Chapter 13
+
+- Added the five-file initial English editorial package for **A05 — Building a Qur'an-Centred Life**: learner manuscript, separate teacher answer key, preliminary source register, adjustable 90-day programme planner SVG and six-practice course synthesis poster SVG.
+- Adapted the Urdu-first Chapter 13 outline, learner manuscript, answer key, source register and both original visual plans. Preserved the three official topics: building a daily/weekly/monthly Qur'an routine; applying studied themes through family learning and responsible teaching; and continuing into further study of classical Tafsir under guidance.
+- **Source safeguards:** the register records five Qur'anic anchors (73:4; 73:20; 17:23–39; 31:12–19; 103:1–3) and two Hadith locators, Sahih al-Bukhari 5027 and Sahih Muslim 804a. Hadith meanings are paraphrased; no wording is reproduced. The context of 73:20 is retained; personal reflection is distinguished from Tafsir; classical Tafsir works are listed as course-level reading leads, not falsely claimed as directly consulted printed editions. The 90-day stages and time examples are adjustable educational planning suggestions, not prescribed religious counts or devotional formulas. No source is marked VERIFIED.
+- Updated the A05 course README, Volume III index, progress dashboard, course status ledger, root README and changelog. A05 now has **13 of 13 initial English editorial packages (100%)**. This completes the initial English package set only; printed-source collation, qualified Tafsir/Hadith/Hanafi Fiqh review, language, educational, accessibility and safeguarding reviews remain pending. No scholarly approval or publication is claimed.
+
 ## 20 December 2026 (next delivery) — A05 Volume III: English Chapter 12
 
 - Added the five-file initial English editorial package for **A05 — Accountability, Hope and the Hereafter**: learner manuscript, separate teacher answer key, preliminary source register, eight-term Hereafter glossary SVG and fear/hope balance SVG.

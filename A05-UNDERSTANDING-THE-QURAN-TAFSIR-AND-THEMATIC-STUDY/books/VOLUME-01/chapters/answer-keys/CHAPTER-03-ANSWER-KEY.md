@@ -64,7 +64,7 @@ Learners should understand that the virtue does not remove the need to read, stu
 
 ### Tirmidhi 2901: love of the Surah
 
-An Ansari Imam at Masjid Quba regularly included al-Ikhlas before another Surah in each rak'ah. He explained that he loved it. The report conveys the merit of that love. Abu 'Isa al-Tirmidhi records his grading phrase for the route he discusses; the online page also shows a later Darussalam grade. Keep these grading statements distinct pending specialist review.
+An Ansari Imam at Masjid Quba regularly included al-Ikhlas before another Surah in each rak'ah. He explained that he loved it. The report conveys the merit of that love. Abu 'Isa al-Tirmidhi records the route-specific phrase *hasan gharib sahih min hadha al-wajh*; the online page also shows a later Darussalam grade. For Tirmidhi 2900, the compiler's phrase is *hasan sahih gharib min hadha al-wajh*. Preserve the two phrases separately and do not merge either compiler statement with later digital grading. Route comparison and specialist review remain pending.
 
 Do not infer that every person must recite al-Ikhlas in every rak'ah or that the story creates a universal Fiqh rule.
 

@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — complete single-volume core textbook  
 **Target learners:** 11–18 years · Foundation II–Intermediate  
-**Status:** In progress — 1 / 12 chapters. Chapter 01 has an initial English editorial package. Chapters 02–12 have not yet been started in English. All human review gates remain open.
+**Status:** In progress — 2 / 12 chapters. Chapters 01–02 have initial English editorial packages. Chapters 03–12 have not yet been started in English. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. The English Chapter 01 is composed from the current Urdu-first first draft and course architecture as an educational adaptation; it does not reproduce religious texts or unapproved translations.
 
@@ -14,7 +14,7 @@
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | English-edition status |
 |---:|---|---|---|---|---|---|
 | 01 | What Is Iman? | [Manuscript](CHAPTER-01-WHAT-IS-IMAN.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Six articles of Iman](visuals/CHAPTER-01-SIX-ARTICLES-OF-IMAN.svg) · [Iman / Islam / Ihsan](visuals/CHAPTER-01-IMAN-ISLAM-IHSAN-COMPARISON.svg) | Initial English editorial package; all review gates open |
-| 02 | Belief in Allah | — | — | — | — | Not yet started |
+| 02 | Belief in Allah | [Manuscript](CHAPTER-02-BELIEF-IN-ALLAH.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Five foundations map](visuals/CHAPTER-02-FIVE-FOUNDATIONS-OF-BELIEF-IN-ALLAH.svg) · [Belief to daily conduct](visuals/CHAPTER-02-BELIEF-TO-DAILY-CONDUCT.svg) | Initial English editorial package; all review gates open |
 | 03 | Belief in the Angels | — | — | — | — | Not yet started |
 | 04 | Belief in the Revealed Books | — | — | — | — | Not yet started |
 | 05 | Belief in the Prophets and Messengers | — | — | — | — | Not yet started |
@@ -30,6 +30,10 @@
 
 The five Chapter 01 files are initial English editorial resources. They preserve the master draft's learning objectives, six-article framework, Quranic and Hadith source locators, Iman/Islam/Ihsan introductory comparison, five learning activities, key terms, next-chapter preview and required chapter-end References and Further Reading section. Qur'anic and Hadith text is not quoted or translated. Qur'anic and Hadith online locators were checked in A02 Source Verification Batch 01; printed Mushaf, Kanz-ul-Iman and Hadith edition collation remain pending. The Hadith of Jibril entries preserve the separate Sahih Muslim 8a and Sahih al-Bukhari 50 references; Sahih Muslim 35a is kept distinct from the neighbouring 35b variant. The technical relation between Iman, confession and actions is not reduced to a simplistic formula; Chapter 12 owns detailed Sunni Aqeedah treatment. Both SVGs are original, non-depictive and have title/description accessibility metadata.
 
+## Chapter 02 package and review note
+
+The five Chapter 02 files are initial English editorial resources. They preserve the master draft's learning objectives and sequence: the meaning of belief in Allah; Allah as Lord and Creator; Tawheed; the introductory terms Rububiyyah and Uluhiyyah; selected Divine Names and Attributes; tanzih and the principle that Allah is unlike creation; Ayat al-Kursi; avoiding shirk; Allah's self-sufficiency; and the impact of belief on daily life. The manuscript includes the five original activities, key terms, Chapter 03 preview and the required chapter-end References and Further Reading section. Qur'anic and Hadith text is not quoted or translated. The chapter's Qur'anic and Hadith locators are marked LOCATOR-CHECKED in master Batch 01; printed-source, translation and scholarly checks remain pending. The Bukhari 7392 note does not claim that Allah has only ninety-nine Names and does not settle the meaning of *ihsa*. Respect/worship discussion is deliberately non-polemical and is not a ruling on disputed devotional practices. Both SVGs are original, non-depictive and include title/description accessibility metadata.
+
 ## Production state
 
 | Item | State |
@@ -38,7 +42,11 @@ The five Chapter 01 files are initial English editorial resources. They preserve
 | Chapter 01 answer key | Initial teacher resource — pending educational review |
 | Chapter 01 source register | Online locators checked in master Batch 01; printed-source checks pending |
 | Chapter 01 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 02–12 | Not yet started in the English edition |
+| Chapter 02 manuscript | Initial English editorial draft — pending scholarly review |
+| Chapter 02 answer key | Initial teacher resource — pending educational review |
+| Chapter 02 source register | Online locators LOCATOR-CHECKED in master Batch 01; printed-source checks pending |
+| Chapter 02 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 03–12 | Not yet started in the English edition |
 | Qur'an/Tafsir, Hadith and Aqeedah review | Not started |
 | Printed Mushaf, Kanz-ul-Iman and Hadith edition collation | Pending source selection and physical comparison |
 | Educational, language, accessibility and safeguarding review | Not started |

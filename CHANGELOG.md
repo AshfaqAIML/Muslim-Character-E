@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (twenty-seventh delivery) — A03 Volume I: English Chapter 06
+
+- Added the sixth English editorial package for **A03 — Understanding Islam, Chapter 06: Shariah: Divine Guidance for Human Life**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (five commonly taught maqasid; Shariah misconceptions versus balanced teaching).
+- Composed an English educational adaptation from the Urdu-first master Chapter 06, the controlling outline and its separate teacher key. Preserved the outline's three topics: what Shariah means; its higher objectives; and misconceptions addressed. Covered the broad fields of divine guidance, a qualified linguistic introduction, Qur'anic contexts, the provisional Shariah/Fiqh distinction, justice, mercy, ease and the five commonly taught necessities (religion, life, intellect, family/lineage and property).
+- **Scholarly and authority safeguards:** Six Qur'anic locators are recorded, four checked in the Urdu-first master source plan and two supplementary locators checked for the ease/hardship discussion. The manuscript distinguishes the wider statement in Al-Hajj 22:78 from Al-Baqarah 2:185 in its fasting context. It marks al-Tabari, al-Ghazali, al-Shatibi and academic maqasid writing as source/reading leads requiring printed verification. The five necessities are a widely taught classical framework, not an exhaustive taxonomy or automatic legal formula. The Shariah/Fiqh distinction remains introductory. No personal fatwas, private enforcement or case-specific legal judgements are authorised. Printed-source collation, approved translations, Tafsir, Usul al-Fiqh and qualified scholarly review remain pending.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 6 of 12 initial English editorial packages (50%). Chapters 07–12 remain not started in English. All scholarly, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
 ## 20 December 2026 (twenty-sixth delivery) — A03 Volume I: English Chapter 05
 
 - Added the fifth English editorial package for **A03 — Understanding Islam, Chapter 05: The Five Pillars of Islam**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (pillar-to-faculty map; Muslim-year calendar).

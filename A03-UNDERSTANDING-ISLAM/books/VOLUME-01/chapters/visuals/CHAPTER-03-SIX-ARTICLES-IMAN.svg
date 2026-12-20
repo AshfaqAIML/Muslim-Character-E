@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">The six articles of Iman</title>
+  <desc id="desc">A text-only, non-depictive infographic with six numbered panels: belief in Allah, angels, revealed Books, Messengers, the Last Day and Divine Decree. Each panel gives a short introductory description. A footer states that the diagram is a learning summary and detailed Aqeedah belongs in course A02. It does not depict Allah, angels, Prophets or unseen events.</desc>
+  <rect x="24" y="24" width="1152" height="852" rx="28" fill="#f7f8fa" stroke="#25384a" stroke-width="3"/>
+  <text x="600" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="35" font-weight="700" fill="#172536">The Six Articles of Iman</text>
+  <text x="600" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4a5a6a">Introduced in the Hadith of Jibril · brief learning summaries</text>
+  <g>
+    <rect x="76" y="172" width="500" height="174" rx="20" fill="#e8eef7" stroke="#45658c" stroke-width="2.5"/>
+    <circle cx="122" cy="218" r="25" fill="#29466c"/>
+    <text x="122" y="226" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">1</text>
+    <text x="170" y="222" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#29466c">Allah</text>
+    <text x="110" y="272" font-family="Arial, sans-serif" font-size="18" fill="#263445">The One Creator and the only One</text>
+    <text x="110" y="301" font-family="Arial, sans-serif" font-size="18" fill="#263445">worthy of worship.</text>
+  </g>
+  <g>
+    <rect x="624" y="172" width="500" height="174" rx="20" fill="#e9f2ec" stroke="#477657" stroke-width="2.5"/>
+    <circle cx="670" cy="218" r="25" fill="#28563a"/>
+    <text x="670" y="226" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">2</text>
+    <text x="718" y="222" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#28563a">Angels</text>
+    <text x="658" y="272" font-family="Arial, sans-serif" font-size="18" fill="#263445">Created by Allah and acting</text>
+    <text x="658" y="301" font-family="Arial, sans-serif" font-size="18" fill="#263445">according to His command.</text>
+  </g>
+  <g>
+    <rect x="76" y="378" width="500" height="174" rx="20" fill="#f5eee2" stroke="#8b6c35" stroke-width="2.5"/>
+    <circle cx="122" cy="424" r="25" fill="#5b4520"/>
+    <text x="122" y="432" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">3</text>
+    <text x="170" y="428" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#5b4520">Revealed Books</text>
+    <text x="110" y="478" font-family="Arial, sans-serif" font-size="18" fill="#263445">Allah sent revelation to His Messengers;</text>
+    <text x="110" y="507" font-family="Arial, sans-serif" font-size="18" fill="#263445">the Qur'an is the final revealed Book.</text>
+  </g>
+  <g>
+    <rect x="624" y="378" width="500" height="174" rx="20" fill="#f1eaf6" stroke="#80618e" stroke-width="2.5"/>
+    <circle cx="670" cy="424" r="25" fill="#59416a"/>
+    <text x="670" y="432" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">4</text>
+    <text x="718" y="428" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#59416a">Messengers</text>
+    <text x="658" y="478" font-family="Arial, sans-serif" font-size="18" fill="#263445">Belief in all true Messengers;</text>
+    <text x="658" y="507" font-family="Arial, sans-serif" font-size="18" fill="#263445">Muhammad ﷺ is the final Messenger.</text>
+  </g>
+  <g>
+    <rect x="76" y="584" width="500" height="174" rx="20" fill="#e9eef0" stroke="#536a73" stroke-width="2.5"/>
+    <circle cx="122" cy="630" r="25" fill="#2b454e"/>
+    <text x="122" y="638" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">5</text>
+    <text x="170" y="634" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#2b454e">The Last Day</text>
+    <text x="110" y="684" font-family="Arial, sans-serif" font-size="18" fill="#263445">Resurrection and accountability</text>
+    <text x="110" y="713" font-family="Arial, sans-serif" font-size="18" fill="#263445">before Allah.</text>
+  </g>
+  <g>
+    <rect x="624" y="584" width="500" height="174" rx="20" fill="#e8edf5" stroke="#536987" stroke-width="2.5"/>
+    <circle cx="670" cy="630" r="25" fill="#344d72"/>
+    <text x="670" y="638" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">6</text>
+    <text x="718" y="634" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#344d72">Divine Decree</text>
+    <text x="658" y="684" font-family="Arial, sans-serif" font-size="18" fill="#263445">Allah's knowledge and will encompass</text>
+    <text x="658" y="713" font-family="Arial, sans-serif" font-size="18" fill="#263445">all things; people remain responsible.</text>
+  </g>
+  <rect x="116" y="790" width="968" height="56" rx="14" fill="#18364e"/>
+  <text x="600" y="824" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Introductory learning map · detailed Aqeedah study belongs in A02</text>
+</svg>

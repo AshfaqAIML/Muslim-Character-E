@@ -18,9 +18,9 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 **Chapter 01 initial package committed**
 
-**Status: In progress — 1 of 13 initial English editorial packages (7.7%).**
+**Status: In progress — 2 of 13 initial English editorial packages (15.4%).**
 
-Chapter 01 has an English learner manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The English chapter is an editorial adaptation based on the existing Urdu-first master manuscript, answer key, outline and source register; it is not a claim of a completed, approved translation. Printed-source collation and all human review gates remain open.
+Chapters 01–02 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Both are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
 
 ## Course structure
 
@@ -28,10 +28,10 @@ The master project currently organises the thirteen chapters into three proposed
 
 | Volume | Working theme | Chapters | English-edition status |
 |---|---|---:|---|
-| I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapter 01 initial English package created; Chapters 02–04 not started |
+| I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–02 initial English packages created; Chapters 03–04 not started |
 | II | Prophets, communities, ethics and society | 05–08 | Not started |
 | III | Thematic Tafsir and contemporary application | 09–13 | Not started |
-| **Total** | | **13** | **1 / 13 initial English packages (7.7%)** |
+| **Total** | | **13** | **2 / 13 initial English packages (15.4%)** |
 
 **Curriculum note:** The volume allocation is an editorial proposal in the master architecture and remains subject to curriculum-owner ratification. The official chapter titles and numbering remain controlled by the Master Curriculum Catalogue.
 
@@ -40,7 +40,7 @@ The master project currently organises the thirteen chapters into three proposed
 | Chapter | Official title | English-edition status |
 |---:|---|---|
 | 01 | How to Approach the Tafsir of the Qur'an | [Manuscript](books/VOLUME-01/chapters/CHAPTER-01-HOW-TO-APPROACH-TAFSIR.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Tafsir source map](books/VOLUME-01/chapters/visuals/CHAPTER-01-TAFSIR-SOURCE-RELATIONSHIP.svg) · [Classical Tafsir map](books/VOLUME-01/chapters/visuals/CHAPTER-01-CLASSICAL-TAFSIR-COMPARISON-MAP.svg) — initial English editorial package; review pending |
-| 02 | Surah al-Fatihah: The Foundation of Guidance | Not started |
+| 02 | Surah al-Fatihah: The Foundation of Guidance | [Manuscript](books/VOLUME-01/chapters/CHAPTER-02-SURAH-AL-FATIHAH-FOUNDATION-OF-GUIDANCE.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Structure diagram](books/VOLUME-01/chapters/visuals/CHAPTER-02-AL-FATIHAH-STRUCTURE.svg) · [Seven-verse meaning card](books/VOLUME-01/chapters/visuals/CHAPTER-02-AL-FATIHAH-SEVEN-VERSE-MEANING-CARD.svg) — initial English editorial package; review pending |
 | 03 | Surah al-Ikhlas: The Oneness of Allah | Not started |
 | 04 | Surah al-Asr: Time, Faith and Human Success | Not started |
 | 05–08 | Volume II — Prophets, communities, ethics and society | Not started |
@@ -61,7 +61,7 @@ The Urdu-first master project has first editorial drafts for all thirteen A05 ch
 
 ## Review and publication gates
 
-The following remain open for Chapter 01 and across the English edition:
+The following remain open for Chapters 01–02 and across the English edition:
 
 - selected printed Mushaf and translation edition;
 - exact printed editions and page references for Tafsir works;

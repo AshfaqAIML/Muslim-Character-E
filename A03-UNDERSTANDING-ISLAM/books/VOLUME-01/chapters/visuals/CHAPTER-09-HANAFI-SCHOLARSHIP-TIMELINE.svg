@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="980" viewBox="0 0 1200 980" role="img" aria-labelledby="title desc">
+  <title id="title">A simplified timeline of Hanafi scholarship</title>
+  <desc id="desc">An educational timeline showing the earlier Kufa scholarly environment; Imam Abu Hanifah's teaching circle in the eighth century; the contributions of Abu Yusuf and Muhammad al-Shaybani; later Hanafi compilers and jurists including al-Hakim al-Shahid, al-Quduri, al-Sarakhsi, al-Kasani and al-Marghinani; the growth of manuals, commentaries and Usul works; and the South Asian Fatawa-i-Hindiyya compilation in the seventeenth century. It is a simplified timeline, not a complete list or a claim that every scholar directly studied with the preceding person. Text labels clarify that dates are approximate and scholarly roles overlap.</desc>
+  <rect width="1200" height="980" rx="28" fill="#f4f7f9"/>
+  <rect x="28" y="24" width="1144" height="112" rx="22" fill="#173b56"/>
+  <text x="600" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#ffffff">Hanafi Scholarship: A Historical Timeline</text>
+  <text x="600" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#dbe8ee">Teacher · students · written works · later jurists · regional scholarship</text>
+
+  <line x1="600" y1="170" x2="600" y2="870" stroke="#77909d" stroke-width="6"/>
+  <circle cx="600" cy="205" r="13" fill="#173b56"/>
+  <circle cx="600" cy="350" r="13" fill="#173b56"/>
+  <circle cx="600" cy="500" r="13" fill="#173b56"/>
+  <circle cx="600" cy="685" r="13" fill="#173b56"/>
+  <circle cx="600" cy="830" r="13" fill="#173b56"/>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="70" y="160" width="480" height="108" rx="18" fill="#e7eef4" stroke="#58758d" stroke-width="2"/>
+    <text x="310" y="198" text-anchor="middle" font-size="21" font-weight="700" fill="#24445f">Earlier Kufa scholarly environment</text>
+    <text x="310" y="232" text-anchor="middle" font-size="17" fill="#344b5d">Earlier teachers, reports and legal learning</text>
+    <path d="M550 214 H584" stroke="#58758d" stroke-width="3"/>
+
+    <rect x="650" y="292" width="480" height="128" rx="18" fill="#e7f1f4" stroke="#46717d" stroke-width="2"/>
+    <text x="890" y="329" text-anchor="middle" font-size="22" font-weight="700" fill="#244e5b">Imam Abu Hanifah</text>
+    <text x="890" y="362" text-anchor="middle" font-size="18" fill="#344b5d">80–150 AH / 699–767 CE</text>
+    <text x="890" y="392" text-anchor="middle" font-size="16" fill="#344b5d">Kufa teaching circle and legal discussion</text>
+    <path d="M616 350 H650" stroke="#46717d" stroke-width="3"/>
+
+    <rect x="70" y="445" width="480" height="122" rx="18" fill="#e9f1e8" stroke="#63815c" stroke-width="2"/>
+    <text x="310" y="482" text-anchor="middle" font-size="21" font-weight="700" fill="#365b37">Abu Yusuf and Muhammad al-Shaybani</text>
+    <text x="310" y="516" text-anchor="middle" font-size="17" fill="#344b5d">Abu Yusuf: d. 182 AH / 798 CE</text>
+    <text x="310" y="544" text-anchor="middle" font-size="17" fill="#344b5d">Al-Shaybani: d. 189 AH / 805 CE</text>
+    <path d="M550 505 H584" stroke="#63815c" stroke-width="3"/>
+
+    <rect x="650" y="610" width="480" height="150" rx="18" fill="#f5eee2" stroke="#9a7c4b" stroke-width="2"/>
+    <text x="890" y="648" text-anchor="middle" font-size="21" font-weight="700" fill="#684f2e">Classical Hanafi scholarship</text>
+    <text x="890" y="684" text-anchor="middle" font-size="17" fill="#344b5d">Al-Hakim al-Shahid · al-Quduri · al-Sarakhsi</text>
+    <text x="890" y="714" text-anchor="middle" font-size="17" fill="#344b5d">Al-Kasani · al-Marghinani and others</text>
+    <text x="890" y="740" text-anchor="middle" font-size="15" fill="#536577">Compilations · manuals · commentaries · Usul works</text>
+    <path d="M616 685 H650" stroke="#9a7c4b" stroke-width="3"/>
+
+    <rect x="70" y="785" width="480" height="120" rx="18" fill="#f0eaf5" stroke="#866a96" stroke-width="2"/>
+    <text x="310" y="823" text-anchor="middle" font-size="21" font-weight="700" fill="#5c4569">South Asian scholarly development</text>
+    <text x="310" y="858" text-anchor="middle" font-size="17" fill="#344b5d">Seventeenth-century Fatawa-i-Hindiyya</text>
+    <text x="310" y="884" text-anchor="middle" font-size="15" fill="#536577">One important stage, not the whole history</text>
+    <path d="M550 845 H584" stroke="#866a96" stroke-width="3"/>
+  </g>
+
+  <text x="600" y="940" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#526574">Simplified timeline · stages overlap · not every scholar directly studied with the preceding figure</text>
+</svg>

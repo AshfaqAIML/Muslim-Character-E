@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (twenty-fourth delivery) — A03 Volume I: English Chapter 03
+
+- Added the third English editorial package for **A03 — Understanding Islam, Chapter 03: The Meaning of Iman**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Islam–Iman Venn map; six articles of Iman infographic).
+- Composed an English educational adaptation from the Urdu-first master Chapter 03 and controlling English outline. Preserved the outline's three-topic structure: what Iman is; the six articles; and Islam and Iman together. The manuscript introduces inner affirmation, verbal confession, the six articles, the Hadith of Jibril, Qur'anic links between belief and conduct, Divine Decree and responsibility, and the relationship between Iman and responsible action.
+- **Doctrinal and source safeguards:** The definition of Iman and the language of increase/decrease are not presented as a single uncontested formula. The manuscript distinguishes a commonly taught Hanafi-Maturidi account of tasdiq, iqrar and the fruits of deeds from other recognised Sunni formulations, while affirming the importance of righteous action in all cases. Specialist Hanafi-Maturidi review and fair comparison remain pending. Three Qur'anic locators and Sahih Muslim 8a are recorded as master-checked online locators; two contemporary Hanafi explanations and one academic study are listed as research leads, not final proof. Printed Mushaf/Hadith collation, approved translations, Tafsir and Aqeedah review remain outstanding. No uncollated Arabic scripture, Hadith wording or unapproved translation is reproduced. No judgement of a learner's inner faith is made.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 3 of 12 initial English editorial packages (25%). Chapters 04–12 remain not started in English. All printed-source, scholarly, educational, English-language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (twenty-third delivery) — A03 Volume I: English Chapter 02
 
 - Added the second English editorial package for **A03 — Understanding Islam, Chapter 02: The Meaning of Islam**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (five pillars structure; pillars and life-rhythm calendar).

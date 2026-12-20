@@ -1,3 +1,10 @@
+## 20 December 2026 (next delivery) — A04 Volume I: English Chapter 08
+
+- Added the five-file initial English editorial package for **A04 — Introduction to Qira'at**: learner manuscript, separate teacher answer key, preliminary source register, Qira'at reader-map SVG and authenticity-conditions checklist SVG.
+- Followed all three controlling outline topics: what Qira'at are; the conditions of authenticity; and Qira'at today. Defined Qira'ah, Qari, Riwayah and Tariq; named the seven readers associated with Ibn Mujahid and the ten canonical readers; distinguished seven Qira'at from seven Ahruf; and separated recognised transmitted readings from Tajwid mistakes.
+- **Source and scholarly safeguards:** the register records two Qur'anic locators, one unverified Sahih al-Bukhari discovery lead for the Ahruf discussion, five classical reading leads and four modern research categories. The three authenticity conditions are presented as a commonly stated summary requiring specialist review. Current distribution examples are broad and non-exhaustive; no global share or single-cause explanation is claimed. No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced. No source is marked VERIFIED.
+- Updated the A04 course landing page, Volume I chapter index, progress dashboard, course status ledger, root README and changelog. A04 now has 8 of 13 initial English editorial packages (61.5%). All printed-source collation, specialist Qira'at/Qur'anic-sciences and Hadith review, educational, language, accessibility, safeguarding and publication gates remain open. No review, approval or publication is claimed.
+
 # Changelog — Muslim Character (English Edition)
 
 Dated record of every delivery to this repository. The Urdu-first

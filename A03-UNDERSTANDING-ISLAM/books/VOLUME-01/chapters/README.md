@@ -5,9 +5,9 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 11–19 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–10 of 12 have initial English editorial packages. All human review gates remain open.
+**Status:** In progress — Chapters 01–11 of 12 have initial English editorial packages. All human review gates remain open.
 
-**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–08 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
+**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–10 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Chapter 11 is an initial English educational draft derived from the controlling outline and source plan because no Urdu master manuscript or teacher key was located. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
 
 ## Chapter index
 
@@ -23,7 +23,7 @@
 | 08 | Why Do Sunni Muslims Follow Madhhabs? | [Manuscript](CHAPTER-08-WHY-SUNNI-MUSLIMS-FOLLOW-MADHHABS.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Four-school reference](visuals/CHAPTER-08-FOUR-SUNNI-SCHOOLS-REFERENCE.svg) · [Madhhab transmission network](visuals/CHAPTER-08-MADHHAB-TRANSMISSION-NETWORK.svg) | Initial English editorial package; all review gates open |
 | 09 | Introduction to the Hanafi School | [Manuscript](CHAPTER-09-INTRODUCTION-TO-THE-HANAFI-SCHOOL.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Hanafi timeline](visuals/CHAPTER-09-HANAFI-SCHOLARSHIP-TIMELINE.svg) · [Historical spread map](visuals/CHAPTER-09-HANAFI-HISTORICAL-SPREAD-MAP.svg) | Initial English editorial package; all review gates open |
 | 10 | Ijma, Qiyas and Islamic Legal Reasoning | [Manuscript](CHAPTER-10-IJMA-QIYAS-AND-ISLAMIC-LEGAL-REASONING.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Qiyas worksheet](visuals/CHAPTER-10-FOUR-ELEMENTS-QIYAS-WORKSHEET.svg) · [Foundations diagram](visuals/CHAPTER-10-FOUNDATIONS-AND-LEGAL-METHODS.svg) | Initial English editorial package; all review gates open |
-| 11 | Worship, Ethics and Social Responsibility | — | — | — | — | Not started |
+| 11 | Worship, Ethics and Social Responsibility | [Manuscript](CHAPTER-11-WORSHIP-ETHICS-AND-SOCIAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Worship-to-ethics flow](visuals/CHAPTER-11-WORSHIP-TO-ETHICS-FLOW.svg) · [Social-responsibilities checklist](visuals/CHAPTER-11-SOCIAL-RESPONSIBILITIES-CHECKLIST.svg) | Initial English editorial package; all review gates open |
 | 12 | Islam as a Complete Way of Life | — | — | — | — | Not started |
 
 ## Chapter 01 package and review note
@@ -151,3 +151,10 @@ The preliminary register records three Qur'anic locators, ten modern academic re
 | Publication approval | Not recorded |
 
 **Honesty note:** Initial packages are editorial drafts, not approved texts. Online locator records do not prove printed wording, translation accuracy, Tafsir approval or scholarly endorsement.
+
+
+## Chapter 11 package and review note
+
+The five Chapter 11 files are an initial English educational package built from the Urdu-first outline and scope/source plan; no Urdu master manuscript or teacher key was located. The manuscript follows the three official topics: worship that transforms; duties beyond the mosque; and signs of accepted worship. It explains the ethical lessons of Salah, fasting and Zakat, then addresses family, neighbours, community, honesty in trade and work. It includes a private one-week audit of prayer and daily interactions. It does not claim that people can determine whether another person's worship has been accepted, nor does it judge individual faith or sincerity.
+
+The preliminary source register records eight Qur'anic locators and three distinct Hadith teaching themes, with parallel collection references grouped within those themes. Two original SVGs show the worship-to-ethics relationship and practical social duties. Both include title, description and image role metadata. Online locator checks were made on 20 December 2026; printed-source collation, qualified Tafsir/Hadith and Sunni/Hanafi review, educational, language, accessibility and safeguarding reviews remain open.

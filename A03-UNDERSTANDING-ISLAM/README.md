@@ -16,9 +16,9 @@ This is not an advanced Aqeedah, Tafsir, Hadith authentication, Usul al-Fiqh or 
 
 ## English-edition production
 
-**Status: In progress — Chapters 01–10 of 12 have initial English editorial packages.**
+**Status: In progress — Chapters 01–11 of 12 have initial English editorial packages (91.7%).**
 
-The first eight packages each include an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. They are composed from the Urdu-first master chapters, their individual outlines and the A03 scope/source plan. They are not word-for-word translations.
+Each completed package includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 01–10 adapt the Urdu-first master manuscripts and their controlling materials. Chapter 11 is an initial English educational draft prepared from the controlling outline and source plan because no Urdu master manuscript or teacher key was located. These are not word-for-word translations.
 
 The Urdu-first master workspace currently records first-draft manuscripts, separate answer keys and original SVG visuals for Chapters 01–10; Chapters 11–12 remain planned there. This master progress is source material for English work, not English-edition progress.
 
@@ -36,7 +36,7 @@ The Urdu-first master workspace currently records first-draft manuscripts, separ
 | 08 | Why Do Sunni Muslims Follow Madhhabs? | Initial editorial package — pending review |
 | 09 | Introduction to the Hanafi School | Initial editorial package — pending review |
 | 10 | Ijma, Qiyas and Islamic Legal Reasoning | Initial editorial package — pending review |
-| 11 | Worship, Ethics and Social Responsibility | Not started |
+| 11 | Worship, Ethics and Social Responsibility | Initial editorial package — pending review |
 | 12 | Islam as a Complete Way of Life | Not started |
 
 ## Course and volume index
@@ -60,6 +60,12 @@ The five Chapter 03 resources are an initial English editorial package: manuscri
 The five Chapter 04 resources are an initial English editorial package: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (three connected dimensions of Islam, Iman and Ihsan; Ihsan in daily life). The adaptation follows the outline's three topics: the station of Ihsan; excellence in worship, work, study and relationships; and ways to cultivate Ihsan. It explains muraqabah without inviting a physical image of Allah or fear-based self-monitoring, distinguishes intention, sincerity and Ihsan, and preserves justice and the rights of others. It links forward to B03 — Tazkiyah without repeating that course's fuller treatment.
 
 The source register records three Qur'anic and three Hadith locators. It notes that Sahih Muslim 8a is a longer report containing the Hadith of Jibril section, Sahih al-Bukhari 1 is about intentions with migration as its example, and Sahih Muslim 1955a must remain within its specific slaughter context. Printed-source collation and qualified review remain pending.
+
+## Chapter 11 package
+
+The five Chapter 11 resources form an initial English editorial package: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (worship-to-ethics flow; social-responsibilities checklist). The chapter follows the outline's three topics: worship that transforms; duties beyond the mosque; and signs of accepted worship. It connects Salah, fasting and Zakat with personal restraint and social care; covers parents, relatives, neighbours, community, honesty in trade and work; and includes a private one-week reflection audit. The text explicitly says that people cannot determine whether another person's worship has been accepted and must not use the lesson to judge faith or sincerity.
+
+The preliminary register records eight Qur'anic locators and three distinct Hadith teaching themes, with parallel collection references identified separately. The Hadith pages and Qur'anic locators were checked online on 20 December 2026. No Arabic or unapproved translation is quoted. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation, Tafsir/Hadith-context review, qualified Sunni/Hanafi, educational, English-language, accessibility and safeguarding review remain pending. Since the Urdu-first master has an outline but no Chapter 11 manuscript or answer key, this package is an English draft from the controlling outline and source plan, not a translation or a claim that the Urdu master chapter is complete.
 
 ## Scope boundaries and course relationships
 

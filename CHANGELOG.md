@@ -7,6 +7,14 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (thirty-second delivery) — A03 Volume I: English Chapter 11
+
+- Added the eleventh English editorial package for **A03 — Understanding Islam, Chapter 11: Worship, Ethics and Social Responsibility**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (worship-to-ethics flow; social-responsibilities checklist).
+- The Urdu-first master workspace contains the controlling Chapter 11 outline and A03 scope/source plan, but no Urdu Chapter 11 manuscript or teacher answer key was located. The English package is therefore an initial educational draft based on those controlling materials, not a translation of a master chapter.
+- Preserved the three official topics: worship that transforms; duties beyond the mosque; and signs of accepted worship. Covered the ethical aims of Salah, fasting and Zakat; kindness to parents, relatives and neighbours; community care; honesty and fairness in trade and work; and a private one-week reflection audit.
+- **Source and safeguarding controls:** The preliminary register records eight Qur'anic locators and three distinct Hadith teaching themes, with parallel collection references grouped rather than double-counted. No Arabic or unapproved translation is quoted. The chapter says that acceptance of worship belongs to Allah and does not invite learners to judge another person's faith or sincerity. Detailed worship, Zakat and transaction rulings remain outside the chapter and belong with qualified Fiqh study.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 11 of 12 initial English editorial packages (91.7%); Chapter 12 remains not started in English. Online locator checks are not printed-source collation or scholarly approval. Qualified Sunni/Hanafi, Tafsir/Hadith, educational, English-language, accessibility and safeguarding review gates remain open. No approval or publication is claimed.
+
 ## 20 December 2026 (thirty-first delivery) — A03 Volume I: English Chapter 10
 
 - Added the tenth English editorial package for **A03 — Understanding Islam, Chapter 10: Ijma, Qiyas and Islamic Legal Reasoning**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (four-element Qiyas worksheet; foundations-and-legal-methods diagram).

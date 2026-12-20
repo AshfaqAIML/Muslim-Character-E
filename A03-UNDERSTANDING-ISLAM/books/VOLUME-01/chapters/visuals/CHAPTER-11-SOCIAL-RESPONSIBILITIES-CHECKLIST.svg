@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Everyday social responsibilities</title>
+  <desc id="desc">A four-part checklist for family and relatives, neighbours and community, honest work and trade, and speech and personal conduct. Each part gives practical examples such as keeping promises, helping appropriately, avoiding harm, giving fair measure, protecting trust and speaking truthfully. A note says the chart is an introductory learning aid and not a detailed legal checklist.</desc>
+  <defs>
+    <style>
+      .heading{font:700 34px system-ui,sans-serif;fill:#142b45}
+      .sub{font:400 18px system-ui,sans-serif;fill:#52677e}
+      .title{font:700 23px system-ui,sans-serif;fill:#142b45}
+      .body{font:400 18px system-ui,sans-serif;fill:#334b63}
+      .small{font:400 15px system-ui,sans-serif;fill:#52677e}
+      .check{fill:none;stroke:#416f5a;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1200" height="900" rx="26" fill="#f7f8f6"/>
+  <text x="64" y="72" class="heading">Everyday social responsibilities</text>
+  <text x="64" y="108" class="sub">Small, consistent actions can protect the rights and dignity of others.</text>
+  <g>
+    <rect x="64" y="160" width="510" height="270" rx="20" fill="#eaf2ee" stroke="#a9c3b5" stroke-width="2"/>
+    <text x="104" y="210" class="title">Family and relatives</text>
+    <g transform="translate(104 244)">
+      <rect x="0" y="0" width="26" height="26" rx="5" fill="#fff" stroke="#789c88" stroke-width="2"/><path d="M6 13 l6 6 10 -13" class="check"/><text x="48" y="20" class="body">Speak respectfully</text>
+      <rect x="0" y="54" width="26" height="26" rx="5" fill="#fff" stroke="#789c88" stroke-width="2"/><path d="M6 67 l6 6 10 -13" class="check"/><text x="48" y="74" class="body">Help with suitable duties</text>
+      <rect x="0" y="108" width="26" height="26" rx="5" fill="#fff" stroke="#789c88" stroke-width="2"/><path d="M6 121 l6 6 10 -13" class="check"/><text x="48" y="128" class="body">Keep promises and check in</text>
+    </g>
+  </g>
+  <g>
+    <rect x="626" y="160" width="510" height="270" rx="20" fill="#edf2f8" stroke="#b2c2d6" stroke-width="2"/>
+    <text x="666" y="210" class="title">Neighbours and community</text>
+    <g transform="translate(666 244)">
+      <rect x="0" y="0" width="26" height="26" rx="5" fill="#fff" stroke="#8ba3bf" stroke-width="2"/><path d="M6 13 l6 6 10 -13" class="check"/><text x="48" y="20" class="body">Avoid harm and needless noise</text>
+      <rect x="0" y="54" width="26" height="26" rx="5" fill="#fff" stroke="#8ba3bf" stroke-width="2"/><path d="M6 67 l6 6 10 -13" class="check"/><text x="48" y="74" class="body">Help when appropriate</text>
+      <rect x="0" y="108" width="26" height="26" rx="5" fill="#fff" stroke="#8ba3bf" stroke-width="2"/><path d="M6 121 l6 6 10 -13" class="check"/><text x="48" y="128" class="body">Respect different backgrounds</text>
+    </g>
+  </g>
+  <g>
+    <rect x="64" y="470" width="510" height="270" rx="20" fill="#fff2e6" stroke="#dfc19f" stroke-width="2"/>
+    <text x="104" y="520" class="title">Honest work and trade</text>
+    <g transform="translate(104 554)">
+      <rect x="0" y="0" width="26" height="26" rx="5" fill="#fff" stroke="#c8a37a" stroke-width="2"/><path d="M6 13 l6 6 10 -13" class="check"/><text x="48" y="20" class="body">Give accurate information</text>
+      <rect x="0" y="54" width="26" height="26" rx="5" fill="#fff" stroke="#c8a37a" stroke-width="2"/><path d="M6 67 l6 6 10 -13" class="check"/><text x="48" y="74" class="body">Keep agreements</text>
+      <rect x="0" y="108" width="26" height="26" rx="5" fill="#fff" stroke="#c8a37a" stroke-width="2"/><path d="M6 121 l6 6 10 -13" class="check"/><text x="48" y="128" class="body">Acknowledge others' work</text>
+    </g>
+  </g>
+  <g>
+    <rect x="626" y="470" width="510" height="270" rx="20" fill="#f1edf7" stroke="#c2b2d5" stroke-width="2"/>
+    <text x="666" y="520" class="title">Speech and personal conduct</text>
+    <g transform="translate(666 554)">
+      <rect x="0" y="0" width="26" height="26" rx="5" fill="#fff" stroke="#a997c0" stroke-width="2"/><path d="M6 13 l6 6 10 -13" class="check"/><text x="48" y="20" class="body">Speak truthfully and kindly</text>
+      <rect x="0" y="54" width="26" height="26" rx="5" fill="#fff" stroke="#a997c0" stroke-width="2"/><path d="M6 67 l6 6 10 -13" class="check"/><text x="48" y="74" class="body">Avoid rumours and insults</text>
+      <rect x="0" y="108" width="26" height="26" rx="5" fill="#fff" stroke="#a997c0" stroke-width="2"/><path d="M6 121 l6 6 10 -13" class="check"/><text x="48" y="128" class="body">Correct mistakes responsibly</text>
+    </g>
+  </g>
+  <rect x="64" y="784" width="1072" height="68" rx="16" fill="#e8edf0"/>
+  <text x="600" y="813" text-anchor="middle" class="small">Use this chart for personal reflection, not to inspect or judge other people.</text>
+  <text x="600" y="836" text-anchor="middle" class="small">Introductory learning aid only — not a detailed Fiqh or legal checklist.</text>
+</svg>

@@ -4,9 +4,9 @@
 **Book:** *Understanding the Qur'an: A Guided Journey Through Its Teachings and Message*  
 **Volume:** I — Foundational Surahs and Qur'anic worldview (proposed allocation)  
 **Target learners:** 14–25 · Intermediate–Advanced  
-**Status:** In progress — Chapters 01–03 have initial English editorial packages; Chapter 04 not started. The volume allocation remains subject to curriculum-owner ratification.
+**Status:** In progress — Chapters 01–04 have initial English editorial packages. The volume allocation remains subject to curriculum-owner ratification. The volume allocation remains subject to curriculum-owner ratification.
 
-**Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, source policy, scholarly orientation and review requirements. The English Chapter 01–03 packages are adaptations based on the Urdu-first manuscripts and supporting records, not claims of approved translations.
+**Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, source policy, scholarly orientation and review requirements. The English Chapter 01–04 packages are adaptations based on the Urdu-first manuscripts and supporting records, not claims of approved translations.
 
 ## Chapter index
 
@@ -15,7 +15,13 @@
 | 01 | How to Approach the Tafsir of the Qur'an | [Manuscript](CHAPTER-01-HOW-TO-APPROACH-TAFSIR.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Tafsir source map](visuals/CHAPTER-01-TAFSIR-SOURCE-RELATIONSHIP.svg) · [Classical Tafsir map](visuals/CHAPTER-01-CLASSICAL-TAFSIR-COMPARISON-MAP.svg) | Initial English editorial package; source and scholarly review pending |
 | 02 | Surah al-Fatihah: The Foundation of Guidance | [Manuscript](CHAPTER-02-SURAH-AL-FATIHAH-FOUNDATION-OF-GUIDANCE.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Structure diagram](visuals/CHAPTER-02-AL-FATIHAH-STRUCTURE.svg) · [Seven-verse meaning card](visuals/CHAPTER-02-AL-FATIHAH-SEVEN-VERSE-MEANING-CARD.svg) | Initial English editorial package; source and specialist review pending |
 | 03 | Surah al-Ikhlas: The Oneness of Allah | [Manuscript](CHAPTER-03-SURAH-AL-IKHLAS-ONENESS-OF-ALLAH.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Tawheed concept diagram](visuals/CHAPTER-03-TAWHEED-CONCEPT-DIAGRAM.svg) · [One-third Hadith explainer](visuals/CHAPTER-03-ONE-THIRD-HADITH-EXPLAINER.svg) | Initial English editorial package; source and specialist review pending |
-| 04 | Surah al-Asr: Time, Faith and Human Success | — | — | — | — | Not started |
+| 04 | Surah al-Asr: Time, Faith and Human Success | [Manuscript](CHAPTER-04-SURAH-AL-ASR-TIME-FAITH-AND-HUMAN-SUCCESS.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Four pillars diagram](visuals/CHAPTER-04-FOUR-PILLARS-OF-SUCCESS.svg) · [Weekly time audit worksheet](visuals/CHAPTER-04-WEEKLY-TIME-AUDIT-WORKSHEET.svg) | Initial English editorial package; source and specialist review pending |
+
+## Chapter 04 package and review note
+
+Chapter 04 is an initial English editorial adaptation of the Urdu-first master manuscript, teacher key, outline and source register. It follows the three outline topics: the oath of time; the four pillars of faith, righteous action, mutual counsel of truth and mutual counsel of patience; and practical application. The chapter distinguishes Qur'anic meaning from the related Bukhari 6412 report about health and free time, which is not treated as the verse's translation or the only Tafsir. It discusses a scholarly appreciation attributed to Imam al-Shafi'i without reproducing a direct quotation, and omits a Shah Wali Allah attribution because no exact primary source and page were established.
+
+The source register records four Qur'anic locator entries for 103:1–3 and the relevant commentary layers; Bukhari 6412; the Abu Madinah al-Darimi athar; and Ibn Kathir, al-Tabari, al-Qurtubi and Ma'arif al-Qur'an reading leads. The athar is not called a Prophetic Hadith. Its source-number discrepancy is recorded: current digital references identify Abu Dawud's *Kitab al-Zuhd* no. 417, while the Urdu master record also carries no. 402 in one list. It is not in *Sunan Abi Dawud*. The separate comments of al-Haythami, al-Albani and al-Dhahabi are preserved and specialist Hadith review remains pending. The two original non-depictive SVGs show the four connected qualities and a blank weekly time-audit worksheet. The worksheet is an educational planning tool, not a prescribed ritual, spiritual score or measure of another person's faith. No source is marked VERIFIED; print collation and specialist Tafsir, Aqidah and Hadith review remain pending.
 
 ## Chapter 03 package and review note
 

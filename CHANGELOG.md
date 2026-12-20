@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (twenty-third delivery) — A03 Volume I: English Chapter 02
+
+- Added the second English editorial package for **A03 — Understanding Islam, Chapter 02: The Meaning of Islam**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (five pillars structure; pillars and life-rhythm calendar).
+- Composed an English educational adaptation from the Urdu-first master Chapter 02 and the controlling English chapter outline. Preserved the outline's three-topic sequence: Islam means submission; the five pillars in outline; and submission in daily life. Covered submission to Allah, obedience with love and knowledge, introductory fitrah, the five pillars, daily/yearly/lifelong rhythms, choices, time, wealth and desires, and freedom within obedience.
+- **Scope and source safeguards:** Distinguished submission to Allah from obedience to human authority; did not reduce Islam to the single English word “peace”; treated the five pillars as foundations rather than an exhaustive list of all duties; and left detailed rulings to A08 and the fuller pillar treatment to Chapter 05. Six Qur'anic study locators and two Hadith locators are recorded as preliminary leads, not verified printed references. The fitrah discussion requires Aqeedah review; Zakah and Hajj conditions require qualified Hanafi review. No uncollated Arabic scripture, Hadith wording or unapproved translation is reproduced. No personal fatwas or judgements of learners' inner faith are made.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 2 of 12 initial English editorial packages (16.7%). All printed-source, scholarly, educational, English-language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (twenty-second delivery) — A03 Volume I: English Chapter 01
 
 - Added the first English editorial package for **A03 — Understanding Islam, Chapter 01: What Does It Mean to Be a Muslim?**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Islam / Iman / Ihsan map; A03 twelve-chapter roadmap).

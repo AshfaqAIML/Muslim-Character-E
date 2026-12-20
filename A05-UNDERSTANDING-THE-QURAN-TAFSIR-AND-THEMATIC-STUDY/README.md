@@ -16,11 +16,11 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 ## English-edition production
 
-**Chapters 01–02 initial packages committed**
+**Chapters 01–03 initial packages committed**
 
-**Status: In progress — 2 of 13 initial English editorial packages (15.4%).**
+**Status: In progress — 3 of 13 initial English editorial packages (23.1%).**
 
-Chapters 01–02 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. Both are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
+Chapters 01–03 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All three are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
 
 ## Course structure
 
@@ -28,10 +28,10 @@ The master project currently organises the thirteen chapters into three proposed
 
 | Volume | Working theme | Chapters | English-edition status |
 |---|---|---:|---|
-| I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–02 initial English packages created; Chapters 03–04 not started |
+| I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–03 initial English packages created; Chapter 04 not started |
 | II | Prophets, communities, ethics and society | 05–08 | Not started |
 | III | Thematic Tafsir and contemporary application | 09–13 | Not started |
-| **Total** | | **13** | **2 / 13 initial English packages (15.4%)** |
+| **Total** | | **13** | **3 / 13 initial English packages (23.1%)** |
 
 **Curriculum note:** The volume allocation is an editorial proposal in the master architecture and remains subject to curriculum-owner ratification. The official chapter titles and numbering remain controlled by the Master Curriculum Catalogue.
 
@@ -41,7 +41,7 @@ The master project currently organises the thirteen chapters into three proposed
 |---:|---|---|
 | 01 | How to Approach the Tafsir of the Qur'an | [Manuscript](books/VOLUME-01/chapters/CHAPTER-01-HOW-TO-APPROACH-TAFSIR.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Tafsir source map](books/VOLUME-01/chapters/visuals/CHAPTER-01-TAFSIR-SOURCE-RELATIONSHIP.svg) · [Classical Tafsir map](books/VOLUME-01/chapters/visuals/CHAPTER-01-CLASSICAL-TAFSIR-COMPARISON-MAP.svg) — initial English editorial package; review pending |
 | 02 | Surah al-Fatihah: The Foundation of Guidance | [Manuscript](books/VOLUME-01/chapters/CHAPTER-02-SURAH-AL-FATIHAH-FOUNDATION-OF-GUIDANCE.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Structure diagram](books/VOLUME-01/chapters/visuals/CHAPTER-02-AL-FATIHAH-STRUCTURE.svg) · [Seven-verse meaning card](books/VOLUME-01/chapters/visuals/CHAPTER-02-AL-FATIHAH-SEVEN-VERSE-MEANING-CARD.svg) — initial English editorial package; review pending |
-| 03 | Surah al-Ikhlas: The Oneness of Allah | Not started |
+| 03 | Surah al-Ikhlas: The Oneness of Allah | [Manuscript](books/VOLUME-01/chapters/CHAPTER-03-SURAH-AL-IKHLAS-ONENESS-OF-ALLAH.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Tawheed concept diagram](books/VOLUME-01/chapters/visuals/CHAPTER-03-TAWHEED-CONCEPT-DIAGRAM.svg) · [One-third Hadith explainer](books/VOLUME-01/chapters/visuals/CHAPTER-03-ONE-THIRD-HADITH-EXPLAINER.svg) — initial English editorial package; review pending |
 | 04 | Surah al-Asr: Time, Faith and Human Success | Not started |
 | 05–08 | Volume II — Prophets, communities, ethics and society | Not started |
 | 09–13 | Volume III — Thematic Tafsir and contemporary application | Not started |
@@ -59,6 +59,12 @@ The working frame documented in the master project is Sunni, with a Hanafi frame
 
 The Urdu-first master project has first editorial drafts for all thirteen A05 chapters, each with a separate teacher answer key and source register. These drafts remain under source collation and specialist review. The English edition will use the relevant master manuscript and supporting records as its content controls while preserving the distinction between adaptation and approved translation.
 
+## Chapter 03 package and review note
+
+Chapter 03 is an initial English editorial adaptation of the Urdu-first master manuscript, teacher key, outline and source register. It explains the four-verse statement of Tawhid through al-Ahad, al-Samad, the negation of offspring and parentage, and the negation of any equal or counterpart. It discusses the one-third virtue using Bukhari 5013 and 5015, Muslim 811a–b and Tirmidhi 2900; explains the subject-matter division into Tawhid, rulings and narratives as a teaching framework rather than Hadith wording; and makes clear that the virtue does not replace study of the whole Qur'an. It also records the Quba Imam report (Tirmidhi 2901) and the bedtime practice (Bukhari 5017), without converting an individual's practice into a universal legal rule.
+
+The preliminary register records four Qur'anic locators (112:1–4, 42:11, 6:101 and 19:88–95), six Hadith locators (Bukhari 5013, 5015 and 5017; Muslim 811a–b; Tirmidhi 2900–2901), three Ibn Kathir / Ma'ariful Qur'an / Tustari commentary leads and further classical reading. It separates Abu 'Isa al-Tirmidhi's route-specific grading phrases from later digital grade labels, and leaves route comparison and specialist review open. The meaning of al-Samad, the one-third equivalence, divine-attribute language and reported revelation contexts require qualified Sunni/Hanafi Aqidah, Tafsir and Hadith review. No full Qur'anic Arabic, published translation or Hadith matn is reproduced. The two non-depictive SVGs explain the four themes and the one-third virtue, with accessible title and description metadata. No source is marked VERIFIED; printed collation and human review remain pending.
+
 ## Chapter 02 package and review note
 
 Chapter 02 is an initial English editorial adaptation of the Urdu-first master manuscript, teacher key, outline and source register. It introduces the names and status of al-Fatihah; its place in Salah; the seven-verse themes; and how to bring those themes into prayer and daily life. It distinguishes the Bukhari 4704 report from the separate Abu Dawud 1457 locator for the name Umm al-Kitab. It records Bukhari 756, Muslim 394a and Muslim 395a for prayer-recitation and the Hadith Qudsi explaining the Surah's devotional dialogue. It makes no independent ruling about the Imam, individual worshipper or follower; qualified Hanafi Fiqh review remains required. The seven-verse explanations are paraphrases, not quotations from Kanz-ul-Iman or another translation.
@@ -67,7 +73,7 @@ The preliminary register records three Qur'anic locators (1:1–7, 15:87 and 4:6
 
 ## Review and publication gates
 
-The following remain open for Chapters 01–02 and across the English edition:
+The following remain open for Chapters 01–03 and across the English edition:
 
 - selected printed Mushaf and translation edition;
 - exact printed editions and page references for Tafsir works;

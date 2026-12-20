@@ -18,6 +18,10 @@ Learners should be able to:
 - Explain why a good intention does not make a harmful or impermissible method acceptable.
 - Identify age-appropriate ways to practise Ihsan without judging another person's sincerity.
 
+**Why is Ihsan described as the station of excellence?**
+
+Because it describes striving for quality, sincerity and awareness in worship and conduct. It is a teaching description of the excellence a believer seeks, not a public ranking of people or permission to neglect Islam and Iman.
+
 ## Suggested responses to the key questions
 
 **1. What does the Hadith of Jibril teach about Ihsan?**

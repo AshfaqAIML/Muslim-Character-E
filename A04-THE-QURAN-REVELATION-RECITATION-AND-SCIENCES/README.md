@@ -16,7 +16,7 @@ A04 owns Qur'anic revelation, text, preservation, structure, recitation and intr
 
 ## English-edition production
 
-**Status: In progress — Chapters 01–03 of 13 have initial English editorial packages (23.1%).**
+**Status: In progress — Chapters 01–04 of 13 have initial English editorial packages (30.8%).**
 
 Chapters 01–03 each have an English educational manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The English drafts are based on the controlling Urdu-first outlines, course architecture and source framework. The master A04 workspace is planning-only and no Urdu manuscripts or teacher answer keys for these chapters were located; these are not translations of completed master chapters. All human review and publication gates remain open.
 
@@ -27,7 +27,7 @@ Chapters 01–03 each have an English educational manuscript, separate teacher a
 | 01 | What Is the Qur'an? | Initial editorial package — pending review |
 | 02 | The Beginning of Revelation | [Manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-BEGINNING-OF-REVELATION.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Timeline](books/VOLUME-01/chapters/visuals/CHAPTER-02-FIRST-REVELATION-TIMELINE.svg) · [Al-'Alaq themes](books/VOLUME-01/chapters/visuals/CHAPTER-02-ALAQ-96-1-5-THEMES.svg) — initial editorial package; review pending |
 | 03 | Prophet Muhammad ﷺ and the Revelation | [Manuscript](books/VOLUME-01/chapters/CHAPTER-03-PROPHET-MUHAMMAD-AND-THE-REVELATION.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Teaching flow](books/VOLUME-01/chapters/visuals/CHAPTER-03-REVELATION-AND-TEACHING-FLOW.svg) · [Learning circle](books/VOLUME-01/chapters/visuals/CHAPTER-03-COMPANIONS-LEARNING-CIRCLE.svg) — initial editorial package; review pending |
-| 04 | Makki and Madani Revelation | Not started |
+| 04 | Makki and Madani Revelation | [Manuscript](books/VOLUME-01/chapters/CHAPTER-04-MAKKI-AND-MADANI-REVELATION.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md) · [Themes chart](books/VOLUME-01/chapters/visuals/CHAPTER-04-TWO-COLUMN-THEMES-CHART.svg) · [Phase timeline](books/VOLUME-01/chapters/visuals/CHAPTER-04-REVELATION-TIMELINE-WITH-PHASES.svg) — initial editorial package; review pending |
 | 05 | The Organisation of the Qur'an | Not started |
 | 06 | Surahs, Ayahs and Major Themes | Not started |
 | 07 | The Compilation and Preservation of the Qur'an | Not started |
@@ -72,3 +72,17 @@ The five Chapter 03 files form an initial English educational package based on t
 The preliminary source register records five Qur'anic locators, seven Hadith locators and two classical reading leads. Hadith numbering and translation details remain open for printed-edition collation; Sahih Muslim 746 is explicitly flagged for direct confirmation. The manuscript uses Bukhari 631 and Muslim 1297 as introductory examples of the Prophet's teaching through practice, without attempting detailed Fiqh rulings.
 
 The two original SVGs are text-only educational diagrams: a conceptual revelation-and-teaching flow and a companions' learning circle. Both include title, description and image-role metadata. Neither depicts Allah, Jibril, the Prophet ﷺ, companions or the unseen. No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced.
+
+
+## Chapter 04 source and review note
+
+Chapter 04's five-file package follows the four official topics: two phases, one Book; Makkan tone and themes; Madinan tone and themes; and why phases matter. The manuscript adopts the chronology-based definition (before Hijrah / after Hijrah), acknowledges alternate place-based and audience-based descriptions, and distinguishes whole-Surah labels from verse-level chronology. It treats themes and length as tendencies rather than definitive classification tests.
+
+The preliminary source register records two Qur'anic anchors for gradual revelation, six whole-Surah classification examples, four scholarly reading leads and one modern methodological abstract lead. No chapter-specific Hadith quotation is used. The exercise classifies Al-An'am, Yunus and Yusuf as Makki and Al-Baqarah, Aal 'Imran and An-Nisa as Madani using the displayed Dawat-e-Islami Surah index. Printed-source collation and specialist review remain pending.
+
+
+## Chapter 04 package and review note
+
+The five Chapter 04 files form an initial English educational package based on the controlling outline. The manuscript follows all four official topics and includes the required six-Surah classification activity. It explains that the chronology-based definition is the one adopted, and that individual verses may differ from a Surah's overall classification. It uses Al-Isra 17:106 and Al-Furqan 25:32 to introduce gradual revelation and its wisdom.
+
+The two original SVGs are text-only resources: a two-column Makki/Madani themes chart and a timeline showing the Hijrah as the chronological boundary. Both include accessible title and description metadata and do not depict the Prophet ﷺ, angels, divine beings or the unseen. No Qur'anic Arabic or unapproved translation is quoted.

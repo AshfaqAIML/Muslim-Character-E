@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="670" viewBox="0 0 1200 670" role="img" aria-labelledby="title desc">
+<title id="title">Revelation timeline with Makki and Madani phases</title>
+<desc id="desc">A simple non-depictive horizontal timeline. The left section marks the Makki phase: revelation before the Hijrah, with common foundations of faith and steadfastness. The centre is the Hijrah, the chronological boundary used in this lesson. The right section marks the Madani phase: revelation after the Hijrah, with expanded community and practical guidance. A final note states that revelation continued in stages until the Prophet's passing and the timeline does not date individual verses.</desc>
+<rect width="1200" height="670" rx="28" fill="#f7f8fc"/>
+<text x="60" y="62" fill="#18233a" font-family="Arial,sans-serif" font-size="30" font-weight="700">Revelation timeline with phases</text>
+<text x="60" y="98" fill="#53627a" font-family="Arial,sans-serif" font-size="18">A chronological overview • A04, Chapter 04</text>
+<line x1="130" y1="330" x2="1070" y2="330" stroke="#9aa8bd" stroke-width="8" stroke-linecap="round"/>
+<path d="M1052 312 L1080 330 L1052 348 Z" fill="#9aa8bd"/>
+<g font-family="Arial,sans-serif">
+<rect x="70" y="160" width="410" height="240" rx="20" fill="#ffffff" stroke="#ccd5e3" stroke-width="2"/>
+<rect x="70" y="160" width="410" height="72" rx="20" fill="#294f7a"/>
+<text x="275" y="205" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="700">MAKKI PHASE</text>
+<text x="110" y="275" fill="#20314d" font-size="21" font-weight="700">Before Hijrah</text>
+<text x="110" y="315" fill="#53627a" font-size="18">• First revelation and early mission</text>
+<text x="110" y="351" fill="#53627a" font-size="18">• Foundations of faith</text>
+<text x="110" y="387" fill="#53627a" font-size="18">• Conviction and steadfastness</text>
+
+<rect x="490" y="180" width="220" height="200" rx="20" fill="#ffffff" stroke="#aebdce" stroke-width="2"/>
+<rect x="490" y="180" width="220" height="72" rx="20" fill="#53627a"/>
+<text x="600" y="225" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="700">HIJRAH</text>
+<text x="600" y="290" text-anchor="middle" fill="#20314d" font-size="18" font-weight="700">Chronological</text>
+<text x="600" y="319" text-anchor="middle" fill="#20314d" font-size="18" font-weight="700">boundary</text>
+<text x="600" y="353" text-anchor="middle" fill="#66748a" font-size="14">Time, not simply place</text>
+
+<rect x="720" y="160" width="410" height="240" rx="20" fill="#ffffff" stroke="#ccd5e3" stroke-width="2"/>
+<rect x="720" y="160" width="410" height="72" rx="20" fill="#426b5c"/>
+<text x="925" y="205" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="700">MADANI PHASE</text>
+<text x="760" y="275" fill="#20314d" font-size="21" font-weight="700">After Hijrah</text>
+<text x="760" y="315" fill="#53627a" font-size="18">• Community and worship</text>
+<text x="760" y="351" fill="#53627a" font-size="18">• Family, society and law</text>
+<text x="760" y="387" fill="#53627a" font-size="18">• Shared responsibilities</text>
+
+<rect x="160" y="450" width="880" height="92" rx="18" fill="#e7edf5" stroke="#c8d3e1" stroke-width="1"/>
+<text x="600" y="486" text-anchor="middle" fill="#20314d" font-size="20" font-weight="700">One revelation, sent in stages</text>
+<text x="600" y="518" text-anchor="middle" fill="#53627a" font-size="17">The Qur'an continued to be revealed after Hijrah until the Prophet's passing.</text>
+<text x="60" y="585" fill="#53627a" font-size="16">This timeline shows broad phases only. It does not date every verse or show specific occasions of revelation.</text>
+<text x="60" y="620" fill="#66748a" font-size="14">Non-depictive educational visual — no Prophet, angel, divine being or historical scene is represented.</text>
+</g>
+</svg>

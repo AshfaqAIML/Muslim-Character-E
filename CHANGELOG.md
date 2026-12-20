@@ -7,6 +7,16 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (thirty-seventh delivery) — A04 Volume I: English Chapter 04
+
+- Added the fourth initial English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 04: Makki and Madani Revelation**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (two-column themes chart; revelation timeline with phases).
+- Followed the controlling Chapter 04 outline's four topics: two phases, one Book; Makkan tone and themes; Madinan tone and themes; and why phases matter. The manuscript adopts the chronology-based definition (Makki before Hijrah; Madani after Hijrah), acknowledges alternate place-based and audience-based definitions, and distinguishes Surah-level labels from verse-level chronology. It treats themes and length as tendencies, not conclusive classification tests.
+- **Source and editorial safeguards:** The preliminary register records two Qur'anic anchors for gradual revelation, six whole-Surah classification examples and four scholarly reading leads, with one modern methodological abstract lead. The practical activity uses Al-An'am, Yunus and Yusuf as Makki and Al-Baqarah, Aal 'Imran and An-Nisa as Madani according to the inspected Dawat-e-Islami Surah index. It does not claim that every verse in each Surah shares the same classification. No chapter-specific Hadith quotation is used; no Qur'anic Arabic or unapproved translation is reproduced. Neither SVG depicts Allah, the Prophet ﷺ, angels or the unseen.
+- The Urdu-first A04 workspace contains course architecture and chapter outlines only; no Urdu Chapter 04 manuscript or teacher key was located. This English package is an initial educational draft based on the controlling outline and source framework, not a translation of a completed master chapter.
+- Updated the A04 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A04 now has 4 of 13 initial English packages (30.8%). Printed Mushaf/translation and classical-source collation, specialist Qur'anic-sciences and Tafsir review, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
+---
+
 ## 20 December 2026 (thirty-sixth delivery) — A04 Volume I: English Chapter 03
 
 - Added the third initial English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 03: Prophet Muhammad ﷺ and the Revelation**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (revelation-and-teaching flow; companions' learning circle).

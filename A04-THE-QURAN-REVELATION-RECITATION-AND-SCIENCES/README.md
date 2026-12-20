@@ -16,7 +16,7 @@ A04 owns Qur'anic revelation, text, preservation, structure, recitation and intr
 
 ## English-edition production
 
-**Status: In progress — Chapter 01 of 13 has an initial English editorial package (7.7%).**
+**Status: In progress — Chapters 01–02 of 13 have initial English editorial packages (15.4%).**
 
 Chapter 01 includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. It was drafted from the controlling Urdu-first outline, course architecture and source framework. No Urdu A04 manuscript or teacher answer key was located; this is not a translation of a completed master chapter. All human review and publication gates remain open.
 
@@ -25,7 +25,7 @@ Chapter 01 includes an English educational adaptation, separate teacher answer k
 | Chapter | Official title | English-edition status |
 |---:|---|---|
 | 01 | What Is the Qur'an? | Initial editorial package — pending review |
-| 02 | The Beginning of Revelation | Not started |
+| 02 | The Beginning of Revelation | [Manuscript](books/VOLUME-01/chapters/CHAPTER-02-THE-BEGINNING-OF-REVELATION.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Timeline](books/VOLUME-01/chapters/visuals/CHAPTER-02-FIRST-REVELATION-TIMELINE.svg) · [Al-'Alaq themes](books/VOLUME-01/chapters/visuals/CHAPTER-02-ALAQ-96-1-5-THEMES.svg) — initial editorial package; review pending |
 | 03 | Prophet Muhammad ﷺ and the Revelation | Not started |
 | 04 | Makki and Madani Revelation | Not started |
 | 05 | The Organisation of the Qur'an | Not started |
@@ -55,7 +55,7 @@ Chapter 01 includes an English educational adaptation, separate teacher answer k
 
 ## Source and review status
 
-Chapter 01's preliminary register records eleven Qur'anic locators, three Hadith reports and separate reading leads on Hadith Qudsi definitions and classical Qur'anic sciences. Online locator checks are not printed-source collation, approved translation selection, full Tafsir/Hadith review or scholarly approval.
+Chapter 01's preliminary register records eleven Qur'anic locators, three Hadith reports and separate reading leads on Hadith Qudsi definitions and classical Qur'anic sciences. Chapter 02's register records four Qur'anic locators, four Hadith locators and two classical Tafsir reading leads. Its chronology note distinguishes the first revealed passage, al-'Alaq 96:1–5, from the later resumption described in Bukhari 4 and reports using “first Surah” wording. Online locator checks are not printed-source collation, approved translation selection, complete Tafsir/Hadith review or scholarly approval.
 
 The project has not yet locked the printed Mushaf, approved Urdu translation or Hadith editions for this English course. No Qur'anic Arabic or unapproved translation is reproduced in the Chapter 01 manuscript. All chapters require specialist Qur'anic-sciences review; Hadith references require Hadith review; educational, English-language, accessibility and safeguarding reviews are also open. No self-approval or publication is claimed.
 

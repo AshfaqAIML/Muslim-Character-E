@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 10–18 years · Foundation II–Intermediate  
-**Status:** In progress — Chapter 01 of 13 has an initial English editorial package. All human review gates remain open.
+**Status:** In progress — Chapters 01–02 of 13 have initial English editorial packages. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, subject ownership, source policy and review requirements. The English edition's consolidated A04 outline is a planning baseline, not a manuscript. Chapter 01 is an initial English educational draft based on its controlling outline and source framework because no Urdu master manuscript or teacher key was located.
 
@@ -14,7 +14,7 @@
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | English-edition status |
 |---:|---|---|---|---|---|---|
 | 01 | What Is the Qur'an? | [Manuscript](CHAPTER-01-WHAT-IS-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Revelation chain](visuals/CHAPTER-01-REVELATION-CHAIN-DIAGRAM.svg) · [Qur'an/Hadith comparison](visuals/CHAPTER-01-QURAN-HADITH-QUDSI-HADITH-COMPARISON.svg) | Initial English editorial package; all review gates open |
-| 02 | The Beginning of Revelation | — | — | — | — | Not started |
+| 02 | The Beginning of Revelation | [Manuscript](CHAPTER-02-THE-BEGINNING-OF-REVELATION.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Timeline](visuals/CHAPTER-02-FIRST-REVELATION-TIMELINE.svg) · [Al-'Alaq themes](visuals/CHAPTER-02-ALAQ-96-1-5-THEMES.svg) | Initial English editorial package; all review gates open |
 | 03 | Prophet Muhammad ﷺ and the Revelation | — | — | — | — | Not started |
 | 04 | Makki and Madani Revelation | — | — | — | — | Not started |
 | 05 | The Organisation of the Qur'an | — | — | — | — | Not started |
@@ -34,6 +34,12 @@ The five Chapter 01 files form an initial English educational package based on t
 The preliminary source register records eleven Qur'anic locators and three Hadith reports. It also includes reading leads concerning Hadith Qudsi definitions and classical Qur'anic sciences. Scholars differ in the technical definition of Hadith Qudsi, especially the attribution of its wording; the chapter does not present one definition as unanimous. A Hadith Qudsi remains a Hadith report and its authenticity must be checked. No Qur'anic Arabic or unapproved translation is quoted.
 
 The two original SVGs provide an abstract text-only revelation flow and a comparison table. Both include title, description and image role metadata; neither depicts Allah, Jibril or the Prophet ﷺ. Online locator checks do not establish printed-source collation or scholarly approval.
+
+## Chapter 02 package and review note
+
+The five Chapter 02 files form an initial English educational package based on the controlling outline. The manuscript follows the three official topics: the cave of Hira; the first passages; and the first lessons of the message. It describes the report of Aisha رضي الله عنها, the first revealed passage al-'Alaq 96:1–5, Khadijah's reassurance and the importance of knowledge, humility and support.
+
+The preliminary source register records four Qur'anic locators, four Hadith locators and two classical Tafsir reading leads. It distinguishes the first revealed passage from the later al-Muddaththir 74:1–5 stage after a pause. The two original SVGs are text-only and accessible; neither depicts Allah, Jibril, the Prophet ﷺ or the unseen. No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced.
 
 ## Production state
 

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="670" viewBox="0 0 1200 670" role="img" aria-labelledby="title desc">
+<title id="title">The beginning of revelation: source-based learning timeline</title>
+<desc id="desc">A non-depictive five-stage text timeline: true dreams before the first encounter; worship during seclusion in the cave of Hira; the angel's instruction and first revealed passage; the Prophet's return to Khadijah and her reassurance; and the reported visit to Waraqa. A note states that this is a teaching sequence, not a dated chronology or depiction of the unseen.</desc>
+<rect width="1200" height="670" rx="28" fill="#f7f8fc"/>
+<text x="60" y="62" fill="#18233a" font-family="Arial,sans-serif" font-size="30" font-weight="700">The beginning of revelation</text>
+<text x="60" y="98" fill="#53627a" font-family="Arial,sans-serif" font-size="18">A source-based learning sequence • A04, Chapter 02</text>
+<line x1="112" y1="180" x2="112" y2="535" stroke="#9aa8bd" stroke-width="5" stroke-linecap="round"/>
+<g font-family="Arial,sans-serif">
+<circle cx="112" cy="190" r="22" fill="#355b8c"/><text x="112" y="198" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">1</text>
+<rect x="165" y="145" width="940" height="88" rx="16" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="195" y="180" fill="#20314d" font-size="21" font-weight="700">Before the encounter</text><text x="195" y="208" fill="#53627a" font-size="17">The report of Aisha describes true dreams before the first encounter.</text>
+<circle cx="112" cy="277" r="22" fill="#355b8c"/><text x="112" y="285" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">2</text>
+<rect x="165" y="240" width="940" height="88" rx="16" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="195" y="275" fill="#20314d" font-size="21" font-weight="700">Seclusion in Hira</text><text x="195" y="303" fill="#53627a" font-size="17">The Prophet ﷺ withdrew to the cave for worship; exact ritual details are not supplied.</text>
+<circle cx="112" cy="364" r="22" fill="#355b8c"/><text x="112" y="372" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">3</text>
+<rect x="165" y="335" width="940" height="88" rx="16" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="195" y="370" fill="#20314d" font-size="21" font-weight="700">The first revealed passage</text><text x="195" y="398" fill="#53627a" font-size="17">The angel's instruction is followed by al-'Alaq 96:1–5, the first revealed passage.</text>
+<circle cx="112" cy="451" r="22" fill="#355b8c"/><text x="112" y="459" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">4</text>
+<rect x="165" y="430" width="940" height="88" rx="16" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="195" y="465" fill="#20314d" font-size="21" font-weight="700">Reassurance from Khadijah</text><text x="195" y="493" fill="#53627a" font-size="17">She recalled his good character and supported him after his return.</text>
+<circle cx="112" cy="538" r="22" fill="#355b8c"/><text x="112" y="546" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">5</text>
+<rect x="165" y="525" width="940" height="88" rx="16" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="195" y="560" fill="#20314d" font-size="21" font-weight="700">The report continues</text><text x="195" y="588" fill="#53627a" font-size="17">Khadijah accompanied him to Waraqa; the report records their conversation.</text>
+</g>
+<text x="60" y="645" fill="#66748a" font-family="Arial,sans-serif" font-size="14">Teaching sequence only — not a dated chronology and not a depiction of Allah, Jibril, the Prophet ﷺ or the unseen.</text>
+</svg>

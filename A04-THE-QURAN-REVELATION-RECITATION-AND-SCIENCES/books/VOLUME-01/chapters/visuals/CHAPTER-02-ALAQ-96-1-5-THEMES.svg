@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Learning themes in the opening of Surah al-Alaq</title>
+<desc id="desc">A non-depictive concept map for al-Alaq 96:1–5. A central panel names the passage and connects to five text panels: read or recite, the Creator, human dependence, teaching through the pen, and the limits of human knowledge. A footer says these are introductory study themes, not a replacement for the Arabic text, approved translation or Tafsir.</desc>
+<rect width="1200" height="700" rx="28" fill="#f7f8fc"/>
+<text x="60" y="62" fill="#18233a" font-family="Arial,sans-serif" font-size="30" font-weight="700">Learning themes in al-'Alaq 96:1–5</text>
+<text x="60" y="98" fill="#53627a" font-family="Arial,sans-serif" font-size="18">Introductory theme map • not a translation or Tafsir</text>
+<rect x="435" y="275" width="330" height="135" rx="22" fill="#203f67"/>
+<text x="600" y="325" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700">Al-'Alaq 96:1–5</text>
+<text x="600" y="360" text-anchor="middle" fill="#e7edf7" font-family="Arial,sans-serif" font-size="17">The first revealed passage</text>
+<text x="600" y="386" text-anchor="middle" fill="#e7edf7" font-family="Arial,sans-serif" font-size="14">Study from a verified Mushaf</text>
+<g stroke="#94a5bc" stroke-width="4" fill="none" stroke-linecap="round"><path d="M435 310 L320 205"/><path d="M765 310 L880 205"/><path d="M435 375 L320 490"/><path d="M765 375 L880 490"/><path d="M600 410 L600 535"/></g>
+<g font-family="Arial,sans-serif">
+<rect x="70" y="130" width="340" height="125" rx="18" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="100" y="173" fill="#20314d" font-size="22" font-weight="700">Read or recite</text><text x="100" y="208" fill="#53627a" font-size="17">Receive and convey knowledge</text>
+<rect x="790" y="130" width="340" height="125" rx="18" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="820" y="173" fill="#20314d" font-size="22" font-weight="700">The Creator</text><text x="820" y="208" fill="#53627a" font-size="17">Learning begins with awareness of Allah</text>
+<rect x="70" y="455" width="340" height="125" rx="18" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="100" y="498" fill="#20314d" font-size="22" font-weight="700">Human dependence</text><text x="100" y="533" fill="#53627a" font-size="17">Life and ability are created gifts</text>
+<rect x="790" y="455" width="340" height="125" rx="18" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="820" y="498" fill="#20314d" font-size="22" font-weight="700">Teaching through the pen</text><text x="820" y="533" fill="#53627a" font-size="17">Recording and sharing knowledge</text>
+<rect x="390" y="535" width="420" height="100" rx="18" fill="#fff" stroke="#ccd5e3" stroke-width="2"/><text x="600" y="575" text-anchor="middle" fill="#20314d" font-size="22" font-weight="700">Limits of human knowledge</text><text x="600" y="607" text-anchor="middle" fill="#53627a" font-size="17">Learn with humility; knowledge is not self-created</text>
+</g>
+<text x="60" y="670" fill="#66748a" font-family="Arial,sans-serif" font-size="14">Themes are a classroom guide only. Use the approved translation and qualified Tafsir; do not replace the revealed Arabic text.</text>
+</svg>

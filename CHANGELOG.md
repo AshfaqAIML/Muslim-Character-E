@@ -7,6 +7,16 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (thirty-fifth delivery) — A04 Volume I: English Chapter 02
+
+- Added the second initial English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 02: The Beginning of Revelation**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (first-revelation timeline; al-'Alaq 96:1–5 theme map).
+- Followed the controlling Chapter 02 outline's three topics: the cave of Hira; the first passages; and the first lessons of the message. The manuscript covers the account narrated by Aisha رضي الله عنها, the first revealed passage al-'Alaq 96:1–5, the Prophet's ﷺ return to Khadijah رضي الله عنها, her reassurance through his established good character, and introductory lessons about knowledge, humility and support.
+- **Chronology and source safeguards:** The preliminary register records four Qur'anic locators, four Hadith locators and two classical Tafsir reading leads. It distinguishes the first revealed passage (al-'Alaq 96:1–5) from the later resumption described in Sahih al-Bukhari 4 (al-Muddaththir 74:1–5). It notes that Bukhari numbering differs by edition and online scheme, avoids claiming that the entire Surah al-'Alaq was revealed at the first encounter, and leaves the detailed “first Surah” chronology question for qualified review. No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced. Neither SVG depicts Allah, Jibril, the Prophet ﷺ or the unseen.
+- The Urdu-first A04 workspace contains course architecture and chapter outlines only; no Urdu Chapter 02 manuscript or teacher key was located. This English package is an initial educational draft based on the controlling outline and source framework, not a translation of a completed master chapter.
+- Updated the A04 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A04 now has 2 of 13 initial English packages (15.4%). Printed Mushaf/translation and Hadith edition collation, specialist Qur'anic-sciences, Seerah and Hadith review, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
+---
+
 ## 20 December 2026 (thirty-fourth delivery) — A04 Volume I: English Chapter 01
 
 - Opened the English A04 course workspace and added the first English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 01: What Is the Qur'an?** The five chapter files are a manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (abstract revelation chain; Qur'an/Hadith Qudsi/Hadith comparison).

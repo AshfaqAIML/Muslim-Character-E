@@ -1,4 +1,4 @@
-# Teacher Answer Key — A03, Chapter 07: Fiqh: Understanding and Applying Islamic Rulings
+# Teacher Answer Key — A03, Chapter 07: Fiqh: Understanding and Applying Islamic Law
 
 **Course:** A03 — Understanding Islam: Shariah, Fiqh, Iman and Ihsan  
 **Use:** Teachers, tutors and parents supporting the lesson  

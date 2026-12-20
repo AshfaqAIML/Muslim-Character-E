@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_of_13-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_01_of_13-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01, A02 and A03: A01 has ten of ten initial packages; A02 has twelve of twelve; A03 has twelve of twelve; A04 has thirteen of thirteen. All remain initial editorial drafts pending the required reviews. The other 37 course manuscripts remain not started.
+English manuscript production is in progress for A01, A02 and A03: A01 has ten of ten initial packages; A02 has twelve of twelve; A03 has twelve of twelve; A04 has thirteen of thirteen; A05 has one of thirteen initial English packages. All remain initial editorial drafts pending the required reviews. The other 36 course manuscripts remain not started.
 
 ---
 
@@ -61,7 +61,15 @@ English manuscript production is in progress for A01, A02 and A03: A01 has ten o
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%); A03 Chapters 01–12 (12 / 12; 100%); A04 Chapters 01–13 (13 / 13; 100%), initial editorial drafts pending review** |
+| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%); A03 Chapters 01–12 (12 / 12; 100%); A04 Chapters 01–13 (13 / 13; 100%); A05 Volume I Chapter 01 (1 / 13; 7.7%), initial editorial drafts pending review** |
+### English production — A05 in progress (1 of 13 initial packages; 7.7%)
+
+A05 — **Understanding the Qur'an: Tafsir and Thematic Study** has its first English editorial adaptation in Volume I, Chapter 01, **How to Approach the Tafsir of the Qur'an**. The chapter is based on the Urdu-first master manuscript, separate teacher answer key, outline and source register. It explains the roles of the Qur'an, Sunnah and early transmitted explanations; introduces *tafsir bi'l-ma'thur* and *tafsir bi'l-ra'y* with caution; identifies supporting disciplines; and outlines the limits of interpretation. It distinguishes translation, Tafsir and Tadabbur, and introduces al-Tabari, al-Qurtubi, Ibn Kathir, al-Jalalayn, al-Nasafi, *Khazain al-'Irfan* and *Ma'ariful Qur'an* with introductory orientations. The practical assignment compares al-Tabari's *Jami' al-Bayan* and Muhammad Shafi's *Ma'ariful Qur'an* on al-Isra' 17:36.
+
+The preliminary register records three Qur'anic locators, no chapter-specific Hadith, eight recommended Tafsir/methodological references and academic/digital discovery leads. The two original non-depictive SVGs map Tafsir sources/tools and selected commentaries. Exact printed editions and pages, specialist Tafsir review and the proposed volume allocation's curriculum-owner ratification remain pending. The English text is an editorial adaptation, not a claim of an approved translation. Chapters 02–13 are not started in the English edition.
+
+[Open the A05 English course index](./A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/README.md) · [Open the A05 Volume I chapter index](./A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/books/VOLUME-01/chapters/README.md)
+
 | Reviews | No scholarly, educational, editorial or safeguarding review recorded |
 | Web platform | None in this repository — the master platform's multilingual phase is not started |
 | Urdu master production (snapshot) | 18 workspaces · 215 of 232 initial chapter packages · 20 December 2026 |

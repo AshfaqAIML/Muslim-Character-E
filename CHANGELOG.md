@@ -6,6 +6,14 @@ changelog; this file records the English edition only.
 
 
 
+
+## 20 December 2026 (fifth delivery) — A01 Volume I: English Chapter 06
+
+- Added the initial English editorial package for **A01 — Knowing Allah, Chapter 06: Signs of Allah in the Universe and Within Ourselves**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (signs in sky/water/living world; a respectful body-map learning activity).
+- Preserved the master's official title, purpose, objectives, three topic areas, key questions and one-week observation journal. The manuscript covers the alternation of night and day, rain and plants, celestial signs, diversity of creatures, the human body and inner life, and the movement from observation to reflection, remembrance and gratitude.
+- **Source and safety safeguards:** Qur'anic passages are cited by locator only; no Arabic scripture or word-for-word translation is reproduced. The chapter makes no scientific-miracle claim and does not present verses as modern scientific theories. The weekly journal is private and optional; fictional and indoor alternatives are accepted. Safe observation guidance is included. No chapter-specific Hadith is used.
+- Updated the A01 volume index, English progress dashboard, course status ledger, root README and changelog. A01 now has 6 of 10 initial English editorial packages. Chapters 01–06 remain pending scholarly review; Chapters 07–10 remain planned. No review, approval or publication is claimed.
+
 ## 20 December 2026 (fourth delivery) — A01 Volume I: English Chapter 05
 
 - Added the initial English editorial package for **A01 — Knowing Allah, Chapter 05: Allah's Attributes: Knowledge, Power, Mercy and Wisdom**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (a comparison table of Divine attributes and human limits, and a diagram for holding belief with respect).

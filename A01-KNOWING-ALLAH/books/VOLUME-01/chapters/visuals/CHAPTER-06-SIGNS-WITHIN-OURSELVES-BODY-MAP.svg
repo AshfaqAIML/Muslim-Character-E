@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+<title id="title">Signs within ourselves — respectful body map activity</title>
+<desc id="desc">A non-invasive educational body map using a simple generic human outline and surrounding labels for breathing, heartbeat and circulation, senses, movement, thought and memory, conscience and inner reflection. It distinguishes the physical heart from the heart as a term for inner life and includes privacy and inclusivity reminders.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f0e7"/><stop offset="1" stop-color="#e5eee9"/></linearGradient>
+<style>
+.h{font:700 35px Georgia,serif;fill:#183b35}.sub{font:18px Arial,sans-serif;fill:#526761}
+.lbl{font:700 20px Georgia,serif;fill:#183b35}.body{font:17px Arial,sans-serif;fill:#354b45}
+.small{font:15px Arial,sans-serif;fill:#6a5140}.line{stroke:#618577;stroke-width:3;fill:none;stroke-linecap:round}
+.box{fill:#fffdf8;stroke:#c7d2c6;stroke-width:2}
+</style></defs>
+<rect width="1200" height="920" rx="28" fill="url(#bg)"/>
+<text x="600" y="66" class="h" text-anchor="middle">Signs Within Ourselves</text>
+<text x="600" y="102" class="sub" text-anchor="middle">A respectful observation map · no private body details are required</text>
+
+<!-- generic silhouette -->
+<g fill="#d9e6df" stroke="#55796a" stroke-width="5" stroke-linejoin="round">
+<circle cx="600" cy="232" r="58"/>
+<path d="M548 305 Q600 285 652 305 L679 500 Q674 552 648 571 L644 750 L596 750 L580 585 L559 750 L511 750 L520 568 Q493 540 494 500Z"/>
+<path d="M520 330 L444 485 L462 504 L555 393Z"/>
+<path d="M680 330 L756 485 L738 504 L645 393Z"/>
+</g>
+<!-- abstract markers -->
+<circle cx="600" cy="380" r="22" fill="#c66b5d" stroke="#fffdf8" stroke-width="4"/>
+<circle cx="600" cy="230" r="10" fill="#5b8fa2"/>
+<circle cx="545" cy="330" r="9" fill="#6b8f75"/>
+<circle cx="655" cy="330" r="9" fill="#6b8f75"/>
+
+<!-- left boxes -->
+<rect x="50" y="170" width="360" height="130" rx="18" class="box"/>
+<text x="78" y="210" class="lbl">Breathing</text>
+<text x="78" y="243" class="body">Lungs support the exchange of gases</text>
+<text x="78" y="270" class="body">as we breathe.</text>
+<path d="M410 235 L530 320" class="line"/>
+
+<rect x="50" y="350" width="360" height="135" rx="18" class="box"/>
+<text x="78" y="391" class="lbl">Heartbeat and circulation</text>
+<text x="78" y="424" class="body">The physical heart pumps blood</text>
+<text x="78" y="451" class="body">through the body.</text>
+<path d="M410 414 L576 380" class="line"/>
+
+<rect x="50" y="535" width="360" height="135" rx="18" class="box"/>
+<text x="78" y="576" class="lbl">Movement and senses</text>
+<text x="78" y="609" class="body">Muscles, bones and senses help us</text>
+<text x="78" y="636" class="body">move and notice our surroundings.</text>
+<path d="M410 603 L520 520" class="line"/>
+
+<!-- right boxes -->
+<rect x="790" y="170" width="360" height="130" rx="18" class="box"/>
+<text x="818" y="210" class="lbl">Thought and memory</text>
+<text x="818" y="243" class="body">The brain and nervous system help</text>
+<text x="818" y="270" class="body">us learn, remember and respond.</text>
+<path d="M790 235 L658 245" class="line"/>
+
+<rect x="790" y="350" width="360" height="135" rx="18" class="box"/>
+<text x="818" y="391" class="lbl">Inner life and conscience</text>
+<text x="818" y="424" class="body">People reflect on intention, right</text>
+<text x="818" y="451" class="body">and wrong, and responsibility.</text>
+<path d="M790 414 L624 470" class="line"/>
+
+<rect x="790" y="535" width="360" height="135" rx="18" class="box"/>
+<text x="818" y="576" class="lbl">Breath and life</text>
+<text x="818" y="609" class="body">Ordinary life depends on many</text>
+<text x="818" y="636" class="body">processes we do not direct.</text>
+<path d="M790 603 L650 685" class="line"/>
+
+<rect x="50" y="735" width="1100" height="104" rx="18" fill="#f7eadb" stroke="#d5b99d" stroke-width="2"/>
+<text x="80" y="775" class="lbl">Use this map respectfully</text>
+<text x="80" y="807" class="small">The physical heart is an organ; “heart” can also refer to inner life in religious language. Do not compare bodies, ask for private medical details, or treat a diagram as a medical assessment.</text>
+<text x="600" y="885" class="sub" text-anchor="middle">Generic teaching illustration · body functions are simplified · individual bodies and abilities differ</text>
+</svg>

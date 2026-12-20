@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Signs in the sky, water and living world</title>
+<desc id="desc">An original, non-depictive educational diagram with four labelled scenes: changing daylight and night sky, rain and flowing water, plants and crops, and a sea with marine life symbols. Each scene includes an observation prompt. No sacred figure or unseen being is depicted. The diagram is illustrative and not a scientific scale drawing.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f0e7"/><stop offset="1" stop-color="#e5eee9"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dbe9ed"/><stop offset="1" stop-color="#f8f3df"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8db9bd"/><stop offset="1" stop-color="#397c86"/></linearGradient>
+<style>
+.h{font:700 35px Georgia,serif;fill:#183b35}.sub{font:18px Arial,sans-serif;fill:#526761}
+.panel{fill:#fffdf8;stroke:#c7d2c6;stroke-width:2}.label{font:700 22px Georgia,serif;fill:#183b35}
+.body{font:17px Arial,sans-serif;fill:#344b45}.prompt{font:italic 16px Arial,sans-serif;fill:#6a5140}
+</style></defs>
+<rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+<text x="600" y="65" class="h" text-anchor="middle">Signs in the Sky, Water and Living World</text>
+<text x="600" y="101" class="sub" text-anchor="middle">Observe carefully · Read revelation in context · Respond with gratitude</text>
+
+<!-- Sky and night -->
+<rect x="48" y="145" width="530" height="300" rx="20" class="panel"/>
+<text x="78" y="184" class="label">1. The changing sky</text>
+<rect x="78" y="205" width="225" height="145" rx="12" fill="url(#sky)"/>
+<circle cx="132" cy="251" r="26" fill="#e2b95d"/>
+<path d="M78 318 Q122 291 166 316 T303 311 V350 H78Z" fill="#a6c0a5"/>
+<rect x="320" y="205" width="225" height="145" rx="12" fill="#1e344f"/>
+<path d="M437 231 A29 29 0 1 0 470 270 A25 25 0 1 1 437 231" fill="#e9e2b8"/>
+<g fill="#f4e8bb"><circle cx="355" cy="241" r="3"/><circle cx="389" cy="281" r="2.5"/><circle cx="498" cy="226" r="3"/><circle cx="515" cy="296" r="2"/><circle cx="370" cy="319" r="2"/></g>
+<text x="190" y="378" class="body" text-anchor="middle">Daylight</text>
+<text x="432" y="378" class="body" text-anchor="middle">Night sky</text>
+<text x="78" y="414" class="prompt">Notice: how light and darkness shape daily routines.</text>
+
+<!-- Rain and water -->
+<rect x="622" y="145" width="530" height="300" rx="20" class="panel"/>
+<text x="652" y="184" class="label">2. Rain and water</text>
+<path d="M725 251 C730 225 768 221 781 243 C800 216 841 233 840 255 C871 254 876 288 850 296 H731 C703 294 700 263 725 251Z" fill="#819ba7"/>
+<g stroke="#4b91a2" stroke-width="5" stroke-linecap="round"><path d="M739 306 l-8 20"/><path d="M778 308 l-8 20"/><path d="M818 306 l-8 20"/><path d="M855 306 l-8 20"/></g>
+<path d="M670 356 Q730 337 795 357 T1110 356" fill="none" stroke="#5b9ca4" stroke-width="8" stroke-linecap="round"/>
+<path d="M670 381 Q730 362 795 382 T1110 381" fill="none" stroke="#8fc2c3" stroke-width="5" stroke-linecap="round"/>
+<text x="652" y="414" class="prompt">Notice: water's role in drinking, growth and shared life.</text>
+
+<!-- Plants -->
+<rect x="48" y="475" width="530" height="300" rx="20" class="panel"/>
+<text x="78" y="514" class="label">3. Plants and growth</text>
+<path d="M160 697 Q225 675 293 696 T545 695" fill="none" stroke="#a78254" stroke-width="12" stroke-linecap="round"/>
+<g stroke="#4f795b" stroke-width="8" stroke-linecap="round" fill="none">
+<path d="M303 692 Q300 630 300 561"/>
+<path d="M300 624 Q255 580 221 586"/>
+<path d="M300 648 Q351 606 389 611"/>
+<path d="M300 593 Q267 555 249 535"/>
+<path d="M300 585 Q335 550 363 536"/>
+</g>
+<g fill="#7ca26c" stroke="#426d51" stroke-width="2">
+<ellipse cx="225" cy="581" rx="30" ry="15" transform="rotate(25 225 581)"/>
+<ellipse cx="391" cy="607" rx="32" ry="15" transform="rotate(-18 391 607)"/>
+<ellipse cx="250" cy="535" rx="28" ry="14" transform="rotate(40 250 535)"/>
+<ellipse cx="364" cy="536" rx="28" ry="14" transform="rotate(-35 364 536)"/>
+</g>
+<g fill="#8fba75"><circle cx="440" cy="632" r="10"/><circle cx="462" cy="651" r="10"/><circle cx="483" cy="629" r="10"/></g>
+<text x="78" y="746" class="prompt">Notice: variety, growth and dependence on soil and water.</text>
+
+<!-- Sea -->
+<rect x="622" y="475" width="530" height="300" rx="20" class="panel"/>
+<text x="652" y="514" class="label">4. Sea and living creatures</text>
+<rect x="652" y="535" width="470" height="165" rx="12" fill="url(#sea)"/>
+<path d="M652 571 Q700 552 752 571 T852 571 T952 571 T1122 571" fill="none" stroke="#d8eeee" stroke-width="5"/>
+<path d="M652 620 Q700 601 752 620 T852 620 T952 620 T1122 620" fill="none" stroke="#d8eeee" stroke-width="4" opacity=".8"/>
+<g fill="#f4d38e" stroke="#244e5b" stroke-width="2">
+<path d="M760 654 Q791 629 824 654 Q791 680 760 654Z"/><path d="M760 654 l-20 -16 v32Z"/>
+<path d="M932 596 Q958 576 984 596 Q958 618 932 596Z"/><path d="M932 596 l-17 -14 v28Z"/>
+</g>
+<g fill="#d8e6bf"><path d="M1035 696 q-12 -35 8 -52 q20 17 8 52Z"/><path d="M1060 696 q-8 -23 8 -35 q15 12 7 35Z"/></g>
+<text x="652" y="746" class="prompt">Notice: habitats and life; observe without disturbing them.</text>
+<text x="600" y="838" class="sub" text-anchor="middle">Illustrative learning visual · not to scale · Qur'anic references require contextual study</text>
+</svg>

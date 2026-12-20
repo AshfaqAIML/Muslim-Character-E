@@ -43,7 +43,9 @@ Two important terms in Sunni legal theory are **Ijma** and **Qiyas**. They descr
 
 Neither term means that people may invent religious rules by preference or by taking a vote. Both belong to a disciplined scholarly method.
 
-## What does Usul al-Fiqh do?
+## Topic 01 — The sources of derivation
+
+### What does Usul al-Fiqh do?
 
 **Usul al-Fiqh** is the study of principles and methods used to understand legal evidence and derive practical rulings. It helps qualified scholars ask questions such as:
 
@@ -62,7 +64,7 @@ The Qur'an and Sunnah are foundational revealed guidance. Ijma and Qiyas are rec
 
 Different legal theorists classify sources and methods in different ways. The diagram in this chapter is therefore a learning map, not an exhaustive list or a universal ranking of every source.
 
-## Ijma: what is consensus?
+### Ijma: what is consensus?
 
 In ordinary language, **Ijma** can mean agreement or coming together upon something.
 
@@ -116,7 +118,7 @@ Therefore, describe a contemporary decision according to the evidence available.
 
 A claim that a matter has reached Ijma is a serious scholarly claim. Learners should not announce it after seeing a sentence in a website, video or textbook. They should ask a qualified teacher for the source and its explanation.
 
-## Qiyas: what is analogy?
+### Qiyas: what is analogy?
 
 In ordinary language, **Qiyas** relates to measuring, comparing or assessing one thing against another.
 
@@ -128,7 +130,9 @@ In simple language:
 
 Qiyas is not a casual comparison. Two things looking similar to an ordinary observer is not enough. The original ruling, the effective cause and the facts of the new case must be examined under recognised legal principles. The schools of Fiqh may differ in some details concerning the use, limits and conditions of analogy.
 
-## The four elements of Qiyas
+## Topic 02 — Qiyas worked simply
+
+### The four elements of Qiyas
 
 The basic model has four elements:
 
@@ -141,7 +145,7 @@ The basic model has four elements:
 
 A learner should not choose the cause merely because it looks obvious. The effective cause must be legally relevant and supported through proper scholarly analysis. A qualified jurist must also examine whether the cause is actually present in the new case and whether another text, condition or exception affects the question.
 
-## A classroom illustration: an intoxicating drink
+### A classroom illustration: an intoxicating drink
 
 This is a **learning illustration of the four labels**, not a fatwa about a real drink and not a claim that the ruling on intoxicants is established only through Qiyas. Prophetic texts directly address intoxicants, and a real legal study must examine all directly relevant texts first.
 
@@ -156,7 +160,7 @@ The teaching point is not that a student may decide the status of a drink. The p
 
 **Important qualification:** Because direct Prophetic texts address intoxicants, a real legal answer must first examine those texts and their application. A teacher must not present this worksheet as proof that every ruling about a new drink is reached only through analogy.
 
-## A step-by-step learning model
+### A step-by-step learning model
 
 A qualified jurist's actual work can be much more complex than this classroom outline, but the steps help learners understand the structure:
 
@@ -172,7 +176,9 @@ A qualified jurist's actual work can be much more complex than this classroom ou
 
 **Leave the legal conclusion to qualified scholarship.** A person qualified to undertake Ijtihad examines the full evidence and principles before reaching a ruling.
 
-## Qiyas and personal guessing are not the same
+## Topic 03 — Why method matters
+
+### Qiyas and personal guessing are not the same
 
 | Qiyas under legal method | Personal guessing |
 |---|---|
@@ -184,19 +190,19 @@ A qualified jurist's actual work can be much more complex than this classroom ou
 
 Qiyas therefore does not mean that every Muslim can use personal reasoning to create a new religious ruling. It is a specialist method undertaken by qualified scholars.
 
-## Can Qiyas override a clear text?
+### Can Qiyas override a clear text?
 
 No. Qiyas is not used to contradict a clear and applicable text from the Qur'an or Sunnah. If direct evidence addresses the new case, the evidence must be examined. Analogy is not a way to escape revelation or to invent an independent rule.
 
 Not every question is suitable for analogy in the same way. Some matters have details established through direct texts or prescribed forms of worship. The conditions for using Qiyas in different areas are technical and should be studied with qualified teachers.
 
-## A note on Istihsan in Hanafi legal reasoning
+### A note on Istihsan in Hanafi legal reasoning
 
 Chapter 09 introduced **Istihsan** as a technical term in Hanafi legal theory. It is useful to remember that it is not personal liking or a shortcut to the easiest answer.
 
 In introductory terms, some forms of Istihsan involve preferring a stronger recognised legal basis over an apparent or initial analogy in a particular case. Its technical definitions and forms require specialist study in Hanafi Usul al-Fiqh. This chapter does not attempt to list or settle those forms.
 
-## Ijma and Qiyas: a comparison
+### Ijma and Qiyas: a comparison
 
 | Question | Ijma | Qiyas |
 |---|---|---|
@@ -207,7 +213,7 @@ In introductory terms, some forms of Istihsan involve preferring a stronger reco
 
 They are different concepts and cannot be used as substitutes for one another.
 
-## Why method matters when new questions arise
+### Why method matters when new questions arise
 
 Science, medicine, trade, technology and social life continually present questions in new forms. It does not follow that every new question must be solved through Qiyas. Qualified scholars first establish the facts and examine the available evidence.
 

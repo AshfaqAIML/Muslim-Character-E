@@ -11,7 +11,7 @@
 
 > **Editorial and source note:** This is an English educational adaptation of the Urdu-first master Chapter 07 and the controlling English outline. It is not a word-for-word translation. No Arabic Qur'anic or Hadith text, and no unapproved published translation, is reproduced. Explanations are original teaching summaries, not scripture or verbatim translation. The preliminary source register distinguishes master-checked locators from additional teaching-example locators. Printed-source collation, approved translation attribution and qualified scholarly review remain outstanding.
 
-> **Scope note:** This chapter introduces Fiqh as disciplined scholarly understanding of practical Shariah rulings. It is not a complete Usul al-Fiqh textbook, a guide to issuing fatwas or a substitute for A08 — Hanafi Fiqh. Ijma and Qiyas are named only at an introductory level; their fuller treatment belongs in Chapter 10. The four Sunni legal schools and the disciplined following of a madhhab are developed in Chapter 08.
+> **Scope note:** This chapter introduces Fiqh as disciplined scholarly understanding of practical Shariah rulings. It is not a complete Usul al-Fiqh textbook, a guide to issuing fatwas or a substitute for A08 — Hanafi Fiqh. It does not authorise a learner to issue a ruling, judge another person's conduct or enforce religious rules against anyone. Ijma and Qiyas are named only at an introductory level; their fuller treatment belongs in Chapter 10. The four Sunni legal schools and the disciplined following of a madhhab are developed in Chapter 08.
 
 > **Teaching care note:** Do not ask learners to decide the legal status of another person's actions, judge someone's faith or intention, or issue rulings for their families. The ten-card sorting activity is a simplified learning exercise with assumed facts; it is not a method for deriving a real ruling. Specific cases require qualified scholars who understand the evidence, school, circumstances and relevant facts.
 
@@ -58,7 +58,7 @@ Fiqh is not merely a person's preference, guess or internet search. A reliable j
 
 At the same time, a detailed Fiqh conclusion is not itself revelation. Revelation is the foundational guidance; Fiqh is the human scholarly effort to understand practical rulings through recognised methods. This is why some juristic questions have more than one recognised scholarly conclusion.
 
-## Shariah, Fiqh and Usul al-Fiqh
+## Shariah and Fiqh compared: the role of Usul al-Fiqh
 
 Chapter 06 introduced Shariah as Allah's revealed guidance and the way of life shaped by it. This chapter develops the distinction between three connected terms.
 
@@ -84,7 +84,7 @@ Fiqh is the disciplined scholarly understanding of practical Shariah rulings thr
 
 Fiqh should not be placed on the same level as revelation, but it should not be dismissed as arbitrary personal opinion. It is a structured human discipline grounded in evidence and scholarly tradition.
 
-## The foundations of legal understanding
+## From revelation to understanding
 
 In Sunni legal studies, the Qur'an and Sunnah occupy foundational positions. Ijma and Qiyas are also important topics in Sunni legal theory. Their definitions, conditions, scope and order of use require detailed study; this chapter gives only a map.
 
@@ -157,7 +157,11 @@ Respectful discussion is important. A student should not use a disagreement to i
 
 Chapter 08 explains the historical and scholarly background of the recognised Sunni legal schools and why qualified legal traditions are followed.
 
-## Five broad categories of legal rulings
+## The world of Fiqh
+
+The following sections introduce the broad categories of rulings, the main areas of Fiqh and the different scholarly roles involved. They are a map of the discipline, not a qualification to issue rulings.
+
+### Five broad categories of legal rulings
 
 Fiqh uses technical vocabulary to describe how an action is viewed in Islamic law. A widely used introductory map names five broad categories:
 
@@ -184,7 +188,7 @@ Other Sunni schools commonly use Fard and Wajib as synonyms for an obligation in
 
 Hanafi scholars also distinguish between **Makruh Tahrimi** and **Makruh Tanzihi**. This is one reason why translating every technical term into one simple English word can lose important detail. No one should classify a specific action from this introductory chart alone.
 
-## Worship and transactions: two broad areas of Fiqh
+### Worship and transactions: two broad areas of Fiqh
 
 Fiqh addresses many practical parts of life. Two broad areas are:
 
@@ -200,7 +204,7 @@ This includes buying and selling, loans, contracts, property, trusts, family mat
 
 The examples in this chapter are introductory. A real contract, financial product, family dispute or legal question may require facts and specialist guidance not available in a classroom exercise.
 
-## Who studies, derives and communicates Fiqh?
+### Who studies, derives and communicates Fiqh?
 
 Different people have different levels of knowledge and responsibility. These introductory terms help explain why a learner should recognise their limits.
 

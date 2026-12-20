@@ -16,11 +16,11 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 ## English-edition production
 
-**Chapters 01–11 initial packages committed**
+**Chapters 01–12 initial packages committed**
 
-**Status: In progress — 11 of 13 initial English editorial packages (84.6%).**
+**Status: In progress — 12 of 13 initial English editorial packages (92.3%).**
 
-Chapters 01–11 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All eleven are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
+Chapters 01–12 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All twelve are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
 
 ## Course structure
 
@@ -30,8 +30,8 @@ The master project currently organises the thirteen chapters into three proposed
 |---|---|---:|---|
 | I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–04 initial English packages created |
 | II | Prophets, communities, ethics and society | 05–08 | Chapters 05–08 initial English packages created |
-| III | Thematic Tafsir and contemporary application | 09–13 | Chapters 09–11 initial English packages created; Chapters 12–13 not started |
-| **Total** | | **13** | **11 / 13 initial English packages (84.6%)** |
+| III | Thematic Tafsir and contemporary application | 09–13 | Chapters 09–12 initial English packages created; Chapter 13 not started |
+| **Total** | | **13** | **12 / 13 initial English packages (92.3%)** |
 
 **Curriculum note:** The volume allocation is an editorial proposal in the master architecture and remains subject to curriculum-owner ratification. The official chapter titles and numbering remain controlled by the Master Curriculum Catalogue.
 
@@ -50,7 +50,8 @@ The master project currently organises the thirteen chapters into three proposed
 | 09 | Qur'anic Guidance on Prophets and Human History | [Manuscript](books/VOLUME-03/chapters/CHAPTER-09-QURANIC-GUIDANCE-ON-PROPHETS-AND-HUMAN-HISTORY.md) · [Answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Prophetic study pattern](books/VOLUME-03/chapters/visuals/CHAPTER-09-PROPHETIC-STUDY-PATTERN.svg) · [Prophets named in the Qur'an](books/VOLUME-03/chapters/visuals/CHAPTER-09-PROPHETS-NAMED-IN-QURAN-STUDY-MAP.svg) — initial English editorial package; review pending |
 | 10 | Justice, Mercy and Human Dignity | [Manuscript](books/VOLUME-03/chapters/CHAPTER-10-JUSTICE-MERCY-AND-HUMAN-DIGNITY.md) · [Answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md) · [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md) · [Justice texts reference card](books/VOLUME-03/chapters/visuals/CHAPTER-10-JUSTICE-TEXTS-REFERENCE-CARD.svg) · [Justice and mercy diagram](books/VOLUME-03/chapters/visuals/CHAPTER-10-JUSTICE-MERCY-BALANCE-DIAGRAM.svg) — initial English editorial package; review pending |
 | 11 | Knowledge, Reflection and Reason | [Manuscript](books/VOLUME-03/chapters/CHAPTER-11-KNOWLEDGE-REFLECTION-AND-REASON.md) · [Answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md) · [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md) · [Reflection verses card set](books/VOLUME-03/chapters/visuals/CHAPTER-11-REFLECTION-VERSES-CARD-SET.svg) · [Qur'anic questioning method](books/VOLUME-03/chapters/visuals/CHAPTER-11-QURANIC-QUESTIONING-METHOD.svg) — initial English editorial package; review pending |
-| 12–13 | Volume III — Thematic Tafsir and contemporary application | Not started |
+| 12 | Accountability, Hope and the Hereafter | [Manuscript](books/VOLUME-03/chapters/CHAPTER-12-ACCOUNTABILITY-HOPE-AND-THE-HEREAFTER.md) · [Answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-12-ANSWER-KEY.md) · [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-12-SOURCE-REGISTER.md) · [Hereafter terms glossary](books/VOLUME-03/chapters/visuals/CHAPTER-12-HEREAFTER-TERMS-GLOSSARY.svg) · [Fear and hope balance](books/VOLUME-03/chapters/visuals/CHAPTER-12-FEAR-HOPE-BALANCE.svg) — initial English editorial package; review pending |
+| 13 | Building a Qur'an-Centred Life | Not started |
 
 ## Chapter and volume indexes
 
@@ -82,6 +83,14 @@ Chapter 07 is an initial English editorial adaptation of the Urdu-first master m
 The ten ethical groups are explicitly identified as an editorial teaching arrangement, not a canonical numbered list. The groups cover Tawhid; parents; relatives and people in need; financial moderation; children's right to life; chastity; sanctity of life and justice; orphan property and commitments; honest trade; and knowledge ethics and humility. The chapter gives safeguards against private violence or punishment under verse 17:33, does not decide contemporary medical or reproductive questions from 17:31, keeps detailed Zakat, guardianship, Qisas and commercial rulings for qualified Hanafi Fiqh review, and labels digital verification as a contemporary application of 17:36.
 
 The preliminary source register has eleven Qur'anic locator entries and four Tafsir reading leads: Ibn Kathir, Khazain al-'Irfan, al-Qurtubi (opening verse only) and Sayyid Qutb (thematic comparison). **No individual Hadith is used or quoted**; the master deliberately leaves the detailed Isra' and Mi'raj reports unretold until a report-level collation is made. The two original non-depictive SVGs show the ten ethical teaching groups and a context schematic identifying the two locations named in 17:1 without asserting a measured route or portraying the Prophet ﷺ or the unseen. No source is marked VERIFIED; printed collation and specialist Tafsir, Hanafi Fiqh and educational review remain pending.
+
+## Chapter 12 package and review note
+
+Chapter 12 is an initial English editorial adaptation of the Urdu-first master manuscript, separate teacher answer key, outline, source register and two visual plans. It follows the three official topics: the certainty of accounting; the balance of hope; and living towards the Meeting. It covers the Qur'anic vocabulary of Akhirah, Qiyamah, Ba'th, Hashr, Hisab, Mizan, the record of deeds and Barzakh; the record and testimony (17:13–14; 18:49; 41:20–21); small deeds and the Mizan (99:7–8; 21:47; 4:40; 101:6–11; 7:8–9); mercy, repentance and reward (39:53–55; 15:49–50; 66:8; 3:135; 2:261); and remembrance of death and self-review (3:185; 29:57; 23:99–100; 59:18).
+
+The preliminary register records eighteen Qur'anic locator entries and one Hadith qudsi theme with two report locators: Sahih al-Bukhari 3194 and Sahih Muslim 2751a. The manuscript paraphrases the report's meaning and does not reproduce its wording. Online report numbering and locators are recorded; printed-edition comparison remains pending. The manuscript preserves the context of 39:53–55, does not detach hope from repentance and accountability, does not invent details about the unseen Mizan or testimony, and does not pronounce on any individual's final fate. The Fiqh details of people's rights and restitution remain case-specific and require qualified Hanafi review. The contemporary case study concerns a learner postponing responsibilities and misunderstanding fear and hope.
+
+The two original, non-depictive SVGs are an eight-term Hereafter glossary and a conceptual fear/hope diagram. Both include accessible title and description metadata and explicitly avoid depicting unseen realities or the Mizan. The teacher key contains twelve MCQs, seven short-answer questions, a three-warning/three-promise activity, a contemporary case study and a 20-mark rubric. No source is marked VERIFIED. Printed Mushaf, Kanz-ul-Iman, Tafsir and Hadith-edition collation, and qualified Aqidah, Tafsir, Hadith, Hanafi Fiqh, educational, English-language and accessibility review remain pending.
 
 ## Chapter 11 package and review note
 

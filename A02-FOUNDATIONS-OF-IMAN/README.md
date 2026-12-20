@@ -15,7 +15,7 @@ A01 owns the devotional and introductory treatment of knowing Allah, Tawheed, se
 
 ## English-edition production
 
-<badge>In progress — 1 / 12 chapters</badge>
+**Status: In progress — 1 / 12 chapters.**
 
 Chapter 01 has an initial English editorial package: manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 02–12 do not yet have English chapter packages.
 

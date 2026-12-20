@@ -5,9 +5,9 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 11–19 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–04 of 12 have initial English editorial packages. All human review gates remain open.
+**Status:** In progress — Chapters 01–05 of 12 have initial English editorial packages. All human review gates remain open.
 
-**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–04 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
+**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–05 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
 
 ## Chapter index
 
@@ -17,7 +17,7 @@
 | 02 | The Meaning of Islam | [Manuscript](CHAPTER-02-THE-MEANING-OF-ISLAM.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Five pillars structure](visuals/CHAPTER-02-FIVE-PILLARS-STRUCTURE.svg) · [Pillars and life rhythms](visuals/CHAPTER-02-PILLARS-RHYTHM-CALENDAR.svg) | Initial English editorial package; all review gates open |
 | 03 | The Meaning of Iman | [Manuscript](CHAPTER-03-THE-MEANING-OF-IMAN.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Islam and Iman](visuals/CHAPTER-03-ISLAM-IMAN-VENN.svg) · [Six articles of Iman](visuals/CHAPTER-03-SIX-ARTICLES-IMAN.svg) | Initial English editorial package; all review gates open |
 | 04 | The Meaning of Ihsan | [Manuscript](CHAPTER-04-THE-MEANING-OF-IHSAN.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Three dimensions](visuals/CHAPTER-04-THREE-DIMENSIONS-ISLAM-IMAN-IHSAN.svg) · [Ihsan in daily life](visuals/CHAPTER-04-IHSAN-IN-DAILY-LIFE.svg) | Initial English editorial package; all review gates open |
-| 05 | The Five Pillars of Islam | — | — | — | — | Not started |
+| 05 | The Five Pillars of Islam | [Manuscript](CHAPTER-05-THE-FIVE-PILLARS-OF-ISLAM.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Pillar-to-faculty map](visuals/CHAPTER-05-PILLAR-TO-FACULTY-MAP.svg) · [Muslim year calendar](visuals/CHAPTER-05-MUSLIM-YEAR-CALENDAR.svg) | Initial English editorial package; all review gates open |
 | 06 | Shariah: Divine Guidance for Human Life | — | — | — | — | Not started |
 | 07 | Fiqh: Understanding and Applying Islamic Rulings | — | — | — | — | Not started |
 | 08 | Why Do Sunni Muslims Follow Madhhabs? | — | — | — | — | Not started |
@@ -67,6 +67,12 @@ The five Chapter 04 files are initial English editorial resources. They preserve
 
 The preliminary source register records three Qur'anic and three Hadith locators checked in the Urdu-first master source plan. It preserves the exact context and limitations of Sahih Muslim 8a, Sahih al-Bukhari 1 and Sahih Muslim 1955a. Online locator checks do not establish printed-source collation, approved translations, complete Tafsir review or scholarly sign-off. Both SVGs are original and non-depictive, with title and description accessibility metadata.
 
+## Chapter 05 package and review note
+
+The five Chapter 05 files are initial English editorial resources. They preserve the outline's three topics: the pillars as an integrated system; the learning purpose of each pillar; and the rhythm of the Muslim year. The manuscript maps the heart, body, time and wealth across the five pillars, noting that these faculties overlap. It preserves the narrated order variation between Sahih al-Bukhari 8 and Sahih Muslim 16a; clearly distinguishes Jumu'ah from the five pillars; and defers Zakat calculations, fasting concessions, prayer conditions and Hajj ability to qualified Fiqh study. The two original, non-depictive SVGs show the pillar-to-faculty map and the daily, weekly, annual and lifelong rhythms of Muslim life.
+
+The preliminary source register records five Qur'anic and two Hadith locators checked in the Urdu-first master source plan. It preserves the full context of fasting concessions, the ability condition for Hajj and the order variation between the Hadith reports. Online checks do not establish printed-source collation, approved translations, complete Tafsir review, Hanafi Fiqh approval or scholarly sign-off. Both SVGs include title and description accessibility metadata.
+
 ## Production state
 
 | Deliverable | Current status |
@@ -84,7 +90,11 @@ The preliminary source register records three Qur'anic and three Hadith locators
 | Chapter 04 teacher answer key | Initial teacher resource — educational review pending |
 | Chapter 04 source register | Preliminary locator register — printed-source and scholarly review pending |
 | Chapter 04 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 05–12 | Not started in the English edition |
+| Chapter 05 manuscript | Initial English editorial draft — scholarly and editorial review pending |
+| Chapter 05 teacher answer key | Initial teacher resource — educational review pending |
+| Chapter 05 source register | Preliminary locator register — printed-source and Fiqh review pending |
+| Chapter 05 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 06–12 | Not started in the English edition |
 | Printed-source collation | Pending selection of Mushaf, Kanz-ul-Iman and Hadith editions |
 | Qualified scholarly review | Not recorded |
 | Educational, English-language and safeguarding review | Not recorded |

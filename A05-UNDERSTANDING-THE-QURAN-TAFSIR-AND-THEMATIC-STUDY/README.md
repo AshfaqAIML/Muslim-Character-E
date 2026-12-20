@@ -16,11 +16,11 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 ## English-edition production
 
-**Chapters 01–04 initial packages committed**
+**Chapters 01–05 initial packages committed**
 
-**Status: In progress — 4 of 13 initial English editorial packages (30.8%).**
+**Status: In progress — 5 of 13 initial English editorial packages (38.5%).**
 
-Chapters 01–04 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All four are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
+Chapters 01–05 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All five are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
 
 ## Course structure
 
@@ -29,7 +29,7 @@ The master project currently organises the thirteen chapters into three proposed
 | Volume | Working theme | Chapters | English-edition status |
 |---|---|---:|---|
 | I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–04 initial English packages created |
-| II | Prophets, communities, ethics and society | 05–08 | Not started |
+| II | Prophets, communities, ethics and society | 05–08 | Chapter 05 initial English package created; Chapters 06–08 not started |
 | III | Thematic Tafsir and contemporary application | 09–13 | Not started |
 | **Total** | | **13** | **4 / 13 initial English packages (30.8%)** |
 
@@ -43,12 +43,14 @@ The master project currently organises the thirteen chapters into three proposed
 | 02 | Surah al-Fatihah: The Foundation of Guidance | [Manuscript](books/VOLUME-01/chapters/CHAPTER-02-SURAH-AL-FATIHAH-FOUNDATION-OF-GUIDANCE.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Structure diagram](books/VOLUME-01/chapters/visuals/CHAPTER-02-AL-FATIHAH-STRUCTURE.svg) · [Seven-verse meaning card](books/VOLUME-01/chapters/visuals/CHAPTER-02-AL-FATIHAH-SEVEN-VERSE-MEANING-CARD.svg) — initial English editorial package; review pending |
 | 03 | Surah al-Ikhlas: The Oneness of Allah | [Manuscript](books/VOLUME-01/chapters/CHAPTER-03-SURAH-AL-IKHLAS-ONENESS-OF-ALLAH.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Tawheed concept diagram](books/VOLUME-01/chapters/visuals/CHAPTER-03-TAWHEED-CONCEPT-DIAGRAM.svg) · [One-third Hadith explainer](books/VOLUME-01/chapters/visuals/CHAPTER-03-ONE-THIRD-HADITH-EXPLAINER.svg) — initial English editorial package; review pending |
 | 04 | Surah al-Asr: Time, Faith and Human Success | [Manuscript](books/VOLUME-01/chapters/CHAPTER-04-SURAH-AL-ASR-TIME-FAITH-AND-HUMAN-SUCCESS.md) · [Answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-04-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md) · [Four pillars diagram](books/VOLUME-01/chapters/visuals/CHAPTER-04-FOUR-PILLARS-OF-SUCCESS.svg) · [Weekly time audit worksheet](books/VOLUME-01/chapters/visuals/CHAPTER-04-WEEKLY-TIME-AUDIT-WORKSHEET.svg) — initial English editorial package; review pending |
-| 05–08 | Volume II — Prophets, communities, ethics and society | Not started |
+| 05 | Surah al-Hujurat: Society, Manners and Brotherhood | [Manuscript](books/VOLUME-02/chapters/CHAPTER-05-SURAH-AL-HUJURAT-SOCIETY-MANNERS-AND-BROTHERHOOD.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md) · [Social ethics code](books/VOLUME-02/chapters/visuals/CHAPTER-05-SOCIAL-ETHICS-CODE.svg) · [News verification workflow](books/VOLUME-02/chapters/visuals/CHAPTER-05-VERIFY-NEWS-FLOWCHART.svg) — initial English editorial package; review pending |
+| 06–08 | Volume II — Prophets, communities, ethics and society | Not started |
 | 09–13 | Volume III — Thematic Tafsir and contemporary application | Not started |
 
 ## Chapter and volume indexes
 
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
+- [Volume II chapter index](books/VOLUME-02/chapters/README.md)
 - [Master A05 course architecture](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/COURSE-ARCHITECTURE_v1.0.md)
 - [Master A05 course outline](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/chapters_outline.md)
 - [Master A05 completion status](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/A05-COMPLETION-STATUS_v1.0.md)
@@ -58,6 +60,12 @@ The master project currently organises the thirteen chapters into three proposed
 The working frame documented in the master project is Sunni, with a Hanafi framework and the project's South Asian Ahl-e-Sunnat/Barelvi scholarly heritage included where relevant. Formal scholarly-advisory ratification remains pending. The course does not present a single author or commentary as the sole representative of the entire Sunni scholarly tradition.
 
 The Urdu-first master project has first editorial drafts for all thirteen A05 chapters, each with a separate teacher answer key and source register. These drafts remain under source collation and specialist review. The English edition will use the relevant master manuscript and supporting records as its content controls while preserving the distinction between adaptation and approved translation.
+
+## Chapter 05 package and review note
+
+Chapter 05 is an initial English editorial adaptation of the Urdu-first master manuscript, teacher key, outline and source register. It follows the three official topics: etiquette with the Prophet ﷺ and revelation; brotherhood ethics; and true nobility. It covers verses 49:1–13, including the special status of Prophetic etiquette, verification of reports, reconciliation with justice, harmful speech, privacy, human diversity and *taqwa*. The manuscript distinguishes the Prophet's ﷺ unique rank from ordinary respect for teachers, and does not equate unfamiliar sources with automatically unreliable people. It rejects private vigilantism under verse 49:9 and keeps specific Fiqh exceptions to disclosure under verse 49:12 within specialist review.
+
+The preliminary source register records nine Qur'anic locator entries across 49:1–13 and six Hadith locators: Bukhari 6018, 6064 and 2691; Muslim 2589, 2564a and 2564c. It includes Ibn Kathir online commentary locators and further classical / South Asian Tafsir reading leads. The two original non-depictive SVGs present a five-part social ethics code and a report-verification workflow. Both include accessible title and description metadata. No Qur'anic Arabic or published translation is reproduced. No source is marked VERIFIED; printed collation and qualified Tafsir, Hadith and Hanafi Fiqh review remain pending.
 
 ## Chapter 04 package and review note
 
@@ -79,7 +87,7 @@ The preliminary register records three Qur'anic locators (1:1–7, 15:87 and 4:6
 
 ## Review and publication gates
 
-The following remain open for Chapters 01–04 and across the English edition:
+The following remain open for Chapters 01–05 and across the English edition:
 
 - selected printed Mushaf and translation edition;
 - exact printed editions and page references for Tafsir works;

@@ -145,7 +145,9 @@ A coherent Madhhab or a reliable qualified teacher can provide several benefits.
 
 These are benefits of organised scholarship; they do not mean that every individual associated with a school is infallible or that every scholar in a school gives the same answer on every issue.
 
-## What is Taqlid?
+## Following a Madhhab today
+
+### What is Taqlid?
 
 **Taqlid** is a technical term used in discussions of legal authority and following qualified scholarship. As an introductory explanation, it refers to a person who does not have the qualifications to derive a ruling independently relying on the guidance of a qualified scholar or a recognised legal tradition.
 
@@ -163,7 +165,7 @@ It is useful to distinguish responsible scholarly following from blind partisans
 
 The meaning, limits and legal implications of Taqlid have been discussed by scholars in different ways and across different historical periods. This chapter gives a limited educational introduction, not a final ruling on every debate about Taqlid, Ijtihad or commitment to one school.
 
-## Does following a Madhhab mean leaving the Qur'an and Sunnah?
+### Does following a Madhhab mean leaving the Qur'an and Sunnah?
 
 No. The purpose of following a recognised scholarly tradition is not to abandon the Qur'an and Sunnah. It is to learn how qualified scholars understand their evidence and apply it to practical questions.
 
@@ -173,7 +175,7 @@ A short quotation cannot establish what every jurist knew, considered or conclud
 
 Respect for an Imam does not mean treating that Imam as infallible. Respect means learning the tradition accurately, recognising its contributions and speaking about scholarly differences with fairness.
 
-## Must every Sunni Muslim follow one particular school in exactly the same way?
+### Must every Sunni Muslim follow one particular school in exactly the same way?
 
 This question includes technical legal discussions that are beyond this introductory chapter. Traditional Sunni teaching commonly advises ordinary learners to study through a recognised school or reliable qualified scholars, rather than selecting isolated opinions according to convenience without understanding their evidence or conditions.
 
@@ -181,7 +183,7 @@ However, this chapter does not issue a universal personal ruling about every per
 
 Questions about changing a school, combining rulings from different schools in one act, following a concession or acting on a particular juristic opinion should be discussed with a qualified Mufti who understands the person's actual circumstances. Choosing whichever answer seems easiest without considering its conditions is not a sound substitute for learning.
 
-## Why does this course use a Hanafi teaching framework?
+### Why does this course use a Hanafi teaching framework?
 
 This course uses a Sunni orientation and adopts the Hanafi school as its primary teaching framework for Fiqh. The reasons are educational:
 
@@ -192,7 +194,7 @@ This course uses a Sunni orientation and adopts the Hanafi school as its primary
 
 This educational choice does not reject the Maliki, Shafi'i or Hanbali schools. Their scholarship and their followers must be treated with respect. The project's specific institutional religious framework has not yet received formal ratification from its scholarly advisory board.
 
-## The ethics of scholarly disagreement
+### The ethics of scholarly disagreement
 
 Learning about Madhhabs is not only about remembering names and historical facts. It should also develop intellectual honesty and good manners.
 

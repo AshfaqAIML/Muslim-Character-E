@@ -1,0 +1,47 @@
+# A02 — Volume I Chapter Index
+
+**Book:** *The Foundations of Iman: Aqeedah, Prophethood, Angels, Revelation and the Hereafter*  
+**Course:** A02 — The Foundations of Iman  
+**School:** School A — Foundations of Islam and Muslim Identity  
+**Volume:** I — complete single-volume core textbook  
+**Target learners:** 11–18 years · Foundation II–Intermediate  
+**Status:** Chapter 01 has an initial English editorial package. Chapters 02–12 have not yet been started in English. All human review gates remain open.
+
+**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. The English Chapter 01 is composed from the current Urdu-first first draft and course architecture as an educational adaptation; it does not reproduce religious texts or unapproved translations.
+
+## Chapter index
+
+| Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | English-edition status |
+|---:|---|---|---|---|---|---|
+| 01 | What Is Iman? | [Manuscript](CHAPTER-01-WHAT-IS-IMAN.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Six articles of Iman](visuals/CHAPTER-01-SIX-ARTICLES-OF-IMAN.svg) · [Iman / Islam / Ihsan](visuals/CHAPTER-01-IMAN-ISLAM-IHSAN-COMPARISON.svg) | Initial English editorial package; all review gates open |
+| 02 | Belief in Allah | — | — | — | — | Not yet started |
+| 03 | Belief in the Angels | — | — | — | — | Not yet started |
+| 04 | Belief in the Revealed Books | — | — | — | — | Not yet started |
+| 05 | Belief in the Prophets and Messengers | — | — | — | — | Not yet started |
+| 06 | Why Did Humanity Need Prophethood? | — | — | — | — | Not yet started |
+| 07 | The Finality of Prophethood | — | — | — | — | Not yet started |
+| 08 | Belief in the Last Day | — | — | — | — | Not yet started |
+| 09 | Death, Barzakh, Resurrection and Accountability | — | — | — | — | Not yet started |
+| 10 | Jannah and Jahannam | — | — | — | — | Not yet started |
+| 11 | Divine Decree and Human Responsibility | — | — | — | — | Not yet started |
+| 12 | Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | — | — | — | — | Not yet started |
+
+## Chapter 01 package and review note
+
+The five Chapter 01 files are initial English editorial resources. They preserve the master draft's learning objectives, six-article framework, Quranic and Hadith source locators, Iman/Islam/Ihsan introductory comparison, five learning activities, key terms, next-chapter preview and required chapter-end References and Further Reading section. Qur'anic and Hadith text is not quoted or translated. Qur'anic and Hadith online locators were checked in A02 Source Verification Batch 01; printed Mushaf, Kanz-ul-Iman and Hadith edition collation remain pending. The Hadith of Jibril entries preserve the separate Sahih Muslim 8a and Sahih al-Bukhari 50 references; Sahih Muslim 35a is kept distinct from the neighbouring 35b variant. The technical relation between Iman, confession and actions is not reduced to a simplistic formula; Chapter 12 owns detailed Sunni Aqeedah treatment. Both SVGs are original, non-depictive and have title/description accessibility metadata.
+
+## Production state
+
+| Item | State |
+|---|---|
+| Chapter 01 manuscript | Initial English editorial draft — pending scholarly review |
+| Chapter 01 answer key | Initial teacher resource — pending educational review |
+| Chapter 01 source register | Online locators checked in master Batch 01; printed-source checks pending |
+| Chapter 01 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 02–12 | Not yet started in the English edition |
+| Qur'an/Tafsir, Hadith and Aqeedah review | Not started |
+| Printed Mushaf, Kanz-ul-Iman and Hadith edition collation | Pending source selection and physical comparison |
+| Educational, language, accessibility and safeguarding review | Not started |
+| Publication | Not started |
+
+Nothing in this volume has been approved, certified or published by a qualified scholar. The master source-verification and edition-lock records remain authoritative.

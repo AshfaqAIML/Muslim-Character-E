@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+  <title id="title">The Six Articles of Iman</title>
+  <desc id="desc">An original educational diagram with six text cards arranged around a central Iman label: belief in Allah, angels, revealed Books, Messengers, the Last Day and Divine Decree. Each card includes a short learning prompt. The visual uses only abstract shapes and text and does not depict Allah, angels, Prophets or unseen realities.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f3ea"/><stop offset="1" stop-color="#e7eee8"/></linearGradient>
+    <style>
+      .title{font:700 44px Georgia,serif;fill:#183b35}.sub{font:20px Arial,sans-serif;fill:#52675e}
+      .cardtitle{font:700 23px Arial,sans-serif;fill:#183b35}.body{font:17px Arial,sans-serif;fill:#52645b}
+      .num{font:700 18px Arial,sans-serif;fill:#fff}.central{font:700 35px Georgia,serif;fill:#fff}
+      .line{stroke:#8ca999;stroke-width:4;stroke-linecap:round}.card{fill:#fffdf8;stroke:#b3c7ba;stroke-width:2}
+      .note{font:16px Arial,sans-serif;fill:#6b5a46}
+    </style>
+  </defs>
+  <rect width="1400" height="1000" rx="28" fill="url(#bg)"/>
+  <text x="700" y="76" text-anchor="middle" class="title">The Six Articles of Iman</text>
+  <text x="700" y="116" text-anchor="middle" class="sub">A foundational framework introduced by the Hadith of Jibril</text>
+
+  <g class="line" fill="none">
+    <path d="M700 475 L700 235"/>
+    <path d="M620 500 L365 300"/>
+    <path d="M780 500 L1035 300"/>
+    <path d="M620 540 L365 735"/>
+    <path d="M780 540 L1035 735"/>
+    <path d="M700 590 L700 810"/>
+  </g>
+
+  <circle cx="700" cy="510" r="110" fill="#285d4d" stroke="#a4bcae" stroke-width="8"/>
+  <text x="700" y="506" text-anchor="middle" class="central">IMAN</text>
+  <text x="700" y="545" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#e5f0e8">Foundational belief</text>
+
+  <g>
+    <rect x="70" y="175" width="420" height="145" rx="22" class="card"/>
+    <circle cx="112" cy="218" r="24" fill="#477d68"/><text x="112" y="224" text-anchor="middle" class="num">1</text>
+    <text x="151" y="224" class="cardtitle">Belief in Allah</text>
+    <text x="105" y="270" class="body">The One Lord and Creator,</text>
+    <text x="105" y="296" class="body">worthy of worship alone.</text>
+
+    <rect x="910" y="175" width="420" height="145" rx="22" class="card"/>
+    <circle cx="952" cy="218" r="24" fill="#477d68"/><text x="952" y="224" text-anchor="middle" class="num">2</text>
+    <text x="991" y="224" class="cardtitle">Belief in the Angels</text>
+    <text x="945" y="270" class="body">Created by Allah; their reality</text>
+    <text x="945" y="296" class="body">is known through revelation.</text>
+
+    <rect x="70" y="420" width="420" height="145" rx="22" class="card"/>
+    <circle cx="112" cy="463" r="24" fill="#66845a"/><text x="112" y="469" text-anchor="middle" class="num">3</text>
+    <text x="151" y="469" class="cardtitle">Belief in Revealed Books</text>
+    <text x="105" y="515" class="body">Allah sent guidance through</text>
+    <text x="105" y="541" class="body">His Messengers.</text>
+
+    <rect x="910" y="420" width="420" height="145" rx="22" class="card"/>
+    <circle cx="952" cy="463" r="24" fill="#66845a"/><text x="952" y="469" text-anchor="middle" class="num">4</text>
+    <text x="991" y="469" class="cardtitle">Belief in the Messengers</text>
+    <text x="945" y="515" class="body">Allah sent Prophets and</text>
+    <text x="945" y="541" class="body">Messengers to guide humanity.</text>
+
+    <rect x="70" y="665" width="420" height="145" rx="22" class="card"/>
+    <circle cx="112" cy="708" r="24" fill="#96754d"/><text x="112" y="714" text-anchor="middle" class="num">5</text>
+    <text x="151" y="714" class="cardtitle">Belief in the Last Day</text>
+    <text x="105" y="760" class="body">Resurrection and accountability</text>
+    <text x="105" y="786" class="body">before Allah.</text>
+
+    <rect x="910" y="665" width="420" height="145" rx="22" class="card"/>
+    <circle cx="952" cy="708" r="24" fill="#96754d"/><text x="952" y="714" text-anchor="middle" class="num">6</text>
+    <text x="991" y="714" class="cardtitle">Belief in Divine Decree</text>
+    <text x="945" y="760" class="body">Allah's knowledge and decree;</text>
+    <text x="945" y="786" class="body">human responsibility remains.</text>
+  </g>
+
+  <rect x="120" y="860" width="1160" height="78" rx="18" fill="#e0eae2" stroke="#adc2b3" stroke-width="2"/>
+  <text x="700" y="892" text-anchor="middle" class="note">The six articles are a learning framework. Each is studied in greater detail in later chapters.</text>
+  <text x="700" y="918" text-anchor="middle" class="note">Text-only educational map · no sacred personage or unseen being is depicted · not a complete creed manual.</text>
+</svg>

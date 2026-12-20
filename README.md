@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_of_10-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_1_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01: ten of ten initial editorial chapter packages exist (Chapters 01–10), pending scholarly review. The other 40 course manuscripts remain not started.
+English manuscript production is in progress for A01 and A02: A01 has ten of ten initial packages; A02 has one of twelve. All remain initial editorial drafts pending the required reviews. The other 39 course manuscripts remain not started.
 
 ---
 
@@ -61,7 +61,7 @@ English manuscript production is in progress for A01: ten of ten initial editori
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10), initial editorial drafts pending scholarly review** |
+| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapter 01 (1 / 12), initial editorial draft pending scholarly review** |
 | Reviews | No scholarly, educational, editorial or safeguarding review recorded |
 | Web platform | None in this repository — the master platform's multilingual phase is not started |
 | Urdu master production (snapshot) | 18 workspaces · 215 of 232 initial chapter packages · 20 December 2026 |
@@ -224,6 +224,12 @@ English chapter packages now exist for A01 Volume I, Chapters 01–10, each with
 chapter packages at the 20 December 2026 snapshot) is recorded per course in the
 [course status ledger](./progress-status/09-progress-tracking/course-status.md) — that
 is source material for future English work, not English progress.
+
+### English production — A02 in progress (1 of 12 initial packages)
+
+A02 — The Foundations of Iman now has its first English chapter package: Chapter 01, What Is Iman? The package includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. It is an educational adaptation from the existing Urdu-first A02 draft and course architecture; religious text is not quoted or machine-translated. Chapters 02–12 have not yet started in English. The A02 master records online locator checks for the Chapter 01 references, but printed Mushaf, Kanz-ul-Iman and Hadith edition collation, specialist Aqeedah review and all educational and publication gates remain pending.
+
+[Open the A02 English course index](./A02-FOUNDATIONS-OF-IMAN/README.md) · [Open the Chapter 01 index](./A02-FOUNDATIONS-OF-IMAN/books/VOLUME-01/chapters/README.md)
 
 ---
 

@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (tenth delivery) — A02 Volume I: English Chapter 01
+
+- Added the first English editorial package for **A02 — The Foundations of Iman, Chapter 01: What Is Iman?**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (six articles of Iman; introductory comparison of Iman, Islam and Ihsan).
+- Composed the English educational adaptation from the existing Urdu-first master manuscript and A02 course architecture. Preserved the six-article structure, learning objectives, classroom opening, five learning activities, terminology, preview of Chapter 02 and the required chapter-end References and Further Reading section.
+- **Source and doctrinal safeguards:** Qur'anic and Hadith wording and unapproved translations are not reproduced. The source register records the online locator checks from A02 master Batch 01 without claiming printed-edition collation or scholar approval. Sahih Muslim 8a's report context is described carefully; Sahih Muslim 35a is kept distinct from the neighbouring 35b variant. Technical questions about Iman, verbal confession and actions are not collapsed into a simplistic formula; Chapter 12 owns the fuller Sunni Aqeedah introduction.
+- Added the A02 course landing page and Volume I chapter index; updated the English progress dashboard, course status ledger, root README and changelog. A02 now has 1 of 12 initial English editorial packages. All scholarly, printed-source, educational, accessibility, language and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (ninth delivery) — A01 Volume I: English Chapter 10
 
 - Added the initial English editorial package for **A01 — Knowing Allah, Chapter 10: Living With Awareness of Allah**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (A01 ten-chapter course map; seven-day awareness plan).

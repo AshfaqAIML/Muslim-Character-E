@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Iman, Islam and Ihsan: an introductory comparison</title>
+  <desc id="desc">A three-column educational comparison. Iman focuses on foundational beliefs, Islam on submission expressed through taught acts and duties, and Ihsan on excellence in worship and conduct with awareness of Allah. A clear note below explains that this is a learning aid, not a rigid separation, because the terms can overlap according to context. The visual uses abstract cards and text only.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f3ea"/><stop offset="1" stop-color="#e7eee8"/></linearGradient>
+    <style>
+      .head{font:700 43px Georgia,serif;fill:#183b35}.sub{font:20px Arial,sans-serif;fill:#52675e}
+      .term{font:700 30px Georgia,serif;fill:#fff}.cap{font:700 18px Arial,sans-serif;fill:#183b35}
+      .body{font:18px Arial,sans-serif;fill:#52645b}.small{font:16px Arial,sans-serif;fill:#6b5a46}
+    </style>
+  </defs>
+  <rect width="1400" height="900" rx="28" fill="url(#bg)"/>
+  <text x="700" y="75" text-anchor="middle" class="head">Iman, Islam and Ihsan</text>
+  <text x="700" y="115" text-anchor="middle" class="sub">Three connected learning perspectives in the Hadith of Jibril</text>
+
+  <g>
+    <rect x="70" y="185" width="390" height="475" rx="24" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <path d="M70 209 Q70 185 94 185 H436 Q460 185 460 209 V295 H70 Z" fill="#285d4d"/>
+    <text x="265" y="254" text-anchor="middle" class="term">IMAN</text>
+    <text x="265" y="352" text-anchor="middle" class="cap">Focus: foundational belief</text>
+    <text x="115" y="410" class="body">• Belief in Allah</text>
+    <text x="115" y="452" class="body">• Angels</text>
+    <text x="115" y="494" class="body">• Revealed Books</text>
+    <text x="115" y="536" class="body">• Messengers</text>
+    <text x="115" y="578" class="body">• Last Day and Divine Decree</text>
+
+    <rect x="505" y="185" width="390" height="475" rx="24" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <path d="M505 209 Q505 185 529 185 H871 Q895 185 895 209 V295 H505 Z" fill="#5c7959"/>
+    <text x="700" y="254" text-anchor="middle" class="term">ISLAM</text>
+    <text x="700" y="352" text-anchor="middle" class="cap">Focus: submission and practice</text>
+    <text x="550" y="410" class="body">• Testimony of faith</text>
+    <text x="550" y="452" class="body">• Prayer</text>
+    <text x="550" y="494" class="body">• Zakah</text>
+    <text x="550" y="536" class="body">• Fasting</text>
+    <text x="550" y="578" class="body">• Hajj for those able</text>
+
+    <rect x="940" y="185" width="390" height="475" rx="24" fill="#fffdf8" stroke="#b3c7ba" stroke-width="2"/>
+    <path d="M940 209 Q940 185 964 185 H1306 Q1330 185 1330 209 V295 H940 Z" fill="#96754d"/>
+    <text x="1135" y="254" text-anchor="middle" class="term">IHSAN</text>
+    <text x="1135" y="352" text-anchor="middle" class="cap">Focus: excellence in worship</text>
+    <text x="985" y="410" class="body">• Attentive worship</text>
+    <text x="985" y="452" class="body">• Awareness of Allah</text>
+    <text x="985" y="494" class="body">• Good conduct</text>
+    <text x="985" y="536" class="body">• Sincerity and care</text>
+    <text x="985" y="578" class="body">• Responsibility towards others</text>
+  </g>
+
+  <rect x="90" y="710" width="1220" height="118" rx="22" fill="#e0eae2" stroke="#adc2b3" stroke-width="2"/>
+  <text x="700" y="755" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#183b35">A teaching distinction, not a rigid wall</text>
+  <text x="700" y="790" text-anchor="middle" class="small">The Hadith of Jibril asks about each term separately, but Qur'an and Hadith usage can overlap</text>
+  <text x="700" y="815" text-anchor="middle" class="small">according to context. Study the surrounding text and qualified scholarly explanation.</text>
+</svg>

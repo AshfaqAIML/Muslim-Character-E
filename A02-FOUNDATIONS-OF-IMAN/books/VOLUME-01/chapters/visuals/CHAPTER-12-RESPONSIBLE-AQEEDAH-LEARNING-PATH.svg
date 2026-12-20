@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
+  <title id="title">A responsible path for learning Aqeedah</title>
+  <desc id="desc">A text-only learning sequence from foundational Qur'an and Sunnah study, through age-appropriate explanations and understanding of terms, to checking original references, asking qualified teachers and practising fairness. The diagram contains no depictions of sacred persons or unseen realities.</desc>
+  <rect x="24" y="24" width="1052" height="602" rx="24" fill="#f7f8fa" stroke="#263445" stroke-width="3"/>
+  <text x="550" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#172436">A responsible path for learning Aqeedah</text>
+  <text x="550" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#48576a">From foundational study to careful discussion and good conduct</text>
+  <rect x="320" y="145" width="460" height="58" rx="14" fill="#eaf0f8" stroke="#45658c" stroke-width="2"/>
+  <text x="550" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#29466c">Study foundational Qur'an and Sunnah</text>
+  <path d="M550 205 V232" stroke="#34495e" stroke-width="4"/>
+  <path d="M539 221 L550 235 L561 221" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="320" y="244" width="460" height="58" rx="14" fill="#e9f2ec" stroke="#477657" stroke-width="2"/>
+  <text x="550" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#28563a">Use a clear, age-appropriate explanation</text>
+  <path d="M550 304 V331" stroke="#34495e" stroke-width="4"/>
+  <path d="M539 320 L550 334 L561 320" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="320" y="343" width="460" height="58" rx="14" fill="#f5eee2" stroke="#8b6c35" stroke-width="2"/>
+  <text x="550" y="379" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#5b4520">Understand the terms before using them</text>
+  <path d="M550 403 V430" stroke="#34495e" stroke-width="4"/>
+  <path d="M539 419 L550 433 L561 419" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="320" y="442" width="460" height="58" rx="14" fill="#f2eef9" stroke="#66568c" stroke-width="2"/>
+  <text x="550" y="478" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#493a6a">Check the original source and its context</text>
+  <path d="M550 502 V529" stroke="#34495e" stroke-width="4"/>
+  <path d="M539 518 L550 532 L561 518" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="155" y="540" width="790" height="54" rx="14" fill="#e8eef3" stroke="#526476" stroke-width="2"/>
+  <text x="550" y="573" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#263445">Ask qualified teachers · discuss fairly · practise good character</text>
+</svg>

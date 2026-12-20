@@ -15,11 +15,11 @@ A01 owns the devotional and introductory treatment of knowing Allah, Tawheed, se
 
 ## English-edition production
 
-**Status: In progress — 11 / 12 chapters.**
+**Status: Initial English package set complete — 12 / 12 chapters (100%); scholarly and publication review pending.**
 
-Chapters 01–11 have initial English editorial packages: each includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapter 12 does not yet have an English chapter package.
+Chapters 01–12 have initial English editorial packages: each includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. This completes the initial English package set, not the scholarly review or publication process.
 
-The English Chapter 01–11 manuscripts are educational adaptations composed from the existing Urdu-first master drafts and A02 course architecture. They are not word-for-word translations of religious texts. No Qur'anic or Hadith wording or unapproved translation is reproduced. The edition's open translation decision ED-03 and the master A02 printed-source lock remain unresolved.
+The English Chapter 01–12 manuscripts are educational adaptations composed from the existing Urdu-first master drafts and A02 course architecture. They are not word-for-word translations of religious texts. No Qur'anic or Hadith wording or unapproved translation is reproduced. The edition's open translation decision ED-03 and the master A02 printed-source lock remain unresolved.
 
 ## Chapter sequence
 
@@ -36,7 +36,7 @@ The English Chapter 01–11 manuscripts are educational adaptations composed fro
 | 09 | Death, Barzakh, Resurrection and Accountability | Initial editorial package — pending scholarly review |
 | 10 | Jannah and Jahannam | Initial editorial package — pending scholarly review |
 | 11 | Divine Decree and Human Responsibility | Initial editorial package — pending scholarly review |
-| 12 | Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | Not yet started |
+| 12 | Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | Initial editorial package — pending qualified scholarly review |
 
 ## Course and volume index
 
@@ -47,6 +47,6 @@ The English Chapter 01–11 manuscripts are educational adaptations composed fro
 
 ## Review and publication status
 
-Chapters 01–11 have preliminary source registers. Qur'anic and Hadith locators for Chapters 01–04 are recorded as LOCATOR-CHECKED in master Batch 01; Chapters 05–08 are recorded in Batch 02; Chapters 09–11 are recorded in Batch 03. Chapter 09 has eleven Qur'anic and two Hadith locators, Chapter 10 has ten Qur'anic and three Hadith locators, and Chapter 11 has six Qur'anic and three Hadith locators marked LOCATOR-CHECKED across Batches 01 and 03. Chapter 06 uses Qur'anic sources only and does not add a Hadith as primary proof. Chapter 07 has one Qur'anic and four Hadith locators, and Chapter 08 has eleven Qur'anic and four Hadith locators. This confirms online location and broad subject alignment only. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation, specialist Aqeedah review, Qur'an/Tafsir review, Hadith review, educational review, English language review, accessibility review and safeguarding review remain pending. No part of this course is described as scholar-approved or published.
+Chapters 01–12 have preliminary source registers. Qur'anic and Hadith locators for Chapters 01–04 are recorded as LOCATOR-CHECKED in master Batch 01; Chapters 05–08 are recorded in Batch 02; Chapters 09–12 are recorded in Batch 03. Chapter 09 has eleven Qur'anic and two Hadith locators, Chapter 10 has ten Qur'anic and three Hadith locators, Chapter 11 has six Qur'anic and three Hadith locators, and Chapter 12 has six Qur'anic and two Hadith locators marked LOCATOR-CHECKED across Batches 01 and 03. Chapter 12 also has five selected modern academic bibliography entries marked METADATA-CHECKED in Batch 03; this is not full-text review. Chapter 06 uses Qur'anic sources only and does not add a Hadith as primary proof. Chapter 07 has one Qur'anic and four Hadith locators, and Chapter 08 has eleven Qur'anic and four Hadith locators. These labels confirm online location and broad subject alignment or stated bibliography metadata only. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation, specialist Aqeedah and South Asian history review, Qur'an/Tafsir review, Hadith review, educational review, English language review, accessibility review and safeguarding review remain pending. No part of this course is described as scholar-approved or published.
 
 **Master snapshot mirrored:** `39a2421f2c8270e0e5df06ac2cd527acd044b91f` (20 December 2026). The Urdu-first master remains the controlling source if the repositories diverge.

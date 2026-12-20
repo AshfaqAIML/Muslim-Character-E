@@ -1,6 +1,6 @@
 # Course Status Ledger — English Edition
 
-**Snapshot basis:** master repository commit `3d668ed0`, 20 December 2026.
+**Snapshot basis:** master repository commit `a44a780480477e3757850af248b8b0ec460b117f`, 20 December 2026.
 **Urdu master package counts** were taken by direct file inspection of the master
 workspaces (chapter manuscript plus separate teacher answer key present); the master's
 central dashboard can lag workspace records — where they differ, workspace evidence
@@ -10,11 +10,12 @@ governs. Live master status:
 **English manuscript status: In progress for A01 and A02; not started for the other 39
 courses.** A01 Volume I has initial English editorial packages for Chapters 01–10
 (10 of 10), all pending scholarly review. A02 Volume I now has initial English
-editorial packages for Chapters 01–11 (11 of 12); Chapter 12 has not yet started in English.
+editorial packages for Chapters 01–12 (12 of 12); the initial English package set is complete, with all human review gates pending.
 A02 online reference locators are identified as LOCATOR-CHECKED in master Batches 01–03,
-but printed-source collation, translation checks and qualified review remain pending. Chapter 11's
-six Qur'anic and three Hadith locators are recorded across Batches 01 and 03; Chapters 10 and 09
-have thirteen locators each in Batch 03. All human review gates remain open.
+but printed-source collation, translation checks and qualified review remain pending. Chapter 12's
+six Qur'anic and two Hadith locators are recorded across Batches 01 and 03; five selected modern
+academic bibliography entries are METADATA-CHECKED in Batch 03. Full-text review and all human
+review gates remain open.
 The Urdu numbers below describe source material available for English work — not
 English progress.
 
@@ -23,7 +24,7 @@ English progress.
 | Course | Title | Outline baseline | Urdu master packages | English manuscripts |
 |---|---|---|---|---|
 | A01 | Knowing Allah | Committed | None — planned | **In progress — Ch 01–10 initial editorial packages (10 / 10)** |
-| A02 | Foundations of Iman | Committed | 12 / 12 — draft completed | **In progress — Ch 01–11 initial editorial packages (11 / 12)** |
+| A02 | Foundations of Iman | Committed | 12 / 12 — draft completed | **Initial English package set complete — Ch 01–12 (12 / 12); all review gates pending** |
 | A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | Not started |
 | A04 | The Quran: Revelation, Recitation and Sciences | Committed | None — planned | Not started |
 | A05 | Understanding the Quran: Tafsir and Thematic Study | Committed | 13 / 13 | Not started |

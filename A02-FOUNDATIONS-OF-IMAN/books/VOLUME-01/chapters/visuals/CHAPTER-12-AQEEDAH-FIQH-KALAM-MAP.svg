@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
+  <title id="title">Aqeedah, Fiqh and Kalam: three connected fields</title>
+  <desc id="desc">A text-only educational diagram distinguishing Aqeedah as foundational belief, Fiqh as practical religious rulings and Kalam as disciplined theological explanation. The three fields are related but are not interchangeable. A lower note distinguishes the Hanafi legal school from the Maturidi theological tradition.</desc>
+  <rect x="24" y="24" width="1052" height="602" rx="24" fill="#f7f8fa" stroke="#263445" stroke-width="3"/>
+  <text x="550" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#172436">Three connected fields of learning</text>
+  <text x="550" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#48576a">Related subjects — not interchangeable terms</text>
+  <rect x="65" y="155" width="290" height="220" rx="18" fill="#eaf0f8" stroke="#45658c" stroke-width="2"/>
+  <text x="210" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#29466c">Aqeedah</text>
+  <text x="210" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#263445">Foundational beliefs</text>
+  <text x="210" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">What does a Muslim</text>
+  <text x="210" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">believe?</text>
+  <text x="210" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Example: belief in Allah</text>
+  <rect x="405" y="155" width="290" height="220" rx="18" fill="#e9f2ec" stroke="#477657" stroke-width="2"/>
+  <text x="550" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#28563a">Fiqh</text>
+  <text x="550" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#263445">Practical rulings</text>
+  <text x="550" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">How are practical</text>
+  <text x="550" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">duties understood?</text>
+  <text x="550" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Example: rules of prayer</text>
+  <rect x="745" y="155" width="290" height="220" rx="18" fill="#f5eee2" stroke="#8b6c35" stroke-width="2"/>
+  <text x="890" y="202" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#5b4520">Kalam</text>
+  <text x="890" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#263445">Theological explanation</text>
+  <text x="890" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">How are beliefs</text>
+  <text x="890" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">explained and reasoned?</text>
+  <text x="890" y="348" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Example: theological method</text>
+  <path d="M355 262 H400 M695 262 H740" stroke="#34495e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M389 251 L402 262 L389 273 M729 251 L742 262 L729 273" fill="none" stroke="#34495e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="130" y="425" width="840" height="125" rx="18" fill="#f2eef9" stroke="#66568c" stroke-width="2"/>
+  <text x="550" y="468" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#493a6a">Two labels in this course's scholarly orientation</text>
+  <text x="550" y="505" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#263445">Hanafi = school of Fiqh  |  Maturidi = Sunni theological tradition</text>
+  <text x="550" y="531" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Historically associated in many settings, but not the same discipline.</text>
+  <text x="550" y="590" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Introductory learning map · advanced classifications require qualified scholarly guidance.</text>
+</svg>

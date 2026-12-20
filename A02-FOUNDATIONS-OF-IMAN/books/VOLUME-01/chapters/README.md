@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — complete single-volume core textbook  
 **Target learners:** 11–18 years · Foundation II–Intermediate  
-**Status:** In progress — 11 / 12 chapters. Chapters 01–11 have initial English editorial packages. Chapter 12 has not yet been started in English. All human review gates remain open.
+**Status:** Initial English package set complete — 12 / 12 chapters (100%). All scholarly, educational, editorial, accessibility and safeguarding review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. The English Chapter 01 is composed from the current Urdu-first first draft and course architecture as an educational adaptation; it does not reproduce religious texts or unapproved translations.
 
@@ -24,7 +24,7 @@
 | 09 | Death, Barzakh, Resurrection and Accountability | [Manuscript](CHAPTER-09-DEATH-BARZAKH-RESURRECTION-ACCOUNTABILITY.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Death to resurrection map](visuals/CHAPTER-09-DEATH-TO-RESURRECTION-LEARNING-MAP.svg) · [Knowledge boundaries](visuals/CHAPTER-09-KNOWLEDGE-BOUNDARIES.svg) | Initial English editorial package; all review gates open |
 | 10 | Jannah and Jahannam | [Manuscript](CHAPTER-10-JANNAH-AND-JAHANNAM.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Hope and accountability](visuals/CHAPTER-10-HOPE-AND-ACCOUNTABILITY-MAP.svg) · [Jannah and Jahannam themes](visuals/CHAPTER-10-JANNAH-JAHANNAM-SOURCE-THEMES.svg) | Initial English editorial package; all review gates open |
 | 11 | Divine Decree and Human Responsibility | [Manuscript](CHAPTER-11-DIVINE-DECREE-AND-HUMAN-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Qadar and responsibility](visuals/CHAPTER-11-QADAR-AND-RESPONSIBILITY-MAP.svg) · [Effort, du'a and Tawakkul](visuals/CHAPTER-11-EFFORT-DUA-AND-TAWAKKUL-FLOW.svg) | Initial English editorial package; all review gates open |
-| 12 | Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | — | — | — | — | Not yet started |
+| 12 | Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | [Manuscript](CHAPTER-12-INTRODUCTION-TO-SUNNI-AQEEDAH-AND-HANAFI-MATURIDI-TRADITION.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [Aqeedah / Fiqh / Kalam](visuals/CHAPTER-12-AQEEDAH-FIQH-KALAM-MAP.svg) · [Responsible learning path](visuals/CHAPTER-12-RESPONSIBLE-AQEEDAH-LEARNING-PATH.svg) | Initial English editorial package; all review gates open |
 
 ## Chapter 01 package and review note
 
@@ -71,6 +71,10 @@ The five Chapter 10 files are initial English editorial resources. They preserve
 ## Chapter 11 package and review note
 
 The five Chapter 11 files are initial English editorial resources. They preserve the nine master learning objectives and sequence: the meaning of Qadar and its place among the six articles of Iman; Allah's complete knowledge, recording, will and creation; the distinction between prior knowledge and compulsion; voluntary and non-voluntary matters; human responsibility; rejecting destiny as an excuse for sin or injustice; effort, du'a, lawful means and Tawakkul; hardship, patience and support; repentance and learning from mistakes; six common misunderstandings; five learning activities; key terms; the Chapter 12 preview; and References and Further Reading. Six Qur'anic and three Hadith locators are recorded as LOCATOR-CHECKED across master Batches 01 and 03, as itemised in the source register. Technical Hanafi-Maturidi discussions of divine will, human acts and *kasb* remain explicitly reserved for qualified scholarly review. The chapter avoids fatalism, blaming people for hardship and claims to know the complete divine wisdom behind a particular event. Both SVGs are original, non-depictive, text-only learning aids with title/description accessibility metadata. Printed-source collation and all human review gates remain pending.
+
+## Chapter 12 package and review note
+
+The five Chapter 12 files are initial English editorial resources. They preserve the nine master learning objectives and the full sequence: Aqeedah and its study; the meaning of Sunni and Ahl al-Sunnah wa al-Jama'ah; the difference between Aqeedah, Fiqh and Kalam; the four well-known Sunni schools of Fiqh; the historical relationship but distinct meanings of Hanafi Fiqh and Maturidi theology; Imam Abu Mansur al-Maturidi and other scholars; the South Asian Ahl-e-Sunnat/Barelvi tradition in historical context; the place of Qur'an, Sunnah and scholars; manners of scholarly disagreement; responsible methods of study; practical benefits; six common misunderstandings; five learning activities; key terms; the end of A02 and suggested A03 progression; and References and Further Reading. Six Qur'anic and two Hadith locators are recorded as LOCATOR-CHECKED across master Batches 01 and 03; five modern academic bibliography entries are METADATA-CHECKED in Batch 03. Neither status is printed-source collation or full-text review. The chapter carefully distinguishes Aqeedah, Fiqh and Kalam; Hanafi legal scholarship and Maturidi theology; and the specific South Asian Barelvi tradition from the wider Sunni tradition. It avoids sectarian hostility, unsupported takfir and misattribution of scholarly works. Both SVGs are original, non-depictive, text-only learning aids with title/description accessibility metadata. All human review and publication gates remain pending.
 
 ## Production state
 
@@ -120,7 +124,10 @@ The five Chapter 11 files are initial English editorial resources. They preserve
 | Chapter 11 answer key | Initial teacher resource — pending educational review |
 | Chapter 11 source register | Six Qur'anic and three Hadith locators LOCATOR-CHECKED across master Batches 01 and 03; printed-source checks pending |
 | Chapter 11 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapter 12 | Not yet started in the English edition |
+| Chapter 12 manuscript | Initial English editorial draft — pending qualified scholarly review |
+| Chapter 12 answer key | Initial teacher resource — pending educational review |
+| Chapter 12 source register | Six Qur'anic and two Hadith locators LOCATOR-CHECKED across master Batches 01 and 03; five selected modern academic references METADATA-CHECKED in Batch 03; printed-source checks pending |
+| Chapter 12 visuals | Two original non-depictive SVGs with accessibility descriptions |
 | Qur'an/Tafsir, Hadith and Aqeedah review | Not started |
 | Printed Mushaf, Kanz-ul-Iman and Hadith edition collation | Pending source selection and physical comparison |
 | Educational, language, accessibility and safeguarding review | Not started |

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Learning responsibly about death and the unseen</title>
+  <desc id="desc">A text-only two-column guide contrasting what this chapter teaches from cited Qur'anic and Hadith sources with claims learners must not invent, including private details of the unseen or the fate of named deceased people.</desc>
+  <rect x="24" y="24" width="1052" height="572" rx="24" fill="#f7f8fa" stroke="#263445" stroke-width="3"/>
+  <text x="550" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172436">Evidence, humility and the unseen</text>
+  <text x="550" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#48576a">Learn what is established; do not fill gaps with imagination</text>
+  <rect x="70" y="145" width="455" height="385" rx="18" fill="#eaf3ed" stroke="#3f7653" stroke-width="2"/>
+  <rect x="575" y="145" width="455" height="385" rx="18" fill="#f7eceb" stroke="#98534e" stroke-width="2"/>
+  <text x="297" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#28563a">Teach from established sources</text>
+  <text x="802" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#713b36">Do not invent or claim</text>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#263445">
+    <circle cx="105" cy="235" r="6" fill="#3f7653"/><text x="125" y="241">Death and the limits of worldly life</text>
+    <circle cx="105" cy="285" r="6" fill="#3f7653"/><text x="125" y="291">Barzakh until resurrection</text>
+    <circle cx="105" cy="335" r="6" fill="#3f7653"/><text x="125" y="341">The two cited grave-related reports</text>
+    <circle cx="105" cy="385" r="6" fill="#3f7653"/><text x="125" y="391">The trumpet and resurrection</text>
+    <circle cx="105" cy="435" r="6" fill="#3f7653"/><text x="125" y="441">Gathering and just accountability</text>
+    <circle cx="105" cy="485" r="6" fill="#3f7653"/><text x="125" y="491">Prayer, repentance and good conduct</text>
+    <circle cx="610" cy="235" r="6" fill="#98534e"/><text x="630" y="241">Exact unseen details not in the sources</text>
+    <circle cx="610" cy="285" r="6" fill="#98534e"/><text x="630" y="291">Frightening rumours or media stories</text>
+    <circle cx="610" cy="335" r="6" fill="#98534e"/><text x="630" y="341">Speculation about a named deceased person</text>
+    <circle cx="610" cy="385" r="6" fill="#98534e"/><text x="630" y="391">Generalising Ghafir 40:46 to everyone</text>
+    <circle cx="610" cy="435" r="6" fill="#98534e"/><text x="630" y="441">Predictions of dates or mechanics</text>
+    <circle cx="610" cy="485" r="6" fill="#98534e"/><text x="630" y="491">Fear, shame or forced disclosure</text>
+  </g>
+  <text x="550" y="568" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">Ghafir 40:46 concerns Pharaoh's people; no judgement about a named person's fate is invited.</text>
+</svg>

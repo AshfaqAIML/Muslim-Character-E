@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">From worldly life to resurrection and accountability</title>
+  <desc id="desc">A text-only educational sequence showing death, Barzakh, resurrection, gathering, and accountability. It does not depict unseen beings or claim details beyond the chapter's cited sources.</desc>
+  <rect x="24" y="24" width="1052" height="572" rx="24" fill="#f7f8fa" stroke="#263445" stroke-width="3"/>
+  <text x="550" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172436">A chapter map: the stages after worldly life</text>
+  <text x="550" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#48576a">A learning sequence based on the cited Qur'anic references</text>
+  <rect x="82" y="155" width="280" height="92" rx="15" fill="#e7eef8" stroke="#38577d" stroke-width="2"/>
+  <text x="222" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1c3555">1 · Death</text>
+  <text x="222" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263445">Worldly life ends</text>
+  <path d="M365 201 H430" fill="none" stroke="#34495e" stroke-width="4"/>
+  <path d="M419 190 L432 201 L419 212" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="440" y="155" width="280" height="92" rx="15" fill="#e7f1ec" stroke="#3d6b51" stroke-width="2"/>
+  <text x="580" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#244d37">2 · Barzakh</text>
+  <text x="580" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263445">Until people are raised</text>
+  <path d="M723 201 H788" fill="none" stroke="#34495e" stroke-width="4"/>
+  <path d="M777 190 L790 201 L777 212" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="798" y="155" width="220" height="92" rx="15" fill="#f5eee2" stroke="#8b6c35" stroke-width="2"/>
+  <text x="908" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#5b4520">3 · Resurrection</text>
+  <text x="908" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263445">Raised by Allah</text>
+  <path d="M908 250 V302 H580 V345" fill="none" stroke="#34495e" stroke-width="4"/>
+  <path d="M569 334 L580 347 L591 334" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="345" y="355" width="470" height="82" rx="15" fill="#f0eafa" stroke="#65518a" stroke-width="2"/>
+  <text x="580" y="388" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#43335f">4 · Hashr</text>
+  <text x="580" y="416" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263445">People are gathered</text>
+  <path d="M580 440 V477" fill="none" stroke="#34495e" stroke-width="4"/>
+  <path d="M569 466 L580 479 L591 466" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="225" y="488" width="710" height="74" rx="15" fill="#f8e9e8" stroke="#89504b" stroke-width="2"/>
+  <text x="580" y="519" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#63332f">5 · Accountability and Allah's justice</text>
+  <text x="580" y="544" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263445">Record of deeds · Hisab · Mizan · no injustice</text>
+  <text x="550" y="584" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#48576a">Teaching map only; the full reality and details of the unseen are known to Allah.</text>
+</svg>

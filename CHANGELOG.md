@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (eighteenth delivery) — A02 Volume I: English Chapter 09
+
+- Added the ninth English editorial package for **A02 — The Foundations of Iman, Chapter 09: Death, Barzakh, Resurrection and Accountability**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (death-to-resurrection learning map; knowledge boundaries).
+- Composed an English educational adaptation from the Urdu-first master manuscript and A02 chapter outline. Preserved the seven learning objectives and sequence: death; the taking of souls and limits of human knowledge about the soul; Barzakh; the specific Qur'anic context of Ghafir 40:46; questioning and the trial of the grave; the trumpet, resurrection and Hashr; the record of deeds, accountability and the Mizan; the return request in Al-Mu'minun 23:99–100; practical conduct; hope and du'a; five learning activities; key terms; the Chapter 10 preview; and References and Further Reading.
+- **Source and doctrinal safeguards:** The eleven Qur'anic and two Hadith locators are recorded as LOCATOR-CHECKED in master Batch 03. This confirms online location and broad subject alignment only; printed Mushaf, Kanz-ul-Iman and Hadith-edition collation, interpretation approval and qualified scholarly review remain pending. Ghafir 40:46 is restricted to its stated subject, Pharaoh's people, and is not generalised to every deceased person. No Arabic scripture, Hadith wording or unapproved translation is reproduced. Unseen details are not invented; no final fate is assigned to a named deceased person; death and grief are taught without horror stories, shame or forced disclosure.
+- Updated the A02 Volume I chapter index, A02 course landing page, English progress dashboard, course status ledger, root README and changelog. A02 now has 9 of 12 initial English editorial packages (75%). All printed-source, scholarly, educational, language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (seventeenth delivery) — A02 Volume I: English Chapter 08
 
 - Added the eighth English editorial package for **A02 — The Foundations of Iman, Chapter 08: Belief in the Last Day**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Last Day learning map; belief to daily conduct).

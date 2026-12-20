@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1220" viewBox="0 0 1600 1220" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Qira'at transmission tree: ten readers and twenty famous transmitters</title>
+<desc id="svgDesc">A non-depictive diagram showing a top-level label for Prophetic teaching, then the ten canonical Qari readers, each connected to two famous transmitters. It distinguishes the seven readers associated with Ibn Mujahid from the three additional readers and notes that further transmission routes exist beyond the twenty famous transmitters shown.</desc>
+<rect width="1600" height="1220" rx="28" fill="#f7f8fb"/>
+<text x="800" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#1f2d42">A reference tree of the ten canonical Qira'at</text>
+<text x="800" y="98" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#56657a">Reader (Qari) → two famous transmitters (rawis)</text>
+<rect x="540" y="130" width="520" height="82" rx="18" fill="#203b63"/>
+<text x="800" y="180" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#ffffff">Prophetic teaching and transmission</text>
+<path d="M800 212 V248 M160 248 H1440" fill="none" stroke="#8798ab" stroke-width="3" stroke-linecap="round"/>
+<g font-family="Arial,sans-serif">
+<g fill="#e6eef8" stroke="#adc0d8" stroke-width="2">
+<rect x="40" y="280" width="280" height="105" rx="14"/><rect x="350" y="280" width="280" height="105" rx="14"/>
+<rect x="660" y="280" width="280" height="105" rx="14"/><rect x="970" y="280" width="280" height="105" rx="14"/>
+<rect x="1280" y="280" width="280" height="105" rx="14"/>
+</g>
+<g fill="#f1ecf8" stroke="#c7bdd9" stroke-width="2">
+<rect x="40" y="680" width="280" height="105" rx="14"/><rect x="350" y="680" width="280" height="105" rx="14"/>
+<rect x="660" y="680" width="280" height="105" rx="14"/><rect x="970" y="680" width="280" height="105" rx="14"/>
+<rect x="1280" y="680" width="280" height="105" rx="14"/>
+</g>
+<g font-size="22" font-weight="700" fill="#24466f" text-anchor="middle">
+<text x="180" y="320">1. Nafi'</text><text x="180" y="351" font-size="16" font-weight="400">Madinah</text>
+<text x="490" y="320">2. Ibn Kathir</text><text x="490" y="351" font-size="16" font-weight="400">Makkah</text>
+<text x="800" y="320">3. Abu Amr</text><text x="800" y="351" font-size="16" font-weight="400">Basrah</text>
+<text x="1110" y="320">4. Ibn Amir</text><text x="1110" y="351" font-size="16" font-weight="400">Damascus / Levant</text>
+<text x="1420" y="320">5. Asim</text><text x="1420" y="351" font-size="16" font-weight="400">Kufah</text>
+</g>
+<g font-size="22" font-weight="700" fill="#5a4776" text-anchor="middle">
+<text x="180" y="720">6. Hamzah</text><text x="180" y="751" font-size="16" font-weight="400">Kufah</text>
+<text x="490" y="720">7. Al-Kisa'i</text><text x="490" y="751" font-size="16" font-weight="400">Kufah</text>
+<text x="800" y="720">8. Abu Ja'far</text><text x="800" y="751" font-size="16" font-weight="400">Madinah</text>
+<text x="1110" y="720">9. Ya'qub</text><text x="1110" y="751" font-size="16" font-weight="400">Basrah</text>
+<text x="1420" y="720">10. Khalaf al-'Ashir</text><text x="1420" y="751" font-size="16" font-weight="400">Kufah</text>
+</g>
+<g stroke="#9aabc0" stroke-width="2.5" fill="none">
+<path d="M180 248 V280 M490 248 V280 M800 248 V280 M1110 248 V280 M1420 248 V280"/>
+<path d="M180 385 V425 M490 385 V425 M800 385 V425 M1110 385 V425 M1420 385 V425"/>
+<path d="M180 638 V680 M490 638 V680 M800 638 V680 M1110 638 V680 M1420 638 V680"/>
+</g>
+<g fill="#ffffff" stroke="#c7d3e1" stroke-width="2">
+<rect x="65" y="440" width="230" height="80" rx="12"/><rect x="375" y="440" width="230" height="80" rx="12"/>
+<rect x="685" y="440" width="230" height="80" rx="12"/><rect x="995" y="440" width="230" height="80" rx="12"/>
+<rect x="1305" y="440" width="230" height="80" rx="12"/>
+<rect x="65" y="840" width="230" height="80" rx="12"/><rect x="375" y="840" width="230" height="80" rx="12"/>
+<rect x="685" y="840" width="230" height="80" rx="12"/><rect x="995" y="840" width="230" height="80" rx="12"/>
+<rect x="1305" y="840" width="230" height="80" rx="12"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#34465e" font-weight="700">
+<text x="180" y="473">Qalun</text><text x="180" y="500" font-weight="400" font-size="16">Warsh</text>
+<text x="490" y="473">Al-Bazzi</text><text x="490" y="500" font-weight="400" font-size="16">Qunbul</text>
+<text x="800" y="473">Al-Duri</text><text x="800" y="500" font-weight="400" font-size="16">Al-Susi</text>
+<text x="1110" y="473">Hisham</text><text x="1110" y="500" font-weight="400" font-size="16">Ibn Dhakwan</text>
+<text x="1420" y="473">Shu'bah</text><text x="1420" y="500" font-weight="400" font-size="16">Hafs</text>
+<text x="180" y="873">Khalaf</text><text x="180" y="900" font-weight="400" font-size="16">Khallad</text>
+<text x="490" y="873">Abu al-Harith</text><text x="490" y="900" font-weight="400" font-size="16">Al-Duri</text>
+<text x="800" y="873">Ibn Wardan</text><text x="800" y="900" font-weight="400" font-size="16">Ibn Jammaz</text>
+<text x="1110" y="873">Ruways</text><text x="1110" y="900" font-weight="400" font-size="16">Rawh</text>
+<text x="1420" y="873">Ishaq</text><text x="1420" y="900" font-weight="400" font-size="16">Idris</text>
+</g>
+</g>
+<rect x="130" y="1000" width="1340" height="110" rx="18" fill="#e9edf3"/>
+<text x="800" y="1043" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#33445b">The first seven readers are the group associated with Ibn Mujahid.</text>
+<text x="800" y="1077" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#526176">Abu Ja'far, Ya'qub and Khalaf al-'Ashir complete the ten. Other routes (turuq) also exist.</text>
+<text x="800" y="1165" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#526176">Names and famous transmitters are a learning reference, not a substitute for oral study with a qualified teacher.</text>
+</svg>

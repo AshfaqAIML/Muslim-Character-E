@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="svgTitle svgDesc">
+<title id="svgTitle">Three conditions used to assess an authentic Qira'ah</title>
+<desc id="svgDesc">A non-depictive checklist with three connected conditions: sound transmission chain, compatibility with the written consonantal outline of at least one Uthmanic Mushaf, and conformity with a valid aspect of Arabic. A bottom reminder says all three are considered together by qualified specialists; a reciter's personal preference does not create a Qira'ah.</desc>
+<rect width="1400" height="980" rx="28" fill="#f7f8fb"/>
+<text x="700" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#1e2d43">Assessing a transmitted Qira'ah</text>
+<text x="700" y="102" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#526176">Three conditions work together</text>
+<rect x="460" y="145" width="480" height="75" rx="16" fill="#203b63"/>
+<text x="700" y="192" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#fff">A claimed reading</text>
+<path d="M700 220 V270" stroke="#7e90a6" stroke-width="4" fill="none"/>
+<rect x="110" y="285" width="1180" height="145" rx="20" fill="#e7eef8" stroke="#b8c8dc" stroke-width="2"/>
+<circle cx="190" cy="357" r="34" fill="#24466f"/>
+<text x="190" y="367" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#fff">1</text>
+<text x="265" y="340" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#24466f">Sound transmission (isnad)</text>
+<text x="265" y="380" font-family="Arial,sans-serif" font-size="18" fill="#40556f">A reliable chain of authorities carries the reading back to the Prophet ﷺ.</text>
+<path d="M700 430 V475" stroke="#7e90a6" stroke-width="4" fill="none"/>
+<rect x="110" y="490" width="1180" height="145" rx="20" fill="#e8f2ed" stroke="#b8d0c0" stroke-width="2"/>
+<circle cx="190" cy="562" r="34" fill="#285b43"/>
+<text x="190" y="572" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#fff">2</text>
+<text x="265" y="545" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#285b43">Compatibility with the Uthmanic rasm</text>
+<text x="265" y="585" font-family="Arial,sans-serif" font-size="18" fill="#476653">The reading fits the written outline of at least one standard Uthmanic codex.</text>
+<path d="M700 635 V680" stroke="#7e90a6" stroke-width="4" fill="none"/>
+<rect x="110" y="695" width="1180" height="145" rx="20" fill="#f4efe3" stroke="#d8c7a5" stroke-width="2"/>
+<circle cx="190" cy="767" r="34" fill="#775a2a"/>
+<text x="190" y="777" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#fff">3</text>
+<text x="265" y="750" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#775a2a">Valid basis in Arabic</text>
+<text x="265" y="790" font-family="Arial,sans-serif" font-size="18" fill="#65563c">It conforms to a recognised valid aspect of Arabic usage and grammar.</text>
+<rect x="130" y="875" width="1140" height="72" rx="16" fill="#203b63"/>
+<text x="700" y="906" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">All three conditions are assessed together by specialists.</text>
+<text x="700" y="931" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#e5edf7">Sounding natural or being someone's preference does not create a canonical Qira'ah.</text>
+</svg>

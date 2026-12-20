@@ -5,6 +5,17 @@ Dated record of every delivery to this repository. The Urdu-first
 changelog; this file records the English edition only.
 
 
+## 20 December 2026 (forty-first delivery) — A04 Volume I: English Chapter 08
+
+- Added the eighth initial English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 08: Introduction to Qira'at**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Qira'at tree diagram; authenticity-conditions checklist).
+- Followed the controlling outline's three topics: what the Qira'at are; the conditions of authenticity; and Qira'at today. The manuscript defines Qira'ah, Qari, Riwayah and Tariq; names the seven readers associated with Ibn Mujahid and the ten canonical readers; explains the familiar three criteria of sound transmission, compatibility with the Uthmanic rasm and valid Arabic; distinguishes the seven Qira'at from the seven Ahruf; and separates a transmitted Qira'ah from a Tajwid mistake.
+- **Source and editorial safeguards:** The preliminary register records one Sahih al-Bukhari locator (4992, digital numbering identified) and classical, institutional and academic leads for the seven/ten readers, transmitters, authenticity criteria and modern distribution. It explains that the seven-Ahruf report does not identify Ibn Mujahid's seven readers; the exact meaning of Ahruf remains a specialist discussion. It describes Hafs from Asim as widely used in India and much of the East, notes other living canonical Riwayat, and avoids a single unsupported explanation for its modern dominance. No Qur'anic Arabic, Hadith wording or unapproved translation is reproduced. Both SVGs include accessible title and description metadata and depict no sacred persons or unseen beings.
+- The Urdu-first A04 workspace remains planning-only, with course architecture and outlines but no Urdu Chapter 08 manuscript or teacher key. This English package is an initial educational draft based on the controlling outline, not a translation of a completed master chapter.
+- Updated the A04 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A04 now has 8 of 13 initial English packages (61.5%). Printed-source and Hadith-edition collation, specialist Qira'at and Qur'anic-sciences review, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
+---
+
+
 ## 20 December 2026 (fortieth delivery) — A04 Volume I: English Chapter 07
 
 - Added the seventh initial English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 07: The Compilation and Preservation of the Qur'an**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (preservation timeline; scribes-and-reciters diagram).

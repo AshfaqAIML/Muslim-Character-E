@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Calling upon Allah by His Beautiful Names</title>
+<desc id="desc">A non-depictive flow diagram guiding a learner to identify a sincere request, choose an established Divine Name that fits, make du'a respectfully, and connect the lesson to responsible action. It warns against invented Names and guaranteed formulas.</desc>
+<defs><linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f3ec"/><stop offset="1" stop-color="#e4eee8"/></linearGradient><style>
+.h{font:700 34px Georgia,serif;fill:#183b35}.s{font:18px Arial,sans-serif;fill:#526761}.boxh{font:700 23px Georgia,serif;fill:#183b35}.body{font:18px Arial,sans-serif;fill:#354b45}.small{font:16px Arial,sans-serif;fill:#754f38}.card{fill:#fffdf8;stroke:#bfcfc5;stroke-width:2}.arrow{stroke:#52786b;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}</style></defs>
+<rect width="1200" height="760" rx="28" fill="url(#bg2)"/>
+<text x="600" y="66" text-anchor="middle" class="h">Calling Upon Allah by His Names</text><text x="600" y="102" text-anchor="middle" class="s">A simple learning sequence — not a fixed formula or guaranteed method</text>
+<rect x="70" y="160" width="470" height="150" rx="20" class="card"/><text x="305" y="205" class="boxh" text-anchor="middle">1. Be honest about the request</text><text x="305" y="244" class="body" text-anchor="middle">What good are you asking Allah for?</text><text x="305" y="273" class="body" text-anchor="middle">Forgiveness, knowledge, mercy or guidance?</text>
+<rect x="660" y="160" width="470" height="150" rx="20" class="card"/><text x="895" y="205" class="boxh" text-anchor="middle">2. Choose an established Name</text><text x="895" y="244" class="body" text-anchor="middle">Use a Name taught by revelation.</text><text x="895" y="273" class="body" text-anchor="middle">Check its source; do not invent one.</text>
+<path d="M540 235 H650" class="arrow"/><path d="M635 222 L650 235 L635 248" class="arrow"/><path d="M895 310 V380 H600 V420" class="arrow"/><path d="M587 405 L600 420 L613 405" class="arrow"/>
+<rect x="250" y="420" width="700" height="130" rx="20" class="card"/><text x="600" y="464" class="boxh" text-anchor="middle">3. Make du'a with humility and hope</text><text x="600" y="502" class="body" text-anchor="middle">Speak sincerely; use language you understand.</text><text x="600" y="529" class="body" text-anchor="middle">No invented count or promise of a guaranteed outcome.</text>
+<path d="M600 550 V605" class="arrow"/><path d="M587 590 L600 605 L613 590" class="arrow"/>
+<rect x="250" y="605" width="700" height="100" rx="20" fill="#e2ece5" stroke="#91ae9d" stroke-width="2"/><text x="600" y="645" class="boxh" text-anchor="middle">4. Let the lesson guide your actions</text><text x="600" y="678" class="body" text-anchor="middle">Seek knowledge, show mercy, repent and repair harm.</text>
+<text x="600" y="738" class="small" text-anchor="middle">Teacher-created examples are learning aids, not transmitted Prophetic supplications.</text>
+</svg>

@@ -4,6 +4,14 @@ Dated record of every delivery to this repository. The Urdu-first
 [master repository](https://github.com/AshfaqAIML/Muslim-Character) keeps its own
 changelog; this file records the English edition only.
 
+
+## 20 December 2026 (third delivery) — A01 Volume I: English Chapter 04
+
+- Added the initial English editorial package for **A01 — Knowing Allah, Chapter 04: Allah's Beautiful Names: Knowing Him Through His Names**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG learning visuals (a ten-Name study card and a du'a learning sequence).
+- Preserved the master's exact chapter title, purpose, objectives, topics and application. The chapter covers the source of Divine Names, selected Names and provisional classroom glosses, calling upon Allah by established Names, and practical conduct.
+- **Source caution:** Qur'anic and Hadith passages are referenced by locator only. No Arabic scripture, word-for-word translation or purported Prophetic wording is generated or reproduced. The ninety-nine-Names report is distinguished from the appended list in Jami al-Tirmidhi 3507, which is flagged for Hadith-critical review. All source leads remain UNVERIFIED pending printed-edition collation and qualified review.
+- Updated the A01 volume chapter index, English progress dashboard, course status ledger and root README: A01 now has 4 of 10 initial English editorial packages. Chapters 01–04 remain pending scholarly review; Chapters 05–10 remain planned. No review, approval or publication is claimed.
+
 ## 20 December 2026 (second delivery) — A01 Volume I: first English chapter manuscripts (Chapters 01–03)
 
 - **First English manuscripts in this edition: A01 — Knowing Allah, Volume I,

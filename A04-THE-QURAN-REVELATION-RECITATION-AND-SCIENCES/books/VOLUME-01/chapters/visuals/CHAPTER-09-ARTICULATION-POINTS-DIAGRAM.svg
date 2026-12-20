@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1040" viewBox="0 0 1500 1040" role="img" aria-labelledby="title desc">
+<title id="title">Five broad articulation regions in Tajwid</title>
+<desc id="desc">A non-depictive educational schematic of five broad speech regions used in Tajwid: the empty mouth and throat space, throat, tongue, two lips and nasal passage. The chart names each region and gives a short description. It states that the common classical teaching scheme has seventeen specific articulation points and that learners need a qualified teacher because a diagram cannot teach pronunciation by itself.</desc>
+<rect width="1500" height="1040" rx="28" fill="#f7f8fb"/>
+<text x="750" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#1e3554">Makharij: five broad articulation regions</text>
+<text x="750" y="103" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#53657a">An introductory map for learning the places of Arabic letter articulation</text>
+
+<!-- Abstract speech-path schematic -->
+<rect x="90" y="150" width="520" height="730" rx="24" fill="#ffffff" stroke="#d3dce7" stroke-width="2"/>
+<text x="350" y="195" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#203b63">Speech regions (schematic)</text>
+<rect x="190" y="250" width="320" height="90" rx="45" fill="#e7eef8" stroke="#94abc7" stroke-width="2"/>
+<text x="350" y="286" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#203b63">1 · Al-Jawf</text>
+<text x="350" y="315" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#4c6078">Empty mouth/throat space</text>
+<rect x="190" y="365" width="320" height="95" rx="18" fill="#eaf2ed" stroke="#9dbda9" stroke-width="2"/>
+<text x="350" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#245640">2 · Al-Halq</text>
+<text x="350" y="432" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#4c6759">Throat · six letters</text>
+<rect x="190" y="485" width="320" height="95" rx="18" fill="#f4eee2" stroke="#ddcba6" stroke-width="2"/>
+<text x="350" y="522" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#75521d">3 · Al-Lisan</text>
+<text x="350" y="552" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#69583a">Tongue · many letters</text>
+<rect x="190" y="605" width="320" height="95" rx="18" fill="#eeeaf6" stroke="#c6badb" stroke-width="2"/>
+<text x="350" y="642" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#59477a">4 · Ash-Shafatan</text>
+<text x="350" y="672" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#605873">Two lips · several letters</text>
+<rect x="190" y="725" width="320" height="95" rx="18" fill="#f4e9e9" stroke="#d8bcbc" stroke-width="2"/>
+<text x="350" y="762" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#784747">5 · Al-Khayshum</text>
+<text x="350" y="792" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#6e5959">Nasal passage · Ghunnah</text>
+<text x="350" y="855" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#66758a">Abstract sequence only — not anatomical scale</text>
+
+<!-- Right explanatory cards -->
+<g font-family="Arial,sans-serif">
+<rect x="665" y="150" width="745" height="130" rx="18" fill="#e7eef8" stroke="#b9c9dc" stroke-width="2"/>
+<text x="710" y="194" font-size="24" font-weight="700" fill="#203b63">Al-Jawf · empty space</text>
+<text x="710" y="232" font-size="18" fill="#445a73">Associated with the long-vowel Madd sounds. The sound is not formed by a single point of contact.</text>
+
+<rect x="665" y="300" width="745" height="130" rx="18" fill="#eaf2ed" stroke="#bad0c1" stroke-width="2"/>
+<text x="710" y="344" font-size="24" font-weight="700" fill="#245640">Al-Halq · throat</text>
+<text x="710" y="382" font-size="18" fill="#4c6759">Hamzah, Ha, 'Ayn, Haa, Ghayn and Khaa are taught at different positions in the throat.</text>
+
+<rect x="665" y="450" width="745" height="130" rx="18" fill="#f4eee2" stroke="#ddcba6" stroke-width="2"/>
+<text x="710" y="494" font-size="24" font-weight="700" fill="#75521d">Al-Lisan · tongue</text>
+<text x="710" y="532" font-size="18" fill="#69583a">Different parts of the tongue approach or contact other parts of the mouth to articulate many letters.</text>
+
+<rect x="665" y="600" width="745" height="130" rx="18" fill="#eeeaf6" stroke="#c8bddb" stroke-width="2"/>
+<text x="710" y="644" font-size="24" font-weight="700" fill="#59477a">Ash-Shafatan · two lips</text>
+<text x="710" y="682" font-size="18" fill="#605873">Several letters are articulated using both lips or the lower lip with the upper front teeth.</text>
+
+<rect x="665" y="750" width="745" height="130" rx="18" fill="#f4e9e9" stroke="#d9bebe" stroke-width="2"/>
+<text x="710" y="794" font-size="24" font-weight="700" fill="#784747">Al-Khayshum · nasal passage</text>
+<text x="710" y="832" font-size="18" fill="#6e5959">The nasal resonance known as Ghunnah is associated with this region.</text>
+</g>
+
+<rect x="90" y="915" width="1320" height="85" rx="18" fill="#203b63"/>
+<text x="750" y="950" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Five broad regions · commonly taught classical count: seventeen specific points</text>
+<text x="750" y="980" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e6edf7">A diagram is a memory aid only. Correct articulation requires listening and supervised practice.</text>
+</svg>

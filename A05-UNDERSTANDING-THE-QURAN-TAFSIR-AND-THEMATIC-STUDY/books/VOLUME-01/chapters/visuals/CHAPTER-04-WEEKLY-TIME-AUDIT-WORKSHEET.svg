@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1160" viewBox="0 0 1600 1160" role="img" aria-labelledby="title desc">
+<title id="title">Weekly time and responsibility audit inspired by Surah al-Asr</title>
+<desc id="desc">A blank seven-day worksheet with space to review worship, study or work, family and service, rest and health, and reflection notes. The bottom section contains four questions linked to faith, righteous action, truth and patience, followed by three weekly decisions. It is an educational planning tool, not a prescribed religious practice or spiritual score.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f6ee"/><stop offset="1" stop-color="#e9f0eb"/></linearGradient></defs>
+<rect width="1600" height="1160" rx="28" fill="url(#bg)"/>
+<text x="800" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#1d4339">Weekly time and responsibility review</text>
+<text x="800" y="122" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#536a60">An educational activity inspired by Surah al-Asr — not a religious quota or score</text>
+<rect x="64" y="165" width="1472" height="550" rx="18" fill="#fff" stroke="#b6c7bd" stroke-width="2"/>
+<rect x="64" y="165" width="1472" height="76" rx="18" fill="#244c41"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">
+ <text x="1450" y="211">Day</text><text x="1250" y="211">Worship</text><text x="1030" y="211">Study / Work</text><text x="800" y="211">Family / Service</text><text x="560" y="211">Rest / Health</text><text x="300" y="211">Reflection / Notes</text>
+</g>
+<g stroke="#c8d4cc" stroke-width="2" fill="none">
+ <path d="M220 165V715 M420 165V715 M690 165V715 M910 165V715 M1170 165V715"/>
+ <path d="M64 309H1536 M64 377H1536 M64 445H1536 M64 513H1536 M64 581H1536 M64 649H1536"/>
+</g>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#294a40" font-size="22">
+ <text x="1450" y="285">Mon</text><text x="1450" y="353">Tue</text><text x="1450" y="421">Wed</text><text x="1450" y="489">Thu</text><text x="1450" y="557">Fri</text><text x="1450" y="625">Sat</text><text x="1450" y="691">Sun</text>
+</g>
+<rect x="64" y="750" width="1472" height="150" rx="18" fill="#dce8df" stroke="#b7c9bd" stroke-width="2"/>
+<text x="1450" y="795" text-anchor="end" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#22483e">Four reflection questions</text>
+<g font-family="Arial,sans-serif" font-size="19" fill="#34584b">
+ <text x="1430" y="842" text-anchor="end">1 — Faith: are my decisions linked to accountability before Allah?</text>
+ <text x="770" y="842" text-anchor="end">2 — Righteous action: am I fulfilling duties and people's rights?</text>
+ <text x="1430" y="878" text-anchor="end">3 — Truth: can I give and accept sincere advice with respect?</text>
+ <text x="770" y="878" text-anchor="end">4 — Patience: where do I need consistency or lawful support?</text>
+</g>
+<rect x="64" y="930" width="1472" height="160" rx="18" fill="#244c41"/>
+<text x="1450" y="977" text-anchor="end" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#fff">Three decisions at the end of the week</text>
+<g font-family="Arial,sans-serif" font-size="22" fill="#eef4ef">
+ <text x="1430" y="1032" text-anchor="end">1 — One beneficial habit to maintain.</text>
+ <text x="940" y="1032" text-anchor="end">2 — One unhelpful activity to improve.</text>
+ <text x="430" y="1032" text-anchor="end">3 — One good action to schedule.</text>
+</g>
+<text x="800" y="1132" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#60736a">Include rest, sleep, health, family rights and real-life constraints. Constant activity is not the goal.</text>
+</svg>

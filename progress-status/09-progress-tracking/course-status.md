@@ -12,7 +12,7 @@ courses.** A01 Volume I has initial English editorial packages for Chapters 01�
 (10 of 10), all pending scholarly review. A02 Volume I has initial English editorial
 packages for Chapters 01–12 (12 of 12); its initial package set is complete, with all
 human review gates pending. A03 Volume I has initial English editorial packages for
-Chapters 01–04 (4 of 12); Chapters 05–12 are not started in English. Chapter 04 records three Qur'anic and three Hadith locators in its preliminary register, with the source-specific context and remaining review gates documented. Online locator
+Chapters 01–05 (5 of 12); Chapters 06–12 are not started in English. Chapter 05 records five Qur'anic and two Hadith locators, preserves the narrated order variation between Bukhari 8 and Muslim 16a, and defers detailed legal applications to A08. Online locator
 checks are not printed-source collation or scholarly approval. The A03 Urdu master
 workspace has 10 of 12 first drafts, separate answer keys and SVGs; that is source
 material for English work, not English progress. The Urdu numbers below describe source
@@ -24,7 +24,7 @@ material available for English work — not English progress.
 |---|---|---|---|---|
 | A01 | Knowing Allah | Committed | None — planned | **In progress — Ch 01–10 initial editorial packages (10 / 10)** |
 | A02 | Foundations of Iman | Committed | 12 / 12 — draft completed | **Initial English package set complete — Ch 01–12 (12 / 12); all review gates pending** |
-| A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | **In progress — Chapters 01–04 initial English editorial packages (4 / 12)** |
+| A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | **In progress — Chapters 01–05 initial English editorial packages (5 / 12)** |
 | A04 | The Quran: Revelation, Recitation and Sciences | Committed | None — planned | Not started |
 | A05 | Understanding the Quran: Tafsir and Thematic Study | Committed | 13 / 13 | Not started |
 | A06 | Understanding Hadith and the Sunnah | Committed | 14 / 14 | Not started |

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc">
+  <title id="title">Introductory map of selected classical and South Asian Tafsir works</title>
+  <desc id="desc">Seven reference cards identify al-Tabari, al-Qurtubi, Ibn Kathir, al-Jalalayn, al-Nasafi, Khazain al-Irfan and Ma'ariful Qur'an. Each card provides author and a cautious introductory orientation. The visual is not a ranking and not a complete description of any commentary.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}.card{fill:#fff;stroke:#465c73;stroke-width:2}.a{fill:#eaf1ea;stroke:#65836c;stroke-width:2}.b{fill:#eaf0f7;stroke:#6c83a0;stroke-width:2}.c{fill:#f7f0e5;stroke:#ac8950;stroke-width:2}.d{fill:#f0edf6;stroke:#8c79a7;stroke-width:2}.e{fill:#eaf2f2;stroke:#6a9294;stroke-width:2}.f{fill:#f5eaf0;stroke:#a57d8d;stroke-width:2}.g{fill:#eef0e6;stroke:#90996d;stroke-width:2}.h{font:700 25px Arial,sans-serif;fill:#203349}.work{font:700 20px Arial,sans-serif;fill:#2c4057}.body{font:17px Arial,sans-serif;fill:#34495e}.small{font:15px Arial,sans-serif;fill:#586c80}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="980" rx="24"/>
+  <text class="h" x="55" y="62">Selected Tafsir works — a study map</text>
+  <text class="small" x="55" y="94">Introductory orientations only; not a ranking, full method description or substitute for the original works.</text>
+
+  <rect class="a" x="55" y="135" width="620" height="185" rx="18"/>
+  <text class="work" x="85" y="178">Jami' al-Bayan · al-Tabari</text>
+  <text class="body" x="85" y="220">A major early comprehensive commentary preserving transmitted</text>
+  <text class="body" x="85" y="250">explanations, linguistic discussions and comparisons of views.</text>
+  <text class="small" x="85" y="289">Study caution: evaluate individual reports and their chains.</text>
+
+  <rect class="b" x="725" y="135" width="620" height="185" rx="18"/>
+  <text class="work" x="755" y="178">Al-Jami' li Ahkam al-Qur'an · al-Qurtubi</text>
+  <text class="body" x="755" y="220">A wide-ranging commentary with sustained attention to legal</text>
+  <text class="body" x="755" y="250">questions as well as language, reports and other issues.</text>
+  <text class="small" x="755" y="289">Study caution: not limited to legal rulings alone.</text>
+
+  <rect class="c" x="55" y="350" width="620" height="185" rx="18"/>
+  <text class="work" x="85" y="393">Tafsir al-Qur'an al-'Azim · Ibn Kathir</text>
+  <text class="body" x="85" y="435">Well-known for Qur'anic cross-reference and engagement with</text>
+  <text class="body" x="85" y="465">Prophetic reports and explanations from early generations.</text>
+  <text class="small" x="85" y="504">Study caution: check the status and context of cited reports.</text>
+
+  <rect class="d" x="725" y="350" width="620" height="185" rx="18"/>
+  <text class="work" x="755" y="393">Tafsir al-Jalalayn · al-Mahalli and al-Suyuti</text>
+  <text class="body" x="755" y="435">A concise commentary associated with two scholars named</text>
+  <text class="body" x="755" y="465">Jalal al-Din; its brevity often assumes background knowledge.</text>
+  <text class="small" x="755" y="504">Study caution: consult additional explanation where needed.</text>
+
+  <rect class="e" x="55" y="565" width="620" height="185" rx="18"/>
+  <text class="work" x="85" y="608">Madarik al-Tanzil · al-Nasafi</text>
+  <text class="body" x="85" y="650">A classical Hanafi-Maturidi commentary engaging language,</text>
+  <text class="body" x="85" y="680">theological questions and legal interpretation.</text>
+  <text class="small" x="85" y="719">Study caution: read within its own scholarly context.</text>
+
+  <rect class="f" x="725" y="565" width="620" height="185" rx="18"/>
+  <text class="work" x="755" y="608">Khazain al-'Irfan · Naeemuddin Muradabadi</text>
+  <text class="body" x="755" y="650">An important Urdu Tafsir in the South Asian Ahl-e-Sunnat</text>
+  <text class="body" x="755" y="680">scholarly heritage, relevant to this programme's working frame.</text>
+  <text class="small" x="755" y="719">Study caution: confirm the edition for every quotation.</text>
+
+  <rect class="g" x="250" y="780" width="900" height="135" rx="18"/>
+  <text class="work" x="700" y="826" text-anchor="middle">Ma'ariful Qur'an · Muhammad Shafi</text>
+  <text class="body" x="700" y="865" text-anchor="middle">A substantial Urdu commentary from a Hanafi scholarly setting.</text>
+  <text class="small" x="700" y="892" text-anchor="middle">These descriptions are brief study orientations, not exhaustive classifications.</text>
+
+  <text class="small" x="700" y="950" text-anchor="middle">Compare selected passages, editions, sources and reasoning — do not infer a ranking from this chart.</text>
+</svg>

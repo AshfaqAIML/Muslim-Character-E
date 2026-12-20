@@ -4,9 +4,9 @@
 **Book:** *Understanding the Qur'an: A Guided Journey Through Its Teachings and Message*  
 **Volume:** II — Prophets, communities, ethics and society (proposed allocation)  
 **Target learners:** 14–25 · Intermediate–Advanced  
-**Status:** English production in progress — Chapters 05–07 have initial editorial packages; Chapter 08 not started. The volume allocation remains subject to curriculum-owner ratification.
+**Status:** English production in progress — Chapters 05–08 have initial editorial packages. The volume allocation remains subject to curriculum-owner ratification.
 
-**Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, source policy, scholarly orientation and review requirements. The English Chapters 05–07 packages are editorial adaptations of the Urdu-first master manuscripts and supporting records, not approved translations.
+**Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, source policy, scholarly orientation and review requirements. The English Chapters 05–08 packages are editorial adaptations of the Urdu-first master manuscripts and supporting records, not approved translations.
 
 ## Chapter index
 
@@ -15,7 +15,15 @@
 | 05 | Surah al-Hujurat: Society, Manners and Brotherhood | [Manuscript](CHAPTER-05-SURAH-AL-HUJURAT-SOCIETY-MANNERS-AND-BROTHERHOOD.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Social ethics code](visuals/CHAPTER-05-SOCIAL-ETHICS-CODE.svg) · [News verification workflow](visuals/CHAPTER-05-VERIFY-NEWS-FLOWCHART.svg) | Initial English editorial package; source and specialist review pending |
 | 06 | Surah Luqman: Wisdom and Family Education | [Manuscript](CHAPTER-06-SURAH-LUQMAN-WISDOM-AND-FAMILY-EDUCATION.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Counsel ladder](visuals/CHAPTER-06-LUQMAN-COUNSEL-LADDER.svg) · [Parent-child conversation guide](visuals/CHAPTER-06-PARENT-CHILD-CONVERSATION-GUIDE.svg) | Initial English editorial package; source and specialist review pending |
 | 07 | Surah al-Isra: Moral and Social Responsibilities | [Manuscript](CHAPTER-07-SURAH-AL-ISRA-MORAL-AND-SOCIAL-RESPONSIBILITIES.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Ten ethical groups](visuals/CHAPTER-07-AL-ISRA-ETHICAL-CHARGES.svg) · [Isra context schematic](visuals/CHAPTER-07-ISRA-CONTEXT-SCHEMATIC.svg) | Initial English editorial package; source and specialist review pending |
-| 08 | Surah al-Rahman: Mercy, Gratitude and Creation | — | — | — | — | Not started |
+| 08 | Surah al-Rahman: Mercy, Gratitude and Creation | [Manuscript](CHAPTER-08-SURAH-AR-RAHMAN-MERCY-GRATITUDE-AND-CREATION.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Blessings catalogue](visuals/CHAPTER-08-BLESSINGS-CATALOGUE.svg) · [Surah structure](visuals/CHAPTER-08-SURAH-STRUCTURE.svg) | Initial English editorial package; source and specialist review pending |
+
+## Chapter 08 package and review note
+
+Chapter 08 is an initial English editorial adaptation of the Urdu-first master manuscript, outline, teacher answer key and source register. It follows the official three topics: the refrain of mercy; blessings catalogued; and the two ends presented. It studies Surah al-Rahman 55:1–78, preserving the connection between Qur'anic teaching, human creation and *al-Bayan*; the recurring dual address; the catalogue of creation and provision; *al-Mizan* as justice and measurement; the mortality of creation and divine permanence; accountability of jinn and humans; the two pairs of Gardens; and the closing praise.
+
+The manuscript retains the common exegetical identification of *al-Thaqalan* as jinn and humankind in light of 55:31, while preserving the fact that further explanations of the term are reported. It does not assign one definitive geography to the two waters, attribute human need or busyness to Allah, or add speculative details about the unseen. The first Gardens are kept distinct from the further pair (55:46–61 and 55:62–77); relative-rank explanations are attributed to Tafsir. Kanz-ul-Iman's interpretive approach to 55:2 is mentioned but not quoted. The list of thirty blessings is explicitly a reflection exercise, not a fixed devotional formula or established Sunnah.
+
+The preliminary register records eleven Qur'anic locator entries and four Tafsir reading leads: Ibn Kathir, Khazain al-'Irfan, Sirat al-Jinan and an al-Qurtubi reference reported through the Sirat al-Jinan portal (not direct printed consultation). **No individual Hadith is quoted or used as proof** in this chapter. The two original non-depictive SVGs show five broad areas of blessings and the Surah's seven-part structure; neither depicts Allah, the Prophets, angels, Paradise or unseen events. No source is marked VERIFIED; printed-source collation and specialist Tafsir, Aqidah and educational review remain pending.
 
 ## Chapter 07 package and review note
 

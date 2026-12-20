@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — complete single-volume core textbook  
 **Target learners:** 11–18 years · Foundation II–Intermediate  
-**Status:** In progress — 7 / 12 chapters. Chapters 01–07 have initial English editorial packages. Chapters 08–12 have not yet been started in English. All human review gates remain open.
+**Status:** In progress — 8 / 12 chapters. Chapters 01–08 have initial English editorial packages. Chapters 09–12 have not yet been started in English. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. The English Chapter 01 is composed from the current Urdu-first first draft and course architecture as an educational adaptation; it does not reproduce religious texts or unapproved translations.
 
@@ -20,7 +20,7 @@
 | 05 | Belief in the Prophets and Messengers | [Manuscript](CHAPTER-05-BELIEF-IN-THE-PROPHETS-AND-MESSENGERS.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Shared mission map](visuals/CHAPTER-05-PROPHETS-SHARED-MISSION-MAP.svg) · [Prophets / angels / Awliya](visuals/CHAPTER-05-PROPHETS-ANGELS-AWLIYA-COMPARISON.svg) | Initial English editorial package; all review gates open |
 | 06 | Why Did Humanity Need Prophethood? | [Manuscript](CHAPTER-06-WHY-DID-HUMANITY-NEED-PROPHETHOOD.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Prophethood shared mission](visuals/CHAPTER-06-PROPHETHOOD-SHARED-MISSION-MAP.svg) · [Reason and revelation](visuals/CHAPTER-06-REASON-AND-REVELATION-FLOW.svg) | Initial English editorial package; all review gates open |
 | 07 | The Finality of Prophethood | [Manuscript](CHAPTER-07-THE-FINALITY-OF-PROPHETHOOD.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Finality source map](visuals/CHAPTER-07-FINALITY-OF-PROPHETHOOD-SOURCE-MAP.svg) · [Roles and distinctions](visuals/CHAPTER-07-PROPHETHOOD-ROLES-AND-DISTINCTIONS.svg) | Initial English editorial package; all review gates open |
-| 08 | Belief in the Last Day | — | — | — | — | Not yet started |
+| 08 | Belief in the Last Day | [Manuscript](CHAPTER-08-BELIEF-IN-THE-LAST-DAY.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Last Day learning map](visuals/CHAPTER-08-LAST-DAY-LEARNING-MAP.svg) · [Belief to daily conduct](visuals/CHAPTER-08-BELIEF-TO-DAILY-CONDUCT.svg) | Initial English editorial package; all review gates open |
 | 09 | Death, Barzakh, Resurrection and Accountability | — | — | — | — | Not yet started |
 | 10 | Jannah and Jahannam | — | — | — | — | Not yet started |
 | 11 | Divine Decree and Human Responsibility | — | — | — | — | Not yet started |
@@ -55,6 +55,11 @@ The five Chapter 06 files are initial English editorial resources. They preserve
 The five Chapter 07 files are initial English editorial resources. They preserve the master draft's seven learning objectives and sequence: the meaning of finality; Al-Ahzab 33:40; the reports in Sahih Muslim 2404a and Sahih al-Bukhari 3535; the distinction between Prophethood and continuing scholarship; dreams and personal experiences; the future descent of Isa, peace be upon him; and respectful conduct. The package includes the five master-aligned learning activities, glossary, Chapter 08 preview and References and Further Reading. The one Qur'anic and four Hadith locators are recorded as LOCATOR-CHECKED in master Batch 02; this confirms online location and broad subject alignment only. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation, qualified Aqeedah, Qur'an/Tafsir and Hadith review, and all educational and publication gates remain pending. The chapter preserves the master note that Sahih Muslim 155b is a continuation/variant locator within the discussion. No Arabic scripture, Hadith wording or unapproved translation is reproduced. Both SVGs are original, non-depictive, text-only learning aids with title/description accessibility metadata.
 
 
+## Chapter 08 package and review note
+
+The five Chapter 08 files are initial English editorial resources. They preserve the master draft's seven learning objectives and sequence: the meaning of the Hereafter; belief in the Last Day as an article of Iman; the temporary nature of worldly life; resurrection and gathering; the record of deeds; small good and bad actions; accountability, justice and the Mizan; the rights of other people; everyday conduct; balance between hope and accountability; and the limit of human knowledge about the time of the Last Day. The package includes the five master-aligned learning activities, glossary, Chapter 09 preview and References and Further Reading. The eleven Qur'anic and four Hadith locators are recorded as LOCATOR-CHECKED in master Batch 02; this confirms online location and broad subject alignment only. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation, qualified Aqeedah, Qur'an/Tafsir and Hadith review, and all educational and publication gates remain pending. The two parallel gathering reports remain separately identified. The package keeps the detailed treatment of death and Barzakh in Chapter 09 and Jannah and Jahannam in Chapter 10. Both SVGs are original, non-depictive, text-only learning aids with title/description accessibility metadata.
+
+
 ## Production state
 
 | Item | State |
@@ -87,7 +92,11 @@ The five Chapter 07 files are initial English editorial resources. They preserve
 | Chapter 07 answer key | Initial teacher resource — pending educational review |
 | Chapter 07 source register | One Qur'anic and four Hadith locators LOCATOR-CHECKED in master Batch 02; printed-source checks pending |
 | Chapter 07 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 08–12 | Not yet started in the English edition |
+| Chapter 08 manuscript | Initial English editorial draft — pending scholarly review |
+| Chapter 08 answer key | Initial teacher resource — pending educational review |
+| Chapter 08 source register | Eleven Qur'anic and four Hadith locators LOCATOR-CHECKED in master Batch 02; printed-source checks pending |
+| Chapter 08 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 09–12 | Not yet started in the English edition |
 | Qur'an/Tafsir, Hadith and Aqeedah review | Not started |
 | Printed Mushaf, Kanz-ul-Iman and Hadith edition collation | Pending source selection and physical comparison |
 | Educational, language, accessibility and safeguarding review | Not started |

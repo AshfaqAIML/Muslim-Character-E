@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Belief in the Last Day: From Belief to Daily Conduct</title>
+  <desc id="desc">A non-depictive text diagram mapping the ethical applications of belief in the Last Day: honesty, protecting property and dignity, fairness in disagreement, helping others, and correcting mistakes through apology and repair. A final statement emphasises accountability balanced with hope in Allah's mercy. It does not depict unseen events or beings.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.ink{fill:#172033;font-family:Arial,sans-serif}.muted{fill:#43516a;font-family:Arial,sans-serif}
+      .panel{fill:#fff;stroke:#c8d2e2;stroke-width:2}.blue{fill:#e9efff;stroke:#647fbe;stroke-width:2}
+      .green{fill:#edf7f2;stroke:#6a9b82;stroke-width:2}.gold{fill:#fff5df;stroke:#bd9651;stroke-width:2}
+      .h1{font-size:33px;font-weight:700}.h2{font-size:22px;font-weight:700}.body{font-size:19px}.small{font-size:17px}
+      .line{stroke:#71809a;stroke-width:3;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="820" rx="24"/>
+  <text class="ink h1" x="600" y="58" text-anchor="middle">From Belief to Daily Conduct</text>
+  <text class="muted body" x="600" y="94" text-anchor="middle">A02 Chapter 08 · Everyday applications</text>
+
+  <rect class="blue" x="300" y="126" width="600" height="88" rx="16"/>
+  <text class="ink h2" x="600" y="163" text-anchor="middle">Belief in the Last Day</text>
+  <text class="muted small" x="600" y="190" text-anchor="middle">Life is temporary · deeds matter · Allah is just</text>
+
+  <path class="line" d="M600 214 V252"/>
+  <path class="line" d="M600 252 H200 V286"/>
+  <path class="line" d="M600 252 H500 V286"/>
+  <path class="line" d="M600 252 H800 V286"/>
+  <path class="line" d="M600 252 H1000 V286"/>
+
+  <rect class="panel" x="45" y="292" width="310" height="128" rx="15"/>
+  <text class="ink h2" x="200" y="334" text-anchor="middle">Honesty</text>
+  <text class="muted small" x="200" y="369" text-anchor="middle">Tell the truth, even</text>
+  <text class="muted small" x="200" y="395" text-anchor="middle">when unseen by others</text>
+
+  <rect class="panel" x="355" y="292" width="290" height="128" rx="15"/>
+  <text class="ink h2" x="500" y="334" text-anchor="middle">Respect rights</text>
+  <text class="muted small" x="500" y="369" text-anchor="middle">Protect property</text>
+  <text class="muted small" x="500" y="395" text-anchor="middle">and dignity</text>
+
+  <rect class="panel" x="655" y="292" width="290" height="128" rx="15"/>
+  <text class="ink h2" x="800" y="334" text-anchor="middle">Fairness</text>
+  <text class="muted small" x="800" y="369" text-anchor="middle">Be just in disagreement</text>
+  <text class="muted small" x="800" y="395" text-anchor="middle">and decision-making</text>
+
+  <rect class="panel" x="955" y="292" width="200" height="128" rx="15"/>
+  <text class="ink h2" x="1055" y="334" text-anchor="middle">Kindness</text>
+  <text class="muted small" x="1055" y="369" text-anchor="middle">Help others</text>
+  <text class="muted small" x="1055" y="395" text-anchor="middle">without boasting</text>
+
+  <path class="line" d="M200 420 V465 H600"/>
+  <path class="line" d="M500 420 V465"/>
+  <path class="line" d="M800 420 V465"/>
+  <path class="line" d="M1055 420 V465 H600"/>
+  <path class="line" d="M600 465 V500"/>
+
+  <rect class="gold" x="220" y="508" width="760" height="110" rx="17"/>
+  <text class="ink h2" x="600" y="551" text-anchor="middle">When a mistake happens</text>
+  <text class="muted body" x="600" y="586" text-anchor="middle">Acknowledge it · apologise safely · restore rights · try to improve</text>
+
+  <rect class="green" x="150" y="674" width="900" height="92" rx="17"/>
+  <text class="ink h2" x="600" y="712" text-anchor="middle">Accountability with hope</text>
+  <text class="muted small" x="600" y="742" text-anchor="middle">Take responsibility, repent and hope in Allah's mercy · do not despair or shame others</text>
+</svg>

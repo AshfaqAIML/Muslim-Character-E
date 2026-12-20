@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (seventeenth delivery) — A02 Volume I: English Chapter 08
+
+- Added the eighth English editorial package for **A02 — The Foundations of Iman, Chapter 08: Belief in the Last Day**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Last Day learning map; belief to daily conduct).
+- Composed an English educational adaptation from the Urdu-first master manuscript and A02 chapter outline. Preserved the seven learning objectives and sequence: the meaning of the Hereafter; belief in the Last Day as an article of Iman; the temporary nature of worldly life; resurrection and gathering; the record of deeds; small good and bad actions; accountability, justice and the Mizan; the rights of other people; daily conduct; balance between hope and accountability; and the fact that no human can state the certain time of the Last Day.
+- **Source and doctrinal safeguards:** The eleven Qur'anic and four Hadith locators are recorded as LOCATOR-CHECKED in master Batch 02. This confirms online location and broad subject alignment only; printed Mushaf, Kanz-ul-Iman and Hadith-edition collation, interpretation approval and qualified scholarly review remain pending. The two parallel gathering reports remain separately identified. No Arabic scripture, Hadith wording or unapproved translation is reproduced. Detailed death and Barzakh remain assigned to Chapter 09; Jannah and Jahannam remain assigned to Chapter 10. Accountability is taught with care, hope in Allah's mercy and respect for learners' dignity.
+- Updated the A02 Volume I chapter index, A02 course landing page, English progress dashboard, course status ledger, root README and changelog. A02 now has 8 of 12 initial English editorial packages (66.7%). All printed-source, scholarly, educational, language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (sixteenth delivery) — A02 Volume I: English Chapter 07
 
 - Added the seventh English editorial package for **A02 — The Foundations of Iman, Chapter 07: The Finality of Prophethood**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (finality source map; Prophethood roles and distinctions).

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="830" viewBox="0 0 1200 830" role="img" aria-labelledby="title desc">
+  <title id="title">Belief in the Last Day: Introductory Learning Map</title>
+  <desc id="desc">A non-depictive text diagram showing the main subjects introduced in A02 Chapter 08: worldly life is temporary; death; resurrection and gathering; the record of deeds; accountability and the Mizan; and Allah's perfect justice. A note explains that detailed Barzakh content is reserved for Chapter 09 and Jannah and Jahannam for Chapter 10. No unseen event or being is illustrated.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fb}.ink{fill:#172033;font-family:Arial,sans-serif}.muted{fill:#43516a;font-family:Arial,sans-serif}
+      .panel{fill:#fff;stroke:#c8d2e2;stroke-width:2}.blue{fill:#e9efff;stroke:#647fbe;stroke-width:2}
+      .green{fill:#edf7f2;stroke:#6a9b82;stroke-width:2}.amber{fill:#fff5df;stroke:#bd9651;stroke-width:2}
+      .h1{font-size:34px;font-weight:700}.h2{font-size:23px;font-weight:700}.body{font-size:20px}.small{font-size:17px}
+      .line{stroke:#71809a;stroke-width:3;fill:none}
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#71809a"/></marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="830" rx="24"/>
+  <text class="ink h1" x="600" y="58" text-anchor="middle">Belief in the Last Day</text>
+  <text class="muted body" x="600" y="94" text-anchor="middle">Introductory learning map · A02 Chapter 08</text>
+  <rect class="blue" x="300" y="126" width="600" height="76" rx="16"/>
+  <text class="ink h2" x="600" y="173" text-anchor="middle">Worldly life is temporary</text>
+  <path class="line" d="M600 202 V232" marker-end="url(#arrow)"/>
+  <rect class="panel" x="300" y="240" width="600" height="70" rx="15"/>
+  <text class="ink h2" x="600" y="283" text-anchor="middle">Every person faces death</text>
+  <path class="line" d="M600 310 V340" marker-end="url(#arrow)"/>
+  <rect class="blue" x="300" y="348" width="600" height="85" rx="16"/>
+  <text class="ink h2" x="600" y="382" text-anchor="middle">Resurrection and gathering</text>
+  <text class="muted small" x="600" y="412" text-anchor="middle">People are brought back and gathered before Allah</text>
+  <path class="line" d="M600 433 V463" marker-end="url(#arrow)"/>
+  <rect class="panel" x="300" y="471" width="600" height="75" rx="15"/>
+  <text class="ink h2" x="600" y="516" text-anchor="middle">The record of deeds</text>
+  <path class="line" d="M600 546 V576" marker-end="url(#arrow)"/>
+  <rect class="amber" x="300" y="584" width="600" height="85" rx="16"/>
+  <text class="ink h2" x="600" y="620" text-anchor="middle">Accountability and the Mizan</text>
+  <text class="muted small" x="600" y="648" text-anchor="middle">Allah judges with perfect knowledge and justice</text>
+  <rect class="green" x="120" y="704" width="960" height="82" rx="16"/>
+  <text class="ink h2" x="600" y="739" text-anchor="middle">A life shaped by responsibility, repentance and hope</text>
+  <text class="muted small" x="600" y="768" text-anchor="middle">People's rights matter · Detailed Barzakh is in Chapter 09 · Jannah and Jahannam in Chapter 10</text>
+</svg>

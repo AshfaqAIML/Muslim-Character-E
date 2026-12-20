@@ -30,7 +30,7 @@ The master project currently organises the thirteen chapters into three proposed
 |---|---|---:|---|
 | I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–04 initial English packages created |
 | II | Prophets, communities, ethics and society | 05–08 | Chapters 05–08 initial English packages created |
-| III | Thematic Tafsir and contemporary application | 09–13 | Not started |
+| III | Thematic Tafsir and contemporary application | 09–13 | Chapter 09 initial package created; Chapters 10–13 not started |
 | **Total** | | **13** | **9 / 13 initial English packages (69.2%)** |
 
 **Curriculum note:** The volume allocation is an editorial proposal in the master architecture and remains subject to curriculum-owner ratification. The official chapter titles and numbering remain controlled by the Master Curriculum Catalogue.
@@ -47,12 +47,13 @@ The master project currently organises the thirteen chapters into three proposed
 | 06 | Surah Luqman: Wisdom and Family Education | [Manuscript](books/VOLUME-02/chapters/CHAPTER-06-SURAH-LUQMAN-WISDOM-AND-FAMILY-EDUCATION.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md) · [Luqman's counsel ladder](books/VOLUME-02/chapters/visuals/CHAPTER-06-LUQMAN-COUNSEL-LADDER.svg) · [Parent-child conversation guide](books/VOLUME-02/chapters/visuals/CHAPTER-06-PARENT-CHILD-CONVERSATION-GUIDE.svg) — initial English editorial package; review pending |
 | 07 | Surah al-Isra: Moral and Social Responsibilities | [Manuscript](books/VOLUME-02/chapters/CHAPTER-07-SURAH-AL-ISRA-MORAL-AND-SOCIAL-RESPONSIBILITIES.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md) · [Ten ethical teaching groups](books/VOLUME-02/chapters/visuals/CHAPTER-07-AL-ISRA-ETHICAL-CHARGES.svg) · [Isra context schematic](books/VOLUME-02/chapters/visuals/CHAPTER-07-ISRA-CONTEXT-SCHEMATIC.svg) — initial English editorial package; review pending |
 | 08 | Surah al-Rahman: Mercy, Gratitude and Creation | [Manuscript](books/VOLUME-02/chapters/CHAPTER-08-SURAH-AR-RAHMAN-MERCY-GRATITUDE-AND-CREATION.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Blessings catalogue](books/VOLUME-02/chapters/visuals/CHAPTER-08-BLESSINGS-CATALOGUE.svg) · [Surah structure diagram](books/VOLUME-02/chapters/visuals/CHAPTER-08-SURAH-STRUCTURE.svg) — initial English editorial package; review pending |
-| 09–13 | Volume III — Thematic Tafsir and contemporary application | Chapter 09 initial package created; Chapters 10–13 not started |
+| 09 | Qur'anic Guidance on Prophets and Human History | [Manuscript](books/VOLUME-03/chapters/CHAPTER-09-QURANIC-GUIDANCE-ON-PROPHETS-AND-HUMAN-HISTORY.md) · [Answer key](books/VOLUME-03/chapters/answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Source register](books/VOLUME-03/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Prophetic study pattern](books/VOLUME-03/chapters/visuals/CHAPTER-09-PROPHETIC-STUDY-PATTERN.svg) · [Prophets named in the Qur'an](books/VOLUME-03/chapters/visuals/CHAPTER-09-PROPHETS-NAMED-IN-QURAN-STUDY-MAP.svg) — initial English editorial package; review pending |\n| 10–13 | Volume III — Thematic Tafsir and contemporary application | Not started |
 
 ## Chapter and volume indexes
 
 - [Volume I chapter index](books/VOLUME-01/chapters/README.md)
-- [Volume II chapter index](books/VOLUME-02/chapters/README.md)\n- [Volume III chapter index](books/VOLUME-03/chapters/README.md)
+- [Volume II chapter index](books/VOLUME-02/chapters/README.md)
+- [Volume III chapter index](books/VOLUME-03/chapters/README.md)
 - [Master A05 course architecture](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/COURSE-ARCHITECTURE_v1.0.md)
 - [Master A05 course outline](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/chapters_outline.md)
 - [Master A05 completion status](https://github.com/AshfaqAIML/Muslim-Character/blob/main/courses/A05-UNDERSTANDING-THE-QURAN-TAFSIR-AND-THEMATIC-STUDY/A05-COMPLETION-STATUS_v1.0.md)

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1420" viewBox="0 0 1200 1420" role="img" aria-labelledby="title desc">
+<title id="title">A study framework for Qur'anic accounts of Prophets</title>
+<desc id="desc">A four-part educational framework: call and message; varied human responses; trial, patience and outcome; reflection and reform. A prominent caution states that this is not a fixed chronology or a formula for judging present-day events.</desc>
+<rect width="1200" height="1420" rx="34" fill="#f7f4ec"/>
+<text x="600" y="76" text-anchor="middle" font-family="sans-serif" font-size="39" font-weight="700" fill="#243342">Studying Qur'anic Prophetic Accounts</text>
+<text x="600" y="122" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#5b6873">Context, message, human response and reflection</text>
+<rect x="120" y="168" width="960" height="96" rx="22" fill="#274a5b"/>
+<text x="600" y="228" text-anchor="middle" font-family="sans-serif" font-size="29" fill="#ffffff">Shared foundation: Tawhid, Prophethood and accountability</text>
+<g font-family="sans-serif">
+<rect x="140" y="322" width="920" height="160" rx="22" fill="#e6eef0" stroke="#9ab1bb" stroke-width="2"/>
+<circle cx="210" cy="402" r="40" fill="#31596c"/>
+<text x="210" y="413" text-anchor="middle" font-size="32" fill="#ffffff">1</text>
+<text x="970" y="376" text-anchor="end" font-size="31" font-weight="700" fill="#254452">Call and message</text>
+<text x="970" y="420" text-anchor="end" font-size="23" fill="#365661">Tawhid, clarity, counsel and warning</text>
+<text x="970" y="454" text-anchor="end" font-size="18" fill="#536d76">Examples: 16:36 · 21:25 · 14:4</text>
+
+<rect x="140" y="530" width="920" height="160" rx="22" fill="#eef0e5" stroke="#abb69a" stroke-width="2"/>
+<circle cx="210" cy="610" r="40" fill="#58694b"/>
+<text x="210" y="621" text-anchor="middle" font-size="32" fill="#ffffff">2</text>
+<text x="970" y="584" text-anchor="end" font-size="31" font-weight="700" fill="#35452d">Different human responses</text>
+<text x="970" y="628" text-anchor="end" font-size="23" fill="#485b3b">Acceptance, rejection, hesitation or steadfastness</text>
+<text x="970" y="662" text-anchor="end" font-size="18" fill="#5b6b4d">Not every person in a community responds alike.</text>
+
+<rect x="140" y="738" width="920" height="160" rx="22" fill="#f1eadd" stroke="#c9b899" stroke-width="2"/>
+<circle cx="210" cy="818" r="40" fill="#8a6841"/>
+<text x="210" y="829" text-anchor="middle" font-size="32" fill="#ffffff">3</text>
+<text x="970" y="792" text-anchor="end" font-size="31" font-weight="700" fill="#59462d">Trial, patience and outcome</text>
+<text x="970" y="836" text-anchor="end" font-size="23" fill="#715a3a">Patience, protection, migration, rescue or warning</text>
+<text x="970" y="870" text-anchor="end" font-size="18" fill="#7a6548">Not every account follows the same sequence.</text>
+
+<rect x="140" y="946" width="920" height="160" rx="22" fill="#e7edf3" stroke="#a5b7c8" stroke-width="2"/>
+<circle cx="210" cy="1026" r="40" fill="#3b5c7a"/>
+<text x="210" y="1037" text-anchor="middle" font-size="32" fill="#ffffff">4</text>
+<text x="970" y="1000" text-anchor="end" font-size="31" font-weight="700" fill="#2e4359">Reflection and reform</text>
+<text x="970" y="1044" text-anchor="end" font-size="23" fill="#3c566d">Faith, justice, character and responsibility</text>
+<text x="970" y="1078" text-anchor="end" font-size="18" fill="#536d80">Examples: 12:111 · 11:120</text>
+</g>
+<rect x="120" y="1156" width="960" height="178" rx="22" fill="#274a5b"/>
+<text x="600" y="1203" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#ffffff">Methodological caution</text>
+<text x="600" y="1248" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#e0edf0">This is a study aid, not a fixed historical sequence.</text>
+<text x="600" y="1286" text-anchor="middle" font-family="sans-serif" font-size="21" fill="#e0edf0">Do not infer divine punishment for present-day events without evidence.</text>
+<text x="600" y="1380" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#66737a">Separate the Qur'anic account, exegetical interpretation and learner reflection.</text>
+</svg>

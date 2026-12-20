@@ -16,7 +16,7 @@ A04 owns Qur'anic revelation, text, preservation, structure, recitation and intr
 
 ## English-edition production
 
-**Status: In progress — Chapters 01–13 of 13 have initial English editorial packages (100%).**
+**Status: Initial English package set complete — 13 of 13 chapters (100%). Scholarly, educational, editorial and publication review remain pending.**
 
 Chapters 01–13 each have an English educational manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. The English drafts are based on the controlling Urdu-first outlines, course architecture and source framework. The master A04 workspace is planning-only and no Urdu manuscripts or teacher answer keys for these chapters were located; these are not translations of completed master chapters. All human review and publication gates remain open.
 

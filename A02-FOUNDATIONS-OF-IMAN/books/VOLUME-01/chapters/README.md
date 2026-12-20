@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — complete single-volume core textbook  
 **Target learners:** 11–18 years · Foundation II–Intermediate  
-**Status:** Chapter 01 has an initial English editorial package. Chapters 02–12 have not yet been started in English. All human review gates remain open.
+**Status:** In progress — 1 / 12 chapters. Chapter 01 has an initial English editorial package. Chapters 02–12 have not yet been started in English. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. The English Chapter 01 is composed from the current Urdu-first first draft and course architecture as an educational adaptation; it does not reproduce religious texts or unapproved translations.
 

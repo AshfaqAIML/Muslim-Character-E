@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">A learning map of the development and transmission of Sunni Madhhabs</title>
+  <desc id="desc">A branching network diagram, not a literal family genealogy. It begins with the Qur'an and Sunnah as foundational guidance, then shows early regional scholarly circles and teachers, followed by four widely recognised enduring Sunni schools: Hanafi, Maliki, Shafi'i and Hanbali. The diagram highlights students, later jurists, teaching and written works as transmission links. A footer explains that the schools did not all emerge from one linear chain and that other legal circles existed historically.</desc>
+  <rect x="24" y="24" width="1152" height="852" rx="28" fill="#f7f8fa" stroke="#26384a" stroke-width="3"/>
+  <text x="600" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#172536">How Madhhabs Developed and Were Transmitted</text>
+  <text x="600" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4a5a6a">A branching learning network — not a literal family genealogy</text>
+
+  <rect x="315" y="150" width="570" height="82" rx="17" fill="#18364e"/>
+  <text x="600" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">FOUNDATIONAL GUIDANCE</text>
+  <text x="600" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#e7eef4">The Qur'an and the Sunnah of the Messenger ﷺ</text>
+
+  <path d="M600 232 V274" stroke="#718896" stroke-width="4" fill="none"/>
+  <path d="M590 264 L600 279 L610 264" fill="none" stroke="#718896" stroke-width="4"/>
+
+  <rect x="150" y="286" width="900" height="100" rx="18" fill="#e6efe9" stroke="#84aa91" stroke-width="2.5"/>
+  <text x="600" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#28563a">EARLY SCHOLARLY CIRCLES AND TEACHERS</text>
+  <text x="600" y="358" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263445">Regional learning · Hadith transmission · legal discussion · teaching and questions</text>
+
+  <path d="M600 386 V420 M150 420 H1050" stroke="#718896" stroke-width="3" fill="none"/>
+  <path d="M150 420 V452 M450 420 V452 M750 420 V452 M1050 420 V452" stroke="#718896" stroke-width="3" fill="none"/>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="54" y="462" width="240" height="124" rx="16" fill="#e8eef7" stroke="#45658c" stroke-width="2"/>
+    <text x="174" y="498" text-anchor="middle" font-size="20" font-weight="700" fill="#29466c">KUFA / IRAQ</text>
+    <text x="174" y="533" text-anchor="middle" font-size="16" fill="#263445">Teachers and students</text>
+    <text x="174" y="559" text-anchor="middle" font-size="16" fill="#263445">in legal study</text>
+
+    <rect x="354" y="462" width="240" height="124" rx="16" fill="#e9f2ec" stroke="#477657" stroke-width="2"/>
+    <text x="474" y="498" text-anchor="middle" font-size="20" font-weight="700" fill="#28563a">MADINAH</text>
+    <text x="474" y="533" text-anchor="middle" font-size="16" fill="#263445">Teachers and students</text>
+    <text x="474" y="559" text-anchor="middle" font-size="16" fill="#263445">in legal study</text>
+
+    <rect x="654" y="462" width="240" height="124" rx="16" fill="#f5eee2" stroke="#8b6c35" stroke-width="2"/>
+    <text x="774" y="498" text-anchor="middle" font-size="20" font-weight="700" fill="#5b4520">MAKKAH / EGYPT</text>
+    <text x="774" y="533" text-anchor="middle" font-size="16" fill="#263445">Scholarly travel,</text>
+    <text x="774" y="559" text-anchor="middle" font-size="16" fill="#263445">teaching and debate</text>
+
+    <rect x="954" y="462" width="192" height="124" rx="16" fill="#f1eaf6" stroke="#80618e" stroke-width="2"/>
+    <text x="1050" y="498" text-anchor="middle" font-size="20" font-weight="700" fill="#59416a">BAGHDAD</text>
+    <text x="1050" y="533" text-anchor="middle" font-size="16" fill="#263445">Hadith and</text>
+    <text x="1050" y="559" text-anchor="middle" font-size="16" fill="#263445">Fiqh circles</text>
+  </g>
+
+  <path d="M174 586 V624 H600 M474 586 V624 M774 586 V624 M1050 586 V624 H600 V642" stroke="#718896" stroke-width="3" fill="none"/>
+  <rect x="170" y="646" width="860" height="52" rx="14" fill="#fff3dd" stroke="#c7a45e" stroke-width="1.5"/>
+  <text x="600" y="679" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#5c4827">Students · later jurists · books · commentaries · teaching institutions</text>
+
+  <path d="M600 698 V722 M170 722 H1030 M170 722 V745 M457 722 V745 M744 722 V745 M1030 722 V745" stroke="#718896" stroke-width="3" fill="none"/>
+  <g font-family="Arial, sans-serif">
+    <rect x="58" y="750" width="224" height="70" rx="14" fill="#e8eef7" stroke="#45658c" stroke-width="2"/>
+    <text x="170" y="779" text-anchor="middle" font-size="19" font-weight="700" fill="#29466c">HANAFI</text>
+    <text x="170" y="803" text-anchor="middle" font-size="14" fill="#263445">Kufa association</text>
+    <rect x="345" y="750" width="224" height="70" rx="14" fill="#e9f2ec" stroke="#477657" stroke-width="2"/>
+    <text x="457" y="779" text-anchor="middle" font-size="19" font-weight="700" fill="#28563a">MALIKI</text>
+    <text x="457" y="803" text-anchor="middle" font-size="14" fill="#263445">Madinah association</text>
+    <rect x="632" y="750" width="224" height="70" rx="14" fill="#f5eee2" stroke="#8b6c35" stroke-width="2"/>
+    <text x="744" y="779" text-anchor="middle" font-size="19" font-weight="700" fill="#5b4520">SHAFI'I</text>
+    <text x="744" y="803" text-anchor="middle" font-size="14" fill="#263445">Makkah / Baghdad / Egypt</text>
+    <rect x="918" y="750" width="224" height="70" rx="14" fill="#f1eaf6" stroke="#80618e" stroke-width="2"/>
+    <text x="1030" y="779" text-anchor="middle" font-size="19" font-weight="700" fill="#59416a">HANBALI</text>
+    <text x="1030" y="803" text-anchor="middle" font-size="14" fill="#263445">Baghdad association</text>
+  </g>
+  <text x="600" y="850" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">Simplified historical map · Other legal circles existed · Not a single-line descent or ranking</text>
+</svg>

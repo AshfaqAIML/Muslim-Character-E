@@ -171,7 +171,7 @@ Distinguish three things:
 
 Jami' al-Tirmidhi 2901 reports that an Ansari man who led prayer at Masjid Quba regularly recited Surah al-Ikhlas before another Surah in each rak'ah. When asked why, he said that he loved it. The report relates the Prophet's ﷺ response to that love.
 
-Abu 'Isa al-Tirmidhi gives a grading phrase for the route he discusses: *hasan gharib sahih min hadha al-wajh*. The same digital page also displays a later Darussalam grading. These are distinct grading records and must not be merged into one statement. The source register therefore leaves the report's route comparison and final review open.
+Abu 'Isa al-Tirmidhi gives the route-specific phrase *hasan gharib sahih min hadha al-wajh*. The same digital page also displays a later Darussalam grade. These are distinct grading records and must not be merged. For Tirmidhi 2900, the compiler's phrase is *hasan sahih gharib min hadha al-wajh*; its wording is different. The source register leaves route comparison and final review open.
 
 The story presents love of the Surah as love of what it teaches about Allah. It should encourage learning, reflection and sincere worship—not the claim that every person must recite this Surah in every rak'ah or that one Companion's practice creates a universal legal rule.
 

@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (eighth delivery) — A01 Volume I: English Chapter 09
+
+- Added the initial English editorial package for **A01 — Knowing Allah, Chapter 09: Trust in Allah and Human Responsibility**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (my effort / Allah's decree chart; worry-to-action flowchart).
+- Preserved the master's purpose, three topics, learning objectives, key questions and one-week study-and-du'a activity. The manuscript covers *tawakkul*, lawful means, honest effort, consultation, du'a, patience, responsibility and the limits of human control.
+- **Hadith source caution:** Jami al-Tirmidhi 2344 is the principal bird-report locator and remains UNVERIFIED for project use. The familiar “tie it and trust Allah” report at Tirmidhi 2517 is recorded with its source-critical note: the digital page transmits a criticism of the Anas route as *munkar*, al-Tirmidhi's *gharīb* description and a later displayed *hasan* grade. It is not presented as undisputed. Sahih Muslim 2664 is also registered for scholarly review. No Arabic scripture, Hadith wording or word-for-word translation is reproduced. All source leads remain UNVERIFIED.
+- Updated the A01 volume index, English progress dashboard, course status ledger, root README and changelog. A01 now has 9 of 10 initial English editorial packages. Chapters 01–09 remain pending scholarly review; Chapter 10 remains planned. No review, approval or publication is claimed.
+
 ## 20 December 2026 (seventh delivery) — A01 Volume I: English Chapter 08
 
 - Added the initial English editorial package for **A01 — Knowing Allah, Chapter 08: Mercy, Gratitude, Hope and Love of Allah**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (heart-to-actions diagram; five-blessing gratitude wheel).

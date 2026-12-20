@@ -4,7 +4,7 @@
 **Course:** A01 — Knowing Allah: The Creator, His Greatness and Our Purpose  
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I of 1 — complete single-volume core textbook (allocation remains the open editorial proposal D-03 in the master project)  
-**Status:** Chapters 01–08 have initial English editorial packages. Chapters 09–10 are planned — no manuscript exists yet. Source collation and all human review gates remain open for every chapter.
+**Status:** Chapters 01–09 have initial English editorial packages. Chapter 10 is planned — no manuscript exists yet. Source collation and all human review gates remain open for every chapter.
 
 **Controlling outline:** the course's consolidated chapters outline ([../../../chapters_outline.md](../../../chapters_outline.md)) carried from the Urdu-first master repository; chapter titles, topics, subtopics, key questions and practical applications are verbatim from that outline. This is the English edition: English is the working language; religious texts are cited by reference with teaching-language explanation until the approved printed editions and translation are locked (edition charter decision ED-03).
 
@@ -20,7 +20,7 @@
 | 06 | Signs of Allah in the Universe and Within Ourselves | [Manuscript](CHAPTER-06-SIGNS-OF-ALLAH-IN-THE-UNIVERSE-AND-WITHIN-OURSELVES.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Signs in sky and sea](visuals/CHAPTER-06-SIGNS-IN-SKY-AND-SEA.svg) · [Signs within ourselves](visuals/CHAPTER-06-SIGNS-WITHIN-OURSELVES-BODY-MAP.svg) | Initial English editorial package; all source and review gates open |
 | 07 | Why Were Human Beings Created? | [Manuscript](CHAPTER-07-WHY-WERE-HUMAN-BEINGS-CREATED.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Creation to purpose](visuals/CHAPTER-07-FROM-CREATION-TO-PURPOSE.svg) · [Amanah responsibility](visuals/CHAPTER-07-AMANAH-RESPONSIBILITY-ILLUSTRATION.svg) | Initial English editorial package; all source and review gates open |
 | 08 | Mercy, Gratitude, Hope and Love of Allah | [Manuscript](CHAPTER-08-MERCY-GRATITUDE-HOPE-AND-LOVE-OF-ALLAH.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Heart to actions](visuals/CHAPTER-08-HEART-TO-ACTIONS-DIAGRAM.svg) · [Gratitude wheel](visuals/CHAPTER-08-GRATITUDE-WHEEL-ACTIVITY.svg) | Initial English editorial package; all source and review gates open |
-| 09 | Trust in Allah and Human Responsibility | — planned | — | — | — | Not started |
+| 09 | Trust in Allah and Human Responsibility | [Manuscript](CHAPTER-09-TRUST-IN-ALLAH-AND-HUMAN-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [My effort / Allah's decree](visuals/CHAPTER-09-MY-EFFORT-AND-ALLAHS-DECREE.svg) · [Worry to action](visuals/CHAPTER-09-WORRY-TO-ACTION-TO-TRUST.svg) | Initial English editorial package; all source and review gates open |
 | 10 | Living With Awareness of Allah | — planned | — | — | — | Not started |
 
 ## Chapter 01 package and review note
@@ -55,14 +55,18 @@ Chapter 07's five files are initial English editorial resources. The manuscript 
 
 Chapter 08's five files are initial English editorial resources. The manuscript preserves the master's purpose, three topics, learning objectives, key questions and five-blessing activity. It covers mercy, repentance, gratitude in heart/speech/deed, balanced hope and reverent fear, love through obedience and remembrance, and mercy in Prophetic teaching. Qur'anic passages and Hadith are cited by locator only; no Arabic scripture, Hadith wording or word-for-word translation is reproduced. The connected context of Qur'an 39:53–55 is preserved so hope is not separated from repentance and return to Allah. Mercy is not presented as permission to continue wrongdoing or remain in danger. No learner's sincerity or private worship is assessed. Both visuals are original, non-depictive SVG learning aids with accessibility descriptions. All religious source leads remain UNVERIFIED pending printed-edition collation and qualified review.
 
+## Chapter 09 package and review note
+
+Chapter 09's five files are initial English editorial resources. The manuscript preserves the master's purpose, three topics, learning objectives, key questions and one-week study-and-du'a activity. It teaches *tawakkul* as reliance upon Allah together with lawful effort, planning, consultation, responsibility and acceptance of outcomes. Qur'anic passages and Hadith are cited by locator only; no Arabic scripture, Hadith wording or word-for-word translation is reproduced. The bird report (Jami al-Tirmidhi 2344) is the principal Hadith illustration. The familiar “tie it and trust Allah” report (Jami al-Tirmidhi 2517) is explicitly flagged because its digital source contains a narrator-critical comment and an *gharīb* description alongside a later displayed *hasan* grade; it remains UNVERIFIED and requires specialist Hadith review. No learner is blamed for circumstances beyond their control or assessed for private du'a. Both visuals are original, non-depictive SVG learning aids with accessibility descriptions. All source leads remain UNVERIFIED pending printed-edition collation and qualified review.
+
 ## Production state of this volume
 
 | Item | State |
 |---|---|
-| Chapters 01–08 manuscripts | Initial English editorial drafts — pending scholarly review |
+| Chapters 01–09 manuscripts | Initial English editorial drafts — pending scholarly review |
 | Chapters 01–03 answer keys and registers | Initial teacher/research resources; all leads UNVERIFIED |
 | Chapters 01–03 visuals | Six original non-depictive SVGs, English-labelled, accessibility descriptions included |
-| Chapters 09–10 | Planned — outline only, not started |
+| Chapter 10 | Planned — outline only, not started |
 | Scholarly, educational, language, accessibility, safeguarding reviews | Not started for any chapter |
 | Publication | Not started |
 

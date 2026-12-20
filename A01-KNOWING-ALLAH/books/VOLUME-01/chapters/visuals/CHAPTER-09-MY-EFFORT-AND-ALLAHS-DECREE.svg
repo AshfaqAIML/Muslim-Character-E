@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">My Effort and What I Entrust to Allah</title>
+  <desc id="desc">A two-column educational chart. The left side lists practical means within a person's responsibility: plan, learn, ask for advice, take lawful precautions, work honestly and make du'a. The right side lists matters entrusted to Allah: the final result, what other people choose, unexpected circumstances, provision and the future. A central note explains that taking means and relying upon Allah belong together; no person controls every result.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f2e9"/><stop offset="1" stop-color="#e5eee8"/></linearGradient>
+    <style>
+      .head{font:700 38px Georgia,serif;fill:#183b35}.sub{font:19px Arial,sans-serif;fill:#526961}
+      .col{font:700 25px Georgia,serif;fill:#183b35}.item{font:18px Arial,sans-serif;fill:#354c44}
+      .note{font:700 21px Georgia,serif;fill:#284e40}.small{font:15px Arial,sans-serif;fill:#6b5c4a}
+      .panel{fill:#fffdf8;stroke:#bfd0c3;stroke-width:2}
+      .line{stroke:#6c927d;stroke-width:3;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+  <text x="600" y="68" class="head" text-anchor="middle">My Effort and What I Entrust to Allah</text>
+  <text x="600" y="108" class="sub" text-anchor="middle">Tawakkul joins responsible action with reliance upon Allah</text>
+
+  <rect x="55" y="150" width="520" height="560" rx="22" class="panel"/>
+  <rect x="625" y="150" width="520" height="560" rx="22" class="panel"/>
+  <rect x="55" y="150" width="520" height="76" rx="22" fill="#dcebe0"/>
+  <rect x="625" y="150" width="520" height="76" rx="22" fill="#e8e4d8"/>
+  <text x="315" y="198" class="col" text-anchor="middle">My effort and responsibility</text>
+  <text x="885" y="198" class="col" text-anchor="middle">I entrust the outcome to Allah</text>
+
+  <g class="item">
+    <circle cx="98" cy="275" r="8" fill="#477d68"/><text x="123" y="282">Make a realistic plan</text>
+    <circle cx="98" cy="337" r="8" fill="#477d68"/><text x="123" y="344">Learn, practise and prepare</text>
+    <circle cx="98" cy="399" r="8" fill="#477d68"/><text x="123" y="406">Ask for advice and useful help</text>
+    <circle cx="98" cy="461" r="8" fill="#477d68"/><text x="123" y="468">Use lawful and safe means</text>
+    <circle cx="98" cy="523" r="8" fill="#477d68"/><text x="123" y="530">Act honestly and fulfil duties</text>
+    <circle cx="98" cy="585" r="8" fill="#477d68"/><text x="123" y="592">Make du'a and seek Allah's help</text>
+    <circle cx="98" cy="647" r="8" fill="#477d68"/><text x="123" y="654">Learn, review and improve</text>
+  </g>
+
+  <g class="item">
+    <circle cx="668" cy="275" r="8" fill="#8b7658"/><text x="693" y="282">The final result</text>
+    <circle cx="668" cy="337" r="8" fill="#8b7658"/><text x="693" y="344">Other people's choices</text>
+    <circle cx="668" cy="399" r="8" fill="#8b7658"/><text x="693" y="406">Unexpected events</text>
+    <circle cx="668" cy="461" r="8" fill="#8b7658"/><text x="693" y="468">The timing and form of provision</text>
+    <circle cx="668" cy="523" r="8" fill="#8b7658"/><text x="693" y="530">What the future will bring</text>
+    <circle cx="668" cy="585" r="8" fill="#8b7658"/><text x="693" y="592">What lies beyond my knowledge</text>
+    <circle cx="668" cy="647" r="8" fill="#8b7658"/><text x="693" y="654">The wisdom of every outcome</text>
+  </g>
+
+  <rect x="135" y="752" width="930" height="92" rx="20" fill="#f1e7d8" stroke="#d5bd9e" stroke-width="2"/>
+  <text x="600" y="790" class="note" text-anchor="middle">Take the means. Ask Allah for help. Entrust the result to Him.</text>
+  <text x="600" y="820" class="small" text-anchor="middle">This is a learning distinction, not a complete Aqeedah diagram. A person's effort and capacity may be limited.</text>
+  <text x="600" y="880" class="small" text-anchor="middle">Original non-depictive teaching visual · colour is not the only carrier of meaning</text>
+</svg>

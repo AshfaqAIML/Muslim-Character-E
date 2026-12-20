@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">From Worry to Action, Du'a and Tawakkul</title>
+  <desc id="desc">A five-step flowchart for responding to worry: name the concern, separate what is within one's control from what is outside it, choose one lawful and safe practical step, make du'a and take the step, then review what happened and entrust the outcome to Allah. A footer says to seek trusted or professional help if worry becomes overwhelming or is connected with danger.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f2e8"/><stop offset="1" stop-color="#e5eee8"/></linearGradient>
+    <style>
+      .head{font:700 38px Georgia,serif;fill:#183b35}.sub{font:19px Arial,sans-serif;fill:#526961}
+      .step{font:700 22px Georgia,serif;fill:#183b35}.body{font:18px Arial,sans-serif;fill:#354c44}
+      .small{font:15px Arial,sans-serif;fill:#6b5b49}.box{fill:#fffdf8;stroke:#bfd0c3;stroke-width:2}
+      .arrow{stroke:#5f8b75;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .num{font:700 21px Arial,sans-serif;fill:#fff}
+    </style>
+  </defs>
+  <rect width="1200" height="920" rx="28" fill="url(#bg)"/>
+  <text x="600" y="66" class="head" text-anchor="middle">From Worry to Action, Du'a and Tawakkul</text>
+  <text x="600" y="106" class="sub" text-anchor="middle">A practical route for a difficult question or uncertain outcome</text>
+
+  <rect x="135" y="145" width="930" height="112" rx="20" class="box"/>
+  <circle cx="195" cy="201" r="27" fill="#477d68"/><text x="195" y="209" class="num" text-anchor="middle">1</text>
+  <text x="250" y="190" class="step">Name the concern</text>
+  <text x="250" y="224" class="body">Describe the problem in one clear sentence.</text>
+  <path d="M600 258 L600 294 M585 279 L600 296 L615 279" class="arrow"/>
+
+  <rect x="135" y="306" width="930" height="112" rx="20" class="box"/>
+  <circle cx="195" cy="362" r="27" fill="#477d68"/><text x="195" y="370" class="num" text-anchor="middle">2</text>
+  <text x="250" y="351" class="step">Separate what I can and cannot control</text>
+  <text x="250" y="385" class="body">Be fair: I do not control every person, event or result.</text>
+  <path d="M600 419 L600 455 M585 440 L600 457 L615 440" class="arrow"/>
+
+  <rect x="135" y="467" width="930" height="112" rx="20" class="box"/>
+  <circle cx="195" cy="523" r="27" fill="#477d68"/><text x="195" y="531" class="num" text-anchor="middle">3</text>
+  <text x="250" y="512" class="step">Choose one lawful and safe next step</text>
+  <text x="250" y="546" class="body">Revise, ask for advice, prepare, seek help or take a precaution.</text>
+  <path d="M600 580 L600 616 M585 601 L600 618 L615 601" class="arrow"/>
+
+  <rect x="135" y="628" width="930" height="112" rx="20" class="box"/>
+  <circle cx="195" cy="684" r="27" fill="#477d68"/><text x="195" y="692" class="num" text-anchor="middle">4</text>
+  <text x="250" y="673" class="step">Make du'a and take the step</text>
+  <text x="250" y="707" class="body">Ask Allah for help, then begin with a manageable action.</text>
+  <path d="M600 741 L600 777 M585 762 L600 779 L615 762" class="arrow"/>
+
+  <rect x="135" y="789" width="930" height="82" rx="20" fill="#f0e6d7" stroke="#d5bd9e" stroke-width="2"/>
+  <circle cx="195" cy="830" r="25" fill="#8b6545"/><text x="195" y="838" class="num" text-anchor="middle">5</text>
+  <text x="250" y="824" class="step">Review, learn and entrust the outcome to Allah</text>
+  <text x="250" y="852" class="body">Adjust what you can; seek support if worry or danger needs help.</text>
+  <text x="600" y="906" class="small" text-anchor="middle">Learning aid only · not a treatment plan or a guarantee of a chosen outcome</text>
+</svg>

@@ -1,6 +1,6 @@
 # A03 — Chapter 07 Preliminary Source Register
 
-**Chapter:** Fiqh: Understanding and Applying Islamic Rulings  
+**Chapter:** Fiqh: Understanding and Applying Islamic Law  
 **Course:** A03 — Understanding Islam: Shariah, Fiqh, Iman and Ihsan  
 **Master sources:** Urdu-first A03 Chapter 07, Chapter 07 outline, separate teacher answer key, A03 Scope and Source Plan and the English Edition Charter  
 **English status:** Preliminary register — printed-source collation, approved translations, Tafsir, Hadith, Usul al-Fiqh, Hanafi Fiqh and educational review pending.

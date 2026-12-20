@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">The Muslim Generation curriculum journey</title>
+<desc id="desc">A curriculum journey map showing School A foundations connected to four further learning areas: School B character and personal development, School C family and relationships, School D Islam and the modern world, and School E civilisation, leadership and the future. School A identifies deeper belief, Qur'an, Tafsir, Hadith, Seerah and Hanafi Fiqh courses. The paths are connected areas rather than a compulsory fixed sequence.</desc>
+<defs><style>
+.h{font:700 34px system-ui,sans-serif;fill:#142b45}.s{font:400 18px system-ui,sans-serif;fill:#52677e}.t{font:700 24px system-ui,sans-serif;fill:#19324b}.b{font:400 17px system-ui,sans-serif;fill:#334b63}.sm{font:400 14px system-ui,sans-serif;fill:#52677e}.ln{fill:none;stroke:#8395a8;stroke-width:3}
+</style></defs>
+<rect width="1200" height="900" rx="28" fill="#f7f8fa"/>
+<text x="64" y="72" class="h">The learning journey continues</text><text x="64" y="108" class="s">A03 completes the A03 foundation; the wider curriculum opens connected routes.</text>
+<rect x="345" y="150" width="510" height="130" rx="22" fill="#e7eff9" stroke="#9eb5d0" stroke-width="2"/>
+<text x="600" y="195" text-anchor="middle" class="t">School A · Foundations of Islam</text>
+<text x="600" y="230" text-anchor="middle" class="b">A02 belief · A04 Qur'an · A05 Tafsir</text>
+<text x="600" y="256" text-anchor="middle" class="b">A06 Hadith · A07 Seerah · A08 Hanafi Fiqh</text>
+<path d="M600 280 V350 M150 350 H1050 M150 350 V400 M450 350 V400 M750 350 V400 M1050 350 V400" class="ln"/>
+<rect x="45" y="400" width="240" height="210" rx="18" fill="#eaf3ee" stroke="#a7c2b3" stroke-width="2"/>
+<text x="165" y="450" text-anchor="middle" class="t">School B</text><text x="165" y="487" text-anchor="middle" class="b">Character and</text><text x="165" y="513" text-anchor="middle" class="b">personal development</text><text x="165" y="563" text-anchor="middle" class="sm">Akhlaq · Adab · Tazkiyah</text>
+<rect x="330" y="400" width="240" height="210" rx="18" fill="#fff2e7" stroke="#d9bc9b" stroke-width="2"/>
+<text x="450" y="450" text-anchor="middle" class="t">School C</text><text x="450" y="487" text-anchor="middle" class="b">Muslim family</text><text x="450" y="513" text-anchor="middle" class="b">and relationships</text><text x="450" y="563" text-anchor="middle" class="sm">Marriage · Parenting · Family</text>
+<rect x="630" y="400" width="240" height="210" rx="18" fill="#f0edf8" stroke="#bcb1d2" stroke-width="2"/>
+<text x="750" y="450" text-anchor="middle" class="t">School D</text><text x="750" y="487" text-anchor="middle" class="b">Islam and the</text><text x="750" y="513" text-anchor="middle" class="b">modern world</text><text x="750" y="563" text-anchor="middle" class="sm">Science · Digital life · Ethics</text>
+<rect x="915" y="400" width="240" height="210" rx="18" fill="#eaf0f6" stroke="#aebdd0" stroke-width="2"/>
+<text x="1035" y="450" text-anchor="middle" class="t">School E</text><text x="1035" y="487" text-anchor="middle" class="b">Civilisation, leadership</text><text x="1035" y="513" text-anchor="middle" class="b">and the future</text><text x="1035" y="563" text-anchor="middle" class="sm">History · Society · Leadership</text>
+<rect x="145" y="680" width="910" height="120" rx="20" fill="#e9eef2" stroke="#becbd4" stroke-width="2"/>
+<text x="600" y="722" text-anchor="middle" class="t">Choose a responsible next step</text><text x="600" y="758" text-anchor="middle" class="b">Review foundations · Choose a subject · Find reliable guidance · Study steadily</text>
+<text x="600" y="835" text-anchor="middle" class="sm">Connected learning areas — not a compulsory order for every learner.</text>
+</svg>

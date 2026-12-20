@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Islam and Iman: different emphases within one religion</title>
+  <desc id="desc">A non-depictive Venn-style learning diagram. The left circle presents Islam as submission and foundational practice. The right circle presents Iman as inner conviction and the six articles of belief. Their shared centre states that they belong to one religion and that belief and practice support one another. A note explains that meanings can overlap in other contexts.</desc>
+  <rect x="24" y="24" width="1152" height="712" rx="28" fill="#f7f8fa" stroke="#25384a" stroke-width="3"/>
+  <text x="600" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#172536">Islam and Iman</text>
+  <text x="600" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4a5a6a">Different emphases · one connected religion</text>
+  <circle cx="455" cy="358" r="220" fill="#dce8f5" fill-opacity="0.88" stroke="#45658c" stroke-width="4"/>
+  <circle cx="745" cy="358" r="220" fill="#e6f0e8" fill-opacity="0.88" stroke="#477657" stroke-width="4"/>
+  <text x="350" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#29466c">ISLAM</text>
+  <text x="350" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#263445">Submission to Allah</text>
+  <text x="350" y="314" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#34495e">Foundational practice</text>
+  <text x="350" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Worship · obligations</text>
+  <text x="350" y="381" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Outward commitment</text>
+  <text x="850" y="236" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#28563a">IMAN</text>
+  <text x="850" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#263445">Conviction and affirmation</text>
+  <text x="850" y="314" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#34495e">Six articles of belief</text>
+  <text x="850" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Heart · confession</text>
+  <text x="850" y="381" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Inward commitment</text>
+  <rect x="477" y="282" width="246" height="168" rx="20" fill="#ffffff" stroke="#6d7d89" stroke-width="2.5"/>
+  <text x="600" y="322" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#25384a">SHARED CENTRE</text>
+  <text x="600" y="356" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263445">One religion</text>
+  <text x="600" y="386" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#34495e">Belief and practice</text>
+  <text x="600" y="411" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#34495e">support each other</text>
+  <rect x="118" y="610" width="964" height="72" rx="16" fill="#18364e"/>
+  <text x="600" y="640" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">A learning guide, not an absolute rule for every use of the words</text>
+  <text x="600" y="665" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#e7eef4">When discussed together in Hadith Jibril, the terms have distinct emphases; in other contexts their meanings may overlap.</text>
+  <text x="600" y="710" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Introductory map · detailed definitions and scholarly discussions require A02 and qualified guidance</text>
+</svg>

@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_8_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_9_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -231,9 +231,9 @@ A02 — The Foundations of Iman now has initial English chapter packages for Cha
 
 [Open the A02 English course index](./A02-FOUNDATIONS-OF-IMAN/README.md) · [Open the A02 Volume I chapter index](./A02-FOUNDATIONS-OF-IMAN/books/VOLUME-01/chapters/README.md)
 
-### English production — A03 in progress (8 of 12 initial packages; 66.7%)
+### English production — A03 in progress (9 of 12 initial packages; 75%)
 
-A03 — Understanding Islam now has initial English editorial packages for Chapters 01–06. Each package includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapter 01, **What Does It Mean to Be a Muslim?**, introduces the course map through Islam, Iman and Ihsan, the five pillars, and the introductory Shariah/Fiqh distinction while preserving the A01/A02/A08 boundaries.
+A03 — Understanding Islam now has initial English editorial packages for Chapters 01–09. Each package includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapter 01, **What Does It Mean to Be a Muslim?**, introduces the course map through Islam, Iman and Ihsan, the five pillars, and the introductory Shariah/Fiqh distinction while preserving the A01/A02/A08 boundaries.
 
 Chapter 02, **The Meaning of Islam**, follows the controlling outline's sequence: Islam as submission; the five pillars in outline; and submission in daily life. It explains why Islam should not be reduced to the single English word “peace”, discusses obedience with love and knowledge, introduces fitrah, and connects the pillars with daily, annual and lifelong rhythms and with choices, time, wealth and desires. Its two SVGs show the five-pillar structure and the pillars' life rhythms. It distinguishes submission to Allah from obedience to human authority and preserves the fuller treatment of the pillars for Chapter 05 and detailed rulings for A08.
 
@@ -250,6 +250,10 @@ Chapter 07, **Fiqh: Understanding and Applying Islamic Law**, follows the outlin
 The source registers for Chapters 01–03 retain their individual source cautions. Chapter 04's preliminary register records three Qur'anic and three Hadith locators, preserving the source-specific contexts of Sahih Muslim 8a, Bukhari 1 and Muslim 1955a. Chapter 05's preliminary register records five Qur'anic and two Hadith locators from the Urdu-first master source plan. It preserves the list-order variation in Bukhari 8 and Muslim 16a and defers detailed Zakat, fasting, prayer and Hajj applications to qualified Hanafi Fiqh study. Chapter 06's preliminary register records six Qur'anic locators, including two supplementary online checks for hardship/ease, the al-Tabari Tafsir locator and classical/academic maqasid reading leads. It marks the five necessities as a widely taught framework and preserves the distinct contexts of Al-Hajj 22:78 and Al-Baqarah 2:185. Chapter 07's preliminary register records five Qur'anic and six distinct Hadith locators: four Qur'anic and two Hadith locators are master-checked in the Urdu-first source plan, while one Qur'anic and four Hadith locators are supplementary online references for the activity. One Hadith entry includes two parallel collection references. Chapter 08's preliminary register records three Qur'anic locators, ten modern academic reading leads and four classical/legal reading leads. The Qur'anic passages are not presented as direct proof for a universal obligation to follow one particular Madhhab. Academic abstracts and summaries remain reading leads; full-text, printed-source and qualified review are pending. It preserves the distinct wording of Bukhari 71 and Muslim 1037d and marks the five ruling categories, Hanafi Fard/Wajib distinction and disliked examples for specialist review. These online locator checks do not establish printed-source collation, approved translations, complete Tafsir review, classical edition verification or scholarly sign-off. The technical definition of Iman and increase/decrease language in Chapter 03 still require specialist Hanafi-Maturidi review. The working Sunni/Hanafi orientation and South Asian Ahl-e-Sunnat/Barelvi framing remain pending formal advisory ratification. Printed-source, scholarly, educational, English-language, accessibility and safeguarding reviews remain open.
 
 Chapter 08, **Why Do Sunni Muslims Follow Madhhabs?**, follows the outline's topics: why Madhhabs exist; the four Sunni schools; and following a Madhhab today. It defines a Madhhab as a scholarly legal tradition rather than a new religion or revelation, explains the role of students and later jurists, introduces the Hanafi, Maliki, Shafi'i and Hanbali schools respectfully, and distinguishes responsible scholarly following from blind partisanship. Its two SVGs provide a four-school reference table and a branching transmission network; the latter is explicitly a learning map, not a literal genealogy or single-line descent chart. The course's Hanafi framework is presented as an educational choice, with formal advisory ratification pending; other recognised Sunni schools are not rejected.
+
+Chapter 09, **Introduction to the Hanafi School**, follows the official topics: Imam Abu Hanifah and his students; the Hanafi method; and the school's history and South Asian influence. It explains the contributions of Abu Yusuf and al-Shaybani, describes Ra'y, Qiyas and Istihsan as technical methods rather than personal whim, and distinguishes early legal texts from later manuals, commentaries, Usul works and Fatawa collections. Its two SVGs provide a scholarship timeline and a schematic spread map. The map is not to scale and does not claim one exact migration route. The chapter traces Hanafi scholarship through eastern Persian and Transoxianan networks into India, then discusses later South Asian scholarship and the Mughal-era *Fatawa-i-Hindiyya*. It preserves the distinction between royal patronage and exclusive official legal status; the compendium is not treated as proof of the latter throughout pre-colonial India.
+
+The Chapter 09 source register uses biographical scholarship, modern studies, legal-history articles and catalogue records. It contains no specific Qur'anic or Hadith locator because no such passage or report is quoted in this chapter. The biography of Abu Hanifah, early textual attributions, Hanafi method, South Asian legal history and project orientation remain subject to qualified review. These online checks do not establish printed-source collation, exact editions or scholarly approval.
 
 [Open the A03 English course index](./A03-UNDERSTANDING-ISLAM/README.md) · [Open the A03 Volume I chapter index](./A03-UNDERSTANDING-ISLAM/books/VOLUME-01/chapters/README.md)
 
@@ -288,7 +292,7 @@ or artwork.
 ---
 
   > **Project status.** The 41-course outline baseline is complete. A01 (10 / 10), A02
-> (12 / 12) and A03 (8 / 12) have initial English editorial packages, all pending the
+> (12 / 12) and A03 (9 / 12) have initial English editorial packages, all pending the
 > required reviews.
 > No review has been recorded, and nothing in this repository is published or
 > scholar-approved. The Urdu-first master repository remains the controlling project.

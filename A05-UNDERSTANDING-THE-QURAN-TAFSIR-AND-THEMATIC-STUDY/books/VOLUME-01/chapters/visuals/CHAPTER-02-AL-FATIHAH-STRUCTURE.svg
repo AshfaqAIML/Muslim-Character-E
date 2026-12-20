@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+  <title id="title">Structure of Surah al-Fatihah</title>
+  <desc id="desc">An English educational diagram showing three learning sections in Surah al-Fatihah: verses 1 to 4 on praise, Lordship, mercy and accountability; verse 5 on worship and seeking help; and verses 6 to 7 on asking for guidance and protection from deviation. This is a study aid, not an exclusive exegetical division or a translation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f3e8"/><stop offset="1" stop-color="#e9f0ed"/></linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#536f68"/></marker>
+    <style>
+      .h{font-family:Arial,sans-serif;font-size:40px;font-weight:700;fill:#173d36}
+      .sub{font-family:Arial,sans-serif;font-size:22px;fill:#526660}
+      .cardTitle{font-family:Arial,sans-serif;font-size:27px;font-weight:700;fill:#173d36}
+      .body{font-family:Arial,sans-serif;font-size:21px;fill:#263a36}
+      .small{font-family:Arial,sans-serif;font-size:17px;fill:#53645f}
+      .num{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#fff}
+    </style>
+  </defs>
+  <rect width="1400" height="820" rx="34" fill="url(#bg)"/>
+  <text x="700" y="82" text-anchor="middle" class="h">Surah al-Fatihah — an overview</text>
+  <text x="700" y="126" text-anchor="middle" class="sub">From praise, to commitment, to the prayer for guidance</text>
+  <rect x="85" y="205" width="355" height="360" rx="26" fill="#fff" stroke="#b3c8bd" stroke-width="3"/>
+  <circle cx="262" cy="255" r="28" fill="#536f68"/><text x="262" y="263" text-anchor="middle" class="num">1</text>
+  <text x="262" y="326" text-anchor="middle" class="cardTitle">Praise and recognition</text>
+  <text x="262" y="372" text-anchor="middle" class="body">Verses 1–4</text>
+  <text x="262" y="429" text-anchor="middle" class="body">Knowing Allah</text>
+  <text x="262" y="469" text-anchor="middle" class="body">Praise, Lordship and mercy</text>
+  <text x="262" y="509" text-anchor="middle" class="body">Recompense and accountability</text>
+  <line x1="450" y1="385" x2="515" y2="385" stroke="#536f68" stroke-width="5" marker-end="url(#arrow)"/>
+  <rect x="525" y="205" width="350" height="360" rx="26" fill="#fff" stroke="#c7b89a" stroke-width="3"/>
+  <circle cx="700" cy="255" r="28" fill="#9c7b4e"/><text x="700" y="263" text-anchor="middle" class="num">2</text>
+  <text x="700" y="326" text-anchor="middle" class="cardTitle">Commitment of worship</text>
+  <text x="700" y="372" text-anchor="middle" class="body">Verse 5</text>
+  <text x="700" y="429" text-anchor="middle" class="body">Worship Allah alone</text>
+  <text x="700" y="469" text-anchor="middle" class="body">Seek help from Him</text>
+  <text x="700" y="509" text-anchor="middle" class="small">Use lawful means while relying upon Allah</text>
+  <line x1="880" y1="385" x2="940" y2="385" stroke="#536f68" stroke-width="5" marker-end="url(#arrow)"/>
+  <rect x="950" y="205" width="365" height="360" rx="26" fill="#fff" stroke="#9db6cb" stroke-width="3"/>
+  <circle cx="1132" cy="255" r="28" fill="#52748d"/><text x="1132" y="263" text-anchor="middle" class="num">3</text>
+  <text x="1132" y="326" text-anchor="middle" class="cardTitle">Prayer for guidance</text>
+  <text x="1132" y="372" text-anchor="middle" class="body">Verses 6–7</text>
+  <text x="1132" y="429" text-anchor="middle" class="body">Ask for the straight path</text>
+  <text x="1132" y="469" text-anchor="middle" class="body">Follow the path of the favoured</text>
+  <text x="1132" y="509" text-anchor="middle" class="body">Seek protection from deviation</text>
+  <rect x="180" y="635" width="1040" height="100" rx="22" fill="#173d36"/>
+  <text x="700" y="680" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#fff">Central movement</text>
+  <text x="700" y="717" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#fff">Recognition and praise → Worship and reliance → Continual guidance</text>
+  <text x="700" y="785" text-anchor="middle" class="small">Learning diagram — not the full Qur'anic text or a translation</text>
+</svg>

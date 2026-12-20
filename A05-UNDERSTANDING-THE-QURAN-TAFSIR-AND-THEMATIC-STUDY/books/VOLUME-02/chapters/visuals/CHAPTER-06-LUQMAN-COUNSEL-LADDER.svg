@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1120" viewBox="0 0 1500 1120" role="img" aria-labelledby="title desc">
+<title id="title">The sequence of Luqman's counsel</title>
+<desc id="desc">A non-depictive seven-step educational diagram of Surah Luqman 31:12–19: wisdom and gratitude; Tawhid; parents' rights and the limit of obedience; awareness of Allah's knowledge and accountability; prayer, promoting good and patience; humility; and moderation in walking and voice. This is a thematic study aid, not a translation or complete Tafsir.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f6ef"/><stop offset="1" stop-color="#e8efe9"/></linearGradient>
+ <linearGradient id="step" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a584c"/><stop offset="1" stop-color="#3d7462"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#173d33" flood-opacity=".14"/></filter>
+ <style>.heading{font-family:Arial,sans-serif;font-size:42px;font-weight:700;fill:#1e473b}.sub{font-family:Arial,sans-serif;font-size:21px;fill:#5b7067}.item{font-family:Arial,sans-serif;font-size:28px;font-weight:700;fill:#fff}.ref{font-family:Arial,sans-serif;font-size:19px;fill:#e1eee6}</style>
+</defs>
+<rect width="1500" height="1120" rx="28" fill="url(#bg)"/>
+<text x="750" y="72" text-anchor="middle" class="heading">Luqman's counsel: from wisdom to character</text>
+<text x="750" y="116" text-anchor="middle" class="sub">A thematic overview of Surah Luqman 31:12–19 — not a translation</text>
+<g filter="url(#shadow)">
+ <rect x="170" y="160" width="1160" height="104" rx="18" fill="url(#step)"/>
+ <rect x="220" y="290" width="1110" height="104" rx="18" fill="url(#step)"/>
+ <rect x="270" y="420" width="1060" height="104" rx="18" fill="url(#step)"/>
+ <rect x="320" y="550" width="1010" height="104" rx="18" fill="url(#step)"/>
+ <rect x="370" y="680" width="960" height="104" rx="18" fill="url(#step)"/>
+ <rect x="420" y="810" width="910" height="104" rx="18" fill="url(#step)"/>
+ <rect x="470" y="940" width="860" height="104" rx="18" fill="#244a40"/>
+</g>
+<g text-anchor="middle">
+ <text x="750" y="204" class="item">1 — Wisdom and gratitude</text><text x="750" y="239" class="ref">31:12 · Recognise blessings and use sound judgement</text>
+ <text x="775" y="334" class="item">2 — Tawhid</text><text x="775" y="369" class="ref">31:13 · Avoid associating partners with Allah</text>
+ <text x="800" y="464" class="item">3 — Parents' rights and the limit of obedience</text><text x="800" y="499" class="ref">31:14–15 · Kindness and principled conduct</text>
+ <text x="825" y="594" class="item">4 — Divine knowledge and accountability</text><text x="825" y="629" class="ref">31:16 · Even a tiny hidden deed is known to Allah</text>
+ <text x="850" y="724" class="item">5 — Prayer, promoting good and patience</text><text x="850" y="759" class="ref">31:17 · Worship and social responsibility</text>
+ <text x="875" y="854" class="item">6 — Humility</text><text x="875" y="889" class="ref">31:18 · Avoid arrogance and contempt</text>
+ <text x="900" y="984" class="item">7 — Moderation in walking and voice</text><text x="900" y="1019" class="ref">31:19 · Everyday manners and speech</text>
+</g>
+<text x="750" y="1090" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#5f746a">Study the verses with recognised Tafsir; this diagram is an educational summary.</text>
+</svg>

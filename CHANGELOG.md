@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (twenty-sixth delivery) — A03 Volume I: English Chapter 05
+
+- Added the fifth English editorial package for **A03 — Understanding Islam, Chapter 05: The Five Pillars of Islam**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (pillar-to-faculty map; Muslim-year calendar).
+- Composed an English educational adaptation from the Urdu-first master Chapter 05 and the controlling English outline. Preserved the outline's three topics: the pillars as an integrated system; what each pillar teaches; and the Muslim year. Covered Shahadah, Salah, Zakat, Sawm and Hajj; the role of the heart, body, time and wealth; the daily, weekly, annual and once-in-a-lifetime rhythms; and the relationship between the pillars and wider Muslim responsibilities.
+- **Source and Fiqh safeguards:** Five Qur'anic and two Hadith locators are recorded from the master source plan. The difference in list order between Sahih al-Bukhari 8 (Hajj before fasting) and Sahih Muslim 16a (fasting before Hajj, with narrator clarification) is preserved without implying different pillars. Jumu'ah is identified as a weekly rhythm, not a sixth pillar. Zakat calculations and recipient rules, prayer conditions, fasting concessions and Hajj ability are explicitly deferred to qualified Hanafi Fiqh study. The manuscript does not decide any learner's or family's private circumstances. No uncollated Arabic text or unapproved translation is reproduced. Printed-source collation, approved translations, Tafsir, Fiqh and scholarly review remain pending.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 5 of 12 initial English editorial packages (41.7%). Chapters 06–12 remain not started in English. All scholarly, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
 ## 20 December 2026 (twenty-fifth delivery) — A03 Volume I: English Chapter 04
 
 - Added the fourth English editorial package for **A03 — Understanding Islam, Chapter 04: The Meaning of Ihsan**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Islam/Iman/Ihsan connected-dimensions staircase; Ihsan in daily life).

@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_1_of_13-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01, A02 and A03: A01 has ten of ten initial packages; A02 has twelve of twelve; A03 has twelve of twelve. All remain initial editorial drafts pending the required reviews. The other 38 course manuscripts remain not started.
+English manuscript production is in progress for A01, A02 and A03: A01 has ten of ten initial packages; A02 has twelve of twelve; A03 has twelve of twelve; A04 has one of thirteen. All remain initial editorial drafts pending the required reviews. The other 37 course manuscripts remain not started.
 
 ---
 
@@ -61,7 +61,7 @@ English manuscript production is in progress for A01, A02 and A03: A01 has ten o
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%); A03 Chapters 01–12 (12 / 12; 100%), initial editorial drafts pending review** |
+| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%); A03 Chapters 01–12 (12 / 12; 100%); A04 Chapter 01 (1 / 13; 7.7%), initial editorial drafts pending review** |
 | Reviews | No scholarly, educational, editorial or safeguarding review recorded |
 | Web platform | None in this repository — the master platform's multilingual phase is not started |
 | Urdu master production (snapshot) | 18 workspaces · 215 of 232 initial chapter packages · 20 December 2026 |
@@ -271,6 +271,19 @@ The Chapter 12 preliminary register records six Qur'anic locators and three Hadi
 
 [Open the A03 English course index](./A03-UNDERSTANDING-ISLAM/README.md) · [Open the A03 Volume I chapter index](./A03-UNDERSTANDING-ISLAM/books/VOLUME-01/chapters/README.md)
 
+
+### English production — A04 in progress (1 of 13 initial packages; 7.7%)
+
+A04 — The Qur'an: Revelation, Recitation and Sciences has its first initial English editorial package for Chapter 01, **What Is the Qur'an?** The package includes an educational manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs. It introduces the Qur'an as Allah's revealed speech, the revelation through Jibril in clear Arabic, the distinction between Qur'an, Hadith Qudsi and Hadith Nabawi, and the Qur'an's place in guidance, recitation, memorisation and learning.
+
+The Chapter 01 source register records eleven Qur'anic locators and three Hadith reports, together with separate reading leads on Hadith Qudsi definitions and classical Qur'anic sciences. It acknowledges that scholars use more than one technical definition of Hadith Qudsi. The diagrams are text-only and do not depict Allah, Jibril or the Prophet ﷺ. No Qur'anic Arabic or unapproved translation is quoted.
+
+The Urdu-first A04 workspace contains course architecture and chapter outlines only; no Urdu manuscript or teacher key was located. The English package is therefore an initial draft from the controlling outline, not a translation. Printed-source collation, specialist Qur'anic-sciences, Aqeedah and Hadith review, educational, English-language, accessibility and safeguarding review remain pending.
+
+[Open the A04 English course index](./A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES/README.md) · [Open the A04 Volume I chapter index](./A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES/books/VOLUME-01/chapters/README.md)
+
+
+
 ---
 
 ## Documentation index
@@ -306,7 +319,7 @@ or artwork.
 ---
 
   > **Project status.** The 41-course outline baseline is complete. A01 (10 / 10), A02
-> (12 / 12) and A03 (12 / 12) have initial English editorial packages, all pending the
+> (12 / 12), A03 (12 / 12) and A04 (1 / 13) have initial English editorial packages, all pending the
 > required reviews.
 > No review has been recorded, and nothing in this repository is published or
 > scholar-approved. The Urdu-first master repository remains the controlling project.

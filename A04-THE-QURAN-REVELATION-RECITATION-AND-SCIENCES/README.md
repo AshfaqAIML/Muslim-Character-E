@@ -1,0 +1,66 @@
+# A04 — The Qur'an: Revelation, Recitation and Sciences
+
+**Book:** *The Qur'an: Its Revelation, Preservation, Structure and Sciences*  
+**School:** A — Foundations of Islam and Muslim Identity  
+**Academic level:** Foundation II–Intermediate  
+**Target age:** 10–18 years · **Prerequisite:** Ability to read or receive guided support in Arabic  
+**Planned volumes:** 1 · **Planned chapters:** 13  
+**Primary discipline:** Qur'anic studies and Ulum al-Qur'an  
+**Working scholarly orientation:** Sunni; Hanafi framework, with the project's South Asian Ahl-e-Sunnat/Barelvi scholarly heritage documented where relevant. Formal scholarly-advisory ratification remains pending.
+
+## Course purpose
+
+A04 introduces the Qur'an as divine revelation and studies its revelation, structure, compilation, transmission, recitation, preservation, Makki and Madani classification and introductory Qur'anic sciences. Its aim is to build an informed relationship with the Qur'an, establish respectful and correct reading, and introduce the sciences needed for responsible study.
+
+A04 owns Qur'anic revelation, text, preservation, structure, recitation and introductory Qur'anic sciences. A05 owns applied Tafsir and thematic interpretation. A06 owns detailed Hadith and Sunnah study. Other courses may refer to Qur'anic guidance but should not reproduce A04's specialist treatment.
+
+## English-edition production
+
+**Status: In progress — Chapter 01 of 13 has an initial English editorial package (7.7%).**
+
+Chapter 01 includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. It was drafted from the controlling Urdu-first outline, course architecture and source framework. No Urdu A04 manuscript or teacher answer key was located; this is not a translation of a completed master chapter. All human review and publication gates remain open.
+
+## Chapter sequence
+
+| Chapter | Official title | English-edition status |
+|---:|---|---|
+| 01 | What Is the Qur'an? | Initial editorial package — pending review |
+| 02 | The Beginning of Revelation | Not started |
+| 03 | Prophet Muhammad ﷺ and the Revelation | Not started |
+| 04 | Makki and Madani Revelation | Not started |
+| 05 | The Organisation of the Qur'an | Not started |
+| 06 | Surahs, Ayahs and Major Themes | Not started |
+| 07 | The Compilation and Preservation of the Qur'an | Not started |
+| 08 | Introduction to Qira'at | Not started |
+| 09 | Tajwid and Correct Recitation | Not started |
+| 10 | Translation, Tafsir and Tadabbur | Not started |
+| 11 | Asbab al-Nuzul: Reasons for Revelation | Not started |
+| 12 | Introduction to the Sciences of the Qur'an | Not started |
+| 13 | Respect, Adab and Everyday Relationship With the Qur'an | Not started |
+
+## Course and volume index
+
+- [Volume I chapter index](books/VOLUME-01/chapters/README.md)
+- [Consolidated A04 course outline](chapters_outline.md)
+- [Controlling Urdu-first master course workspace](https://github.com/AshfaqAIML/Muslim-Character/tree/main/courses/A04-THE-QURAN-REVELATION-RECITATION-AND-SCIENCES)
+- [English-edition progress dashboard](../progress-status/README.md)
+- [Course status ledger](../progress-status/09-progress-tracking/course-status.md)
+
+## Scope boundaries and course relationships
+
+- **A03 — Understanding Islam:** introduces the Qur'an as a source of guidance within the overall structure of Islam; A04 owns the detailed introductory study of Qur'anic revelation and sciences.
+- **A05 — Understanding the Qur'an: Tafsir and Thematic Study:** A04 defines the introductory sciences and owns preservation, structure and recitation; A05 owns applied Tafsir, thematic meaning and deeper interpretive study.
+- **A06 — Understanding Hadith and the Sunnah:** A04 distinguishes Qur'an from Hadith at an introductory level; A06 owns the detailed study of Hadith transmission, authentication and Sunnah.
+- **A08 — Hanafi Fiqh:** A04 does not become a practical Fiqh manual. Specific worship rulings belong in A08 and qualified legal study.
+
+## Source and review status
+
+Chapter 01's preliminary register records eleven Qur'anic locators, three Hadith reports and separate reading leads on Hadith Qudsi definitions and classical Qur'anic sciences. Online locator checks are not printed-source collation, approved translation selection, full Tafsir/Hadith review or scholarly approval.
+
+The project has not yet locked the printed Mushaf, approved Urdu translation or Hadith editions for this English course. No Qur'anic Arabic or unapproved translation is reproduced in the Chapter 01 manuscript. All chapters require specialist Qur'anic-sciences review; Hadith references require Hadith review; educational, English-language, accessibility and safeguarding reviews are also open. No self-approval or publication is claimed.
+
+## Chapter 01 package
+
+The manuscript follows the three official topics: the word of Allah; Kalam and its related categories; and the Book in a believer's life. It explains revelation through Jibril, the Arabic Qur'anic text, the preservation theme, the distinctions between Qur'an, Hadith Qudsi and Hadith Nabawi, and the Qur'an's place in guidance, recitation, memorisation and daily life. It is introductory and does not attempt advanced Kalam, detailed Tafsir, compilation history, Qira'at or Tajwid.
+
+The two SVGs are a text-only abstract revelation-flow diagram and a comparison table. Both carry accessible title and description metadata. The diagram does not depict Allah, Jibril or the Prophet ﷺ.

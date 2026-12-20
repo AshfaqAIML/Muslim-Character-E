@@ -1,0 +1,52 @@
+# A04 — Volume I Chapter Index
+
+**Course:** A04 — The Qur'an: Revelation, Recitation and Sciences  
+**Book:** *The Qur'an: Its Revelation, Preservation, Structure and Sciences*  
+**School:** School A — Foundations of Islam and Muslim Identity  
+**Volume:** I — single planned core volume  
+**Target learners:** 10–18 years · Foundation II–Intermediate  
+**Status:** In progress — Chapter 01 of 13 has an initial English editorial package. All human review gates remain open.
+
+**Controlling sources:** The Urdu-first master repository controls course identity, official chapter titles and order, subject ownership, source policy and review requirements. The English edition's consolidated A04 outline is a planning baseline, not a manuscript. Chapter 01 is an initial English educational draft based on its controlling outline and source framework because no Urdu master manuscript or teacher key was located.
+
+## Chapter index
+
+| Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | English-edition status |
+|---:|---|---|---|---|---|---|
+| 01 | What Is the Qur'an? | [Manuscript](CHAPTER-01-WHAT-IS-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Revelation chain](visuals/CHAPTER-01-REVELATION-CHAIN-DIAGRAM.svg) · [Qur'an/Hadith comparison](visuals/CHAPTER-01-QURAN-HADITH-QUDSI-HADITH-COMPARISON.svg) | Initial English editorial package; all review gates open |
+| 02 | The Beginning of Revelation | — | — | — | — | Not started |
+| 03 | Prophet Muhammad ﷺ and the Revelation | — | — | — | — | Not started |
+| 04 | Makki and Madani Revelation | — | — | — | — | Not started |
+| 05 | The Organisation of the Qur'an | — | — | — | — | Not started |
+| 06 | Surahs, Ayahs and Major Themes | — | — | — | — | Not started |
+| 07 | The Compilation and Preservation of the Qur'an | — | — | — | — | Not started |
+| 08 | Introduction to Qira'at | — | — | — | — | Not started |
+| 09 | Tajwid and Correct Recitation | — | — | — | — | Not started |
+| 10 | Translation, Tafsir and Tadabbur | — | — | — | — | Not started |
+| 11 | Asbab al-Nuzul: Reasons for Revelation | — | — | — | — | Not started |
+| 12 | Introduction to the Sciences of the Qur'an | — | — | — | — | Not started |
+| 13 | Respect, Adab and Everyday Relationship With the Qur'an | — | — | — | — | Not started |
+
+## Chapter 01 package and review note
+
+The five Chapter 01 files form an initial English educational package based on the controlling outline. The manuscript follows the three official topics: the word of Allah; Kalam and its related categories; and the Book in a believer's life. It introduces the Qur'an as Allah's revealed speech sent to Prophet Muhammad ﷺ, the revelation through Jibril in clear Arabic, the preservation theme, the difference between Qur'an, Hadith Qudsi and Hadith Nabawi, and the Qur'an's role in guidance, recitation, memorisation and teaching.
+
+The preliminary source register records eleven Qur'anic locators and three Hadith reports. It also includes reading leads concerning Hadith Qudsi definitions and classical Qur'anic sciences. Scholars differ in the technical definition of Hadith Qudsi, especially the attribution of its wording; the chapter does not present one definition as unanimous. A Hadith Qudsi remains a Hadith report and its authenticity must be checked. No Qur'anic Arabic or unapproved translation is quoted.
+
+The two original SVGs provide an abstract text-only revelation flow and a comparison table. Both include title, description and image role metadata; neither depicts Allah, Jibril or the Prophet ﷺ. Online locator checks do not establish printed-source collation or scholarly approval.
+
+## Production state
+
+| Deliverable | Current status |
+|---|---|
+| Chapter 01 manuscript | Initial English educational draft — pending specialist scholarly, educational and editorial review |
+| Chapter 01 teacher answer key | Initial teacher resource — educational and safeguarding review pending |
+| Chapter 01 source register | Preliminary; online locators and reading leads recorded, printed-source collation pending |
+| Chapter 01 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 02–13 | Not started in the English edition |
+| Printed-source collation | Pending selection of Mushaf, approved Urdu translation and Hadith editions |
+| Qualified Qur'anic-sciences, Aqeedah and Hadith review | Not recorded |
+| Educational, English-language, accessibility and safeguarding review | Not recorded |
+| Publication approval | Not recorded |
+
+**Honesty note:** A chapter package is an initial editorial draft, not an approved text. Online locator checks do not prove translation accuracy, Tafsir approval, Hadith grading or scholarly endorsement.

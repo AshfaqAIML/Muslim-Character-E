@@ -7,6 +7,14 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (thirty-fourth delivery) — A04 Volume I: English Chapter 01
+
+- Opened the English A04 course workspace and added the first English editorial package for **A04 — The Qur'an: Revelation, Recitation and Sciences, Chapter 01: What Is the Qur'an?** The five chapter files are a manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (abstract revelation chain; Qur'an/Hadith Qudsi/Hadith comparison).
+- The English chapter follows the controlling outline's three topics: the word of Allah; Kalam and its related categories; and the Book in a believer's life. It covers revelation through Jibril in clear Arabic, the preservation theme, Qur'an versus Hadith Qudsi and Hadith Nabawi, Wahy, guidance, recitation, memorisation and learning.
+- **Source and doctrinal safeguards:** The preliminary register records eleven Qur'anic locators and three Hadith reports, plus separate reading leads on Hadith Qudsi definitions and classical Qur'anic sciences. It acknowledges that scholars use more than one technical definition of Hadith Qudsi, and that the Qudsi label does not itself prove authenticity. No Qur'anic Arabic or unapproved translation is reproduced. Neither SVG depicts Allah, Jibril or the Prophet ﷺ.
+- The Urdu-first A04 workspace contains course architecture and 13 chapter outlines only; no Urdu Chapter 01 manuscript or teacher key was located. The English package is an initial educational draft based on the controlling outline and source framework, not a translation of a completed master chapter.
+- Added the A04 course README and Volume I chapter index; updated the English progress dashboard, course status ledger, root README and changelog. A04 now has 1 of 13 initial English packages (7.7%). Printed Mushaf/translation and Hadith edition collation, specialist Qur'anic-sciences, Aqeedah and Hadith review, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
 ## 20 December 2026 (thirty-third delivery) — A03 Volume I: English Chapter 12
 
 - Added the twelfth English editorial package for **A03 — Understanding Islam, Chapter 12: Living Islam as a Complete Way of Life**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (course synthesis diagram; curriculum journey map).

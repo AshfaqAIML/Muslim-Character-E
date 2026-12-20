@@ -16,11 +16,11 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 ## English-edition production
 
-**Chapters 01–09 initial packages committed**
+**Chapters 01–10 initial packages committed**
 
-**Status: In progress — 9 of 13 initial English editorial packages (69.2%).**
+**Status: In progress — 10 of 13 initial English editorial packages (76.9%).**
 
-Chapters 01–09 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All nine are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
+Chapters 01–10 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All ten are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
 
 ## Course structure
 
@@ -31,7 +31,7 @@ The master project currently organises the thirteen chapters into three proposed
 | I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–04 initial English packages created |
 | II | Prophets, communities, ethics and society | 05–08 | Chapters 05–08 initial English packages created |
 | III | Thematic Tafsir and contemporary application | 09–13 | Chapter 09 initial package created; Chapters 10–13 not started |
-| **Total** | | **13** | **9 / 13 initial English packages (69.2%)** |
+| **Total** | | **13** | **10 / 13 initial English packages (76.9%)** |
 
 **Curriculum note:** The volume allocation is an editorial proposal in the master architecture and remains subject to curriculum-owner ratification. The official chapter titles and numbering remain controlled by the Master Curriculum Catalogue.
 
@@ -80,6 +80,12 @@ The ten ethical groups are explicitly identified as an editorial teaching arrang
 
 The preliminary source register has eleven Qur'anic locator entries and four Tafsir reading leads: Ibn Kathir, Khazain al-'Irfan, al-Qurtubi (opening verse only) and Sayyid Qutb (thematic comparison). **No individual Hadith is used or quoted**; the master deliberately leaves the detailed Isra' and Mi'raj reports unretold until a report-level collation is made. The two original non-depictive SVGs show the ten ethical teaching groups and a context schematic identifying the two locations named in 17:1 without asserting a measured route or portraying the Prophet ﷺ or the unseen. No source is marked VERIFIED; printed collation and specialist Tafsir, Hanafi Fiqh and educational review remain pending.
 
+## Chapter 10 package and review note
+
+Chapter 10 is an initial English editorial adaptation of the Urdu-first master manuscript, separate teacher answer key, outline, source register and two visual assets. It follows the three official topics: justice as a divine command; the dignity of the children of Adam; and mercy completing justice. It covers justice despite self-interest and hostility (4:135 and 5:8); responsible testimony; human dignity (17:70); mockery and offensive labels (49:11); human diversity and *taqwa* (49:13); protection of life and property (17:33 and 4:29); care for vulnerable people (4:36); justice with *ihsan* (16:90); proportionate response, forgiveness and reform (42:40); and the specific contexts of *qisas* (2:178–179) and the fasting concession (2:185). The practical case study concerns unfair scholarship allocation and conflicts of interest.
+
+The preliminary source register contains fourteen Qur'anic locator entries and six thematic Tafsir notes, with Ibn Kathir online locators and planned classical / South Asian Tafsir reading leads. **No specific Hadith is quoted or used as proof**, matching the master register. The two SVGs are non-depictive educational tools: a six-principle reference card and a conceptual justice/mercy framework. They are not legal codes or Fiqh rulings. Forgiveness is not forced on a person who has been harmed; continuing harm and safety must be addressed. *Qisas*, criminal matters and detailed Fiqh rulings remain for qualified Hanafi scholars and competent lawful authorities. No source is marked VERIFIED; printed Mushaf, translation and Tafsir collation and all human review gates remain open.
+
 ## Chapter 09 package and review note
 
 Chapter 09 is an initial English editorial adaptation of the Urdu-first master manuscript, separate teacher answer key, outline, source register and two visual plans. It follows the official title, **Qur'anic Guidance on Prophets and Human History**, and preserves the chapter's focus on the shared foundation of Tawhid; the purposes and contextual presentation of Qur'anic narratives; differences between Qur'anic arrangement and historical chronology; Makkan and Madinan tendencies as general observations rather than rigid rules; selected accounts of Nuh, Hud, Salih, Shu'ayb, Musa, Ibrahim and Yusuf; *Sunnat Allah*; the selected list of Prophets named in the Qur'an; and the responsibilities of the Ummah today.
@@ -122,7 +128,7 @@ The preliminary register records three Qur'anic locators (1:1–7, 15:87 and 4:6
 
 ## Review and publication gates
 
-The following remain open for Chapters 01–09 and across the English edition:
+The following remain open for Chapters 01–10 and across the English edition:
 
 - selected printed Mushaf and translation edition;
 - exact printed editions and page references for Tafsir works;

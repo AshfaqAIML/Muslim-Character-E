@@ -12,8 +12,7 @@ courses.** A01 Volume I has initial English editorial packages for Chapters 01�
 (10 of 10), all pending scholarly review. A02 Volume I has initial English editorial
 packages for Chapters 01–12 (12 of 12); its initial package set is complete, with all
 human review gates pending. A03 Volume I has initial English editorial packages for
-Chapters 01–02 (2 of 12); Chapters 03–12 are not started in English. Its three Qur'anic and
-two Hadith references are recorded in a preliminary source register. Online locator
+Chapters 01–03 (3 of 12); Chapters 04–12 are not started in English. Chapter 03 records three Qur'anic locators and Sahih Muslim 8a, with further doctrinal research leads in its preliminary register. Online locator
 checks are not printed-source collation or scholarly approval. The A03 Urdu master
 workspace has 10 of 12 first drafts, separate answer keys and SVGs; that is source
 material for English work, not English progress. The Urdu numbers below describe source
@@ -25,7 +24,7 @@ material available for English work — not English progress.
 |---|---|---|---|---|
 | A01 | Knowing Allah | Committed | None — planned | **In progress — Ch 01–10 initial editorial packages (10 / 10)** |
 | A02 | Foundations of Iman | Committed | 12 / 12 — draft completed | **Initial English package set complete — Ch 01–12 (12 / 12); all review gates pending** |
-| A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | **In progress — Chapters 01–02 initial English editorial packages (2 / 12)** |
+| A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | **In progress — Chapters 01–03 initial English editorial packages (3 / 12)** |
 | A04 | The Quran: Revelation, Recitation and Sciences | Committed | None — planned | Not started |
 | A05 | Understanding the Quran: Tafsir and Thematic Study | Committed | 13 / 13 | Not started |
 | A06 | Understanding Hadith and the Sunnah | Committed | 14 / 14 | Not started |

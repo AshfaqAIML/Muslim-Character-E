@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (twenty-eighth delivery) — A03 Volume I: English Chapter 07
+
+- Added the seventh English editorial package for **A03 — Understanding Islam, Chapter 07: Fiqh: Understanding and Applying Islamic Law**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (five broad categories of Fiqh rulings; Shariah-to-Fiqh flow).
+- Composed an English educational adaptation from the Urdu-first master Chapter 07, the controlling outline and its separate teacher key. Preserved the outline's three topics: from revelation to understanding; Shariah and Fiqh compared; and the world of Fiqh. Covered Qur'an and Sunnah as foundational sources, Ijma and Qiyas as introductory legal-theory subjects, disciplined juristic reasoning, qualified disagreement, the roles of Faqih/Mujtahid/Mufti/learner, and five broad ruling categories.
+- **Fiqh and source safeguards:** The manuscript distinguishes revelation from human scholarly understanding without reducing Fiqh to personal opinion. It preserves the Hanafi distinction between Fard and Wajib (both binding) and the subdivisions of Makruh, and notes that terminology differs across schools. The ten-card exercise uses assumed facts; two disliked examples are marked for qualified Hanafi review before graded use. Five Qur'anic and five Hadith locators are recorded: four Qur'anic and two Hadith sources are marked as master-checked, with additional online sources for the exercise. Bukhari 71 and Muslim 1037d are not presented as identical in their full wording. No fatwa or personal legal determination is issued. Printed-source collation, approved translations, contextual Tafsir and qualified Hanafi/comparative Sunni review remain pending.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 7 of 12 initial English editorial packages (58.3%). Chapters 08–12 remain not started in English. All scholarly, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
 ## 20 December 2026 (twenty-seventh delivery) — A03 Volume I: English Chapter 06
 
 - Added the sixth English editorial package for **A03 — Understanding Islam, Chapter 06: Shariah: Divine Guidance for Human Life**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (five commonly taught maqasid; Shariah misconceptions versus balanced teaching).

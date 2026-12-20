@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Why humanity needs Prophetic guidance</title>
+  <desc id="desc">A non-depictive text-only diagram with six reasons from the chapter: guidance in worshipping Allah, knowledge of the unseen, clarification of truth, practical Prophetic example, education and purification, and guidance towards justice. Qur'anic locators accompany the relevant cards. No Prophets or sacred figures are depicted.</desc>
+  <rect x="24" y="24" width="1152" height="712" rx="28" fill="#f7f8fb" stroke="#26334a" stroke-width="3"/>
+  <text x="600" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#18243a">Why humanity needs Prophetic guidance</text>
+  <text x="600" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#40516b">Six connected purposes • text-only learning map</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="64" y="160" width="340" height="150" rx="18" fill="#e5edf8" stroke="#58718f" stroke-width="2"/>
+    <text x="94" y="202" font-size="24" font-weight="700" fill="#162d4a">1. Worship and Tawheed</text>
+    <text x="94" y="242" font-size="19" fill="#263b56">Guidance to worship Allah</text>
+    <text x="94" y="280" font-size="17" fill="#40516b">An-Nahl 16:36</text>
+    <rect x="430" y="160" width="340" height="150" rx="18" fill="#edf2e8" stroke="#71855b" stroke-width="2"/>
+    <text x="460" y="202" font-size="24" font-weight="700" fill="#293d22">2. Knowledge of the unseen</text>
+    <text x="460" y="242" font-size="19" fill="#33472c">Guidance about the Hereafter</text>
+    <text x="460" y="280" font-size="17" fill="#4c6540">Revelation and its teachings</text>
+    <rect x="796" y="160" width="340" height="150" rx="18" fill="#f7eee2" stroke="#a17a4f" stroke-width="2"/>
+    <text x="826" y="202" font-size="24" font-weight="700" fill="#56391f">3. Clarifying truth</text>
+    <text x="826" y="242" font-size="19" fill="#684a2d">Guidance amid disagreement</text>
+    <text x="826" y="280" font-size="17" fill="#7b5b3b">Al-Baqarah 2:213</text>
+    <rect x="64" y="345" width="340" height="150" rx="18" fill="#f0eaf7" stroke="#806799" stroke-width="2"/>
+    <text x="94" y="387" font-size="24" font-weight="700" fill="#3d2855">4. Practical example</text>
+    <text x="94" y="427" font-size="19" fill="#4d3865">Learning how to practise</text>
+    <text x="94" y="465" font-size="17" fill="#644c7d">Al-Baqarah 2:151</text>
+    <rect x="430" y="345" width="340" height="150" rx="18" fill="#e8eff0" stroke="#597579" stroke-width="2"/>
+    <text x="460" y="387" font-size="24" font-weight="700" fill="#214449">5. Good news and warning</text>
+    <text x="460" y="427" font-size="19" fill="#35585b">Hope and responsibility</text>
+    <text x="460" y="465" font-size="17" fill="#496b6e">An-Nisa 4:165</text>
+    <rect x="796" y="345" width="340" height="150" rx="18" fill="#f2edf0" stroke="#886779" stroke-width="2"/>
+    <text x="826" y="387" font-size="24" font-weight="700" fill="#503448">6. Justice</text>
+    <text x="826" y="427" font-size="19" fill="#684b5d">Guidance to uphold fairness</text>
+    <text x="826" y="465" font-size="17" fill="#805f74">Al-Hadid 57:25</text>
+    <rect x="64" y="535" width="1072" height="125" rx="20" fill="#dce7e8" stroke="#42666a" stroke-width="2"/>
+    <text x="600" y="582" text-anchor="middle" font-size="27" font-weight="700" fill="#183c40">Prophethood is guidance for humanity</text>
+    <text x="600" y="622" text-anchor="middle" font-size="20" fill="#2d565a">Teaching • clarification • moral development • justice</text>
+  </g>
+</svg>

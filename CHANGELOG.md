@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (fifteenth delivery) — A02 Volume I: English Chapter 06
+
+- Added the sixth English editorial package for **A02 — The Foundations of Iman, Chapter 06: Why Did Humanity Need Prophethood?**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Prophethood shared mission map; reason and revelation flow).
+- Composed an English educational adaptation from the Urdu-first master manuscript and A02 course architecture. Preserved the seven learning objectives and sequence: the value and limits of reason; the need for revelation; guidance in worship and the unseen; clarification of truth; practical Prophetic example; teaching and purification; good news and warnings; justice; Allah's independence from creation; guidance to communities; and responsibility after Messengership.
+- **Source and doctrinal safeguards:** The nine Qur'anic locators are recorded as LOCATOR-CHECKED in master Batch 02. No Hadith is cited as a primary proof in the master chapter or added in this English adaptation. No Arabic scripture, Hadith wording or unapproved translation is reproduced. Al-Isra 17:15 is handled cautiously and is not used to determine the fate of named individuals or communities. The chapter presents reason as valuable but limited, not as the enemy of revelation, and leaves detailed Kalam questions for qualified scholarship.
+- Updated the A02 Volume I chapter index, A02 course landing page, English progress dashboard, course status ledger, root README and changelog. A02 now has 6 of 12 initial English editorial packages. All printed-source, scholarly, educational, language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (fourteenth delivery) — A02 Volume I: English Chapter 05
 
 - Added the fifth English editorial package for **A02 — The Foundations of Iman, Chapter 05: Belief in the Prophets and Messengers**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (shared mission map; Prophets / angels / Awliya comparison).

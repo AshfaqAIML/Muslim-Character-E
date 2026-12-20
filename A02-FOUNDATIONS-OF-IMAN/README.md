@@ -15,11 +15,11 @@ A01 owns the devotional and introductory treatment of knowing Allah, Tawheed, se
 
 ## English-edition production
 
-**Status: In progress — 5 / 12 chapters.**
+**Status: In progress — 6 / 12 chapters.**
 
-Chapters 01–05 have initial English editorial packages: each includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 06–12 do not yet have English chapter packages.
+Chapters 01–06 have initial English editorial packages: each includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 07–12 do not yet have English chapter packages.
 
-The English Chapter 01–05 manuscripts are educational adaptations composed from the existing Urdu-first master drafts and A02 course architecture. They are not word-for-word translations of religious texts. No Qur'anic or Hadith wording or unapproved translation is reproduced. The edition's open translation decision ED-03 and the master A02 printed-source lock remain unresolved.
+The English Chapter 01–06 manuscripts are educational adaptations composed from the existing Urdu-first master drafts and A02 course architecture. They are not word-for-word translations of religious texts. No Qur'anic or Hadith wording or unapproved translation is reproduced. The edition's open translation decision ED-03 and the master A02 printed-source lock remain unresolved.
 
 ## Chapter sequence
 
@@ -30,7 +30,7 @@ The English Chapter 01–05 manuscripts are educational adaptations composed fro
 | 03 | Belief in the Angels | Initial editorial package — pending scholarly review |
 | 04 | Belief in the Revealed Books | Initial editorial package — pending scholarly review |
 | 05 | Belief in the Prophets and Messengers | Initial editorial package — pending scholarly review |
-| 06 | Why Did Humanity Need Prophethood? | Not yet started |
+| 06 | Why Did Humanity Need Prophethood? | Initial editorial package — pending scholarly review |
 | 07 | The Finality of Prophethood | Not yet started |
 | 08 | Belief in the Last Day | Not yet started |
 | 09 | Death, Barzakh, Resurrection and Accountability | Not yet started |
@@ -47,6 +47,6 @@ The English Chapter 01–05 manuscripts are educational adaptations composed fro
 
 ## Review and publication status
 
-Chapters 01–05 have preliminary source registers. Qur'anic and Hadith online locators for Chapters 01–04 are recorded as LOCATOR-CHECKED in master Batch 01 and Chapter 05 locators in Batch 02; printed Mushaf and Kanz-ul-Iman collation, printed Hadith checks, specialist Aqeedah review, Qur'an/Tafsir review, Hadith review, educational review, English language review, accessibility review and safeguarding review remain pending. No part of this course is described as scholar-approved or published.
+Chapters 01–06 have preliminary source registers. Qur'anic and Hadith online locators for Chapters 01–04 are recorded as LOCATOR-CHECKED in master Batch 01; Chapter 05 locators are recorded in Batch 02; and Chapter 06's nine Qur'anic locators are LOCATOR-CHECKED in Batch 02. No Hadith is used as a primary proof in Chapter 06. Printed Mushaf and Kanz-ul-Iman collation, printed Hadith checks where applicable, specialist Aqeedah review, Qur'an/Tafsir review, Hadith review where applicable, educational review, English language review, accessibility review and safeguarding review remain pending. No part of this course is described as scholar-approved or published.
 
 **Master snapshot mirrored:** `8802cf06061ca3d2d59746da42ebb4bbd4c36a72` (20 December 2026). The Urdu-first master remains the controlling source if the repositories diverge.

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Reason, revelation and responsible learning</title>
+  <desc id="desc">A non-depictive text-only learning flow. Human reason helps people observe, think, compare evidence and understand arguments. Revelation provides guidance from Allah, including knowledge of the unseen and prescribed worship. Learners use reason to understand reliable revealed guidance and seek qualified teaching for complex questions. The diagram does not portray reason and revelation as enemies.</desc>
+  <rect x="24" y="24" width="1152" height="712" rx="28" fill="#f8f9fb" stroke="#26334a" stroke-width="3"/>
+  <text x="600" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#18243a">Reason and revelation</text>
+  <text x="600" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#40516b">Different roles • one responsible approach to learning</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="72" y="165" width="500" height="205" rx="20" fill="#e5edf8" stroke="#58718f" stroke-width="2"/>
+    <text x="112" y="212" font-size="28" font-weight="700" fill="#162d4a">Human reason</text>
+    <text x="112" y="258" font-size="21" fill="#263b56">• Observe and reflect</text>
+    <text x="112" y="296" font-size="21" fill="#263b56">• Understand arguments and evidence</text>
+    <text x="112" y="334" font-size="21" fill="#263b56">• Learn from experience</text>
+    <rect x="628" y="165" width="500" height="205" rx="20" fill="#edf2e8" stroke="#71855b" stroke-width="2"/>
+    <text x="668" y="212" font-size="28" font-weight="700" fill="#293d22">Revelation</text>
+    <text x="668" y="258" font-size="21" fill="#33472c">• Guidance from Allah</text>
+    <text x="668" y="296" font-size="21" fill="#33472c">• Knowledge of the unseen</text>
+    <text x="668" y="334" font-size="21" fill="#33472c">• Guidance for prescribed worship</text>
+    <path d="M322 375 V430 H600" fill="none" stroke="#56667c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M878 375 V430 H600" fill="none" stroke="#56667c" stroke-width="4" stroke-linecap="round"/>
+    <path d="M588 419 L600 434 L612 419" fill="none" stroke="#56667c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="445" width="840" height="105" rx="18" fill="#f7eee2" stroke="#a17a4f" stroke-width="2"/>
+    <text x="600" y="486" text-anchor="middle" font-size="26" font-weight="700" fill="#56391f">Understand and follow reliable guidance</text>
+    <text x="600" y="520" text-anchor="middle" font-size="19" fill="#7b5b3b">Reason helps us learn; revelation provides guidance from Allah</text>
+    <path d="M600 552 V590" fill="none" stroke="#56667c" stroke-width="4"/>
+    <path d="M588 579 L600 594 L612 579" fill="none" stroke="#56667c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="180" y="606" width="840" height="74" rx="18" fill="#dce7e8" stroke="#42666a" stroke-width="2"/>
+    <text x="600" y="650" text-anchor="middle" font-size="24" font-weight="700" fill="#183c40">Ask qualified teachers about complex questions</text>
+  </g>
+</svg>

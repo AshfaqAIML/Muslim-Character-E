@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="930" viewBox="0 0 1200 930" role="img" aria-labelledby="title desc">
+  <title id="title">Qur'anic principles of justice — reference card</title>
+  <desc id="desc">Six educational cards: justice even against self-interest; justice despite hostility; human dignity; avoiding mockery; protection of life and property; and justice with ihsan. Each card includes a Qur'anic reference. This is a study aid, not a complete legal code.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#e8eef5"/></linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#12334a"/><stop offset="1" stop-color="#245d64"/></linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#102a43" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="1200" height="930" rx="30" fill="url(#bg)"/>
+  <rect x="28" y="28" width="1144" height="165" rx="24" fill="url(#head)"/>
+  <text x="600" y="94" fill="#ffffff" font-size="42" font-family="sans-serif" font-weight="700" text-anchor="middle">Qur'anic Principles of Justice</text>
+  <text x="600" y="145" fill="#dce9ed" font-size="22" font-family="sans-serif" text-anchor="middle">Chapter 10 — Justice, Mercy and Human Dignity</text>
+  <g filter="url(#shadow)">
+    <rect x="45" y="225" width="535" height="185" rx="20" fill="#ffffff"/>
+    <rect x="620" y="225" width="535" height="185" rx="20" fill="#ffffff"/>
+    <rect x="45" y="435" width="535" height="185" rx="20" fill="#ffffff"/>
+    <rect x="620" y="435" width="535" height="185" rx="20" fill="#ffffff"/>
+    <rect x="45" y="645" width="535" height="185" rx="20" fill="#ffffff"/>
+    <rect x="620" y="645" width="535" height="185" rx="20" fill="#ffffff"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle">
+    <circle cx="92" cy="270" r="24" fill="#d8eee9"/><text x="92" y="279" font-size="24" fill="#145b52">1</text>
+    <text x="315" y="285" font-size="30" font-weight="700" fill="#17324d">Justice despite self-interest</text>
+    <text x="315" y="338" font-size="21" fill="#475569">Family ties and benefit must not change the facts</text>
+    <text x="315" y="380" font-size="20" fill="#16645b">An-Nisa 4:135</text>
+
+    <circle cx="667" cy="270" r="24" fill="#d8eee9"/><text x="667" y="279" font-size="24" fill="#145b52">2</text>
+    <text x="890" y="285" font-size="30" font-weight="700" fill="#17324d">Justice despite hostility</text>
+    <text x="890" y="338" font-size="21" fill="#475569">Dislike is not a reason for unfair treatment</text>
+    <text x="890" y="380" font-size="20" fill="#16645b">Al-Ma'idah 5:8</text>
+
+    <circle cx="92" cy="480" r="24" fill="#e6e5f7"/><text x="92" y="489" font-size="24" fill="#514b86">3</text>
+    <text x="315" y="495" font-size="30" font-weight="700" fill="#17324d">Human dignity</text>
+    <text x="315" y="548" font-size="21" fill="#475569">Respect the honour of the children of Adam</text>
+    <text x="315" y="590" font-size="20" fill="#514b86">Al-Isra 17:70</text>
+
+    <circle cx="667" cy="480" r="24" fill="#e6e5f7"/><text x="667" y="489" font-size="24" fill="#514b86">4</text>
+    <text x="890" y="495" font-size="30" font-weight="700" fill="#17324d">Avoid mockery</text>
+    <text x="890" y="548" font-size="21" fill="#475569">Avoid ridicule, fault-finding and offensive names</text>
+    <text x="890" y="590" font-size="20" fill="#514b86">Al-Hujurat 49:11</text>
+
+    <circle cx="92" cy="690" r="24" fill="#f7e8d8"/><text x="92" y="699" font-size="24" fill="#8a5725">5</text>
+    <text x="315" y="705" font-size="30" font-weight="700" fill="#17324d">Protect life and property</text>
+    <text x="315" y="758" font-size="21" fill="#475569">Avoid unlawful killing and wrongful taking of wealth</text>
+    <text x="315" y="800" font-size="20" fill="#8a5725">17:33 · 4:29</text>
+
+    <circle cx="667" cy="690" r="24" fill="#f7e8d8"/><text x="667" y="699" font-size="24" fill="#8a5725">6</text>
+    <text x="890" y="705" font-size="30" font-weight="700" fill="#17324d">Justice with ihsan</text>
+    <text x="890" y="758" font-size="21" fill="#475569">Fulfil rights; leave room for reform and gentleness</text>
+    <text x="890" y="800" font-size="20" fill="#8a5725">Al-Nahl 16:90 · Al-Shura 42:40</text>
+  </g>
+  <text x="600" y="885" fill="#64748b" font-size="17" font-family="sans-serif" text-anchor="middle">Educational reference card — consult the Qur'anic passage and recognised Tafsir for context.</text>
+</svg>

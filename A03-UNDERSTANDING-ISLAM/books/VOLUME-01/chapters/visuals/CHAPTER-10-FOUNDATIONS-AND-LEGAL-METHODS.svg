@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">A learning map of foundational guidance and legal reasoning</title>
+  <desc id="desc">A three-level conceptual pyramid. The broad base identifies the Qur'an and Sunnah as foundational revealed guidance. The middle level lists Ijma and Qiyas as recognised legal concepts and methods discussed by jurists. The upper level identifies qualified scholarly application to particular cases. A note states that legal theorists classify sources differently and the diagram is not an exhaustive or universal ranking.</desc>
+  <rect width="1200" height="900" rx="28" fill="#f5f7f9"/>
+  <rect x="28" y="24" width="1144" height="116" rx="22" fill="#18364e"/>
+  <text x="600" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="35" font-weight="700" fill="#ffffff">Foundations and Methods in Legal Reasoning</text>
+  <text x="600" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#dbe7ee">A conceptual learning map — not a complete list of legal proofs</text>
+
+  <polygon points="600,190 840,420 360,420" fill="#f0eaf4" stroke="#80638b" stroke-width="3"/>
+  <text x="600" y="316" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#5d4569">QUALIFIED</text>
+  <text x="600" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#5d4569">SCHOLARLY</text>
+  <text x="600" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#5d4569">APPLICATION</text>
+
+  <polygon points="360,435 840,435 980,620 220,620" fill="#e9f1e8" stroke="#6f8e68" stroke-width="3"/>
+  <text x="600" y="493" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#3e5b3c">RECOGNISED LEGAL CONCEPTS AND METHODS</text>
+  <rect x="350" y="524" width="205" height="62" rx="14" fill="#ffffff" stroke="#9caf94" stroke-width="1.5"/>
+  <rect x="645" y="524" width="205" height="62" rx="14" fill="#ffffff" stroke="#9caf94" stroke-width="1.5"/>
+  <text x="452" y="565" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#3e5b3c">IJMA</text>
+  <text x="748" y="565" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#3e5b3c">QIYAS</text>
+
+  <polygon points="220,635 980,635 1120,820 80,820" fill="#e7eff5" stroke="#557c9b" stroke-width="3"/>
+  <text x="600" y="702" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#244c6b">FOUNDATIONAL REVEALED GUIDANCE</text>
+  <rect x="245" y="738" width="300" height="56" rx="14" fill="#ffffff" stroke="#a9bdca" stroke-width="1.5"/>
+  <rect x="655" y="738" width="300" height="56" rx="14" fill="#ffffff" stroke="#a9bdca" stroke-width="1.5"/>
+  <text x="395" y="775" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#244c6b">THE QUR'AN</text>
+  <text x="805" y="775" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#244c6b">THE SUNNAH</text>
+
+  <text x="600" y="860" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526574">Simplified relationship only · source classifications and technical details vary among legal theorists</text>
+</svg>

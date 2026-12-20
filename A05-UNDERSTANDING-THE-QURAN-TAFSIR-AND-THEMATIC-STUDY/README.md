@@ -16,7 +16,7 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 ## English-edition production
 
-<badge color="success">Chapter 01 initial package committed</badge>
+**Chapter 01 initial package committed**
 
 **Status: In progress — 1 of 13 initial English editorial packages (7.7%).**
 

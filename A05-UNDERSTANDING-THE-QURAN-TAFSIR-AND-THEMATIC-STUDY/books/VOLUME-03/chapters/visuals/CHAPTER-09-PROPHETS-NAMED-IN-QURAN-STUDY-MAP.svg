@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1780" viewBox="0 0 1200 1780" role="img" aria-labelledby="title desc">
+<title id="title">Selected Prophets named in the Qur'an — study map</title>
+<desc id="desc">A non-geographic and non-genealogical teaching map that groups 25 names from the master chapter list into four clusters. It is not a chronology or a complete list of every messenger. Dhul-Kifl is included with a note that exegetes discuss his identity and classification.</desc>
+<rect width="1200" height="1780" rx="34" fill="#f7f4ec"/>
+<text x="600" y="76" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="700" fill="#243342">Prophets Named in the Qur'an</text>
+<text x="600" y="122" text-anchor="middle" font-family="sans-serif" font-size="23" fill="#5b6873">Selected study names · not a chronological or geographical map</text>
+<rect x="100" y="162" width="1000" height="84" rx="20" fill="#274a5b"/>
+<text x="600" y="214" text-anchor="middle" font-family="sans-serif" font-size="27" fill="#ffffff">One foundation: worship of Allah and the call to truth</text>
+<g font-family="sans-serif">
+<rect x="90" y="294" width="1020" height="230" rx="22" fill="#e6eef0" stroke="#9ab1bb" stroke-width="2"/>
+<text x="1050" y="345" text-anchor="end" font-size="29" font-weight="700" fill="#254452">Early Prophets and ancient peoples</text>
+<text x="150" y="345" font-size="18" fill="#536d76">Cluster 1</text>
+<g fill="#31596c">
+<rect x="135" y="382" width="280" height="54" rx="14"/><rect x="460" y="382" width="280" height="54" rx="14"/><rect x="785" y="382" width="280" height="54" rx="14"/>
+<rect x="295" y="454" width="280" height="54" rx="14"/><rect x="625" y="454" width="280" height="54" rx="14"/>
+</g>
+<g fill="#ffffff" font-size="23" text-anchor="middle">
+<text x="275" y="418">Adam</text><text x="600" y="418">Idris</text><text x="925" y="418">Nuh</text><text x="435" y="490">Hud</text><text x="765" y="490">Salih</text>
+</g>
+
+<rect x="90" y="552" width="1020" height="286" rx="22" fill="#eef0e5" stroke="#abb69a" stroke-width="2"/>
+<text x="1050" y="603" text-anchor="end" font-size="29" font-weight="700" fill="#35452d">Ibrahim's family and related Prophets</text>
+<text x="150" y="603" font-size="18" fill="#5b6b4d">Cluster 2</text>
+<g fill="#58694b">
+<rect x="135" y="643" width="280" height="54" rx="14"/><rect x="460" y="643" width="280" height="54" rx="14"/><rect x="785" y="643" width="280" height="54" rx="14"/>
+<rect x="135" y="715" width="280" height="54" rx="14"/><rect x="460" y="715" width="280" height="54" rx="14"/><rect x="785" y="715" width="280" height="54" rx="14"/>
+</g>
+<g fill="#ffffff" font-size="23" text-anchor="middle">
+<text x="275" y="679">Ibrahim</text><text x="600" y="679">Lut</text><text x="925" y="679">Isma'il</text>
+<text x="275" y="751">Ishaq</text><text x="600" y="751">Ya'qub</text><text x="925" y="751">Yusuf</text>
+</g>
+
+<rect x="90" y="866" width="1020" height="430" rx="22" fill="#f1eadd" stroke="#c9b899" stroke-width="2"/>
+<text x="1050" y="917" text-anchor="end" font-size="29" font-weight="700" fill="#59462d">Other peoples and the Children of Israel</text>
+<text x="150" y="917" font-size="18" fill="#7a6548">Cluster 3</text>
+<g fill="#8a6841">
+<rect x="135" y="956" width="280" height="54" rx="14"/><rect x="460" y="956" width="280" height="54" rx="14"/><rect x="785" y="956" width="280" height="54" rx="14"/>
+<rect x="135" y="1028" width="280" height="54" rx="14"/><rect x="460" y="1028" width="280" height="54" rx="14"/><rect x="785" y="1028" width="280" height="54" rx="14"/>
+<rect x="135" y="1100" width="280" height="54" rx="14"/><rect x="460" y="1100" width="280" height="54" rx="14"/><rect x="785" y="1100" width="280" height="54" rx="14"/>
+</g>
+<g fill="#ffffff" font-size="23" text-anchor="middle">
+<text x="275" y="992">Ayyub</text><text x="600" y="992">Shu'ayb</text><text x="925" y="992">Musa</text>
+<text x="275" y="1064">Harun</text><text x="600" y="1064">Dhul-Kifl*</text><text x="925" y="1064">Dawud</text>
+<text x="275" y="1136">Sulayman</text><text x="600" y="1136">Ilyas</text><text x="925" y="1136">al-Yasa'</text>
+<text x="600" y="1220" fill="#6e5337">Yunus — 37:139–148</text>
+</g>
+
+<rect x="90" y="1324" width="1020" height="178" rx="22" fill="#e7edf3" stroke="#a5b7c8" stroke-width="2"/>
+<text x="1050" y="1375" text-anchor="end" font-size="29" font-weight="700" fill="#2e4359">Later Prophets and the final Messenger</text>
+<text x="150" y="1375" font-size="18" fill="#536d80">Cluster 4</text>
+<g fill="#3b5c7a">
+<rect x="135" y="1416" width="280" height="54" rx="14"/><rect x="460" y="1416" width="280" height="54" rx="14"/><rect x="785" y="1416" width="280" height="54" rx="14"/>
+</g>
+<g fill="#ffffff" font-size="23" text-anchor="middle">
+<text x="275" y="1452">Zakariya</text><text x="600" y="1452">Yahya</text><text x="925" y="1452">'Isa</text>
+</g>
+<rect x="360" y="1520" width="480" height="58" rx="14" fill="#274a5b"/>
+<text x="600" y="1558" text-anchor="middle" font-size="23" fill="#ffffff">Muhammad ﷺ</text>
+</g>
+<rect x="90" y="1610" width="1020" height="108" rx="20" fill="#274a5b"/>
+<text x="600" y="1650" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#ffffff">These are teaching clusters, not chronology, geography or genealogy.</text>
+<text x="600" y="1688" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#e0edf0">*Dhul-Kifl's identification is discussed by exegetes. Other messengers are not named here.</text>
+<text x="600" y="1754" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#66737a">Selected Qur'anic names and references; consult the text and Tafsir for each passage.</text>
+</svg>

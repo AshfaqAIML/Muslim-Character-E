@@ -7,15 +7,17 @@ central dashboard can lag workspace records — where they differ, workspace evi
 governs. Live master status:
 [progress-status/README.md](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/README.md).
 
-**English manuscript status: Not started for all 41 courses.** No English chapter
-manuscript exists in this repository. The Urdu numbers below describe source material
+**English manuscript status: In progress for A01; not started for the other 40
+courses.** A01 Volume I has initial English editorial packages for Chapters 01–03
+(3 of 10) — all pending scholarly review, all source leads UNVERIFIED, no Qur'anic or
+Hadith text quoted verbatim. The Urdu numbers below describe source material
 available for future English work — not English progress.
 
 ## School A — Foundations of Islam and Muslim Identity
 
 | Course | Title | Outline baseline | Urdu master packages | English manuscripts |
 |---|---|---|---|---|
-| A01 | Knowing Allah | Committed | None — planned | Not started |
+| A01 | Knowing Allah | Committed | None — planned | **In progress — Ch 01–03 initial editorial packages (3 / 10)** |
 | A02 | Foundations of Iman | Committed | 12 / 12 — draft completed | Not started |
 | A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | Not started |
 | A04 | The Quran: Revelation, Recitation and Sciences | Committed | None — planned | Not started |

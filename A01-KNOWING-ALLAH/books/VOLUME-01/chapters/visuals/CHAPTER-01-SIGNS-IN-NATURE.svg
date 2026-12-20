@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Signs of Allah in nature — every sign points beyond itself</title>
+  <desc id="desc">A non-depictive illustration with four sign cards arranged in a grid. Card 1, The seed: a small circle beside a simple sprout shape, with the lesson that silent wisdom in a seed points to a Wise Maker. Card 2, The water cycle: abstract arrows cycling between a wave line and a cloud shape, with the lesson that a closed loop of mercy points to a Sustainer. Card 3, Night and day: a circle half dark and half light with two small stars, with the lesson that unfailing order points to One Controller. Card 4, The eye that sees: two nested arcs with a small circle, with the lesson that meaning made from light points to a Creator who gives. Each card shows the sign and what it points to. A footer explains that a road sign is not the city: signs are read, studied and cared for, and worshipped never. Theme of Qur'an 3:190–191, cited by reference.</desc>
+  <rect width="1200" height="900" fill="#F7F8FA"/>
+
+  <!-- Header -->
+  <rect x="55" y="36" width="1090" height="104" rx="20" fill="#174B3C"/>
+  <text x="600" y="82" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700">Signs of Allah in nature</text>
+  <text x="600" y="118" text-anchor="middle" fill="#D7EBE2" font-family="Arial, Helvetica, sans-serif" font-size="19">Every sign (ayah) points beyond itself — the theme of Qur'an 3:190–191, cited by reference</text>
+
+  <!-- Card 1: the seed -->
+  <rect x="80" y="180" width="490" height="270" rx="18" fill="#FFFFFF" stroke="#4D806D" stroke-width="3"/>
+  <circle cx="170" cy="300" r="26" fill="#8A6B45"/>
+  <path d="M 170 274 Q 186 236 210 226 Q 196 262 176 272 Z" fill="#4D806D"/>
+  <line x1="170" y1="300" x2="170" y2="336" stroke="#4D806D" stroke-width="4"/>
+  <path d="M 170 320 Q 140 314 130 296 M 170 320 Q 200 314 210 296" fill="none" stroke="#4D806D" stroke-width="4"/>
+  <text x="255" y="240" fill="#174B3C" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">The seed</text>
+  <text x="255" y="278" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">A silent, hard little object falls into dark</text>
+  <text x="255" y="304" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">soil — and climbs into the light, alive.</text>
+  <text x="255" y="344" fill="#174B3C" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Points to: a Wise Maker</text>
+  <text x="255" y="370" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">wisdom it does not know it carries</text>
+
+  <!-- Card 2: the water cycle -->
+  <rect x="630" y="180" width="490" height="270" rx="18" fill="#FFFFFF" stroke="#52749A" stroke-width="3"/>
+  <path d="M 700 316 Q 722 284 744 316 Z" fill="#52749A" opacity="0.85"/>
+  <path d="M 690 322 q 60 -46 120 0" fill="none" stroke="#52749A" stroke-width="5"/>
+  <line x1="750" y1="326" x2="750" y2="360" stroke="#52749A" stroke-width="5" stroke-dasharray="8 8"/>
+  <path d="M 680 376 q 90 30 180 0" fill="none" stroke="#52749A" stroke-width="5"/>
+  <path d="M 660 376 l 12 -10 l 4 14 Z" fill="#52749A"/>
+  <text x="805" y="240" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">The water cycle</text>
+  <text x="805" y="278" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">Sea, cloud, rain, river, sea — a closed</text>
+  <text x="805" y="304" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">loop of mercy no committee runs.</text>
+  <text x="805" y="344" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Points to: the Sustainer (al-Rabb)</text>
+  <text x="805" y="370" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">provision that arrives on time, every day</text>
+
+  <!-- Card 3: night and day -->
+  <rect x="80" y="480" width="490" height="270" rx="18" fill="#FFFFFF" stroke="#A17A3F" stroke-width="3"/>
+  <circle cx="170" cy="610" r="44" fill="#F2E3C6" stroke="#A17A3F" stroke-width="4"/>
+  <path d="M 170 566 A 44 44 0 0 0 170 654 Z" fill="#A17A3F"/>
+  <path d="M 236 566 l 3 9 l 9 3 l -9 3 l -3 9 l -3 -9 l -9 -3 l 9 -3 Z" fill="#A17A3F"/>
+  <path d="M 116 648 l 2 6 l 6 2 l -6 2 l -2 6 l -2 -6 l -6 -2 l 6 -2 Z" fill="#A17A3F"/>
+  <text x="255" y="540" fill="#5A421F" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">Night and day</text>
+  <text x="255" y="578" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">The alternation never misses an</text>
+  <text x="255" y="604" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">appointment, and never asks for wages.</text>
+  <text x="255" y="644" fill="#5A421F" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Points to: One Controller of all things</text>
+  <text x="255" y="670" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">order without confusion, without tiring</text>
+
+  <!-- Card 4: the eye / meaning from light -->
+  <rect x="630" y="480" width="490" height="270" rx="18" fill="#FFFFFF" stroke="#8A5A7A" stroke-width="3"/>
+  <path d="M 680 610 q 45 -52 90 0 q -45 52 -90 0 Z" fill="none" stroke="#8A5A7A" stroke-width="5"/>
+  <circle cx="725" cy="610" r="18" fill="#8A5A7A"/>
+  <text x="805" y="540" fill="#5A3450" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">The seeing eye</text>
+  <text x="805" y="578" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">A soft organ smaller than a ball turns light</text>
+  <text x="805" y="604" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">into faces, words and meaning — all day.</text>
+  <text x="805" y="644" fill="#5A3450" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Points to: the Giver of hearing and sight</text>
+  <text x="805" y="670" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">made, and matched to its world, by One Maker</text>
+
+  <!-- Footer -->
+  <rect x="55" y="776" width="1090" height="82" rx="18" fill="#174B3C"/>
+  <text x="600" y="812" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700">A road sign is not the city: signs are read, studied and cared for — and worshipped never.</text>
+  <text x="600" y="842" text-anchor="middle" fill="#D7EBE2" font-family="Arial, Helvetica, sans-serif" font-size="16">Non-depictive educational visual: no image of Allah, the Prophets, the angels or the unseen.</text>
+</svg>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">The Creator and His creation — Creator–creation distinction diagram</title>
+  <desc id="desc">A non-depictive diagram with two panels. The left panel, The Creator — Allah, is drawn inside an open, unbounded frame whose borders deliberately run off the canvas edges, and lists: One, Uncreated, Self-Sufficient, Nothing is comparable to Him, Sustainer every moment. The right panel, Creation — everything other than Allah, is a closed bounded box listing heavens and earth, humans and animals, plants and seas, time and the unseen creatures. A solid arrow from Creator to creation reads: creates, sustains, provides, guides. A dotted arrow from creation back to the Creator reads: signs (ayat) point back; du'a rises to Him. The caption reads: the Maker is not an item on the list of things made. Based on the themes of Qur'an 112:1–4 and 2:255, cited by reference only.</desc>
+  <rect width="1200" height="900" fill="#F7F8FA"/>
+
+  <!-- Header -->
+  <rect x="55" y="36" width="1090" height="104" rx="20" fill="#172B4D"/>
+  <text x="600" y="82" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700">The Creator and His creation</text>
+  <text x="600" y="118" text-anchor="middle" fill="#DCE6F2" font-family="Arial, Helvetica, sans-serif" font-size="19">The Maker is not an item on the list of things made — themes of Qur'an 112:1–4 and 2:255</text>
+
+  <!-- Creator panel: open, unbounded frame (runs off canvas on three sides) -->
+  <rect x="70" y="200" width="380" height="500" fill="#EDF3FA" stroke="#172B4D" stroke-width="3" stroke-dasharray="18 10"/>
+  <rect x="70" y="200" width="380" height="500" fill="none" stroke="#F7F8FA" stroke-width="6" stroke-dasharray="18 10" stroke-dashoffset="12"/>
+  <text x="260" y="252" text-anchor="middle" fill="#172B4D" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">The Creator — Allah</text>
+  <text x="260" y="282" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">drawn with an open frame on purpose:</text>
+  <text x="260" y="302" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">no picture, no place and no boundary contain Him</text>
+  <text x="105" y="360" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">• One (Ahad)</text>
+  <text x="105" y="408" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">• Uncreated — no beginning</text>
+  <text x="105" y="456" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">• Self-Sufficient (al-Samad)</text>
+  <text x="105" y="504" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">• Nothing is comparable to Him</text>
+  <text x="105" y="552" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">• Sustains all things, every moment</text>
+  <text x="105" y="620" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">Attributes held bila kayf — without asking how,</text>
+  <text x="105" y="642" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">and without imagining a physical form.</text>
+
+  <!-- Creation panel: closed, bounded box -->
+  <rect x="750" y="200" width="380" height="500" rx="18" fill="#FFFFFF" stroke="#52749A" stroke-width="3"/>
+  <text x="940" y="252" text-anchor="middle" fill="#172B4D" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">Creation (khalq)</text>
+  <text x="940" y="282" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">everything other than Allah —</text>
+  <text x="940" y="302" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">bounded, made, sustained</text>
+  <text x="785" y="360" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">• The heavens and the earth</text>
+  <text x="785" y="408" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">• Humans, animals, plants and seas</text>
+  <text x="785" y="456" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">• Time, light, distance</text>
+  <text x="785" y="504" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">• The unseen creation (the angels)</text>
+  <text x="785" y="552" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">• Every created thing has a maker</text>
+  <text x="785" y="620" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">Wonder, study and care are due to creation —</text>
+  <text x="785" y="642" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">but creation is a sign, never the object of worship.</text>
+
+  <!-- Arrow Creator -> creation (sustaining) -->
+  <line x1="452" y1="380" x2="748" y2="380" stroke="#4D806D" stroke-width="6"/>
+  <polygon points="748,380 726,368 726,392" fill="#4D806D"/>
+  <text x="600" y="358" text-anchor="middle" fill="#174B3C" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">creates · sustains · provides</text>
+  <text x="600" y="410" text-anchor="middle" fill="#174B3C" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">guides · cares — every moment</text>
+
+  <!-- Dotted arrow creation -> Creator (signs, du'a) -->
+  <line x1="748" y1="520" x2="452" y2="520" stroke="#A17A3F" stroke-width="5" stroke-dasharray="12 9"/>
+  <polygon points="452,520 474,508 474,532" fill="#A17A3F"/>
+  <text x="600" y="500" text-anchor="middle" fill="#5A421F" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">the signs (ayat) point back to Him</text>
+  <text x="600" y="552" text-anchor="middle" fill="#5A421F" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">du'a rises to Him from every place</text>
+
+  <!-- Footer -->
+  <rect x="55" y="746" width="1090" height="100" rx="18" fill="#172B4D"/>
+  <text x="600" y="788" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700">"Nothing is comparable to Him." — the teaching of Surah al-Ikhlas (112:4), cited by reference</text>
+  <text x="600" y="822" text-anchor="middle" fill="#DCE6F2" font-family="Arial, Helvetica, sans-serif" font-size="17">Non-depictive educational visual: Allah, the Prophets, the angels and the unseen are never drawn.</text>
+</svg>

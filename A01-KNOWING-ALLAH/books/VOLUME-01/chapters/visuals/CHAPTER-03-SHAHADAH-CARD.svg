@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">The Shahadah card — the testimony of faith in transliteration and meaning</title>
+  <desc id="desc">A non-depictive calligraphy-style card for the Shahadah, the Muslim testimony of faith. A deep navy card with a decorative double border frame and corner ornaments of simple geometric lines. Centred, the first testimony in transliteration: la ilaha illa Allah — and beneath it its meaning: there is no god but Allah. Below, the second testimony: Muhammadur rasulullah — Muhammad is the Messenger of Allah. Between the two testimonies a small ornament line. A side note explains the two halves: the first seats Allah alone in the heart; the second accepts the Prophet's way as the road it is lived by. A footer note reads: the Arabic calligraphy is to be added from the approved printed edition after verification; this card deliberately presents transliteration and meaning only. No depiction of Allah, the Prophets, the angels or the unseen appears.</desc>
+  <rect width="1200" height="900" fill="#F7F8FA"/>
+
+  <!-- Outer card -->
+  <rect x="120" y="60" width="960" height="700" rx="26" fill="#172B4D"/>
+  <rect x="140" y="80" width="920" height="660" rx="20" fill="none" stroke="#E8C98A" stroke-width="3"/>
+  <rect x="152" y="92" width="896" height="636" rx="16" fill="none" stroke="#E8C98A" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Corner ornaments (geometric, non-depictive) -->
+  <path d="M 172 152 l 0 -44 l 44 0" fill="none" stroke="#E8C98A" stroke-width="4"/>
+  <path d="M 1028 152 l 0 -44 l -44 0" fill="none" stroke="#E8C98A" stroke-width="4"/>
+  <path d="M 172 668 l 0 44 l 44 0" fill="none" stroke="#E8C98A" stroke-width="4"/>
+  <path d="M 1028 668 l 0 44 l -44 0" fill="none" stroke="#E8C98A" stroke-width="4"/>
+
+  <!-- Title -->
+  <text x="600" y="158" text-anchor="middle" fill="#E8C98A" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">The Shahadah — the testimony of faith</text>
+
+  <!-- First testimony -->
+  <text x="600" y="266" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700">la ilaha illa Allah</text>
+  <text x="600" y="322" text-anchor="middle" fill="#DCE6F2" font-family="Arial, Helvetica, sans-serif" font-size="26">there is no god but Allah</text>
+  <text x="600" y="360" text-anchor="middle" fill="#B9C6D6" font-family="Arial, Helvetica, sans-serif" font-size="17">a negation — the heart's table is cleared — then one affirmation: one Name set down.</text>
+
+  <!-- Ornament divider -->
+  <path d="M 400 402 h 130 M 670 402 h 130" stroke="#E8C98A" stroke-width="2.5"/>
+  <path d="M 600 392 l 10 10 l -10 10 l -10 -10 Z" fill="#E8C98A"/>
+
+  <!-- Second testimony -->
+  <text x="600" y="478" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700">Muhammadur rasulullah</text>
+  <text x="600" y="528" text-anchor="middle" fill="#DCE6F2" font-family="Arial, Helvetica, sans-serif" font-size="26">Muhammad ﷺ is the Messenger of Allah</text>
+  <text x="600" y="566" text-anchor="middle" fill="#B9C6D6" font-family="Arial, Helvetica, sans-serif" font-size="17">his way is the road by which the first testimony is lived.</text>
+
+  <!-- Two halves note -->
+  <rect x="180" y="612" width="840" height="112" rx="14" fill="#0E1A2B" stroke="#E8C98A" stroke-width="1.5"/>
+  <text x="600" y="650" text-anchor="middle" fill="#E8C98A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">The first half seats Allah alone in the heart; the second accepts the Prophet's ﷺ way as the road.</text>
+  <text x="600" y="682" text-anchor="middle" fill="#DCE6F2" font-family="Arial, Helvetica, sans-serif" font-size="17">Said once, renewed in every prayer, lived in every choice — a covenant, not a password.</text>
+
+  <!-- Footer -->
+  <rect x="55" y="788" width="1090" height="84" rx="14" fill="#174B3C"/>
+  <text x="600" y="822" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Note on the Arabic: the Arabic calligraphy is to be added from the approved printed edition after verification.</text>
+  <text x="600" y="848" text-anchor="middle" fill="#D7EBE2" font-family="Arial, Helvetica, sans-serif" font-size="15">This card deliberately presents transliteration and meaning only (edition decision ED-03 open) · Non-depictive educational visual.</text>
+</svg>

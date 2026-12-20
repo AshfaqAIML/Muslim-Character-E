@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Creation's signs in the Qur'an — reference table from the course's anchor passages</title>
+  <desc id="desc">A non-depictive table visual titled Creation's Signs in the Qur'an. The table has two columns: The sign, and Where the Qur'an points to it (reference, cited by reference only). Six rows. Row 1: The heavens and the earth as one made household — Qur'an 3:190 and 67:1–4. Row 2: The alternation of night and day — Qur'an 3:190. Row 3: The earth as a resting place — Qur'an 2:21–22. Row 4: The sky as a canopy above — Qur'an 2:21–22. Row 5: Water sent down and fruits brought forth — Qur'an 2:21–22. Row 6: The seven heavens and lamps of the lowest heaven — Qur'an 67:1–5. A side note reads: what the signs teach — a home of signs, a stage of testing, a place of provision. A footer notes that references are research leads pending verification against the selected printed editions and approved translation, and that the visual depicts no image of Allah, the Prophets, the angels or the unseen.</desc>
+  <rect width="1200" height="900" fill="#F7F8FA"/>
+
+  <!-- Header -->
+  <rect x="55" y="34" width="1090" height="100" rx="20" fill="#52749A"/>
+  <text x="600" y="80" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">Creation's signs in the Qur'an</text>
+  <text x="600" y="114" text-anchor="middle" fill="#DCE6F2" font-family="Arial, Helvetica, sans-serif" font-size="18">From the course's anchor passages — references only, explained in teaching language</text>
+
+  <!-- Table header -->
+  <rect x="80" y="170" width="640" height="60" fill="#172B4D"/>
+  <text x="110" y="207" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">The sign (ayah)</text>
+  <rect x="720" y="170" width="400" height="60" fill="#172B4D"/>
+  <text x="750" y="207" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Qur'anic reference (lead)</text>
+
+  <!-- Row 1 -->
+  <rect x="80" y="230" width="640" height="72" fill="#FFFFFF" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="110" y="273" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">The heavens and the earth — one made household</text>
+  <rect x="720" y="230" width="400" height="72" fill="#EDF3FA" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="750" y="273" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20">Qur'an 3:190 · 67:1–4</text>
+
+  <!-- Row 2 -->
+  <rect x="80" y="302" width="640" height="72" fill="#FFFFFF" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="110" y="345" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">The alternation of night and day</text>
+  <rect x="720" y="302" width="400" height="72" fill="#EDF3FA" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="750" y="345" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20">Qur'an 3:190</text>
+
+  <!-- Row 3 -->
+  <rect x="80" y="374" width="640" height="72" fill="#FFFFFF" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="110" y="417" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">The earth as a resting place, spread out</text>
+  <rect x="720" y="374" width="400" height="72" fill="#EDF3FA" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="750" y="417" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20">Qur'an 2:21–22</text>
+
+  <!-- Row 4 -->
+  <rect x="80" y="446" width="640" height="72" fill="#FFFFFF" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="110" y="489" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">The sky as a canopy above</text>
+  <rect x="720" y="446" width="400" height="72" fill="#EDF3FA" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="750" y="489" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20">Qur'an 2:21–22</text>
+
+  <!-- Row 5 -->
+  <rect x="80" y="518" width="640" height="72" fill="#FFFFFF" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="110" y="561" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Water sent down, fruits brought forth</text>
+  <rect x="720" y="518" width="400" height="72" fill="#EDF3FA" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="750" y="561" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20">Qur'an 2:21–22</text>
+
+  <!-- Row 6 -->
+  <rect x="80" y="590" width="640" height="72" fill="#FFFFFF" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="110" y="633" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Seven heavens; lamps in the lowest heaven</text>
+  <rect x="720" y="590" width="400" height="72" fill="#EDF3FA" stroke="#C7D2DE" stroke-width="2"/>
+  <text x="750" y="633" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20">Qur'an 67:1–5</text>
+
+  <!-- What the signs teach -->
+  <rect x="80" y="688" width="1040" height="96" rx="16" fill="#174B3C"/>
+  <text x="600" y="724" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700">What the signs teach: a home of signs · a stage of testing · a place of provision</text>
+  <text x="600" y="758" text-anchor="middle" fill="#D7EBE2" font-family="Arial, Helvetica, sans-serif" font-size="17">Every sign points beyond itself — read, study, care for; worship the Maker alone.</text>
+
+  <!-- Footer -->
+  <text x="600" y="824" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="15">All references are research leads pending verification against the selected printed Mushaf and an approved published translation (edition decision ED-03 open).</text>
+  <text x="600" y="850" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="15">Non-depictive educational visual: no image of Allah, the Prophets, the angels or the unseen is depicted.</text>
+</svg>

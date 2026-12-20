@@ -4,6 +4,37 @@ Dated record of every delivery to this repository. The Urdu-first
 [master repository](https://github.com/AshfaqAIML/Muslim-Character) keeps its own
 changelog; this file records the English edition only.
 
+## 20 December 2026 (second delivery) — A01 Volume I: first English chapter manuscripts (Chapters 01–03)
+
+- **First English manuscripts in this edition: A01 — Knowing Allah, Volume I,
+  Chapters 01–03.** For each chapter, a complete initial editorial package under
+  `A01-KNOWING-ALLAH/books/VOLUME-01/chapters/`: manuscript, teacher answer key,
+  preliminary source register, and two original non-depictive SVG visuals (six visuals
+  in total), plus the volume chapter index. Chapters 01–03 cover Part 1 — Meeting Our
+  Creator (Who Is Allah? Understanding Our Creator; Why Does the Universe Exist?) and
+  the opening of Part 2 (The Oneness of Allah: Understanding Tawheed).
+- **Composed from the shared outlines, per open decision ED-01's second branch.** A01
+  has no Urdu first draft (the master records A01 as planned, outline documents only),
+  so the English edition composed the manuscripts directly from the course's
+  consolidated chapters outline — chapter titles, topics, subtopics, key questions and
+  practical applications carried verbatim. ED-01 itself remains an open owner
+  decision; this delivery records the approach used for this course, not a closure.
+- **Honest sourcing maintained without exception:** no Qur'anic or Hadith text is
+  quoted verbatim anywhere in the three manuscripts or answer keys. Passages are cited
+  by reference (course anchors 1:1–7; 2:21–22; 2:255; 3:190–191; 51:56 [preview];
+  59:22–24; 67:1–4; 112:1–4, plus labelled theme-level leads) and explained in
+  teaching language, clearly distinguished from translation, pending the approved
+  printed editions and translation (ED-03 open). Hadith leads (Sahih Muslim 178a,
+  179a; Sahih al-Bukhari 1057, 1385, 5013) carry online discovery locators, honest
+  narrator and numbering notes, and UNVERIFIED / NEEDS-SCHOLAR-REVIEW states. The
+  "Light" and "veil" reports and the Tawheed/shirk material are flagged for Aqeedah
+  specialist review; shirk is taught for self-examination with an explicit
+  no-polemics rule.
+- **Status records updated:** progress dashboard (English manuscripts workstream now
+  In progress — A01 3/10), course status ledger (A01 row), and this changelog. All
+  three chapter packages remain **initial editorial drafts — pending scholarly
+  review**; no review, approval or publication is claimed or implied.
+
 ## 20 December 2026 — English edition founded: 41-course outline baseline and project structure
 
 - **Transferred the complete consolidated chapter-outline baseline from the Urdu-first

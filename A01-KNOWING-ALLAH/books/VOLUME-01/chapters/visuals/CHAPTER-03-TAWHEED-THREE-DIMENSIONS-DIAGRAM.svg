@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">The three dimensions of Tawheed — one truth, three guards</title>
+  <desc id="desc">A non-depictive concept diagram. At the top, a banner reads: Tawheed — Allah is absolutely One. At the centre, a circle labelled la ilaha illa Allah — there is no god but Allah. Three panels surround the centre. Left panel, Oneness of Lordship: He alone creates, owns, sustains and provides — no partner in running reality; even the Qur'an's first opponents admitted a Creator; a Creator alone is not yet Tawheed. Right panel, Oneness of Worship: He alone is worshipped — You alone we worship, You alone we ask for help (Qur'an 1:5, teaching language); no intermediary, du'a goes directly to Him. Bottom panel, Oneness of Names and Attributes: the names and attributes belong to Allah alone — affirmed without comparison and without distortion, bila kayf. A footer reads: one truth in three dimensions; hold all three and the roof does not leak. Educational teaching map within the course's Sunni Hanafi, South Asian Ahl-e-Sunnat orientation — cited by reference only; no image of Allah, the Prophets, the angels or the unseen is depicted.</desc>
+  <rect width="1200" height="900" fill="#F7F8FA"/>
+
+  <!-- Header banner -->
+  <rect x="55" y="34" width="1090" height="96" rx="20" fill="#174B3C"/>
+  <text x="600" y="80" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">Tawheed — Allah is absolutely One</text>
+  <text x="600" y="112" text-anchor="middle" fill="#D7EBE2" font-family="Arial, Helvetica, sans-serif" font-size="18">One truth, three dimensions — each guarding the other two</text>
+
+  <!-- Centre circle -->
+  <circle cx="600" cy="440" r="128" fill="#172B4D"/>
+  <circle cx="600" cy="440" r="128" fill="none" stroke="#174B3C" stroke-width="5"/>
+  <text x="600" y="418" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700">la ilaha illa Allah</text>
+  <text x="600" y="452" text-anchor="middle" fill="#DCE6F2" font-family="Arial, Helvetica, sans-serif" font-size="17">there is no god but Allah —</text>
+  <text x="600" y="476" text-anchor="middle" fill="#DCE6F2" font-family="Arial, Helvetica, sans-serif" font-size="17">a negation, then one affirmation</text>
+
+  <!-- Left panel: Lordship -->
+  <rect x="70" y="210" width="360" height="250" rx="18" fill="#FFFFFF" stroke="#52749A" stroke-width="3"/>
+  <text x="250" y="252" text-anchor="middle" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">1 · Oneness of Lordship</text>
+  <text x="250" y="292" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="17">He alone creates, owns, sustains, provides.</text>
+  <text x="250" y="316" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="17">No partner in running reality.</text>
+  <text x="250" y="356" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">Even the Qur'an's first opponents admitted</text>
+  <text x="250" y="378" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">a Creator — a Creator alone is not yet Tawheed.</text>
+  <text x="250" y="424" text-anchor="middle" fill="#52749A" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">anchors: 2:255 · 67:1–4 (leads)</text>
+  <line x1="430" y1="335" x2="490" y2="392" stroke="#52749A" stroke-width="4"/>
+  <polygon points="490,392 466,386 482,368" fill="#52749A"/>
+
+  <!-- Right panel: Worship -->
+  <rect x="770" y="210" width="360" height="250" rx="18" fill="#FFFFFF" stroke="#A17A3F" stroke-width="3"/>
+  <text x="950" y="252" text-anchor="middle" fill="#5A421F" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">2 · Oneness of Worship</text>
+  <text x="950" y="292" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="17">He alone is worshipped. Every act of</text>
+  <text x="950" y="316" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="17">devotion goes directly to Him.</text>
+  <text x="950" y="356" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">"You alone we worship, You alone we</text>
+  <text x="950" y="378" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="16">ask for help" — Qur'an 1:5, teaching language.</text>
+  <text x="950" y="424" text-anchor="middle" fill="#A17A3F" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">anchor: 1:1–7 · 2:21–22 (leads)</text>
+  <line x1="770" y1="335" x2="710" y2="392" stroke="#A17A3F" stroke-width="4"/>
+  <polygon points="710,392 718,368 734,386" fill="#A17A3F"/>
+
+  <!-- Bottom panel: Names and Attributes -->
+  <rect x="310" y="628" width="580" height="170" rx="18" fill="#FFFFFF" stroke="#8A5A7A" stroke-width="3"/>
+  <text x="600" y="668" text-anchor="middle" fill="#5A3450" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">3 · Oneness of Names and Attributes</text>
+  <text x="600" y="704" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="17">The names and attributes belong to Allah alone —</text>
+  <text x="600" y="728" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="17">affirmed without comparison and without distortion (bila kayf).</text>
+  <text x="600" y="766" text-anchor="middle" fill="#8A5A7A" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">anchor: 59:22–24 · 112:1–4 (leads) — full treatment in Chapter 5</text>
+  <line x1="600" y1="570" x2="600" y2="626" stroke="#8A5A7A" stroke-width="4"/>
+  <polygon points="600,626 590,606 610,606" fill="#8A5A7A"/>
+
+  <!-- Footer -->
+  <rect x="55" y="824" width="1090" height="60" rx="14" fill="#174B3C"/>
+  <text x="600" y="850" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="16">Hold all three and the roof does not leak. An educational teaching map within the course's Sunni Hanafi, South Asian Ahl-e-Sunnat orientation.</text>
+  <text x="600" y="872" text-anchor="middle" fill="#D7EBE2" font-family="Arial, Helvetica, sans-serif" font-size="14">All references cited by reference only, pending verification · Non-depictive educational visual.</text>
+</svg>

@@ -1,0 +1,49 @@
+# A01 — Volume I Chapter Index
+
+**Book:** *Knowing Allah: Discovering Our Creator, His Attributes, Mercy and Wisdom*  
+**Course:** A01 — Knowing Allah: The Creator, His Greatness and Our Purpose  
+**School:** School A — Foundations of Islam and Muslim Identity  
+**Volume:** I of 1 — complete single-volume core textbook (allocation remains the open editorial proposal D-03 in the master project)  
+**Status:** Chapters 01–03 have initial English editorial packages. Chapters 04–10 are planned — no manuscript exists yet. Source collation and all human review gates remain open for every chapter.
+
+**Controlling outline:** the course's consolidated chapters outline ([../../chapters_outline.md](../../chapters_outline.md)) carried from the Urdu-first master repository; chapter titles, topics, subtopics, key questions and practical applications are verbatim from that outline. This is the English edition: English is the working language; religious texts are cited by reference with teaching-language explanation until the approved printed editions and translation are locked (edition charter decision ED-03).
+
+## Chapter index
+
+| Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | Status |
+|---:|---|---|---|---|---|---|
+| 01 | Who Is Allah? Understanding Our Creator | [Manuscript](CHAPTER-01-WHO-IS-ALLAH-UNDERSTANDING-OUR-CREATOR.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Creator and creation diagram](visuals/CHAPTER-01-CREATOR-AND-CREATION-DIAGRAM.svg) · [Signs in nature](visuals/CHAPTER-01-SIGNS-IN-NATURE.svg) | Initial English editorial package; all source and review gates open |
+| 02 | Why Does the Universe Exist? | [Manuscript](CHAPTER-02-WHY-DOES-THE-UNIVERSE-EXIST.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Starfield-to-atom scale](visuals/CHAPTER-02-STARFIELD-TO-ATOM-SCALE.svg) · [Creation's signs table](visuals/CHAPTER-02-CREATION-SIGNS-TABLE.svg) | Initial English editorial package; all source and review gates open |
+| 03 | The Oneness of Allah: Understanding Tawheed | [Manuscript](CHAPTER-03-THE-ONENESS-OF-ALLAH-UNDERSTANDING-TAWHEED.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Three dimensions of Tawheed](visuals/CHAPTER-03-TAWHEED-THREE-DIMENSIONS-DIAGRAM.svg) · [Shahadah card](visuals/CHAPTER-03-SHAHADAH-CARD.svg) | Initial English editorial package; all source and review gates open |
+| 04 | Allah's Beautiful Names: Knowing Him Through His Names | — planned | — | — | — | Not started |
+| 05 | Allah's Attributes: Knowledge, Power, Mercy and Wisdom | — planned | — | — | — | Not started |
+| 06 | Signs of Allah in the Universe and Within Ourselves | — planned | — | — | — | Not started |
+| 07 | Why Were Human Beings Created? | — planned | — | — | — | Not started |
+| 08 | Mercy, Gratitude, Hope and Love of Allah | — planned | — | — | — | Not started |
+| 09 | Trust in Allah and Human Responsibility | — planned | — | — | — | Not started |
+| 10 | Living With Awareness of Allah | — planned | — | — | — | Not started |
+
+## Chapter 01 package and review note
+
+Chapter 01's five files are initial editorial resources. Qur'anic, Hadith and classical leads remain UNVERIFIED pending selected printed-source collation and specialist review. The chapter cites no Qur'anic or Hadith text verbatim: passages are located by reference (al-Fatihah 1:1–7; al-Ikhlas 112:1–4; al-Baqarah 2:255; Al-Imran 3:190–191; al-Hashr 59:22–24; al-Mulk 67:1–4; theme leads 6:103, 14:7, 67:13–14) and explained in teaching language. Hadith leads (Sahih Muslim 178a and 179a — the "Light" and "veil" reports; Sahih al-Bukhari 1385 — the fitrah) are recorded with online discovery locators and NEEDS-SCHOLAR-REVIEW flags for their Aqeedah-sensitive interpretation. The gratitude list is private and optional; nothing is graded for sincerity.
+
+## Chapter 02 package and review note
+
+Chapter 02's five files are initial editorial resources. The chapter builds Qur'an 2:21–22, 3:190–191 and 67:1–5 as its core leads, with Sahih al-Bukhari 1057 (the sun and the moon as two signs) verified as an online locator and held UNVERIFIED. Descriptions of the natural world are general educational statements, not scientific claims. The manuscript defers the purpose/khalifah/amanah treatment to Chapter 7, the wisdom-of-events question to Chapter 5, and hardship to the master curriculum's B06. The observation activity includes the sun-safety rule and keeps all written observations private.
+
+## Chapter 03 package and review note
+
+Chapter 03's five files are initial editorial resources. Tawheed is presented as a three-dimension educational map within the course's Sunni Hanafi, South Asian Ahl-e-Sunnat orientation, flagged for Aqeedah specialist review; shirk is taught for self-examination with an explicit no-polemics rule (the course's safeguarding requirement). Sahih al-Bukhari 5013 (al-Ikhlas equals a third of the Qur'an) is recorded as a verified-discovery locator, UNVERIFIED for use; the "three concerns" explanation is labelled a scholarly comment, not the report's content. Theme-level Qur'anic leads (29:61; 39:3; 31:13) are held pending collation. The Shahadah card presents transliteration and meaning only — Arabic calligraphy awaits the approved printed edition.
+
+## Production state of this volume
+
+| Item | State |
+|---|---|
+| Chapters 01–03 manuscripts | Initial English editorial drafts — pending scholarly review |
+| Chapters 01–03 answer keys and registers | Initial teacher/research resources; all leads UNVERIFIED |
+| Chapters 01–03 visuals | Six original non-depictive SVGs, English-labelled, accessibility descriptions included |
+| Chapters 04–10 | Planned — outline only, not started |
+| Scholarly, educational, language, accessibility, safeguarding reviews | Not started for any chapter |
+| Publication | Not started |
+
+Nothing in this volume has been reviewed, approved or certified by a qualified scholar. The honesty rules of the edition charter apply: no content here may be described as approved or published.

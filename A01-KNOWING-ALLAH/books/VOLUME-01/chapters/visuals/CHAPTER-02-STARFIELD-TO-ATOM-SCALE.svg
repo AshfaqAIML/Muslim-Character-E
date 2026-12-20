@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">From the starfield to the atom — the same Maker at every scale</title>
+  <desc id="desc">A non-depictive scale illustration arranged as a rising ladder of seven steps. Step 1: the atom — a dot with a small orbiting ring, labelled smaller than anything the eye can see, yet obeying exact laws. Step 2: the living cell — a rounded shape with an inner core, labelled a city of chemistry that runs itself. Step 3: the human being — a simple standing silhouette outline, labelled a body of about thirty trillion cells. Step 4: the mountain and sea — a triangle peak above a wave line, labelled landscapes in slow motion. Step 5: the Earth — a circle with a curved horizon line, labelled a resting place spread out for life. Step 6: the solar system — a central dot with three orbit ellipses, labelled clockwork that never misses an appointment. Step 7: the galaxy — a soft ellipse of dots, labelled one of hundreds of billions, and the scale ladder ends with the words: so vast, and every scale the work of One Maker. A footer reads: you will see no flaw in the creation of the Most Gracious — the theme of Qur'an 67:1–4, cited by reference. No image of Allah, the Prophets, the angels or the unseen is depicted.</desc>
+  <rect width="1200" height="900" fill="#0E1A2B"/>
+
+  <!-- Header -->
+  <rect x="55" y="30" width="1090" height="96" rx="18" fill="#F7F8FA"/>
+  <text x="600" y="74" text-anchor="middle" fill="#0E1A2B" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">From the starfield to the atom</text>
+  <text x="600" y="108" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">The same order at every scale — and One Maker above every scale</text>
+
+  <!-- Step 1: atom -->
+  <circle cx="150" cy="740" r="10" fill="#7FC8A9"/>
+  <ellipse cx="150" cy="740" rx="34" ry="14" fill="none" stroke="#7FC8A9" stroke-width="2.5"/>
+  <text x="150" y="790" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">The atom</text>
+  <text x="150" y="814" text-anchor="middle" fill="#B9C6D6" font-family="Arial, Helvetica, sans-serif" font-size="14">unseeable, yet exact in law</text>
+
+  <!-- Step 2: cell -->
+  <path d="M 255 715 q 22 -30 44 0 q -22 30 -44 0 Z" fill="none" stroke="#7FC8A9" stroke-width="3"/>
+  <circle cx="277" cy="715" r="7" fill="#7FC8A9"/>
+  <text x="277" y="790" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">The cell</text>
+  <text x="277" y="814" text-anchor="middle" fill="#B9C6D6" font-family="Arial, Helvetica, sans-serif" font-size="14">a city of chemistry</text>
+
+  <!-- Step 3: human silhouette -->
+  <circle cx="400" cy="700" r="10" fill="none" stroke="#9AB8E8" stroke-width="3"/>
+  <line x1="400" y1="712" x2="400" y2="748" stroke="#9AB8E8" stroke-width="3"/>
+  <path d="M 400 716 l -16 22 M 400 716 l 16 22 M 400 748 l -12 24 M 400 748 l 12 24" fill="none" stroke="#9AB8E8" stroke-width="3"/>
+  <text x="400" y="790" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">The human being</text>
+  <text x="400" y="814" text-anchor="middle" fill="#B9C6D6" font-family="Arial, Helvetica, sans-serif" font-size="14">trillions of cells, one breath</text>
+
+  <!-- Step 4: mountain and sea -->
+  <path d="M 510 748 l 34 -52 l 34 52 Z" fill="none" stroke="#9AB8E8" stroke-width="3"/>
+  <path d="M 492 752 q 18 12 36 0 q 18 12 36 0 q 18 12 36 0" fill="none" stroke="#9AB8E8" stroke-width="3"/>
+  <text x="546" y="790" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Mountain and sea</text>
+  <text x="546" y="814" text-anchor="middle" fill="#B9C6D6" font-family="Arial, Helvetica, sans-serif" font-size="14">landscapes in slow motion</text>
+
+  <!-- Step 5: Earth -->
+  <circle cx="700" cy="720" r="30" fill="none" stroke="#E8C98A" stroke-width="3"/>
+  <path d="M 676 714 q 24 -10 48 0" fill="none" stroke="#E8C98A" stroke-width="2.5"/>
+  <text x="700" y="790" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">The Earth</text>
+  <text x="700" y="814" text-anchor="middle" fill="#B9C6D6" font-family="Arial, Helvetica, sans-serif" font-size="14">a resting place, spread out</text>
+
+  <!-- Step 6: solar system -->
+  <circle cx="850" cy="700" r="8" fill="#E8C98A"/>
+  <ellipse cx="850" cy="700" rx="22" ry="10" fill="none" stroke="#E8C98A" stroke-width="2"/>
+  <ellipse cx="850" cy="700" rx="38" ry="18" fill="none" stroke="#E8C98A" stroke-width="2"/>
+  <ellipse cx="850" cy="700" rx="54" ry="26" fill="none" stroke="#E8C98A" stroke-width="2"/>
+  <text x="850" y="770" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">The solar system</text>
+  <text x="850" y="794" text-anchor="middle" fill="#B9C6D6" font-family="Arial, Helvetica, sans-serif" font-size="14">clockwork, never late</text>
+
+  <!-- Step 7: galaxy -->
+  <ellipse cx="1010" cy="700" rx="58" ry="22" fill="none" stroke="#7FC8A9" stroke-width="2" opacity="0.9"/>
+  <ellipse cx="1010" cy="700" rx="34" ry="13" fill="none" stroke="#7FC8A9" stroke-width="2" opacity="0.7"/>
+  <circle cx="1010" cy="700" r="4" fill="#7FC8A9"/>
+  <circle cx="978" cy="692" r="2" fill="#7FC8A9"/><circle cx="1042" cy="708" r="2" fill="#7FC8A9"/>
+  <circle cx="990" cy="712" r="2" fill="#7FC8A9"/><circle cx="1030" cy="690" r="2" fill="#7FC8A9"/>
+  <text x="1010" y="770" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">The galaxy</text>
+  <text x="1010" y="794" text-anchor="middle" fill="#B9C6D6" font-family="Arial, Helvetica, sans-serif" font-size="14">one of hundreds of billions</text>
+
+  <!-- Rising scale line -->
+  <path d="M 120 660 C 300 560, 520 430, 700 340 S 1000 210, 1080 170" fill="none" stroke="#E8C98A" stroke-width="4" stroke-dasharray="14 10"/>
+  <polygon points="1080,170 1054,172 1066,194" fill="#E8C98A"/>
+
+  <!-- Key message band -->
+  <rect x="140" y="180" width="620" height="220" rx="18" fill="#F7F8FA" opacity="0.96"/>
+  <text x="450" y="228" text-anchor="middle" fill="#0E1A2B" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700">So vast — and one Author</text>
+  <text x="450" y="272" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">From atoms that never miss a law</text>
+  <text x="450" y="300" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">to galaxies that never miss an appointment,</text>
+  <text x="450" y="328" text-anchor="middle" fill="#40536A" font-family="Arial, Helvetica, sans-serif" font-size="18">the order is one order — the work of One Maker.</text>
+  <text x="450" y="370" text-anchor="middle" fill="#174B3C" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Look again and again: do you see any flaw?</text>
+
+  <!-- Footer -->
+  <rect x="55" y="838" width="1090" height="46" rx="14" fill="#F7F8FA"/>
+  <text x="600" y="868" text-anchor="middle" fill="#0E1A2B" font-family="Arial, Helvetica, sans-serif" font-size="16">"You will see no flaw in the creation of the Most Gracious" — the theme of Qur'an 67:1–4, cited by reference · Non-depictive educational visual.</text>
+</svg>

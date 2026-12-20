@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (eleventh delivery) — A02 Volume I: English Chapter 02
+
+- Added the second English editorial package for **A02 — The Foundations of Iman, Chapter 02: Belief in Allah**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (five foundations of belief in Allah; belief to everyday conduct).
+- Composed an English educational adaptation from the current Urdu-first master manuscript and A02 course architecture. Preserved the learning objectives and chapter sequence: Allah as Lord and Creator, Tawheed, the introductory terms Rububiyyah and Uluhiyyah, selected Divine Names and Attributes, tanzih, Ayat al-Kursi, avoiding shirk, Allah's self-sufficiency and the practical effect of belief.
+- **Source and doctrinal safeguards:** The seven Qur'anic and two Hadith locators are recorded as LOCATOR-CHECKED in master Batch 01; printed Mushaf, Kanz-ul-Iman and Hadith-edition collation remain pending. Qur'anic and Hadith wording and unapproved translations are not reproduced. Sahih al-Bukhari 7392 is not used to claim that Allah has only ninety-nine Names, and the meaning of *ihsa* is left to qualified commentary. The respect/worship discussion is non-polemical and does not issue rulings on disputed devotional practices or individuals. No takfir or judgments about named persons are invited.
+- Updated the A02 Volume I chapter index, A02 course landing page, English progress dashboard, course status ledger, root README and changelog. A02 now has 2 of 12 initial English editorial packages. All printed-source, scholarly, educational, language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (tenth delivery) — A02 Volume I: English Chapter 01
 
 - Added the first English editorial package for **A02 — The Foundations of Iman, Chapter 01: What Is Iman?**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (six articles of Iman; introductory comparison of Iman, Islam and Ihsan).

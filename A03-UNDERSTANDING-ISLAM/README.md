@@ -16,9 +16,9 @@ This is not an advanced Aqeedah, Tafsir, Hadith authentication, Usul al-Fiqh or 
 
 ## English-edition production
 
-**Status: In progress — Chapters 01–02 of 12 have initial English editorial packages.**
+**Status: In progress — Chapters 01–03 of 12 have initial English editorial packages.**
 
-The first two packages each include an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. They are composed from the Urdu-first master chapters, their individual outlines and the A03 scope/source plan. They are not word-for-word translations.
+The first three packages each include an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. They are composed from the Urdu-first master chapters, their individual outlines and the A03 scope/source plan. They are not word-for-word translations.
 
 The Urdu-first master workspace currently records first-draft manuscripts, separate answer keys and original SVG visuals for Chapters 01–10; Chapters 11–12 remain planned there. This master progress is source material for English work, not English-edition progress.
 
@@ -28,7 +28,7 @@ The Urdu-first master workspace currently records first-draft manuscripts, separ
 |---:|---|---|
 | 01 | What Does It Mean to Be a Muslim? | Initial editorial package — pending review |
 | 02 | The Meaning of Islam | Initial editorial package — pending review |
-| 03 | The Meaning of Iman | Not started |
+| 03 | The Meaning of Iman | Initial editorial package — pending review |
 | 04 | The Meaning of Ihsan | Not started |
 | 05 | The Five Pillars of Islam | Not started |
 | 06 | Shariah: Divine Guidance for Human Life | Not started |
@@ -51,6 +51,10 @@ The Urdu-first master workspace currently records first-draft manuscripts, separ
 
 The five Chapter 02 resources are an initial English editorial package: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (five pillars structure; pillars and life-rhythm calendar). The adaptation follows the Chapter 02 outline's sequence: Islam as submission; the five pillars in outline; and submission in daily life. It distinguishes submission to Allah from obedience to human authority, avoids reducing Islam to the single word “peace”, and treats fitrah as an introductory concept requiring specialist review. Detailed pillar rulings remain in A08; the fuller five-pillar course treatment remains in Chapter 05. Qur'anic and Hadith references are recorded as preliminary locators, not printed-source collation or scholarly approval.
 
+## Chapter 03 package
+
+The five Chapter 03 resources are an initial English editorial package: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Islam–Iman Venn map; six articles of Iman infographic). The adaptation follows the controlling outline: the meaning of Iman; the six articles; and the relationship between Islam and Iman. It introduces inner affirmation, verbal confession and the outward importance of deeds while preserving technical distinctions among recognised Sunni scholarly formulations. The manuscript gives a cautious account of the Hanafi-Maturidi discussion of Iman's increase and decrease; this wording requires qualified Aqeedah review. A02 remains the course for detailed treatment of the six articles.
+
 ## Scope boundaries and course relationships
 
 - **A01 — Knowing Allah:** A03 may recall Tawhid and knowing Allah, but does not repeat A01's full treatment of Divine Names, Attributes, creation and purpose.
@@ -61,7 +65,7 @@ The five Chapter 02 resources are an initial English editorial package: manuscri
 
 ## Source and review status
 
-Chapter 01 cites three Qur'anic locators (Al 'Imran 3:19, Al-Baqarah 2:208 and 2:177) and two Hadith locators (Sahih Muslim 8a and Sahih al-Bukhari 8). The first four are identified in the master Chapter 1 scope/source plan as online locators; the locator for 2:177 is recorded in the A03 Chapter 3 source-plan section and its contextual use in Chapter 1 needs Tafsir review.
+Chapter 01 cites three Qur'anic and two Hadith locators; Chapter 02 records six Qur'anic and two Hadith study locators. Chapter 03 records three Qur'anic locators (Al-Baqarah 2:177, 2:285–286 and An-Nisa 4:136) and the Hadith of Jibril locator Sahih Muslim 8a. The Urdu-first master source plan records initial online locator checks for these Chapter 03 references; the English register also records research leads on the technical definition and increase/decrease of Iman.
 
 Online locator checks do not establish printed-source collation, exact translation approval or qualified scholarly review. The selected printed Mushaf, Kanz-ul-Iman and Hadith editions remain to be identified. The working Sunni/Hanafi orientation and South Asian Ahl-e-Sunnat/Barelvi heritage framing require qualified review and formal advisory ratification.
 

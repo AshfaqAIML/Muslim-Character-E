@@ -3,7 +3,7 @@
 **Chapter:** Divine Decree and Human Responsibility  
 **Course:** A02 — The Foundations of Iman  
 **Master source:** Urdu-first repository, Chapter 11, current outline, consolidated reference register and Source Verification Batch 03  
-**Master snapshot used:** \`39a2421f2c8270e0e5df06ac2cd527acd044b91f\` (20 December 2026)  
+**Master snapshot used:** `39a2421f2c8270e0e5df06ac2cd527acd044b91f` (20 December 2026)  
 **English status:** Initial editorial draft — pending scholarly review.
 
 ## Scope and evidence limits

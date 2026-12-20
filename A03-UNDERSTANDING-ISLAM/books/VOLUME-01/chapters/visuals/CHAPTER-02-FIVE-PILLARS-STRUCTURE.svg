@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">The five pillars: foundational structure of Islam</title>
+  <desc id="desc">An accessible text-based diagram showing Shahadah, Salah, Zakah, Sawm and Hajj as five foundational practices. A note below explains that the pillars are foundations, not an exhaustive list of all Islamic duties. No sacred figures or symbolic depictions are used.</desc>
+  <rect x="24" y="24" width="1152" height="712" rx="28" fill="#f7f8fa" stroke="#25384a" stroke-width="3"/>
+  <text x="600" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#172536">The Five Pillars of Islam</text>
+  <text x="600" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#4a5a6a">Five foundational practices that shape Muslim life</text>
+  <rect x="80" y="176" width="1040" height="84" rx="16" fill="#e8eef7" stroke="#45658c" stroke-width="2"/>
+  <text x="116" y="211" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#29466c">01 · SHAHADAH</text>
+  <text x="116" y="240" font-family="Arial, sans-serif" font-size="17" fill="#263445">Testimony of faith · the lifelong foundation</text>
+  <rect x="80" y="282" width="1040" height="84" rx="16" fill="#e9f2ec" stroke="#477657" stroke-width="2"/>
+  <text x="116" y="317" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#28563a">02 · SALAH</text>
+  <text x="116" y="346" font-family="Arial, sans-serif" font-size="17" fill="#263445">Prescribed prayer · a daily rhythm of worship</text>
+  <rect x="80" y="388" width="1040" height="84" rx="16" fill="#f5eee2" stroke="#8b6c35" stroke-width="2"/>
+  <text x="116" y="423" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#5b4520">03 · ZAKAH</text>
+  <text x="116" y="452" font-family="Arial, sans-serif" font-size="17" fill="#263445">Obligatory almsgiving · when its conditions apply</text>
+  <rect x="80" y="494" width="1040" height="84" rx="16" fill="#f1eaf6" stroke="#80618e" stroke-width="2"/>
+  <text x="116" y="529" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#59416a">04 · SAWM</text>
+  <text x="116" y="558" font-family="Arial, sans-serif" font-size="17" fill="#263445">Fasting in Ramadan · an annual act of worship</text>
+  <rect x="80" y="600" width="1040" height="84" rx="16" fill="#e9eef0" stroke="#536a73" stroke-width="2"/>
+  <text x="116" y="635" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#2b454e">05 · HAJJ</text>
+  <text x="116" y="664" font-family="Arial, sans-serif" font-size="17" fill="#263445">Pilgrimage · when the conditions of obligation and ability are met</text>
+  <text x="600" y="711" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">Foundational practices · not an exhaustive list of every duty in Islam</text>
+</svg>

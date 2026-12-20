@@ -4,9 +4,9 @@
 **Book:** *Understanding the Qur'an: A Guided Journey Through Its Teachings and Message*  
 **Volume:** III — Thematic Tafsir and contemporary application (proposed allocation)  
 **Target learners:** 14–25 · Intermediate–Advanced  
-**Status:** English production started — Chapters 09–12 have initial five-file editorial packages; Chapter 13 is not started in the English edition. The volume allocation remains subject to curriculum-owner ratification.
+**Status:** English production started — Chapters 09–13 have initial five-file editorial packages; all five volume chapters have initial English packages. The volume allocation remains subject to curriculum-owner ratification.
 
-**Controlling sources:** The Urdu-first master repository controls course identity, official titles and order, chapter scope, source policy, scholarly orientation and review requirements. The English Chapter 09, Chapter 10, Chapter 11 and Chapter 12 packages are editorial adaptations of their Urdu-first manuscripts, separate answer keys, outlines, source registers and visual plans; they are not approved translations.
+**Controlling sources:** The Urdu-first master repository controls course identity, official titles and order, chapter scope, source policy, scholarly orientation and review requirements. The English Chapter 09–13 packages are editorial adaptations of their Urdu-first manuscripts, separate answer keys, outlines, source registers and visual plans; they are not approved translations.
 
 ## Chapter index
 
@@ -15,8 +15,8 @@
 | 09 | Qur'anic Guidance on Prophets and Human History | [Manuscript](CHAPTER-09-QURANIC-GUIDANCE-ON-PROPHETS-AND-HUMAN-HISTORY.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Prophetic study pattern](visuals/CHAPTER-09-PROPHETIC-STUDY-PATTERN.svg) · [Prophets named in the Qur'an](visuals/CHAPTER-09-PROPHETS-NAMED-IN-QURAN-STUDY-MAP.svg) | Initial English editorial package; source and specialist review pending |
 | 10 | Justice, Mercy and Human Dignity | [Chapter 10 manuscript](CHAPTER-10-JUSTICE-MERCY-AND-HUMAN-DIGNITY.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Justice texts reference card](visuals/CHAPTER-10-JUSTICE-TEXTS-REFERENCE-CARD.svg) · [Justice and mercy diagram](visuals/CHAPTER-10-JUSTICE-MERCY-BALANCE-DIAGRAM.svg) | Initial English editorial package; source and specialist review pending |
 | 11 | Knowledge, Reflection and Reason | [Chapter 11 manuscript](CHAPTER-11-KNOWLEDGE-REFLECTION-AND-REASON.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Reflection verses card set](visuals/CHAPTER-11-REFLECTION-VERSES-CARD-SET.svg) · [Qur'anic questioning method](visuals/CHAPTER-11-QURANIC-QUESTIONING-METHOD.svg) | Initial English editorial package; source and specialist review pending |
-| 12 | Accountability, Hope and the Hereafter | — | — | — | — | Not started |
-| 13 | Building a Qur'an-Centred Life | — | — | — | — | Not started |
+| 12 | Accountability, Hope and the Hereafter | [Manuscript](CHAPTER-12-ACCOUNTABILITY-HOPE-AND-THE-HEREAFTER.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [Hereafter glossary](visuals/CHAPTER-12-HEREAFTER-TERMS-GLOSSARY.svg) · [Fear/hope balance](visuals/CHAPTER-12-FEAR-HOPE-BALANCE.svg) | Initial package; review pending |
+| 13 | Building a Qur'an-Centred Life | [Manuscript](CHAPTER-13-BUILDING-A-QURAN-CENTRED-LIFE.md) | [Answer key](answer-keys/CHAPTER-13-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) | [Programme planner](visuals/CHAPTER-13-QURAN-CENTRED-PROGRAMME-PLANNER.svg) · [Course synthesis poster](visuals/CHAPTER-13-COURSE-SYNTHESIS-POSTER.svg) | Initial package; review pending |
 
 ## Chapter 12 package and review note
 
@@ -54,5 +54,5 @@ The two original non-depictive SVGs contain only labels and shapes. One presents
 
 ## Volume III review status
 
-Chapters 09, 10, 11 and 12 are initial English editorial adaptations, not approved translations. Printed Mushaf and translation collation, Tafsir edition checks, specialist Tafsir / Aqidah / Fiqh / historical-method review, English editing, educational review, visual accessibility and publication approval remain pending. Chapter 13 has not started in the English edition.
+Chapters 09, 10, 11 and 12 are initial English editorial adaptations, not approved translations. Printed Mushaf and translation collation, Tafsir edition checks, specialist Tafsir / Aqidah / Fiqh / historical-method review, English editing, educational review, visual accessibility and publication approval remain pending. Chapter 13's initial English editorial package is committed; review remains pending.
 

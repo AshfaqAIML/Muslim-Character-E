@@ -6,7 +6,7 @@
 **Volume:** I of 1 — complete single-volume core textbook (allocation remains the open editorial proposal D-03 in the master project)  
 **Status:** Chapters 01–03 have initial English editorial packages. Chapters 04–10 are planned — no manuscript exists yet. Source collation and all human review gates remain open for every chapter.
 
-**Controlling outline:** the course's consolidated chapters outline ([../../chapters_outline.md](../../chapters_outline.md)) carried from the Urdu-first master repository; chapter titles, topics, subtopics, key questions and practical applications are verbatim from that outline. This is the English edition: English is the working language; religious texts are cited by reference with teaching-language explanation until the approved printed editions and translation are locked (edition charter decision ED-03).
+**Controlling outline:** the course's consolidated chapters outline ([../../../chapters_outline.md](../../../chapters_outline.md)) carried from the Urdu-first master repository; chapter titles, topics, subtopics, key questions and practical applications are verbatim from that outline. This is the English edition: English is the working language; religious texts are cited by reference with teaching-language explanation until the approved printed editions and translation are locked (edition charter decision ED-03).
 
 ## Chapter index
 

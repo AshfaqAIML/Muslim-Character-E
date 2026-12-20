@@ -5,9 +5,9 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 11–19 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–03 of 12 have initial English editorial packages. All human review gates remain open.
+**Status:** In progress — Chapters 01–04 of 12 have initial English editorial packages. All human review gates remain open.
 
-**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–03 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
+**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–04 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
 
 ## Chapter index
 
@@ -16,7 +16,7 @@
 | 01 | What Does It Mean to Be a Muslim? | [Manuscript](CHAPTER-01-WHAT-DOES-IT-MEAN-TO-BE-A-MUSLIM.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Islam, Iman and Ihsan](visuals/CHAPTER-01-ISLAM-IMAN-IHSAN-MAP.svg) · [A03 course roadmap](visuals/CHAPTER-01-A03-COURSE-ROADMAP.svg) | Initial English editorial package; all review gates open |
 | 02 | The Meaning of Islam | [Manuscript](CHAPTER-02-THE-MEANING-OF-ISLAM.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Five pillars structure](visuals/CHAPTER-02-FIVE-PILLARS-STRUCTURE.svg) · [Pillars and life rhythms](visuals/CHAPTER-02-PILLARS-RHYTHM-CALENDAR.svg) | Initial English editorial package; all review gates open |
 | 03 | The Meaning of Iman | [Manuscript](CHAPTER-03-THE-MEANING-OF-IMAN.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Islam and Iman](visuals/CHAPTER-03-ISLAM-IMAN-VENN.svg) · [Six articles of Iman](visuals/CHAPTER-03-SIX-ARTICLES-IMAN.svg) | Initial English editorial package; all review gates open |
-| 04 | The Meaning of Ihsan | — | — | — | — | Not started |
+| 04 | The Meaning of Ihsan | [Manuscript](CHAPTER-04-THE-MEANING-OF-IHSAN.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Three dimensions](visuals/CHAPTER-04-THREE-DIMENSIONS-ISLAM-IMAN-IHSAN.svg) · [Ihsan in daily life](visuals/CHAPTER-04-IHSAN-IN-DAILY-LIFE.svg) | Initial English editorial package; all review gates open |
 | 05 | The Five Pillars of Islam | — | — | — | — | Not started |
 | 06 | Shariah: Divine Guidance for Human Life | — | — | — | — | Not started |
 | 07 | Fiqh: Understanding and Applying Islamic Rulings | — | — | — | — | Not started |
@@ -61,6 +61,12 @@ The five Chapter 03 files are initial English editorial resources. They preserve
 
 The preliminary source register lists three Qur'anic locators and one Hadith locator checked in the Urdu-first master source plan, plus research leads on the technical question of Iman's definition and increase/decrease. Online checks and bibliographic metadata do not establish printed-source collation, translation approval or scholarly sign-off. Both SVGs are original, text-only and non-depictive, with title and description accessibility metadata.
 
+## Chapter 04 package and review note
+
+The five Chapter 04 files are initial English editorial resources. They preserve the outline's three-topic structure: the station of Ihsan; excellence in worship and everyday conduct; and cultivating Ihsan. The manuscript introduces the Hadith of Jibril's Ihsan teaching, explains muraqabah in simple terms, distinguishes intention, sincerity and Ihsan, and applies care and responsibility to worship, study, work and relationships. It explicitly protects justice and the rights of others, avoids physical depictions or imagined forms of Allah, and does not turn muraqabah or riya into tools for judging learners. It links forward to B03 — Tazkiyah without duplicating that course.
+
+The preliminary source register records three Qur'anic and three Hadith locators checked in the Urdu-first master source plan. It preserves the exact context and limitations of Sahih Muslim 8a, Sahih al-Bukhari 1 and Sahih Muslim 1955a. Online locator checks do not establish printed-source collation, approved translations, complete Tafsir review or scholarly sign-off. Both SVGs are original and non-depictive, with title and description accessibility metadata.
+
 ## Production state
 
 | Deliverable | Current status |
@@ -74,7 +80,11 @@ The preliminary source register lists three Qur'anic locators and one Hadith loc
 | Chapter 03 teacher answer key | Initial teacher resource — educational review pending |
 | Chapter 03 source register | Preliminary locator and research-lead register — printed-source and specialist review pending |
 | Chapter 03 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 04–12 | Not started in the English edition |
+| Chapter 04 manuscript | Initial English editorial draft — scholarly and editorial review pending |
+| Chapter 04 teacher answer key | Initial teacher resource — educational review pending |
+| Chapter 04 source register | Preliminary locator register — printed-source and scholarly review pending |
+| Chapter 04 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 05–12 | Not started in the English edition |
 | Printed-source collation | Pending selection of Mushaf, Kanz-ul-Iman and Hadith editions |
 | Qualified scholarly review | Not recorded |
 | Educational, English-language and safeguarding review | Not recorded |

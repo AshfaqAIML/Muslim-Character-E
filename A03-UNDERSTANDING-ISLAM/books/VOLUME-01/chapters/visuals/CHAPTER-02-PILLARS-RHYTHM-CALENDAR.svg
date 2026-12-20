@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">The pillars and the rhythms of Muslim life</title>
+  <desc id="desc">An educational calendar-style chart groups the pillars by their principal rhythm: Shahadah as a lifelong foundation, Salah as daily, Zakah when conditions and due time apply, Sawm in Ramadan each lunar year, and Hajj once in a lifetime when the conditions of obligation and ability are met. The chart cautions that it is not a legal timetable.</desc>
+  <rect x="24" y="24" width="1152" height="712" rx="28" fill="#f7f8fa" stroke="#25384a" stroke-width="3"/>
+  <text x="600" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#172536">Pillars and the Rhythms of Life</text>
+  <text x="600" y="121" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4a5a6a">An introductory rhythm map — not a legal timetable</text>
+  <line x1="345" y1="166" x2="345" y2="642" stroke="#9aa7b2" stroke-width="2"/>
+  <text x="182" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#34495e">RHYTHM</text>
+  <text x="730" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#34495e">PILLAR AND LEARNING POINT</text>
+  <rect x="76" y="202" width="226" height="72" rx="14" fill="#e8eef7" stroke="#45658c" stroke-width="2"/>
+  <text x="189" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#29466c">LIFELONG</text>
+  <rect x="372" y="202" width="752" height="72" rx="14" fill="#ffffff" stroke="#9aa7b2" stroke-width="1.5"/>
+  <text x="402" y="232" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#29466c">Shahadah</text>
+  <text x="402" y="257" font-family="Arial, sans-serif" font-size="16" fill="#34495e">The enduring foundation of faith and Muslim identity</text>
+  <rect x="76" y="290" width="226" height="72" rx="14" fill="#e9f2ec" stroke="#477657" stroke-width="2"/>
+  <text x="189" y="334" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#28563a">DAILY</text>
+  <rect x="372" y="290" width="752" height="72" rx="14" fill="#ffffff" stroke="#9aa7b2" stroke-width="1.5"/>
+  <text x="402" y="320" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#28563a">Salah</text>
+  <text x="402" y="345" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Prescribed prayer provides recurring structure across the day</text>
+  <rect x="76" y="378" width="226" height="72" rx="14" fill="#f5eee2" stroke="#8b6c35" stroke-width="2"/>
+  <text x="189" y="422" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#5b4520">CONDITIONAL</text>
+  <rect x="372" y="378" width="752" height="72" rx="14" fill="#ffffff" stroke="#9aa7b2" stroke-width="1.5"/>
+  <text x="402" y="408" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#5b4520">Zakah</text>
+  <text x="402" y="433" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Due when the relevant conditions and time apply</text>
+  <rect x="76" y="466" width="226" height="72" rx="14" fill="#f1eaf6" stroke="#80618e" stroke-width="2"/>
+  <text x="189" y="510" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#59416a">ANNUAL</text>
+  <rect x="372" y="466" width="752" height="72" rx="14" fill="#ffffff" stroke="#9aa7b2" stroke-width="1.5"/>
+  <text x="402" y="496" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#59416a">Sawm (Ramadan)</text>
+  <text x="402" y="521" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Fasting during Ramadan in the lunar year, subject to provisions</text>
+  <rect x="76" y="554" width="226" height="72" rx="14" fill="#e9eef0" stroke="#536a73" stroke-width="2"/>
+  <text x="189" y="598" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#2b454e">LIFETIME WHEN ABLE</text>
+  <rect x="372" y="554" width="752" height="72" rx="14" fill="#ffffff" stroke="#9aa7b2" stroke-width="1.5"/>
+  <text x="402" y="584" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#2b454e">Hajj</text>
+  <text x="402" y="609" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Once in a lifetime when conditions of obligation and ability are met</text>
+  <text x="600" y="681" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">Other duties and good character also form part of Muslim life.</text>
+  <text x="600" y="708" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#48576a">Illustrative education chart · consult qualified guidance for detailed rulings</text>
+</svg>

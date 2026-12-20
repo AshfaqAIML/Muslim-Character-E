@@ -5,16 +5,16 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 11–19 years · Foundation II–Intermediate  
-**Status:** In progress — Chapter 01 of 12 has an initial English editorial package. All human review gates remain open.
+**Status:** In progress — Chapters 01–02 of 12 have initial English editorial packages. All human review gates remain open.
 
-**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapter 01 is an English educational adaptation of the current Urdu-first manuscript, chapter outline and scope/source plan. Religious texts are cited by locator; no Arabic source text or unapproved translation is reproduced.
+**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–02 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
 
 ## Chapter index
 
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | English-edition status |
 |---:|---|---|---|---|---|---|
 | 01 | What Does It Mean to Be a Muslim? | [Manuscript](CHAPTER-01-WHAT-DOES-IT-MEAN-TO-BE-A-MUSLIM.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Islam, Iman and Ihsan](visuals/CHAPTER-01-ISLAM-IMAN-IHSAN-MAP.svg) · [A03 course roadmap](visuals/CHAPTER-01-A03-COURSE-ROADMAP.svg) | Initial English editorial package; all review gates open |
-| 02 | The Meaning of Islam | — | — | — | — | Not started |
+| 02 | The Meaning of Islam | [Manuscript](CHAPTER-02-THE-MEANING-OF-ISLAM.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Five pillars structure](visuals/CHAPTER-02-FIVE-PILLARS-STRUCTURE.svg) · [Pillars and life rhythms](visuals/CHAPTER-02-PILLARS-RHYTHM-CALENDAR.svg) | Initial English editorial package; all review gates open |
 | 03 | The Meaning of Iman | — | — | — | — | Not started |
 | 04 | The Meaning of Ihsan | — | — | — | — | Not started |
 | 05 | The Five Pillars of Islam | — | — | — | — | Not started |
@@ -47,3 +47,27 @@ The master scope/source plan identifies the online locators for Al 'Imran 3:19, 
 | Publication approval | Not recorded |
 
 **Honesty note:** A chapter package is an initial editorial draft, not an approved text. A listed online locator does not prove printed wording, translation accuracy, Tafsir approval or scholarly endorsement.
+
+
+## Chapter 02 package and review note
+
+The five Chapter 02 files are initial English editorial resources. They follow the Chapter 02 outline's three-topic sequence: Islam means submission; the five pillars in outline; and submission in daily life. The manuscript explains why Islam should not be reduced to the single English word “peace”, introduces love, knowledge, hope and reverence in obedience, treats fitrah only as an introductory idea, and maps the five pillars to daily, conditional, annual and lifelong rhythms. It covers the submission of choices, time, wealth and desires, and explains freedom within obedience without treating human authority as infallible. It preserves the boundaries with Chapter 01, Chapters 03–05 and A08. Two original SVGs provide a five-pillars structure diagram and a rhythm-calendar chart; both include title and description accessibility metadata.
+
+The preliminary source register lists six Qur'anic study references and two Hadith study references from the Urdu-first Chapter 02 and its outline. These are locator records, not printed-source collation, approved translations, Tafsir approval, Hadith variant/numbering collation or scholarly sign-off. The fitrah explanation requires Aqeedah review; Zakah and Hajj condition language requires qualified Hanafi review.
+
+## Production state
+
+| Deliverable | Current status |
+|---|---|
+| Chapter 01 package | Initial English editorial package — all human review gates open |
+| Chapter 02 manuscript | Initial English editorial draft — scholarly and editorial review pending |
+| Chapter 02 teacher answer key | Initial teacher resource — educational review pending |
+| Chapter 02 source register | Preliminary locator register — printed-source collation pending |
+| Chapter 02 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 03–12 | Not started in the English edition |
+| Printed-source collation | Pending selection of Mushaf, Kanz-ul-Iman and Hadith editions |
+| Qualified scholarly review | Not recorded |
+| Educational, English-language and safeguarding review | Not recorded |
+| Publication approval | Not recorded |
+
+**Honesty note:** Initial packages are editorial drafts, not approved texts. Online locator records do not prove printed wording, translation accuracy, Tafsir approval or scholarly endorsement.

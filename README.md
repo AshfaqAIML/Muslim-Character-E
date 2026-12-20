@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_1_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_2_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01 and A02: A01 has ten of ten initial packages; A02 has one of twelve. All remain initial editorial drafts pending the required reviews. The other 39 course manuscripts remain not started.
+English manuscript production is in progress for A01 and A02: A01 has ten of ten initial packages; A02 has two of twelve. All remain initial editorial drafts pending the required reviews. The other 39 course manuscripts remain not started.
 
 ---
 
@@ -225,9 +225,9 @@ chapter packages at the 20 December 2026 snapshot) is recorded per course in the
 [course status ledger](./progress-status/09-progress-tracking/course-status.md) — that
 is source material for future English work, not English progress.
 
-### English production — A02 in progress (1 of 12 initial packages)
+### English production — A02 in progress (2 of 12 initial packages)
 
-A02 — The Foundations of Iman now has its first English chapter package: Chapter 01, What Is Iman? The package includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. It is an educational adaptation from the existing Urdu-first A02 draft and course architecture; religious text is not quoted or machine-translated. Chapters 02–12 have not yet started in English. The A02 master records online locator checks for the Chapter 01 references, but printed Mushaf, Kanz-ul-Iman and Hadith edition collation, specialist Aqeedah review and all educational and publication gates remain pending.
+A02 — The Foundations of Iman now has initial English chapter packages for Chapter 01, What Is Iman?, and Chapter 02, Belief in Allah. Each includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. These are educational adaptations from the existing Urdu-first A02 drafts and course architecture; religious text is not quoted or machine-translated. Chapters 03–12 have not yet started in English. The A02 master records online locator checks for these chapter references, but printed Mushaf, Kanz-ul-Iman and Hadith edition collation, specialist Aqeedah review and all educational and publication gates remain pending.
 
 [Open the A02 English course index](./A02-FOUNDATIONS-OF-IMAN/README.md) · [Open the Chapter 01 index](./A02-FOUNDATIONS-OF-IMAN/books/VOLUME-01/chapters/README.md)
 

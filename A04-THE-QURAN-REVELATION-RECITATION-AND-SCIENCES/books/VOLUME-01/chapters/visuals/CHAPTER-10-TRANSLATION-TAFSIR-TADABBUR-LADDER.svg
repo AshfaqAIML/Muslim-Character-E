@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1010" viewBox="0 0 1500 1010" role="img" aria-labelledby="title desc">
+<title id="title">Translation, Tafsir and Tadabbur: three connected but different tasks</title>
+<desc id="desc">A non-depictive educational ladder diagram. It shows the Arabic Qur'anic text as the source, translation as a human rendering of meaning, Tafsir as scholarly explanation and Tadabbur as thoughtful reflection within the boundaries of reliable understanding. It emphasizes that a learner's reflection is not Tafsir and that translation does not replace the Arabic Qur'an.</desc>
+<rect width="1500" height="1010" rx="28" fill="#f7f8fb"/>
+<text x="750" y="65" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="700" fill="#1e3554">Three connected tasks — not the same task</text>
+<text x="750" y="106" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#53657a">An introductory learning map for approaching the Qur'an responsibly</text>
+
+<rect x="300" y="150" width="900" height="105" rx="20" fill="#203b63"/>
+<text x="750" y="194" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#ffffff">Arabic Qur'anic text</text>
+<text x="750" y="227" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#e6edf7">The revealed text in its original Arabic</text>
+
+<path d="M750 255 V300" stroke="#74869c" stroke-width="4" stroke-linecap="round"/>
+<path d="M738 288 L750 302 L762 288" fill="none" stroke="#74869c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="235" y="310" width="1030" height="135" rx="20" fill="#e7eef8" stroke="#b9c9dc" stroke-width="2"/>
+<text x="750" y="353" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#203b63">Translation · Tarjamah</text>
+<text x="750" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#445a73">A human rendering of meaning in another language</text>
+<text x="750" y="420" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#53657a">Helpful bridge to understanding — not a replacement for the Arabic Qur'an</text>
+
+<path d="M750 445 V490" stroke="#74869c" stroke-width="4" stroke-linecap="round"/>
+<path d="M738 478 L750 492 L762 478" fill="none" stroke="#74869c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="235" y="500" width="1030" height="145" rx="20" fill="#eaf2ed" stroke="#bad0c1" stroke-width="2"/>
+<text x="750" y="544" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#245640">Tafsir · Scholarly explanation</text>
+<text x="750" y="581" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#4c6759">Explains meaning using relevant sources and specialist disciplines</text>
+<text x="750" y="614" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#596f63">Consult named, reliable commentaries and qualified teachers</text>
+
+<path d="M750 645 V690" stroke="#74869c" stroke-width="4" stroke-linecap="round"/>
+<path d="M738 678 L750 692 L762 678" fill="none" stroke="#74869c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+<rect x="235" y="700" width="1030" height="135" rx="20" fill="#f4eee2" stroke="#ddcba6" stroke-width="2"/>
+<text x="750" y="743" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#75521d">Tadabbur · Thoughtful reflection</text>
+<text x="750" y="780" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#69583a">Consider the guidance and plan a good, text-grounded action</text>
+<text x="750" y="810" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#75664b">A learner's reflection is not an authoritative Tafsir or a new religious ruling</text>
+
+<rect x="120" y="875" width="1260" height="83" rx="18" fill="#203b63"/>
+<text x="750" y="910" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#ffffff">Keep the source labels clear: Arabic text · Translation · Tafsir · My reflection</text>
+<text x="750" y="940" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#e6edf7">The steps are connected learning tasks, not a claim that translation replaces Tafsir or the original text.</text>
+<text x="750" y="989" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#53657a">Non-depictive educational diagram · use with the approved translation and a qualified teacher</text>
+</svg>

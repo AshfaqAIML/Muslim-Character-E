@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1320" viewBox="0 0 1500 1320" role="img" aria-labelledby="title desc">
+<title id="title">A responsible news verification workflow</title>
+<desc id="desc">An educational flowchart inspired by Qur'an 49:6. It guides the learner to clarify a claim, identify the original source, check date and context, seek independent confirmation, assess possible harm and choose whether a claim is supported, needs further verification or is false or misleading. Urgent safety risks should be reported to the appropriate responsible authority. This is not a complete journalistic or legal investigation.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f6ef"/><stop offset="1" stop-color="#e7efe9"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#1a3d34" flood-opacity=".14"/></filter>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#496d5e"/></marker>
+ <style>
+  .heading{font-family:Arial,sans-serif;font-size:42px;font-weight:700;fill:#1e463b}
+  .sub{font-family:Arial,sans-serif;font-size:21px;fill:#566e63}
+  .step{font-family:Arial,sans-serif;font-size:27px;font-weight:700;fill:#fff}
+  .detail{font-family:Arial,sans-serif;font-size:19px;fill:#e7f0e9}
+  .out{font-family:Arial,sans-serif;font-size:24px;font-weight:700}
+  .small{font-family:Arial,sans-serif;font-size:18px;fill:#53685e}
+ </style>
+</defs>
+<rect width="1500" height="1320" rx="30" fill="url(#bg)"/>
+<text x="750" y="72" text-anchor="middle" class="heading">Before forwarding a claim: verify it</text>
+<text x="750" y="115" text-anchor="middle" class="sub">An educational workflow inspired by Qur'an 49:6 — not a full investigation protocol</text>
+<g filter="url(#shadow)">
+ <rect x="350" y="155" width="800" height="115" rx="20" fill="#244c42"/>
+ <rect x="350" y="320" width="800" height="115" rx="20" fill="#326858"/>
+ <rect x="350" y="485" width="800" height="115" rx="20" fill="#326858"/>
+ <rect x="350" y="650" width="800" height="115" rx="20" fill="#326858"/>
+ <rect x="350" y="815" width="800" height="115" rx="20" fill="#244c42"/>
+</g>
+<g text-anchor="middle">
+ <text x="750" y="201" class="step">1 — Clarify the claim</text>
+ <text x="750" y="239" class="detail">What exactly is alleged? Separate facts from headlines and comments.</text>
+ <text x="750" y="366" class="step">2 — Identify the original source</text>
+ <text x="750" y="404" class="detail">Who first reported it? Is there an original document, image or recording?</text>
+ <text x="750" y="531" class="step">3 — Check date, context and independent evidence</text>
+ <text x="750" y="569" class="detail">Look for reliable sources; check whether material is edited or out of context.</text>
+ <text x="750" y="696" class="step">4 — Assess possible harm</text>
+ <text x="750" y="734" class="detail">Could sharing affect safety, reputation, livelihood or family?</text>
+ <text x="750" y="861" class="step">5 — Record a careful outcome</text>
+ <text x="750" y="899" class="detail">Do not present an unverified claim as established fact.</text>
+</g>
+<g stroke="#496d5e" stroke-width="5" fill="none" marker-end="url(#arrow)">
+ <path d="M750 270V314"/><path d="M750 435V479"/><path d="M750 600V644"/><path d="M750 765V809"/>
+</g>
+<g filter="url(#shadow)">
+ <rect x="55" y="1000" width="430" height="155" rx="20" fill="#d8e9dc" stroke="#a7c0ae" stroke-width="2"/>
+ <rect x="535" y="1000" width="430" height="155" rx="20" fill="#f4e9c8" stroke="#d8c78f" stroke-width="2"/>
+ <rect x="1015" y="1000" width="430" height="155" rx="20" fill="#f0d9d3" stroke="#d7b4a9" stroke-width="2"/>
+</g>
+<g text-anchor="middle">
+ <text x="270" y="1050" class="out" fill="#285442">Supported</text>
+ <text x="270" y="1090" class="small">Reliable evidence supports</text><text x="270" y="1120" class="small">the central claim.</text>
+ <text x="750" y="1050" class="out" fill="#725a24">More verification needed</text>
+ <text x="750" y="1090" class="small">Evidence is incomplete</text><text x="750" y="1120" class="small">or contradictory.</text>
+ <text x="1230" y="1050" class="out" fill="#7a3b2f">False or misleading</text>
+ <text x="1230" y="1090" class="small">Evidence contradicts it</text><text x="1230" y="1120" class="small">or context was distorted.</text>
+</g>
+<rect x="75" y="1190" width="1350" height="75" rx="18" fill="#244c42"/>
+<text x="750" y="1221" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#fff">Urgent credible safety risk? Report it to the appropriate responsible person or authority.</text>
+<text x="750" y="1250" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#dceae2">Shares, screenshots and emotional headlines are not proof by themselves.</text>
+<text x="750" y="1300" text-anchor="middle" class="small">A classroom learning aid — not a complete journalistic, forensic or legal protocol.</text>
+</svg>

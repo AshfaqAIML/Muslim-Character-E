@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Effort, du'a and trust in Allah</title>
+  <desc id="desc">A text-only practical flowchart showing a learner choosing a beneficial goal, making a responsible effort, using appropriate means and asking Allah for help, then responding to the outcome with gratitude, patience or constructive improvement. It does not claim that effort guarantees a particular worldly result.</desc>
+  <rect x="24" y="24" width="1052" height="572" rx="24" fill="#f7f8fa" stroke="#263445" stroke-width="3"/>
+  <text x="550" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172436">Effort, du'a and Tawakkul</text>
+  <text x="550" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#48576a">A practical sequence inspired by Sahih Muslim 2664</text>
+  <rect x="340" y="145" width="420" height="70" rx="15" fill="#eaf0f8" stroke="#45658c" stroke-width="2"/>
+  <text x="550" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#29466c">Choose a beneficial, permissible goal</text>
+  <path d="M550 218 V255" stroke="#34495e" stroke-width="4"/>
+  <path d="M539 243 L550 257 L561 243" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="340" y="267" width="420" height="70" rx="15" fill="#e9f2ec" stroke="#477657" stroke-width="2"/>
+  <text x="550" y="310" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#28563a">Make a responsible effort</text>
+  <path d="M550 340 V377" stroke="#34495e" stroke-width="4"/>
+  <path d="M539 365 L550 379 L561 365" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="340" y="389" width="420" height="70" rx="15" fill="#f5eee2" stroke="#8b6c35" stroke-width="2"/>
+  <text x="550" y="432" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#5b4520">Use appropriate means and make du'a</text>
+  <path d="M550 462 V492 H287 V516" fill="none" stroke="#34495e" stroke-width="4"/>
+  <path d="M550 492 H813 V516" fill="none" stroke="#34495e" stroke-width="4"/>
+  <rect x="105" y="520" width="365" height="50" rx="13" fill="#e7f1ec" stroke="#477657" stroke-width="2"/>
+  <text x="287" y="551" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#28563a">If successful: give thanks, avoid pride</text>
+  <rect x="630" y="520" width="365" height="50" rx="13" fill="#f2eef9" stroke="#66568c" stroke-width="2"/>
+  <text x="812" y="551" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#493a6a">If not: learn, improve, remain hopeful</text>
+  <text x="550" y="590" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#48576a">Effort matters; a particular worldly outcome is not guaranteed by this diagram.</text>
+</svg>

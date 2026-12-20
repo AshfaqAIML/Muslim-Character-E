@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Qadar and human responsibility: an introductory learning map</title>
+  <desc id="desc">A text-only diagram showing Allah's complete knowledge and will alongside human intention, voluntary choices, accountability and responsible action. The diagram is introductory and does not attempt to explain technical Hanafi-Maturidi discussions of human acts and kasb.</desc>
+  <rect x="24" y="24" width="1052" height="572" rx="24" fill="#f7f8fa" stroke="#263445" stroke-width="3"/>
+  <text x="550" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172436">Qadar and human responsibility</text>
+  <text x="550" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#48576a">An introductory map · the detailed theology requires qualified study</text>
+  <rect x="90" y="150" width="430" height="116" rx="17" fill="#eaf0f8" stroke="#45658c" stroke-width="2"/>
+  <text x="305" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#29466c">Allah's knowledge and will</text>
+  <text x="305" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263445">Complete · eternal · nothing is outside His power</text>
+  <text x="305" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Al-Hajj 22:70 · Al-Insan 76:29–30</text>
+  <rect x="580" y="150" width="430" height="116" rx="17" fill="#e9f2ec" stroke="#477657" stroke-width="2"/>
+  <text x="795" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#28563a">Human intention and choice</text>
+  <text x="795" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263445">Voluntary acts · guidance · decisions</text>
+  <text x="795" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Al-Insan 76:3 · Al-Kahf 18:29</text>
+  <path d="M305 270 V312 H550" fill="none" stroke="#34495e" stroke-width="4"/>
+  <path d="M795 270 V312 H550" fill="none" stroke="#34495e" stroke-width="4"/>
+  <path d="M539 300 L550 314 L561 300" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="315" y="325" width="470" height="78" rx="16" fill="#f5eee2" stroke="#8b6c35" stroke-width="2"/>
+  <text x="550" y="359" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#5b4520">Responsibility for voluntary action</text>
+  <text x="550" y="386" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263445">Do good · avoid wrongdoing · repair harm</text>
+  <path d="M550 406 V448" fill="none" stroke="#34495e" stroke-width="4"/>
+  <path d="M539 436 L550 450 L561 436" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="165" y="462" width="770" height="92" rx="16" fill="#f2eef9" stroke="#66568c" stroke-width="2"/>
+  <text x="550" y="496" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#493a6a">Effort · du'a · lawful means · Tawakkul</text>
+  <text x="550" y="526" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263445">Make responsible choices and entrust the outcome to Allah</text>
+  <text x="550" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#48576a">Conceptual guide only; technical discussions of divine will, human acts and kasb require qualified review.</text>
+</svg>

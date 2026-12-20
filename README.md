@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_10_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_11_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01 and A02: A01 has ten of ten initial packages; A02 has ten of twelve. All remain initial editorial drafts pending the required reviews. The other 39 course manuscripts remain not started.
+English manuscript production is in progress for A01 and A02: A01 has ten of ten initial packages; A02 has eleven of twelve. All remain initial editorial drafts pending the required reviews. The other 39 course manuscripts remain not started.
 
 ---
 
@@ -61,7 +61,7 @@ English manuscript production is in progress for A01 and A02: A01 has ten of ten
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–10 (10 / 12; 83.3%), initial editorial drafts pending scholarly review** |
+| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–11 (11 / 12; 91.7%), initial editorial drafts pending scholarly review** |
 | Reviews | No scholarly, educational, editorial or safeguarding review recorded |
 | Web platform | None in this repository — the master platform's multilingual phase is not started |
 | Urdu master production (snapshot) | 18 workspaces · 215 of 232 initial chapter packages · 20 December 2026 |
@@ -225,9 +225,9 @@ chapter packages at the 20 December 2026 snapshot) is recorded per course in the
 [course status ledger](./progress-status/09-progress-tracking/course-status.md) — that
 is source material for future English work, not English progress.
 
-### English production — A02 in progress (10 of 12 initial packages; 83.3%)
+### English production — A02 in progress (11 of 12 initial packages; 91.7%)
 
-A02 — The Foundations of Iman now has initial English chapter packages for Chapters 01–10. Chapter titles are: What Is Iman?; Belief in Allah; Belief in the Angels; Belief in the Revealed Books; Belief in the Prophets and Messengers; Why Did Humanity Need Prophethood?; The Finality of Prophethood; Belief in the Last Day; Death, Barzakh, Resurrection and Accountability; and Jannah and Jahannam. Each package includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. These are educational adaptations from the existing Urdu-first A02 drafts and course architecture; religious text is not quoted or machine-translated. Chapters 11–12 have not yet started in English. The A02 master records online locator checks for Chapters 01–04 in Batch 01, Chapters 05–08 in Batch 02 and Chapters 09–10 in Batch 03. Chapter 10's ten Qur'anic and three Hadith locators and Chapter 09's eleven Qur'anic and two Hadith locators are LOCATOR-CHECKED; this is not printed-source or scholarly approval. Chapter 10 balances warnings with Allah's mercy and repentance, and does not assign the final fate of named individuals. Ghafir 40:46 in Chapter 09 remains restricted to its stated subject, Pharaoh's people. Chapter 08 has eleven Qur'anic and four Hadith locators, Chapter 07 has one Qur'anic and four Hadith locators, and Chapter 06 uses no Hadith as primary proof. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation where applicable, specialist Aqeedah, Qur'an/Tafsir and Hadith review, and all educational and publication gates remain pending.
+A02 — The Foundations of Iman now has initial English chapter packages for Chapters 01–11. Chapter titles are: What Is Iman?; Belief in Allah; Belief in the Angels; Belief in the Revealed Books; Belief in the Prophets and Messengers; Why Did Humanity Need Prophethood?; The Finality of Prophethood; Belief in the Last Day; Death, Barzakh, Resurrection and Accountability; Jannah and Jahannam; and Divine Decree and Human Responsibility. Each package includes a manuscript, teacher answer key, preliminary source register and two original non-depictive SVG visuals. These are educational adaptations from the existing Urdu-first A02 drafts and course architecture; religious text is not quoted or machine-translated. Chapter 12 has not yet started in English. The A02 master records online locator checks for Chapters 01–04 in Batch 01, Chapters 05–08 in Batch 02 and Chapters 09–12 in Batch 03. Chapter 11's six Qur'anic and three Hadith locators are LOCATOR-CHECKED across Batches 01 and 03; this is not printed-source or scholarly approval. The chapter avoids fatalism and reserves technical Hanafi-Maturidi discussions of divine will, human acts and *kasb* for qualified review. Chapter 10 balances warnings with Allah's mercy and repentance and does not assign the final fate of named individuals. Ghafir 40:46 in Chapter 09 remains restricted to its stated subject, Pharaoh's people. Chapter 08 has eleven Qur'anic and four Hadith locators, Chapter 07 has one Qur'anic and four Hadith locators, and Chapter 06 uses no Hadith as primary proof. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation where applicable, specialist Aqeedah, Qur'an/Tafsir and Hadith review, and all educational and publication gates remain pending.
 
 [Open the A02 English course index](./A02-FOUNDATIONS-OF-IMAN/README.md) · [Open the A02 Volume I chapter index](./A02-FOUNDATIONS-OF-IMAN/books/VOLUME-01/chapters/README.md)
 
@@ -266,6 +266,6 @@ or artwork.
 ---
 
  > **Project status.** The 41-course outline baseline is complete. A01 (10 / 10) and A02
-> (10 / 12) have initial English editorial packages, all pending the required reviews.
+> (11 / 12) have initial English editorial packages, all pending the required reviews.
 > No review has been recorded, and nothing in this repository is published or
 > scholar-approved. The Urdu-first master repository remains the controlling project.

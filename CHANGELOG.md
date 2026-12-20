@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (twentieth delivery) — A02 Volume I: English Chapter 11
+
+- Added the eleventh English editorial package for **A02 — The Foundations of Iman, Chapter 11: Divine Decree and Human Responsibility**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Qadar and responsibility map; effort, du'a and Tawakkul flow).
+- Composed an English educational adaptation from the Urdu-first master manuscript and A02 chapter outline. Preserved the nine learning objectives and sequence: the meaning of Qadar and its place among the six articles of Iman; Allah's complete knowledge, recording, will and creation; the distinction between prior knowledge and compulsion; voluntary and non-voluntary matters; human responsibility; rejecting destiny as an excuse for sin or injustice; effort, du'a, lawful means and Tawakkul; hardship, patience and support; repentance and learning from mistakes; six common misunderstandings; five learning activities; key terms; the Chapter 12 preview; and References and Further Reading.
+- **Source and doctrinal safeguards:** Six Qur'anic and three Hadith locators are recorded as LOCATOR-CHECKED across master Batches 01 and 03. This confirms online location and broad subject alignment only; printed Mushaf, Kanz-ul-Iman and Hadith-edition collation, interpretation approval and qualified scholarly review remain pending. Technical Hanafi-Maturidi discussions of divine will, human acts and *kasb* are reserved for qualified review. The chapter avoids fatalism, blaming people for hardship, using destiny to excuse wrongdoing, and claims to know the complete divine wisdom behind a particular event. No Arabic scripture, Hadith wording or unapproved translation is reproduced.
+- Updated the A02 Volume I chapter index, A02 course landing page, English progress dashboard, course status ledger, root README and changelog. A02 now has 11 of 12 initial English editorial packages (91.7%). All printed-source, scholarly, educational, language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (nineteenth delivery) — A02 Volume I: English Chapter 10
 
 - Added the tenth English editorial package for **A02 — The Foundations of Iman, Chapter 10: Jannah and Jahannam**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (hope and accountability map; Jannah and Jahannam source themes).

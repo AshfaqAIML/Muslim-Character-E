@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (nineteenth delivery) — A02 Volume I: English Chapter 10
+
+- Added the tenth English editorial package for **A02 — The Foundations of Iman, Chapter 10: Jannah and Jahannam**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (hope and accountability map; Jannah and Jahannam source themes).
+- Composed an English educational adaptation from the Urdu-first master manuscript and A02 chapter outline. Preserved the seven learning objectives and sequence: introductory meanings of Jannah and Jahannam; gardens, rivers, peace, security, removal of rancour and sorrow, blessings beyond imagination and lasting well-being; the purpose of warnings about Jahannam; Allah's mercy and repentance; the relationship between good deeds and Allah's mercy; justice and accountability; balance between hope and fear; practical conduct; common misunderstandings; five learning activities; key terms; the Chapter 11 preview; and References and Further Reading.
+- **Source and doctrinal safeguards:** The ten Qur'anic and three Hadith locators are recorded as LOCATOR-CHECKED in master Batch 03. This confirms online location and broad subject alignment only; printed Mushaf, Kanz-ul-Iman and Hadith-edition collation, interpretation approval and qualified scholarly review remain pending. Good deeds are not dismissed by the discussion of Allah's mercy. Warnings about Jahannam are balanced with mercy, repentance and justice; no final fate is assigned to a named person or group. No Arabic scripture, Hadith wording or unapproved translation is reproduced. Graphic or invented descriptions are excluded; the SVGs are non-depictive and text-only.
+- Updated the A02 Volume I chapter index, A02 course landing page, English progress dashboard, course status ledger, root README and changelog. A02 now has 10 of 12 initial English editorial packages (83.3%). All printed-source, scholarly, educational, language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (eighteenth delivery) — A02 Volume I: English Chapter 09
 
 - Added the ninth English editorial package for **A02 — The Foundations of Iman, Chapter 09: Death, Barzakh, Resurrection and Accountability**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (death-to-resurrection learning map; knowledge boundaries).

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Balancing hope, accountability and repentance</title>
+  <desc id="desc">A text-only teaching diagram showing how belief in Jannah and Jahannam should lead to hope in Allah's mercy, awareness of accountability, repentance, repair of people's rights and good conduct. It does not depict the unseen.</desc>
+  <rect x="24" y="24" width="1052" height="572" rx="24" fill="#f7f8fa" stroke="#263445" stroke-width="3"/>
+  <text x="550" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172436">Hope and accountability belong together</text>
+  <text x="550" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#48576a">A practical learning map · no assessment of private sincerity or spiritual worth</text>
+  <rect x="85" y="150" width="420" height="115" rx="18" fill="#e9f2ec" stroke="#477657" stroke-width="2"/>
+  <text x="295" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#28563a">Hope in Jannah</text>
+  <text x="295" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263445">Allah's mercy · forgiveness · lasting blessings</text>
+  <rect x="595" y="150" width="420" height="115" rx="18" fill="#f7eceb" stroke="#98534e" stroke-width="2"/>
+  <text x="805" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#713b36">Awareness of Jahannam</text>
+  <text x="805" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#263445">Warnings · accountability · avoiding wrongdoing</text>
+  <path d="M295 270 V310 H550 V340" fill="none" stroke="#34495e" stroke-width="4"/>
+  <path d="M805 270 V310 H550" fill="none" stroke="#34495e" stroke-width="4"/>
+  <path d="M539 328 L550 342 L561 328" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="305" y="350" width="490" height="82" rx="16" fill="#eaf0f8" stroke="#45658c" stroke-width="2"/>
+  <text x="550" y="384" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#29466c">Responsible choices</text>
+  <text x="550" y="411" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263445">Faith · good deeds · justice · respect for people's rights</text>
+  <path d="M550 435 V475" fill="none" stroke="#34495e" stroke-width="4"/>
+  <path d="M539 463 L550 477 L561 463" fill="none" stroke="#34495e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="130" y="486" width="840" height="78" rx="16" fill="#f2eef9" stroke="#66568c" stroke-width="2"/>
+  <text x="550" y="518" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#493a6a">When a mistake happens: repent and repair</text>
+  <text x="550" y="544" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#263445">Seek forgiveness · stop the wrong · restore another person's right where needed</text>
+  <text x="550" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#48576a">Final judgement belongs to Allah; no named person's final fate is assigned.</text>
+</svg>

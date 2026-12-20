@@ -2,7 +2,7 @@
 
 **Last reconciled:** 20 December 2026
 **Overall status:** The 41-course outline baseline is complete. The first English
-manuscripts exist: A01 Volume I, Chapters 01–10, and A02 Volume I, Chapters 01–09,
+manuscripts exist: A01 Volume I, Chapters 01–10, and A02 Volume I, Chapters 01–10,
 as initial editorial drafts — pending scholarly review, with all source and review
 gates open. No review or publication is
 recorded in this repository. The Urdu-first master repository remains the controlling
@@ -37,7 +37,7 @@ remains **In progress** or **Draft completed**.
 | Workstream | Status | Evidence and next gate |
 |---|---|---|
 | Outline baseline | **Complete — 41 / 41** | One `chapters_outline.md` planning document per course folder (A01–A08, B01–B06, C01–C07, D01–D08, E01–E07, YE-01–YE-05), no sharing between courses. Next gate: the master project's pending curriculum decisions (D-01…D-06) remain with the curriculum owner. |
-| English manuscripts | **In progress — A01: 10 / 10; A02: 9 / 12 chapters** | A01 Volume I has ten initial English editorial packages; all await scholarly review. A02 Volume I has initial English packages for Chapters 01–09 (manuscript, teacher key, preliminary source register and two non-depictive SVGs each); Chapters 10–12 are not yet started in English. A02 locators are recorded in master Batches 01–03 as applicable. Chapter 09 has eleven Qur'anic and two Hadith locators marked LOCATOR-CHECKED in Batch 03; this confirms online location and broad subject alignment only, not printed-source collation or scholarly approval. Ghafir 40:46 is restricted to its stated subject, Pharaoh's people. Chapter 08 has eleven Qur'anic and four Hadith locators in Batch 02; Chapter 07 has one Qur'anic and four Hadith locators. Chapter 06 uses Qur'anic sources only and does not add a Hadith as primary proof. Printed-source collation, translation approval and qualified Aqeedah, Qur'an/Tafsir, Hadith, educational, editorial, accessibility and safeguarding reviews remain pending. No Qur'anic or Hadith text is quoted verbatim. |
+| English manuscripts | **In progress — A01: 10 / 10; A02: 10 / 12 chapters** | A01 Volume I has ten initial English editorial packages; all await scholarly review. A02 Volume I has initial English packages for Chapters 01–10 (manuscript, teacher key, preliminary source register and two non-depictive SVGs each); Chapters 11–12 are not yet started in English. A02 locators are recorded in master Batches 01–03 as applicable. Chapter 10 has ten Qur'anic and three Hadith locators marked LOCATOR-CHECKED in Batch 03; this confirms online location and broad subject alignment only, not printed-source collation or scholarly approval. Chapter 09 has eleven Qur'anic and two Hadith locators in Batch 03; Ghafir 40:46 remains restricted to its stated subject, Pharaoh's people. Chapter 08 has eleven Qur'anic and four Hadith locators in Batch 02; Chapter 07 has one Qur'anic and four Hadith locators. Chapter 06 uses Qur'anic sources only and does not add a Hadith as primary proof. Printed-source collation, translation approval and qualified Aqeedah, Qur'an/Tafsir, Hadith, educational, editorial, accessibility and safeguarding reviews remain pending. Printed-source collation, translation approval and qualified Aqeedah, Qur'an/Tafsir, Hadith, educational, editorial, accessibility and safeguarding reviews remain pending. No Qur'anic or Hadith text is quoted verbatim. |
 | Religious-text translation | **Not started** | Charter constraint: Qur'anic and Hadith Arabic is carried verbatim; English renderings only from approved published translations, with attribution, under qualified scholarly review. Religious texts are never machine-translated. |
 | Reviews | **None recorded** | No scholarly, educational, editorial, accessibility or safeguarding review has begun in this edition. |
 | Web platform | **Not started** | This repository holds no website. The master platform's multilingual phase (its Phase 12) is not started. |
@@ -46,7 +46,7 @@ remains **In progress** or **Draft completed**.
 ## English course production detail
 
 | A01 | **10 / 10 initial packages** | Complete initial English package set; all ten chapters pending scholarly review. |
-| A02 | **9 / 12 initial packages (75%)** | Chapters 01–09 package sets created; Chapters 10–12 not yet started in English. Chapter 09's eleven Qur'anic and two Hadith locators are LOCATOR-CHECKED in master Batch 03; Chapter 08's fifteen locators are LOCATOR-CHECKED in Batch 02. Online locator checks are not printed-source or scholarly approval. |
+| A02 | **10 / 12 initial packages (83.3%)** | Chapters 01–10 package sets created; Chapters 11–12 not yet started in English. Chapter 10's ten Qur'anic and three Hadith locators and Chapter 09's eleven Qur'anic and two Hadith locators are LOCATOR-CHECKED in master Batch 03. Chapter 08's fifteen locators are LOCATOR-CHECKED in Batch 02. Online locator checks are not printed-source or scholarly approval. |
 
 ## Outline coverage by school
 

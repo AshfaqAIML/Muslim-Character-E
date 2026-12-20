@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Source-led overview of Jannah and Jahannam</title>
+  <desc id="desc">A text-only, source-led comparison of themes recorded in the chapter about Jannah and warnings about Jahannam, alongside a central reminder to balance hope, accountability, repentance and justice. It does not depict Paradise, Hell or any unseen being.</desc>
+  <rect x="24" y="24" width="1052" height="572" rx="24" fill="#f7f8fa" stroke="#263445" stroke-width="3"/>
+  <text x="550" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172436">Jannah and Jahannam: chapter themes</text>
+  <text x="550" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#48576a">A conceptual guide based on the master chapter's source locators</text>
+  <rect x="70" y="145" width="455" height="340" rx="18" fill="#eaf3ed" stroke="#3f7653" stroke-width="2"/>
+  <rect x="575" y="145" width="455" height="340" rx="18" fill="#f7eceb" stroke="#98534e" stroke-width="2"/>
+  <text x="297" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#28563a">Jannah</text>
+  <text x="802" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#713b36">Jahannam</text>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#263445">
+    <circle cx="110" cy="235" r="6" fill="#3f7653"/><text x="130" y="241">Gardens and rivers</text>
+    <circle cx="110" cy="285" r="6" fill="#3f7653"/><text x="130" y="291">Peace and security</text>
+    <circle cx="110" cy="335" r="6" fill="#3f7653"/><text x="130" y="341">Removal of rancour and sorrow</text>
+    <circle cx="110" cy="385" r="6" fill="#3f7653"/><text x="130" y="391">Lasting health and well-being</text>
+    <circle cx="110" cy="435" r="6" fill="#3f7653"/><text x="130" y="441">Blessings beyond imagination</text>
+    <circle cx="615" cy="235" r="6" fill="#98534e"/><text x="635" y="241">A real matter of the Hereafter</text>
+    <circle cx="615" cy="285" r="6" fill="#98534e"/><text x="635" y="291">Serious Qur'anic warnings</text>
+    <circle cx="615" cy="335" r="6" fill="#98534e"/><text x="635" y="341">Accountability for wrongdoing</text>
+    <circle cx="615" cy="385" r="6" fill="#98534e"/><text x="635" y="391">A call to avoid oppression</text>
+    <circle cx="615" cy="435" r="6" fill="#98534e"/><text x="635" y="441">No invented or graphic details</text>
+  </g>
+  <rect x="180" y="505" width="740" height="65" rx="15" fill="#eaf0f8" stroke="#45658c" stroke-width="2"/>
+  <text x="550" y="532" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#29466c">Balance: hope in mercy · accountability · repentance · justice</text>
+  <text x="550" y="554" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#263445">Descriptions are source themes, not pictures of the unseen or verdicts about named people.</text>
+</svg>

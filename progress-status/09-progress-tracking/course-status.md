@@ -10,10 +10,11 @@ governs. Live master status:
 **English manuscript status: In progress for A01 and A02; not started for the other 39
 courses.** A01 Volume I has initial English editorial packages for Chapters 01–10
 (10 of 10), all pending scholarly review. A02 Volume I now has initial English
-editorial packages for Chapters 01–09 (9 of 12); Chapters 10–12 have not yet started in English.
+editorial packages for Chapters 01–10 (10 of 12); Chapters 11–12 have not yet started in English.
 A02 online reference locators are identified as LOCATOR-CHECKED in master Batches 01–03,
-but printed-source collation, translation checks and qualified review remain pending. Chapter 09's
-eleven Qur'anic and two Hadith locators are recorded in Batch 03; all human review gates remain open.
+but printed-source collation, translation checks and qualified review remain pending. Chapter 10's
+ten Qur'anic and three Hadith locators, and Chapter 09's eleven Qur'anic and two Hadith locators,
+are recorded in Batch 03; all human review gates remain open.
 The Urdu numbers below describe source material available for English work — not
 English progress.
 
@@ -22,7 +23,7 @@ English progress.
 | Course | Title | Outline baseline | Urdu master packages | English manuscripts |
 |---|---|---|---|---|
 | A01 | Knowing Allah | Committed | None — planned | **In progress — Ch 01–10 initial editorial packages (10 / 10)** |
-| A02 | Foundations of Iman | Committed | 12 / 12 — draft completed | **In progress — Ch 01–09 initial editorial packages (9 / 12)** |
+| A02 | Foundations of Iman | Committed | 12 / 12 — draft completed | **In progress — Ch 01–10 initial editorial packages (10 / 12)** |
 | A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | Not started |
 | A04 | The Quran: Revelation, Recitation and Sciences | Committed | None — planned | Not started |
 | A05 | Understanding the Quran: Tafsir and Thematic Study | Committed | 13 / 13 | Not started |

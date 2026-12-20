@@ -5,7 +5,7 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — complete single-volume core textbook  
 **Target learners:** 11–18 years · Foundation II–Intermediate  
-**Status:** In progress — 9 / 12 chapters. Chapters 01–09 have initial English editorial packages. Chapters 10–12 have not yet been started in English. All human review gates remain open.
+**Status:** In progress — 10 / 12 chapters. Chapters 01–10 have initial English editorial packages. Chapters 11–12 have not yet been started in English. All human review gates remain open.
 
 **Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. The English Chapter 01 is composed from the current Urdu-first first draft and course architecture as an educational adaptation; it does not reproduce religious texts or unapproved translations.
 
@@ -22,7 +22,7 @@
 | 07 | The Finality of Prophethood | [Manuscript](CHAPTER-07-THE-FINALITY-OF-PROPHETHOOD.md) | [Answer key](answer-keys/CHAPTER-07-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) | [Finality source map](visuals/CHAPTER-07-FINALITY-OF-PROPHETHOOD-SOURCE-MAP.svg) · [Roles and distinctions](visuals/CHAPTER-07-PROPHETHOOD-ROLES-AND-DISTINCTIONS.svg) | Initial English editorial package; all review gates open |
 | 08 | Belief in the Last Day | [Manuscript](CHAPTER-08-BELIEF-IN-THE-LAST-DAY.md) | [Answer key](answer-keys/CHAPTER-08-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) | [Last Day learning map](visuals/CHAPTER-08-LAST-DAY-LEARNING-MAP.svg) · [Belief to daily conduct](visuals/CHAPTER-08-BELIEF-TO-DAILY-CONDUCT.svg) | Initial English editorial package; all review gates open |
 | 09 | Death, Barzakh, Resurrection and Accountability | [Manuscript](CHAPTER-09-DEATH-BARZAKH-RESURRECTION-ACCOUNTABILITY.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Death to resurrection map](visuals/CHAPTER-09-DEATH-TO-RESURRECTION-LEARNING-MAP.svg) · [Knowledge boundaries](visuals/CHAPTER-09-KNOWLEDGE-BOUNDARIES.svg) | Initial English editorial package; all review gates open |
-| 10 | Jannah and Jahannam | — | — | — | — | Not yet started |
+| 10 | Jannah and Jahannam | [Manuscript](CHAPTER-10-JANNAH-AND-JAHANNAM.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Hope and accountability](visuals/CHAPTER-10-HOPE-AND-ACCOUNTABILITY-MAP.svg) · [Jannah and Jahannam themes](visuals/CHAPTER-10-JANNAH-JAHANNAM-SOURCE-THEMES.svg) | Initial English editorial package; all review gates open |
 | 11 | Divine Decree and Human Responsibility | — | — | — | — | Not yet started |
 | 12 | Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition | — | — | — | — | Not yet started |
 
@@ -64,6 +64,10 @@ The five Chapter 08 files are initial English editorial resources. They preserve
 The five Chapter 09 files are initial English editorial resources. They preserve the seven master learning objectives and sequence: death; the taking of souls and limits of human knowledge about the soul; Barzakh; the specific Qur'anic context of Ghafir 40:46; questioning and the trial of the grave; the trumpet, resurrection and Hashr; the record of deeds, accountability and the Mizan; the return request in Al-Mu'minun 23:99–100; practical conduct; hope and du'a; five learning activities; key terms; the Chapter 10 preview; and References and Further Reading. The eleven Qur'anic and two Hadith locators are recorded as LOCATOR-CHECKED in master Batch 03; this confirms online location and broad subject alignment only. Ghafir 40:46 is kept specific to Pharaoh's people and is not generalised to every deceased person. The manuscript avoids invented details about the unseen and judgements about named deceased people. Printed Mushaf, Kanz-ul-Iman and Hadith-edition collation, qualified Aqeedah, Qur'an/Tafsir and Hadith review, and all educational and publication gates remain pending. Both SVGs are original, non-depictive, text-only learning aids with title/description accessibility metadata.
 
 
+## Chapter 10 package and review note
+
+The five Chapter 10 files are initial English editorial resources. They preserve the seven master learning objectives and sequence: introductory meanings of Jannah and Jahannam; selected descriptions of gardens, rivers, peace, security, removal of rancour and sorrow, blessings beyond imagination and lasting well-being; the purpose of warnings about Jahannam; Allah's mercy and repentance; the relationship between good deeds and Allah's mercy; justice and accountability; balance between hope and fear; everyday conduct; common misunderstandings; five learning activities; key terms; the Chapter 11 preview; and References and Further Reading. The ten Qur'anic and three Hadith locators are recorded as LOCATOR-CHECKED in master Batch 03; this confirms online location and broad subject alignment only. Good deeds are not dismissed by the discussion of Allah's mercy, and no final fate is assigned to a named person or group. The chapter avoids graphic or invented descriptions and uses non-depictive, text-only SVG learning aids. Printed Mushaf, Kanz-ul-Iman and Hadith-edition collation, qualified Aqeedah, Qur'an/Tafsir and Hadith review, and all educational and publication gates remain pending.
+
 ## Production state
 
 | Item | State |
@@ -104,7 +108,11 @@ The five Chapter 09 files are initial English editorial resources. They preserve
 | Chapter 09 answer key | Initial teacher resource — pending educational review |
 | Chapter 09 source register | Eleven Qur'anic and two Hadith locators LOCATOR-CHECKED in master Batch 03; printed-source checks pending |
 | Chapter 09 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 10–12 | Not yet started in the English edition |
+| Chapter 10 manuscript | Initial English editorial draft — pending scholarly review |
+| Chapter 10 answer key | Initial teacher resource — pending educational review |
+| Chapter 10 source register | Ten Qur'anic and three Hadith locators LOCATOR-CHECKED in master Batch 03; printed-source checks pending |
+| Chapter 10 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 11–12 | Not yet started in the English edition |
 | Qur'an/Tafsir, Hadith and Aqeedah review | Not started |
 | Printed Mushaf, Kanz-ul-Iman and Hadith edition collation | Pending source selection and physical comparison |
 | Educational, language, accessibility and safeguarding review | Not started |

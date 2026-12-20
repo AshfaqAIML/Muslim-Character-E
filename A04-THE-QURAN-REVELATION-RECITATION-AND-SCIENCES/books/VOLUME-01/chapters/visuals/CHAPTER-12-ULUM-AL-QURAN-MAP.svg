@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">A beginner's map of the sciences of the Qur'an</title>
+  <desc id="desc">A non-depictive educational map with three branches: text, transmission and recitation; meaning and interpretation; and language and style. Each branch lists example sciences and the learner question each helps answer. The categories overlap and are a learning aid, not a single universal taxonomy.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}.root{fill:#1d3553;stroke:#1d3553;stroke-width:2}.card{fill:#fff;stroke:#314b69;stroke-width:2}.textc{fill:#edf3f9;stroke:#466a8c;stroke-width:2}.mean{fill:#f0f5ed;stroke:#5c8059;stroke-width:2}.style{fill:#f8f1e8;stroke:#9b7747;stroke-width:2}.h{font:700 25px Arial,sans-serif;fill:#192b40}.body{font:18px Arial,sans-serif;fill:#26384d}.small{font:15px Arial,sans-serif;fill:#53667b}.white{fill:#fff}.line{fill:none;stroke:#60758c;stroke-width:4}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="760" rx="24"/>
+  <text x="55" y="58" class="h">ʿUlum al-Qur'an — a learning map</text>
+  <text x="55" y="88" class="small">Three helpful groups of questions. Scholars may organise the field differently.</text>
+
+  <rect class="root" x="390" y="125" width="420" height="78" rx="18"/>
+  <text x="600" y="171" text-anchor="middle" class="white" font-family="Arial,sans-serif" font-size="27" font-weight="700">Sciences of the Qur'an</text>
+  <path class="line" d="M600 203 V238 M205 238 H995 M205 238 V265 M600 238 V265 M995 238 V265"/>
+
+  <rect class="textc" x="50" y="265" width="330" height="350" rx="18"/>
+  <text x="75" y="307" class="h">Text, transmission</text>
+  <text x="75" y="338" class="h">and recitation</text>
+  <text x="75" y="383" class="body">• Mushaf and Rasm</text>
+  <text x="75" y="420" class="body">• Qira'at</text>
+  <text x="75" y="457" class="body">• Tajwid</text>
+  <text x="75" y="494" class="body">• Revelation and preservation</text>
+  <text x="75" y="531" class="body">• Makki and Madani</text>
+  <text x="75" y="568" class="body">• Asbab al-Nuzul</text>
+  <text x="75" y="598" class="small">Question: How was the text transmitted and read?</text>
+
+  <rect class="mean" x="435" y="265" width="330" height="350" rx="18"/>
+  <text x="460" y="307" class="h">Meaning and</text>
+  <text x="460" y="338" class="h">interpretation</text>
+  <text x="460" y="383" class="body">• Tafsir</text>
+  <text x="460" y="420" class="body">• Asbab al-Nuzul</text>
+  <text x="460" y="457" class="body">• Nasikh and Mansukh</text>
+  <text x="460" y="494" class="body">• Muhkam and Mutashabih</text>
+  <text x="460" y="531" class="body">• General and specific wording</text>
+  <text x="460" y="568" class="body">• Gharib and I'rab</text>
+  <text x="460" y="598" class="small">Question: How is meaning studied responsibly?</text>
+
+  <rect class="style" x="820" y="265" width="330" height="350" rx="18"/>
+  <text x="845" y="307" class="h">Language and</text>
+  <text x="845" y="338" class="h">style</text>
+  <text x="845" y="383" class="body">• Arabic vocabulary</text>
+  <text x="845" y="420" class="body">• Grammar</text>
+  <text x="845" y="457" class="body">• Balaghah (rhetoric)</text>
+  <text x="845" y="494" class="body">• Ma'ani</text>
+  <text x="845" y="531" class="body">• Bayan</text>
+  <text x="845" y="568" class="body">• Badi'</text>
+  <text x="845" y="598" class="small">Question: How does expression shape meaning?</text>
+
+  <rect class="card" x="100" y="655" width="1000" height="65" rx="16"/>
+  <text x="600" y="682" text-anchor="middle" class="body" font-weight="700">The map is a guide, not an exhaustive list.</text>
+  <text x="600" y="706" text-anchor="middle" class="small">Some sciences connect more than one branch; study technical questions with qualified teachers.</text>
+</svg>

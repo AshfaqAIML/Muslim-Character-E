@@ -12,7 +12,7 @@ courses.** A01 Volume I has initial English editorial packages for Chapters 01�
 (10 of 10), all pending scholarly review. A02 Volume I has initial English editorial
 packages for Chapters 01–12 (12 of 12); its initial package set is complete, with all
 human review gates pending. A03 Volume I has initial English editorial packages for
-Chapters 01–07 (7 of 12); Chapters 08–12 are not started in English. Chapter 07 records five Qur'anic and five Hadith locators, distinguishes core master-checked locators from additional activity references, and preserves school-specific Fiqh terminology and conditions. Online locator
+Chapters 01–07 (7 of 12); Chapters 08–12 are not started in English. Chapter 07 records five Qur'anic and six distinct Hadith locators (four Qur'anic and two Hadith master-checked, with one Qur'anic and four Hadith supplementary); one Hadith entry includes two parallel collection references. It preserves school-specific Fiqh terminology and conditions. Online locator
 checks are not printed-source collation or scholarly approval. The A03 Urdu master
 workspace has 10 of 12 first drafts, separate answer keys and SVGs; that is source
 material for English work, not English progress. The Urdu numbers below describe source

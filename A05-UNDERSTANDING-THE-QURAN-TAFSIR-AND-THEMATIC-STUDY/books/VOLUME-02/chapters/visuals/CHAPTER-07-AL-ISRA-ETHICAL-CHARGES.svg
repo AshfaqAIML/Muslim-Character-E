@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1540" viewBox="0 0 1200 1540" role="img" aria-labelledby="title desc">
+<title id="title">Surah al-Isra: ten ethical teaching groups</title>
+<desc id="desc">A non-depictive diagram arranging the themes of Qur'an 17:22–39 into ten educational groups: Tawhid; parents' rights; relatives and people in need; financial moderation; children's right to life; chastity; sanctity of life and justice; trust and commitments; commercial honesty; and knowledge ethics and humility. This is an editorial teaching arrangement, not a canonical numbered list from a classical exegete.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f4ec"/><stop offset="1" stop-color="#e8edf1"/></linearGradient>
+ <style>
+ .head{font-family:Arial,sans-serif;font-size:38px;font-weight:700;fill:#202c39}
+ .sub{font-family:Arial,sans-serif;font-size:22px;fill:#52606d}
+ .num{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#183247}
+ .topic{font-family:Arial,sans-serif;font-size:25px;font-weight:700;fill:#183247}
+ .detail{font-family:Arial,sans-serif;font-size:19px;fill:#314a59}
+ .ref{font-family:Arial,sans-serif;font-size:19px;fill:#3d5361}
+ </style>
+</defs>
+<rect x="0" y="0" width="1200" height="1540" rx="32" fill="url(#bg)"/>
+<text x="600" y="74" text-anchor="middle" class="head">Surah al-Isra — ethical responsibilities</text>
+<text x="600" y="120" text-anchor="middle" class="sub">Qur'an 17:22–39 · ten editorial teaching groups</text>
+<rect x="100" y="158" width="1000" height="104" rx="22" fill="#203b53"/>
+<text x="600" y="202" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#ffffff">Foundation: Tawhid and accountability before Allah</text>
+<text x="600" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#e4edf2">From worship to character and social conduct</text>
+<g>
+ <rect x="115" y="292" width="970" height="94" rx="16" fill="#e3edf1" stroke="#9bb0bc" stroke-width="2"/>
+ <text x="1035" y="330" text-anchor="end" class="topic">1 — Tawhid</text><text x="165" y="330" text-anchor="start" class="ref">17:22</text>
+ <text x="1035" y="365" text-anchor="end" class="detail">Worship Allah alone</text>
+ <rect x="115" y="398" width="970" height="94" rx="16" fill="#e9eee4" stroke="#aab69e" stroke-width="2"/>
+ <text x="1035" y="436" text-anchor="end" class="topic">2 — Parents' rights</text><text x="165" y="436" text-anchor="start" class="ref">17:23–25</text>
+ <text x="1035" y="471" text-anchor="end" class="detail">Excellence, respect, gentle speech and supplication</text>
+ <rect x="115" y="504" width="970" height="94" rx="16" fill="#f1eadf" stroke="#c9b99e" stroke-width="2"/>
+ <text x="1035" y="542" text-anchor="end" class="topic">3 — Relatives and people in need</text><text x="165" y="542" text-anchor="start" class="ref">17:26–28</text>
+ <text x="1035" y="577" text-anchor="end" class="detail">Recognise rights, help where able and speak kindly</text>
+ <rect x="115" y="610" width="970" height="94" rx="16" fill="#e8e8f2" stroke="#b0aec8" stroke-width="2"/>
+ <text x="1035" y="648" text-anchor="end" class="topic">4 — Financial moderation</text><text x="165" y="648" text-anchor="start" class="ref">17:27–30</text>
+ <text x="1035" y="683" text-anchor="end" class="detail">Avoid both miserliness and wasteful spending</text>
+ <rect x="115" y="716" width="970" height="94" rx="16" fill="#f4e7e6" stroke="#cdb0ad" stroke-width="2"/>
+ <text x="1035" y="754" text-anchor="end" class="topic">5 — Children's right to life</text><text x="165" y="754" text-anchor="start" class="ref">17:31</text>
+ <text x="1035" y="789" text-anchor="end" class="detail">Do not kill children out of fear of poverty</text>
+ <rect x="115" y="822" width="970" height="94" rx="16" fill="#f2ecdd" stroke="#c8b991" stroke-width="2"/>
+ <text x="1035" y="860" text-anchor="end" class="topic">6 — Chastity</text><text x="165" y="860" text-anchor="start" class="ref">17:32</text>
+ <text x="1035" y="895" text-anchor="end" class="detail">Avoid indecency and its pathways</text>
+ <rect x="115" y="928" width="970" height="94" rx="16" fill="#e2edef" stroke="#9fb9bc" stroke-width="2"/>
+ <text x="1035" y="966" text-anchor="end" class="topic">7 — Sanctity of life and justice</text><text x="165" y="966" text-anchor="start" class="ref">17:33</text>
+ <text x="1035" y="1001" text-anchor="end" class="detail">Avoid unlawful killing and excess in retaliation</text>
+ <rect x="115" y="1034" width="970" height="94" rx="16" fill="#e9eee7" stroke="#a7b49d" stroke-width="2"/>
+ <text x="1035" y="1072" text-anchor="end" class="topic">8 — Trust and commitments</text><text x="165" y="1072" text-anchor="start" class="ref">17:34</text>
+ <text x="1035" y="1107" text-anchor="end" class="detail">Protect orphan property and honour commitments</text>
+ <rect x="115" y="1140" width="970" height="94" rx="16" fill="#f0e8dc" stroke="#c5b49d" stroke-width="2"/>
+ <text x="1035" y="1178" text-anchor="end" class="topic">9 — Commercial honesty</text><text x="165" y="1178" text-anchor="start" class="ref">17:35</text>
+ <text x="1035" y="1213" text-anchor="end" class="detail">Measure fully and weigh fairly</text>
+ <rect x="115" y="1246" width="970" height="94" rx="16" fill="#e6e8ef" stroke="#aeb5c4" stroke-width="2"/>
+ <text x="1035" y="1284" text-anchor="end" class="topic">10 — Knowledge ethics and humility</text><text x="165" y="1284" text-anchor="start" class="ref">17:36–39</text>
+ <text x="1035" y="1319" text-anchor="end" class="detail">Do not assert what you do not know; avoid arrogance</text>
+</g>
+<rect x="115" y="1370" width="970" height="92" rx="18" fill="#203b53"/>
+<text x="600" y="1410" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ffffff">The responsibilities are connected by Tawhid and accountability</text>
+<text x="600" y="1442" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#e4edf2">Editorial teaching arrangement — not a canonical or unanimous ten-point list</text>
+</svg>

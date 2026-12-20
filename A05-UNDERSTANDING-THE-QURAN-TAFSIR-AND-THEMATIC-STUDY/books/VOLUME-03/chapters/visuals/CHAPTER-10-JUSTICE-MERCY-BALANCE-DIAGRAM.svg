@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">Justice and mercy — a teaching framework</title>
+  <desc id="desc">An educational flow: identify facts and rights; uphold justice and avoid excess; then consider restoration and accountability alongside mercy, forgiveness and reform where appropriate. A warning says forgiveness must not be forced on the person harmed and ongoing harm must be stopped. This is not a legal ruling.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#edf2f7"/></linearGradient>
+    <linearGradient id="justice" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#164e63"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+    <filter id="shadow2" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#102a43" flood-opacity=".13"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1200" height="920" rx="30" fill="url(#bg2)"/>
+  <rect x="30" y="30" width="1140" height="130" rx="24" fill="#17324d"/>
+  <text x="600" y="85" fill="#ffffff" font-size="42" font-family="sans-serif" font-weight="700" text-anchor="middle">Justice and Mercy Belong Together</text>
+  <text x="600" y="125" fill="#dbeafe" font-size="21" font-family="sans-serif" text-anchor="middle">Justice protects rights; mercy can open a way to repair and reform</text>
+  <g filter="url(#shadow2)">
+    <rect x="70" y="205" width="1060" height="145" rx="22" fill="#ffffff"/>
+    <rect x="70" y="390" width="1060" height="145" rx="22" fill="url(#justice)"/>
+    <rect x="70" y="575" width="505" height="185" rx="22" fill="#ffffff"/>
+    <rect x="625" y="575" width="505" height="185" rx="22" fill="#ffffff"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle">
+    <text x="600" y="255" font-size="30" font-weight="700" fill="#17324d">Step 1 — Identify facts and rights</text>
+    <text x="600" y="305" font-size="21" fill="#475569">Check evidence · hear relevant sides · disclose conflicts and bias</text>
+
+    <text x="600" y="448" font-size="31" font-weight="700" fill="#ffffff">Foundation — uphold justice and avoid excess</text>
+    <text x="600" y="495" font-size="22" fill="#e0f2fe">4:135 · 5:8 · 42:40</text>
+
+    <text x="322" y="635" font-size="29" font-weight="700" fill="#17324d">Restore rights and accountability</text>
+    <text x="322" y="688" font-size="21" fill="#475569">Stop harm and correct an established error</text>
+    <text x="322" y="728" font-size="21" fill="#475569">Use an appropriate and fair process</text>
+
+    <text x="877" y="635" font-size="29" font-weight="700" fill="#6d28d9">Mercy, forgiveness and reform</text>
+    <text x="877" y="688" font-size="21" fill="#475569">Where appropriate, choose gentleness</text>
+    <text x="877" y="728" font-size="21" fill="#475569">without compromising protection of rights</text>
+  </g>
+  <path d="M600 350 V382" stroke="#64748b" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M600 535 V555 H322 V568" stroke="#64748b" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M600 555 H877 V568" stroke="#64748b" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <rect x="70" y="790" width="1060" height="88" rx="18" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+  <text x="600" y="825" fill="#9a3412" font-size="23" font-family="sans-serif" font-weight="700" text-anchor="middle">Important: Do not force forgiveness; address ongoing harm and safety first.</text>
+  <text x="600" y="858" fill="#9a3412" font-size="17" font-family="sans-serif" text-anchor="middle">A classroom aid only — not a Fiqh ruling, court judgement or legal procedure.</text>
+</svg>

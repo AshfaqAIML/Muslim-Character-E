@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+  <title id="title">Five broad categories of Fiqh rulings</title>
+  <desc id="desc">A five-column educational chart showing obligatory, recommended, permissible, disliked and prohibited actions. Each panel gives an introductory explanation and a simple direction. A footer explains that the categories are a learning map; the Hanafi school has additional technical distinctions such as Fard and Wajib, and Makruh Tahrimi and Tanzihi. Learners must not use the chart to issue rulings.</desc>
+  <rect x="24" y="24" width="1152" height="832" rx="28" fill="#f7f8fa" stroke="#26384a" stroke-width="3"/>
+  <text x="600" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#172536">Five Broad Categories of Fiqh Rulings</text>
+  <text x="600" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4a5a6a">An introductory map of practical actions</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="68" y="168" width="204" height="470" rx="18" fill="#e8eef7" stroke="#45658c" stroke-width="2.5"/>
+    <circle cx="170" cy="215" r="27" fill="#29466c"/>
+    <text x="170" y="223" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">1</text>
+    <text x="170" y="276" text-anchor="middle" font-size="21" font-weight="700" fill="#29466c">OBLIGATORY</text>
+    <text x="170" y="328" text-anchor="middle" font-size="17" fill="#263445">Must be done</text>
+    <path d="M103 356 H237" stroke="#9aaabd" stroke-width="2"/>
+    <text x="170" y="400" text-anchor="middle" font-size="16" fill="#34495e">When its conditions</text>
+    <text x="170" y="426" text-anchor="middle" font-size="16" fill="#34495e">apply, observance</text>
+    <text x="170" y="452" text-anchor="middle" font-size="16" fill="#34495e">is required.</text>
+    <rect x="102" y="514" width="136" height="70" rx="12" fill="#ffffff" stroke="#b8c8d8"/>
+    <text x="170" y="542" text-anchor="middle" font-size="15" font-weight="700" fill="#29466c">REQUIRED</text>
+    <text x="170" y="565" text-anchor="middle" font-size="14" fill="#34495e">Not optional</text>
+
+    <rect x="294" y="168" width="204" height="470" rx="18" fill="#e9f2ec" stroke="#477657" stroke-width="2.5"/>
+    <circle cx="396" cy="215" r="27" fill="#28563a"/>
+    <text x="396" y="223" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">2</text>
+    <text x="396" y="276" text-anchor="middle" font-size="21" font-weight="700" fill="#28563a">RECOMMENDED</text>
+    <text x="396" y="328" text-anchor="middle" font-size="17" fill="#263445">Encouraged</text>
+    <path d="M329 356 H463" stroke="#9cb8a4" stroke-width="2"/>
+    <text x="396" y="400" text-anchor="middle" font-size="16" fill="#34495e">Doing it is good;</text>
+    <text x="396" y="426" text-anchor="middle" font-size="16" fill="#34495e">it is not an obligation</text>
+    <text x="396" y="452" text-anchor="middle" font-size="16" fill="#34495e">in the same sense.</text>
+    <rect x="328" y="514" width="136" height="70" rx="12" fill="#ffffff" stroke="#b8d0bf"/>
+    <text x="396" y="542" text-anchor="middle" font-size="15" font-weight="700" fill="#28563a">ENCOURAGED</text>
+    <text x="396" y="565" text-anchor="middle" font-size="14" fill="#34495e">Not compulsory</text>
+
+    <rect x="520" y="168" width="204" height="470" rx="18" fill="#f5eee2" stroke="#8b6c35" stroke-width="2.5"/>
+    <circle cx="622" cy="215" r="27" fill="#5b4520"/>
+    <text x="622" y="223" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">3</text>
+    <text x="622" y="276" text-anchor="middle" font-size="21" font-weight="700" fill="#5b4520">PERMISSIBLE</text>
+    <text x="622" y="328" text-anchor="middle" font-size="17" fill="#263445">Allowed in itself</text>
+    <path d="M555 356 H689" stroke="#c1ad86" stroke-width="2"/>
+    <text x="622" y="400" text-anchor="middle" font-size="16" fill="#34495e">May be done or</text>
+    <text x="622" y="426" text-anchor="middle" font-size="16" fill="#34495e">left, unless another</text>
+    <text x="622" y="452" text-anchor="middle" font-size="16" fill="#34495e">factor changes its status.</text>
+    <rect x="554" y="514" width="136" height="70" rx="12" fill="#ffffff" stroke="#d6c8a6"/>
+    <text x="622" y="542" text-anchor="middle" font-size="15" font-weight="700" fill="#5b4520">CHOICE</text>
+    <text x="622" y="565" text-anchor="middle" font-size="14" fill="#34495e">Allowed</text>
+
+    <rect x="746" y="168" width="204" height="470" rx="18" fill="#f1eaf6" stroke="#80618e" stroke-width="2.5"/>
+    <circle cx="848" cy="215" r="27" fill="#59416a"/>
+    <text x="848" y="223" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">4</text>
+    <text x="848" y="276" text-anchor="middle" font-size="21" font-weight="700" fill="#59416a">DISLIKED</text>
+    <text x="848" y="328" text-anchor="middle" font-size="17" fill="#263445">Discouraged</text>
+    <path d="M781 356 H915" stroke="#b6a2c0" stroke-width="2"/>
+    <text x="848" y="400" text-anchor="middle" font-size="16" fill="#34495e">Avoiding it is</text>
+    <text x="848" y="426" text-anchor="middle" font-size="16" fill="#34495e">preferable; technical</text>
+    <text x="848" y="452" text-anchor="middle" font-size="16" fill="#34495e">degrees can differ.</text>
+    <rect x="780" y="514" width="136" height="70" rx="12" fill="#ffffff" stroke="#c9b8d2"/>
+    <text x="848" y="542" text-anchor="middle" font-size="15" font-weight="700" fill="#59416a">AVOID</text>
+    <text x="848" y="565" text-anchor="middle" font-size="14" fill="#34495e">Discouraged</text>
+
+    <rect x="972" y="168" width="160" height="470" rx="18" fill="#fbe9e7" stroke="#c67a72" stroke-width="2.5"/>
+    <circle cx="1052" cy="215" r="27" fill="#713d39"/>
+    <text x="1052" y="223" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">5</text>
+    <text x="1052" y="276" text-anchor="middle" font-size="21" font-weight="700" fill="#713d39">PROHIBITED</text>
+    <text x="1052" y="328" text-anchor="middle" font-size="17" fill="#263445">Must be avoided</text>
+    <path d="M995 356 H1109" stroke="#d5a5a0" stroke-width="2"/>
+    <text x="1052" y="400" text-anchor="middle" font-size="16" fill="#34495e">The action is</text>
+    <text x="1052" y="426" text-anchor="middle" font-size="16" fill="#34495e">forbidden by the</text>
+    <text x="1052" y="452" text-anchor="middle" font-size="16" fill="#34495e">relevant ruling.</text>
+    <rect x="1000" y="514" width="104" height="70" rx="12" fill="#ffffff" stroke="#d8b3ae"/>
+    <text x="1052" y="542" text-anchor="middle" font-size="14" font-weight="700" fill="#713d39">FORBIDDEN</text>
+    <text x="1052" y="565" text-anchor="middle" font-size="13" fill="#34495e">Avoid</text>
+  </g>
+  <rect x="80" y="680" width="1040" height="124" rx="18" fill="#18364e"/>
+  <text x="600" y="722" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">SCHOOL-SPECIFIC DETAIL MATTERS</text>
+  <text x="600" y="757" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#e7eef4">Hanafi Fiqh distinguishes Fard and Wajib, and also recognises</text>
+  <text x="600" y="783" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#e7eef4">Makruh Tahrimi and Makruh Tanzihi. This chart is not a fatwa tool.</text>
+</svg>

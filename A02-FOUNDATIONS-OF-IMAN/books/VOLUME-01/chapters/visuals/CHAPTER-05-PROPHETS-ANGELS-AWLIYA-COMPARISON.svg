@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Prophets, angels and the Awliya Allah: an introductory comparison</title>
+  <desc id="desc">A non-depictive three-column comparison of Prophets and Messengers, angels, and the Awliya Allah. It distinguishes their basic descriptions and roles, states that piety does not make a person a Prophet, and makes clear that none of them is worshipped. The diagram contains text only and no depiction of Prophets, angels or unseen beings.</desc>
+  <rect x="24" y="24" width="1152" height="712" rx="28" fill="#f8f9fb" stroke="#26334a" stroke-width="3"/>
+  <text x="600" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#18243a">Three distinct categories</text>
+  <text x="600" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#40516b">Introductory comparison • not an illustration of sacred figures</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="68" y="160" width="330" height="395" rx="18" fill="#e5edf8" stroke="#58718f" stroke-width="2"/>
+    <text x="233" y="205" text-anchor="middle" font-size="25" font-weight="700" fill="#162d4a">Prophets &amp;</text>
+    <text x="233" y="236" text-anchor="middle" font-size="25" font-weight="700" fill="#162d4a">Messengers</text>
+    <line x1="100" y1="258" x2="366" y2="258" stroke="#58718f" stroke-width="2"/>
+    <text x="100" y="300" font-size="19" font-weight="700" fill="#162d4a">Basic description</text>
+    <text x="100" y="331" font-size="18" fill="#263b56">Chosen human beings</text>
+    <text x="100" y="375" font-size="19" font-weight="700" fill="#162d4a">Distinguishing role</text>
+    <text x="100" y="406" font-size="18" fill="#263b56">Receive revelation and</text>
+    <text x="100" y="432" font-size="18" fill="#263b56">convey Allah's guidance</text>
+    <text x="100" y="480" font-size="19" font-weight="700" fill="#162d4a">Worship?</text>
+    <text x="100" y="512" font-size="18" fill="#263b56">No. Worship belongs</text>
+    <text x="100" y="538" font-size="18" fill="#263b56">to Allah alone.</text>
+    <rect x="435" y="160" width="330" height="395" rx="18" fill="#edf2e8" stroke="#71855b" stroke-width="2"/>
+    <text x="600" y="222" text-anchor="middle" font-size="25" font-weight="700" fill="#293d22">Angels</text>
+    <line x1="467" y1="258" x2="733" y2="258" stroke="#71855b" stroke-width="2"/>
+    <text x="467" y="300" font-size="19" font-weight="700" fill="#293d22">Basic description</text>
+    <text x="467" y="331" font-size="18" fill="#33472c">A creation of Allah;</text>
+    <text x="467" y="357" font-size="18" fill="#33472c">not human beings</text>
+    <text x="467" y="402" font-size="19" font-weight="700" fill="#293d22">Distinguishing role</text>
+    <text x="467" y="433" font-size="18" fill="#33472c">Carry out responsibilities</text>
+    <text x="467" y="459" font-size="18" fill="#33472c">established by revelation</text>
+    <text x="467" y="502" font-size="19" font-weight="700" fill="#293d22">Worship?</text>
+    <text x="467" y="534" font-size="18" fill="#33472c">No. Worship belongs</text>
+    <text x="467" y="560" font-size="18" fill="#33472c">to Allah alone.</text>
+    <rect x="802" y="160" width="330" height="395" rx="18" fill="#f0eaf7" stroke="#806799" stroke-width="2"/>
+    <text x="967" y="222" text-anchor="middle" font-size="25" font-weight="700" fill="#3d2855">Awliya Allah</text>
+    <line x1="834" y1="258" x2="1100" y2="258" stroke="#806799" stroke-width="2"/>
+    <text x="834" y="300" font-size="19" font-weight="700" fill="#3d2855">Basic description</text>
+    <text x="834" y="331" font-size="18" fill="#4d3865">Righteous and God-</text>
+    <text x="834" y="357" font-size="18" fill="#4d3865">conscious servants</text>
+    <text x="834" y="402" font-size="19" font-weight="700" fill="#3d2855">Distinguishing role</text>
+    <text x="834" y="433" font-size="18" fill="#4d3865">Faith and piety do not</text>
+    <text x="834" y="459" font-size="18" fill="#4d3865">make a person a Prophet</text>
+    <text x="834" y="502" font-size="19" font-weight="700" fill="#3d2855">Worship?</text>
+    <text x="834" y="534" font-size="18" fill="#4d3865">No. Worship belongs</text>
+    <text x="834" y="560" font-size="18" fill="#4d3865">to Allah alone.</text>
+    <rect x="68" y="585" width="1064" height="105" rx="18" fill="#f7eee2" stroke="#a17a4f" stroke-width="2"/>
+    <text x="600" y="627" text-anchor="middle" font-size="25" font-weight="700" fill="#56391f">Remember the distinction</text>
+    <text x="600" y="660" text-anchor="middle" font-size="20" fill="#684a2d">Respect is not worship • A wali is not a Prophet • Prophethood is Allah's choice</text>
+  </g>
+</svg>

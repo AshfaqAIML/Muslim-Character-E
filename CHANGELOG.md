@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (fourteenth delivery) — A02 Volume I: English Chapter 05
+
+- Added the fifth English editorial package for **A02 — The Foundations of Iman, Chapter 05: Belief in the Prophets and Messengers**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (shared mission map; Prophets / angels / Awliya comparison).
+- Composed an English educational adaptation from the Urdu-first master manuscript and A02 course architecture. Preserved the seven learning objectives and sequence: introductory meanings of Nabi and Rasul; the human nature and special selection of Prophets; the mission and central call of Messengers; belief in all Prophets; selected Prophets named in the Qur'an; respect and trustworthiness; and the distinction between Prophets, angels and the Awliya Allah.
+- **Source and doctrinal safeguards:** The eleven Qur'anic and one Hadith locators are recorded as LOCATOR-CHECKED in master Batch 02; selected printed Mushaf, Kanz-ul-Iman and Hadith-edition collation remain pending. No Arabic scripture, Hadith wording or unapproved translation is reproduced. The technical distinction between Nabi and Rasul is presented cautiously; Sahih Muslim 2365b is not expanded into a claim that all revealed laws were identical; no fixed total number of Prophets is stated; the detailed Seal of the Prophets discussion remains assigned to Chapter 07. Both SVGs are text-only and depict no Prophets, angels or unseen beings.
+- Updated the A02 Volume I chapter index, A02 course landing page, English progress dashboard, course status ledger, root README and changelog. A02 now has 5 of 12 initial English editorial packages. All printed-source, scholarly, educational, language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (thirteenth delivery) — A02 Volume I: English Chapter 04
 
 - Added the fourth English editorial package for **A02 — The Foundations of Iman, Chapter 04: Belief in the Revealed Books**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (named Books and scrolls map; Qur'an study and practice flow).

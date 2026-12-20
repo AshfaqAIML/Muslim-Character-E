@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1050" viewBox="0 0 1400 1050" role="img" aria-labelledby="title desc">
+  <title id="title">A01 Course Map: Knowing Allah</title>
+  <desc id="desc">An original course map poster summarising all ten A01 chapters in three stages. Stage one introduces the Creator, the universe, Tawheed, Divine Names and Attributes. Stage two explores signs in creation and human purpose. Stage three develops mercy, gratitude, hope, love, trust, responsibility and awareness of Allah. A final arrow points to A02, Foundations of Iman, as the next course. No sacred personages or unseen realities are depicted.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f2e9"/><stop offset="1" stop-color="#e5eee8"/></linearGradient>
+    <style>
+      .head{font:700 42px Georgia,serif;fill:#183b35}.sub{font:20px Arial,sans-serif;fill:#526961}
+      .stage{font:700 25px Georgia,serif;fill:#183b35}.item{font:18px Arial,sans-serif;fill:#354c44}
+      .small{font:16px Arial,sans-serif;fill:#6a5b4a}.card{fill:#fffdf8;stroke:#bdcec1;stroke-width:2}
+      .n{font:700 17px Arial,sans-serif;fill:#fff}.arrow{stroke:#668b78;stroke-width:5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1400" height="1050" rx="30" fill="url(#bg)"/>
+  <text x="700" y="68" class="head" text-anchor="middle">A01 — Knowing Allah</text>
+  <text x="700" y="110" class="sub" text-anchor="middle">A ten-chapter learning journey · from knowledge to a lived response</text>
+
+  <rect x="55" y="155" width="405" height="620" rx="24" fill="#e4eee6" stroke="#9ebba7" stroke-width="2"/>
+  <text x="257" y="202" class="stage" text-anchor="middle">Stage 1 · Knowing the Creator</text>
+  <g>
+    <rect x="85" y="235" width="345" height="82" rx="15" class="card"/>
+    <circle cx="120" cy="276" r="23" fill="#477d68"/><text x="120" y="282" class="n" text-anchor="middle">01</text>
+    <text x="158" y="269" class="item">Who Is Allah?</text><text x="158" y="294" class="small">Understanding Our Creator</text>
+
+    <rect x="85" y="333" width="345" height="82" rx="15" class="card"/>
+    <circle cx="120" cy="374" r="23" fill="#477d68"/><text x="120" y="380" class="n" text-anchor="middle">02</text>
+    <text x="158" y="367" class="item">Why Does the Universe Exist?</text><text x="158" y="392" class="small">Creation and purpose</text>
+
+    <rect x="85" y="431" width="345" height="82" rx="15" class="card"/>
+    <circle cx="120" cy="472" r="23" fill="#477d68"/><text x="120" y="478" class="n" text-anchor="middle">03</text>
+    <text x="158" y="465" class="item">The Oneness of Allah</text><text x="158" y="490" class="small">Understanding Tawheed</text>
+
+    <rect x="85" y="529" width="345" height="82" rx="15" class="card"/>
+    <circle cx="120" cy="570" r="23" fill="#477d68"/><text x="120" y="576" class="n" text-anchor="middle">04</text>
+    <text x="158" y="563" class="item">Allah's Beautiful Names</text><text x="158" y="588" class="small">Knowing Him through His Names</text>
+
+    <rect x="85" y="627" width="345" height="112" rx="15" class="card"/>
+    <circle cx="120" cy="683" r="23" fill="#477d68"/><text x="120" y="689" class="n" text-anchor="middle">05</text>
+    <text x="158" y="674" class="item">Allah's Attributes</text><text x="158" y="700" class="small">Knowledge, power, mercy</text><text x="158" y="722" class="small">and wisdom</text>
+  </g>
+
+  <path d="M465 465 L510 465 M493 448 L511 465 L493 482" class="arrow"/>
+  <rect x="520" y="155" width="385" height="620" rx="24" fill="#e8eee4" stroke="#b2c4a8" stroke-width="2"/>
+  <text x="712" y="202" class="stage" text-anchor="middle">Stage 2 · Signs and purpose</text>
+  <g>
+    <rect x="555" y="250" width="315" height="116" rx="16" class="card"/>
+    <circle cx="595" cy="308" r="24" fill="#66845a"/><text x="595" y="314" class="n" text-anchor="middle">06</text>
+    <text x="635" y="296" class="item">Signs of Allah</text><text x="635" y="322" class="small">In the universe and</text><text x="635" y="346" class="small">within ourselves</text>
+
+    <rect x="555" y="395" width="315" height="116" rx="16" class="card"/>
+    <circle cx="595" cy="453" r="24" fill="#66845a"/><text x="595" y="459" class="n" text-anchor="middle">07</text>
+    <text x="635" y="441" class="item">Why Were We Created?</text><text x="635" y="467" class="small">Purpose, worship and</text><text x="635" y="491" class="small">responsibility</text>
+
+    <text x="712" y="580" class="small" text-anchor="middle">From recognising signs</text>
+    <text x="712" y="605" class="small" text-anchor="middle">to responding with faith</text>
+    <path d="M712 625 L712 690 M695 672 L712 691 L729 672" class="arrow"/>
+    <text x="712" y="725" class="small" text-anchor="middle">A transition into daily practice</text>
+  </g>
+
+  <path d="M910 465 L950 465 M933 448 L951 465 L933 482" class="arrow"/>
+  <rect x="960" y="155" width="385" height="620" rx="24" fill="#eee9dc" stroke="#d0bea0" stroke-width="2"/>
+  <text x="1152" y="202" class="stage" text-anchor="middle">Stage 3 · A lived response</text>
+  <g>
+    <rect x="990" y="235" width="325" height="82" rx="15" class="card"/>
+    <circle cx="1025" cy="276" r="23" fill="#96754d"/><text x="1025" y="282" class="n" text-anchor="middle">08</text>
+    <text x="1063" y="269" class="item">Mercy, Gratitude, Hope</text><text x="1063" y="294" class="small">and Love of Allah</text>
+
+    <rect x="990" y="333" width="325" height="82" rx="15" class="card"/>
+    <circle cx="1025" cy="374" r="23" fill="#96754d"/><text x="1025" y="380" class="n" text-anchor="middle">09</text>
+    <text x="1063" y="367" class="item">Trust in Allah</text><text x="1063" y="392" class="small">and Human Responsibility</text>
+
+    <rect x="990" y="431" width="325" height="112" rx="15" class="card" stroke="#8b6545" stroke-width="3"/>
+    <circle cx="1025" cy="487" r="23" fill="#8b6545"/><text x="1025" y="493" class="n" text-anchor="middle">10</text>
+    <text x="1063" y="478" class="item">Living With Awareness</text><text x="1063" y="504" class="small">of Allah</text><text x="1063" y="528" class="small">Ihsan in daily life</text>
+  </g>
+  <rect x="990" y="590" width="325" height="150" rx="18" fill="#fffdf8" stroke="#d0bea0" stroke-width="2"/>
+  <text x="1152" y="632" class="stage" text-anchor="middle">Course outcome</text>
+  <text x="1152" y="667" class="item" text-anchor="middle">Knowledge shapes worship,</text>
+  <text x="1152" y="695" class="item" text-anchor="middle">character and daily choices</text>
+
+  <path d="M1152 779 L1152 835 M1135 817 L1152 836 L1169 817" class="arrow"/>
+  <rect x="350" y="850" width="700" height="110" rx="22" fill="#dce9e5" stroke="#8eaea3" stroke-width="2"/>
+  <text x="700" y="892" class="stage" text-anchor="middle">Next course: A02 — The Foundations of Iman</text>
+  <text x="700" y="927" class="small" text-anchor="middle">Systematic study of the six articles of Iman · a successor course, not a repeat of A01</text>
+  <text x="700" y="1005" class="small" text-anchor="middle">Original course map · no sacred personages or unseen realities depicted · colour is not the only carrier of meaning</text>
+</svg>

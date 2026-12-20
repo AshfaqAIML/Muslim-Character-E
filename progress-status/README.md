@@ -2,7 +2,7 @@
 
 **Last reconciled:** 20 December 2026
 **Overall status:** The 41-course outline baseline is complete. The first English
-manuscripts exist: A01 Volume I, Chapters 01–09, as initial editorial drafts — pending
+manuscripts exist: A01 Volume I, Chapters 01–10, as initial editorial drafts — pending
 scholarly review, with all source and review gates open. No review or publication is
 recorded in this repository. The Urdu-first master repository remains the controlling
 project.
@@ -36,7 +36,7 @@ remains **In progress** or **Draft completed**.
 | Workstream | Status | Evidence and next gate |
 |---|---|---|
 | Outline baseline | **Complete — 41 / 41** | One `chapters_outline.md` planning document per course folder (A01–A08, B01–B06, C01–C07, D01–D08, E01–E07, YE-01–YE-05), no sharing between courses. Next gate: the master project's pending curriculum decisions (D-01…D-06) remain with the curriculum owner. |
-| English manuscripts | **In progress — A01: 9 / 10 chapters** | First English chapter packages exist for A01 Volume I (Chapters 01–09: manuscript, teacher answer key, preliminary source register, two non-depictive SVG visuals each, plus a chapter index). All are initial editorial drafts — pending scholarly review; every source lead is UNVERIFIED; no Qur'anic or Hadith text is quoted verbatim. Next gates: A01 Chapter 10; specialist Aqeedah review before any approval. |
+| English manuscripts | **In progress — A01: 10 / 10 chapters** | First English chapter packages exist for A01 Volume I (Chapters 01–10: manuscript, teacher answer key, preliminary source register, two non-depictive SVG visuals each, plus a chapter index). All are initial editorial drafts — pending scholarly review; every source lead is UNVERIFIED; no Qur'anic or Hadith text is quoted verbatim. Next gates: printed-source collation and specialist Aqeedah, Qur'an/Tafsir, Hadith, educational, editorial, accessibility and safeguarding reviews for A01; A02 is the successor course. |
 | Religious-text translation | **Not started** | Charter constraint: Qur'anic and Hadith Arabic is carried verbatim; English renderings only from approved published translations, with attribution, under qualified scholarly review. Religious texts are never machine-translated. |
 | Reviews | **None recorded** | No scholarly, educational, editorial, accessibility or safeguarding review has begun in this edition. |
 | Web platform | **Not started** | This repository holds no website. The master platform's multilingual phase (its Phase 12) is not started. |

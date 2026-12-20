@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (ninth delivery) — A01 Volume I: English Chapter 10
+
+- Added the initial English editorial package for **A01 — Knowing Allah, Chapter 10: Living With Awareness of Allah**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (A01 ten-chapter course map; seven-day awareness plan).
+- Preserved the master's purpose, three topics, learning objectives, key questions and seven-day awareness-plan activity. The manuscript introduces *ihsan* through the Hadith of Jibril, honesty when alone, selected morning/evening remembrances, a pause before actions, a brief constructive self-review, the A01 course recap and the forward link to A02 — The Foundations of Iman.
+- **Source and safeguarding safeguards:** Qur'anic and Hadith passages are cited by locator only; no Arabic scripture, Hadith wording or word-for-word translation is reproduced. The explanation of Allah's seeing and knowledge requires specialist Aqeedah review. Exact morning/evening adhkar remain to be selected and verified; no new formula or fixed count is invented. The seven-day plan may be shared with a teacher or parent without exposing private du'a, reflections or sensitive details. All source leads remain UNVERIFIED.
+- Updated the A01 volume index, English progress dashboard, course status ledger, root README and changelog. A01 now has 10 of 10 initial English editorial packages. All remain pending scholarly review; no review, approval or publication is claimed. A02 remains the successor course.
+
 ## 20 December 2026 (eighth delivery) — A01 Volume I: English Chapter 09
 
 - Added the initial English editorial package for **A01 — Knowing Allah, Chapter 09: Trust in Allah and Human Responsibility**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (my effort / Allah's decree chart; worry-to-action flowchart).

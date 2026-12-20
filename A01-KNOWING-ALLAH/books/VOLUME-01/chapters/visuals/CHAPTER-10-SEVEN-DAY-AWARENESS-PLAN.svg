@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1050" viewBox="0 0 1400 1050" role="img" aria-labelledby="title desc">
+  <title id="title">My Seven-Day Awareness Plan</title>
+  <desc id="desc">A printable seven-day plan with seven numbered rows and four planning columns: selected morning remembrance, one pause before an action, selected evening remembrance and a private one-line review. A separate section lets the learner choose one habit to continue and name a trusted teacher or parent to share the schedule with. The visual states that private du'a and reflections do not have to be shared and that practices must be selected from verified sources.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f2e9"/><stop offset="1" stop-color="#e5eee8"/></linearGradient>
+    <style>
+      .head{font:700 42px Georgia,serif;fill:#183b35}.sub{font:20px Arial,sans-serif;fill:#526961}
+      .col{font:700 18px Arial,sans-serif;fill:#183b35}.day{font:700 19px Arial,sans-serif;fill:#fff}
+      .small{font:16px Arial,sans-serif;fill:#52645b}.foot{font:15px Arial,sans-serif;fill:#675844}
+      .grid{stroke:#a9bdb0;stroke-width:2}.cell{fill:#fffdf8}.headcell{fill:#dce9e2}
+    </style>
+  </defs>
+  <rect width="1400" height="1050" rx="28" fill="url(#bg)"/>
+  <text x="700" y="65" class="head" text-anchor="middle">My Seven-Day Awareness Plan</text>
+  <text x="700" y="105" class="sub" text-anchor="middle">Choose a small, steady routine · adapt it to your day and your needs</text>
+
+  <!-- top note -->
+  <rect x="70" y="135" width="1260" height="92" rx="18" fill="#e4eee6" stroke="#b3c9b8" stroke-width="2"/>
+  <text x="105" y="172" class="col">My chosen routine:</text>
+  <text x="315" y="172" class="small">Use selected, established remembrances from a trusted source and teacher.</text>
+  <text x="105" y="204" class="small">You may choose one or two practices. A missed day is not failure; simplify and begin again.</text>
+
+  <!-- grid heads -->
+  <rect x="70" y="255" width="1260" height="92" class="headcell" stroke="#a9bdb0" stroke-width="2"/>
+  <rect x="70" y="255" width="135" height="92" fill="#d6e5dc" stroke="#a9bdb0" stroke-width="2"/>
+  <text x="137" y="309" class="col" text-anchor="middle">Day</text>
+  <text x="352" y="290" class="col" text-anchor="middle">Morning</text><text x="352" y="318" class="col" text-anchor="middle">remembrance</text>
+  <text x="665" y="290" class="col" text-anchor="middle">Pause before</text><text x="665" y="318" class="col" text-anchor="middle">one action</text>
+  <text x="970" y="290" class="col" text-anchor="middle">Evening</text><text x="970" y="318" class="col" text-anchor="middle">remembrance</text>
+  <text x="1215" y="290" class="col" text-anchor="middle">One-line</text><text x="1215" y="318" class="col" text-anchor="middle">review (private)</text>
+
+  <!-- 7 rows -->
+  <g stroke="#a9bdb0" stroke-width="2">
+    <rect x="70" y="347" width="1260" height="72" class="cell"/>
+    <rect x="70" y="419" width="1260" height="72" class="cell"/>
+    <rect x="70" y="491" width="1260" height="72" class="cell"/>
+    <rect x="70" y="563" width="1260" height="72" class="cell"/>
+    <rect x="70" y="635" width="1260" height="72" class="cell"/>
+    <rect x="70" y="707" width="1260" height="72" class="cell"/>
+    <rect x="70" y="779" width="1260" height="72" class="cell"/>
+    <path d="M205 255 V851 M500 255 V851 M825 255 V851 M1110 255 V851" class="grid" fill="none"/>
+  </g>
+  <g>
+    <g fill="#477d68">
+      <circle cx="137" cy="383" r="22"/><circle cx="137" cy="455" r="22"/><circle cx="137" cy="527" r="22"/><circle cx="137" cy="599" r="22"/><circle cx="137" cy="671" r="22"/><circle cx="137" cy="743" r="22"/><circle cx="137" cy="815" r="22"/>
+    </g>
+    <g class="day" text-anchor="middle">
+      <text x="137" y="390">1</text><text x="137" y="462">2</text><text x="137" y="534">3</text><text x="137" y="606">4</text><text x="137" y="678">5</text><text x="137" y="750">6</text><text x="137" y="822">7</text>
+    </g>
+  </g>
+  <g stroke="#b4c3b8" stroke-width="2" fill="none">
+    <path d="M230 395 H475 M525 395 H800 M850 395 H1085 M1130 395 H1308"/>
+    <path d="M230 467 H475 M525 467 H800 M850 467 H1085 M1130 467 H1308"/>
+    <path d="M230 539 H475 M525 539 H800 M850 539 H1085 M1130 539 H1308"/>
+    <path d="M230 611 H475 M525 611 H800 M850 611 H1085 M1130 611 H1308"/>
+    <path d="M230 683 H475 M525 683 H800 M850 683 H1085 M1130 683 H1308"/>
+    <path d="M230 755 H475 M525 755 H800 M850 755 H1085 M1130 755 H1308"/>
+    <path d="M230 827 H475 M525 827 H800 M850 827 H1085 M1130 827 H1308"/>
+  </g>
+
+  <rect x="70" y="882" width="1260" height="112" rx="18" fill="#f0e7d8" stroke="#d5c0a3" stroke-width="2"/>
+  <text x="105" y="920" class="col">One habit I may continue:</text>
+  <path d="M365 923 H800" stroke="#917e65" stroke-width="2"/>
+  <text x="835" y="920" class="col">Teacher or parent to share the schedule with:</text>
+  <path d="M835 955 H1285" stroke="#917e65" stroke-width="2"/>
+  <text x="105" y="964" class="foot">Keep private du'a and one-line reflections private. Do not disclose sensitive information. Remembrances must be verified; no new formula or count is prescribed.</text>
+  <text x="700" y="1030" class="foot" text-anchor="middle">Original printable planning aid · accessible labels · not a test of faith or sincerity</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Thirty-day personal Qur'an recitation and reflection tracker</title>
+  <desc id="desc">A blank thirty-day habit tracker with thirty numbered daily boxes arranged in five rows of six. Each box has space to mark recitation or listening, revision, reflection and action. A note says the portion and schedule should be realistic and that missed days are not a failure or a reason for punishment.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f8fa}.cell{fill:#fff;stroke:#52677e;stroke-width:2}.head{font:700 28px Arial,sans-serif;fill:#1b3048}.body{font:17px Arial,sans-serif;fill:#35495e}.small{font:15px Arial,sans-serif;fill:#53677c}.num{font:700 20px Arial,sans-serif;fill:#29435f}.note{fill:#edf3f8;stroke:#496987;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="900" rx="24"/>
+  <text class="head" x="55" y="58">My 30-day Qur'an routine</text>
+  <text class="small" x="55" y="90">Choose a manageable portion and time. Mark each habit when you complete it.</text>
+
+  <text class="body" x="75" y="135">R = Recite or listen</text>
+  <text class="body" x="315" y="135">V = Revise</text>
+  <text class="body" x="500" y="135">F = Reflect / question</text>
+  <text class="body" x="770" y="135">A = Act on a lesson</text>
+
+  <g>
+    <rect class="cell" x="55" y="165" width="170" height="170" rx="14"/><text class="num" x="75" y="198">Day 01</text><text class="small" x="75" y="238">R [ ]  V [ ]</text><text class="small" x="75" y="276">F [ ]  A [ ]</text>
+    <rect class="cell" x="245" y="165" width="170" height="170" rx="14"/><text class="num" x="265" y="198">Day 02</text><text class="small" x="265" y="238">R [ ]  V [ ]</text><text class="small" x="265" y="276">F [ ]  A [ ]</text>
+    <rect class="cell" x="435" y="165" width="170" height="170" rx="14"/><text class="num" x="455" y="198">Day 03</text><text class="small" x="455" y="238">R [ ]  V [ ]</text><text class="small" x="455" y="276">F [ ]  A [ ]</text>
+    <rect class="cell" x="625" y="165" width="170" height="170" rx="14"/><text class="num" x="645" y="198">Day 04</text><text class="small" x="645" y="238">R [ ]  V [ ]</text><text class="small" x="645" y="276">F [ ]  A [ ]</text>
+    <rect class="cell" x="815" y="165" width="170" height="170" rx="14"/><text class="num" x="835" y="198">Day 05</text><text class="small" x="835" y="238">R [ ]  V [ ]</text><text class="small" x="835" y="276">F [ ]  A [ ]</text>
+    <rect class="cell" x="1005" y="165" width="140" height="170" rx="14"/><text class="num" x="1020" y="198">Day 06</text><text class="small" x="1020" y="238">R [ ] V [ ]</text><text class="small" x="1020" y="276">F [ ] A [ ]</text>
+
+    <rect class="cell" x="55" y="355" width="170" height="170" rx="14"/><text class="num" x="75" y="388">Day 07</text><text class="small" x="75" y="428">R [ ]  V [ ]</text><text class="small" x="75" y="466">F [ ]  A [ ]</text>
+    <rect class="cell" x="245" y="355" width="170" height="170" rx="14"/><text class="num" x="265" y="388">Day 08</text><text class="small" x="265" y="428">R [ ]  V [ ]</text><text class="small" x="265" y="466">F [ ]  A [ ]</text>
+    <rect class="cell" x="435" y="355" width="170" height="170" rx="14"/><text class="num" x="455" y="388">Day 09</text><text class="small" x="455" y="428">R [ ]  V [ ]</text><text class="small" x="455" y="466">F [ ]  A [ ]</text>
+    <rect class="cell" x="625" y="355" width="170" height="170" rx="14"/><text class="num" x="645" y="388">Day 10</text><text class="small" x="645" y="428">R [ ]  V [ ]</text><text class="small" x="645" y="466">F [ ]  A [ ]</text>
+    <rect class="cell" x="815" y="355" width="170" height="170" rx="14"/><text class="num" x="835" y="388">Day 11</text><text class="small" x="835" y="428">R [ ]  V [ ]</text><text class="small" x="835" y="466">F [ ]  A [ ]</text>
+    <rect class="cell" x="1005" y="355" width="140" height="170" rx="14"/><text class="num" x="1020" y="388">Day 12</text><text class="small" x="1020" y="428">R [ ] V [ ]</text><text class="small" x="1020" y="466">F [ ] A [ ]</text>
+
+    <rect class="cell" x="55" y="545" width="170" height="170" rx="14"/><text class="num" x="75" y="578">Day 13</text><text class="small" x="75" y="618">R [ ]  V [ ]</text><text class="small" x="75" y="656">F [ ]  A [ ]</text>
+    <rect class="cell" x="245" y="545" width="170" height="170" rx="14"/><text class="num" x="265" y="578">Day 14</text><text class="small" x="265" y="618">R [ ]  V [ ]</text><text class="small" x="265" y="656">F [ ]  A [ ]</text>
+    <rect class="cell" x="435" y="545" width="170" height="170" rx="14"/><text class="num" x="455" y="578">Day 15</text><text class="small" x="455" y="618">R [ ]  V [ ]</text><text class="small" x="455" y="656">F [ ]  A [ ]</text>
+    <rect class="cell" x="625" y="545" width="170" height="170" rx="14"/><text class="num" x="645" y="578">Day 16</text><text class="small" x="645" y="618">R [ ]  V [ ]</text><text class="small" x="645" y="656">F [ ]  A [ ]</text>
+    <rect class="cell" x="815" y="545" width="170" height="170" rx="14"/><text class="num" x="835" y="578">Day 17</text><text class="small" x="835" y="618">R [ ]  V [ ]</text><text class="small" x="835" y="656">F [ ]  A [ ]</text>
+    <rect class="cell" x="1005" y="545" width="140" height="170" rx="14"/><text class="num" x="1020" y="578">Day 18</text><text class="small" x="1020" y="618">R [ ] V [ ]</text><text class="small" x="1020" y="656">F [ ] A [ ]</text>
+  </g>
+
+  <text class="small" x="55" y="750">Days 19–30: use the same four marks in your notebook, calendar or printed copy.</text>
+  <rect class="note" x="55" y="780" width="1090" height="85" rx="14"/>
+  <text class="body" x="80" y="815">Keep the plan kind and realistic. A missed day is not a failure — adjust and continue.</text>
+  <text class="small" x="80" y="844">Choose a small portion; include review; ask a teacher when pronunciation or meaning is unclear.</text>
+</svg>

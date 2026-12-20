@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1200" viewBox="0 0 1400 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Seven-verse meaning card for Surah al-Fatihah</title>
+  <desc id="desc">Seven rows identify each verse reference in Surah al-Fatihah and give a short educational paraphrase: beginning in Allah's name and remembering mercy; praise and Lordship; mercy and hope; accountability; worship and seeking help; asking for the straight path; and following the favoured path while seeking protection from deviation. The card is not a translation.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f3e8"/><stop offset="1" stop-color="#edf2f4"/></linearGradient>
+    <style>
+      .head{font-family:Arial,sans-serif;font-size:39px;font-weight:700;fill:#173d36}
+      .sub{font-family:Arial,sans-serif;font-size:21px;fill:#596a66}
+      .ref{font-family:Arial,sans-serif;font-size:27px;font-weight:700;fill:#fff}
+      .txt{font-family:Arial,sans-serif;font-size:24px;fill:#243a35}
+      .foot{font-family:Arial,sans-serif;font-size:20px;font-weight:700;fill:#8b5f2e}
+    </style>
+  </defs>
+  <rect width="1400" height="1200" rx="34" fill="url(#bg2)"/>
+  <text x="700" y="78" text-anchor="middle" class="head">Surah al-Fatihah — seven verses, seven themes</text>
+  <text x="700" y="119" text-anchor="middle" class="sub">A study card for revision · educational paraphrase, not a translation</text>
+  <g transform="translate(85 165)">
+    <rect x="0" y="0" width="1230" height="110" rx="20" fill="#fff" stroke="#b7c8bf" stroke-width="2"/>
+    <rect x="1040" y="0" width="190" height="110" rx="20" fill="#536f68"/>
+    <text x="1135" y="66" text-anchor="middle" class="ref">1:1</text>
+    <text x="1010" y="66" text-anchor="end" class="txt">Begin in Allah's name; remember His mercy</text>
+    <rect x="0" y="130" width="1230" height="110" rx="20" fill="#fff" stroke="#b7c8bf" stroke-width="2"/>
+    <rect x="1040" y="130" width="190" height="110" rx="20" fill="#536f68"/>
+    <text x="1135" y="196" text-anchor="middle" class="ref">1:2</text>
+    <text x="1010" y="196" text-anchor="end" class="txt">Praise Allah and recognise His Lordship over all worlds</text>
+    <rect x="0" y="260" width="1230" height="110" rx="20" fill="#fff" stroke="#b7c8bf" stroke-width="2"/>
+    <rect x="1040" y="260" width="190" height="110" rx="20" fill="#536f68"/>
+    <text x="1135" y="326" text-anchor="middle" class="ref">1:3</text>
+    <text x="1010" y="326" text-anchor="end" class="txt">Remember mercy; balance hope with responsibility</text>
+    <rect x="0" y="390" width="1230" height="110" rx="20" fill="#fff" stroke="#b7c8bf" stroke-width="2"/>
+    <rect x="1040" y="390" width="190" height="110" rx="20" fill="#536f68"/>
+    <text x="1135" y="456" text-anchor="middle" class="ref">1:4</text>
+    <text x="1010" y="456" text-anchor="end" class="txt">Remember the Day of Recompense and accountability</text>
+    <rect x="0" y="520" width="1230" height="110" rx="20" fill="#fff" stroke="#c7b89a" stroke-width="2"/>
+    <rect x="1040" y="520" width="190" height="110" rx="20" fill="#9c7b4e"/>
+    <text x="1135" y="586" text-anchor="middle" class="ref">1:5</text>
+    <text x="1010" y="586" text-anchor="end" class="txt">Commit to worship and seek help from Allah</text>
+    <rect x="0" y="650" width="1230" height="110" rx="20" fill="#fff" stroke="#9db6cb" stroke-width="2"/>
+    <rect x="1040" y="650" width="190" height="110" rx="20" fill="#52748d"/>
+    <text x="1135" y="716" text-anchor="middle" class="ref">1:6</text>
+    <text x="1010" y="716" text-anchor="end" class="txt">Ask to recognise the truth and remain firm upon it</text>
+    <rect x="0" y="780" width="1230" height="110" rx="20" fill="#fff" stroke="#9db6cb" stroke-width="2"/>
+    <rect x="1040" y="780" width="190" height="110" rx="20" fill="#52748d"/>
+    <text x="1135" y="846" text-anchor="middle" class="ref">1:7</text>
+    <text x="1010" y="846" text-anchor="end" class="txt">Seek the favoured path and protection from deviation</text>
+  </g>
+  <rect x="160" y="1110" width="1080" height="55" rx="18" fill="#f4e4c9"/>
+  <text x="700" y="1146" text-anchor="middle" class="foot">Important: every row is an educational paraphrase, not a translation or Qur'anic quotation.</text>
+</svg>

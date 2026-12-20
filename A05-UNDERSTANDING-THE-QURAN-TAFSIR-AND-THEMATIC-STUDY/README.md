@@ -16,11 +16,11 @@ A05 develops the ability to study selected Qur'anic passages through recognised 
 
 ## English-edition production
 
-**Chapters 01–07 initial packages committed**
+**Chapters 01–08 initial packages committed**
 
-**Status: In progress — 7 of 13 initial English editorial packages (53.8%).**
+**Status: In progress — 8 of 13 initial English editorial packages (61.5%).**
 
-Chapters 01–07 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All seven are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
+Chapters 01–08 have English learner manuscripts, separate teacher answer keys, preliminary source registers and two original non-depictive SVG visuals each. All eight are editorial adaptations based on the existing Urdu-first master manuscripts, answer keys, outlines and source registers; they are not claims of completed, approved translations. Printed-source collation and all human review gates remain open.
 
 ## Course structure
 
@@ -29,9 +29,9 @@ The master project currently organises the thirteen chapters into three proposed
 | Volume | Working theme | Chapters | English-edition status |
 |---|---|---:|---|
 | I | Foundational Surahs and Qur'anic worldview | 01–04 | Chapters 01–04 initial English packages created |
-| II | Prophets, communities, ethics and society | 05–08 | Chapters 05–07 initial English packages created; Chapter 08 not started |
+| II | Prophets, communities, ethics and society | 05–08 | Chapters 05–08 initial English packages created |
 | III | Thematic Tafsir and contemporary application | 09–13 | Not started |
-| **Total** | | **13** | **7 / 13 initial English packages (53.8%)** |
+| **Total** | | **13** | **8 / 13 initial English packages (61.5%)** |
 
 **Curriculum note:** The volume allocation is an editorial proposal in the master architecture and remains subject to curriculum-owner ratification. The official chapter titles and numbering remain controlled by the Master Curriculum Catalogue.
 
@@ -46,7 +46,7 @@ The master project currently organises the thirteen chapters into three proposed
 | 05 | Surah al-Hujurat: Society, Manners and Brotherhood | [Manuscript](books/VOLUME-02/chapters/CHAPTER-05-SURAH-AL-HUJURAT-SOCIETY-MANNERS-AND-BROTHERHOOD.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md) · [Social ethics code](books/VOLUME-02/chapters/visuals/CHAPTER-05-SOCIAL-ETHICS-CODE.svg) · [News verification workflow](books/VOLUME-02/chapters/visuals/CHAPTER-05-VERIFY-NEWS-FLOWCHART.svg) — initial English editorial package; review pending |
 | 06 | Surah Luqman: Wisdom and Family Education | [Manuscript](books/VOLUME-02/chapters/CHAPTER-06-SURAH-LUQMAN-WISDOM-AND-FAMILY-EDUCATION.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-06-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md) · [Luqman's counsel ladder](books/VOLUME-02/chapters/visuals/CHAPTER-06-LUQMAN-COUNSEL-LADDER.svg) · [Parent-child conversation guide](books/VOLUME-02/chapters/visuals/CHAPTER-06-PARENT-CHILD-CONVERSATION-GUIDE.svg) — initial English editorial package; review pending |
 | 07 | Surah al-Isra: Moral and Social Responsibilities | [Manuscript](books/VOLUME-02/chapters/CHAPTER-07-SURAH-AL-ISRA-MORAL-AND-SOCIAL-RESPONSIBILITIES.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md) · [Ten ethical teaching groups](books/VOLUME-02/chapters/visuals/CHAPTER-07-AL-ISRA-ETHICAL-CHARGES.svg) · [Isra context schematic](books/VOLUME-02/chapters/visuals/CHAPTER-07-ISRA-CONTEXT-SCHEMATIC.svg) — initial English editorial package; review pending |
-| 08 | Surah al-Rahman: Mercy, Gratitude and Creation | Not started |
+| 08 | Surah al-Rahman: Mercy, Gratitude and Creation | [Manuscript](books/VOLUME-02/chapters/CHAPTER-08-SURAH-AR-RAHMAN-MERCY-GRATITUDE-AND-CREATION.md) · [Answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Source register](books/VOLUME-02/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Blessings catalogue](books/VOLUME-02/chapters/visuals/CHAPTER-08-BLESSINGS-CATALOGUE.svg) · [Surah structure diagram](books/VOLUME-02/chapters/visuals/CHAPTER-08-SURAH-STRUCTURE.svg) — initial English editorial package; review pending |
 | 09–13 | Volume III — Thematic Tafsir and contemporary application | Not started |
 
 ## Chapter and volume indexes
@@ -79,6 +79,14 @@ The ten ethical groups are explicitly identified as an editorial teaching arrang
 
 The preliminary source register has eleven Qur'anic locator entries and four Tafsir reading leads: Ibn Kathir, Khazain al-'Irfan, al-Qurtubi (opening verse only) and Sayyid Qutb (thematic comparison). **No individual Hadith is used or quoted**; the master deliberately leaves the detailed Isra' and Mi'raj reports unretold until a report-level collation is made. The two original non-depictive SVGs show the ten ethical teaching groups and a context schematic identifying the two locations named in 17:1 without asserting a measured route or portraying the Prophet ﷺ or the unseen. No source is marked VERIFIED; printed collation and specialist Tafsir, Hanafi Fiqh and educational review remain pending.
 
+## Chapter 08 package and review note
+
+Chapter 08 is an initial English editorial adaptation of the Urdu-first master manuscript, outline, teacher answer key and source register. It follows the official three topics: the refrain of mercy; blessings catalogued; and the two ends presented. It studies Surah al-Rahman 55:1–78, preserving the connection between Qur'anic teaching, human creation and *al-Bayan*; the recurring dual address; the catalogue of creation and provision; *al-Mizan* as justice and measurement; the mortality of creation and divine permanence; accountability of jinn and humans; the two pairs of Gardens; and the closing praise.
+
+The manuscript retains the common exegetical identification of *al-Thaqalan* as jinn and humankind in light of 55:31, while preserving the fact that further explanations of the term are reported. It does not assign one definitive geography to the two waters, attribute human need or busyness to Allah, or add speculative details about the unseen. The first Gardens are kept distinct from the further pair (55:46–61 and 55:62–77); relative-rank explanations are attributed to Tafsir. Kanz-ul-Iman's interpretive approach to 55:2 is mentioned but not quoted. The list of thirty blessings is explicitly a reflection exercise, not a fixed devotional formula or established Sunnah.
+
+The preliminary register records eleven Qur'anic locator entries and four Tafsir reading leads: Ibn Kathir, Khazain al-'Irfan, Sirat al-Jinan and an al-Qurtubi reference reported through the Sirat al-Jinan portal (not direct printed consultation). **No individual Hadith is quoted or used as proof** in this chapter. The two original non-depictive SVGs show five broad areas of blessings and the Surah's seven-part structure; neither depicts Allah, the Prophets, angels, Paradise or unseen events. No source is marked VERIFIED; printed-source collation and specialist Tafsir, Aqidah and educational review remain pending.
+
 ## Chapter 05 package and review note
 
 Chapter 05 is an initial English editorial adaptation of the Urdu-first master manuscript, teacher key, outline and source register. It follows the three official topics: etiquette with the Prophet ﷺ and revelation; brotherhood ethics; and true nobility. It covers verses 49:1–13, including the special status of Prophetic etiquette, verification of reports, reconciliation with justice, harmful speech, privacy, human diversity and *taqwa*. The manuscript distinguishes the Prophet's ﷺ unique rank from ordinary respect for teachers, and does not equate unfamiliar sources with automatically unreliable people. It rejects private vigilantism under verse 49:9 and keeps specific Fiqh exceptions to disclosure under verse 49:12 within specialist review.
@@ -105,7 +113,7 @@ The preliminary register records three Qur'anic locators (1:1–7, 15:87 and 4:6
 
 ## Review and publication gates
 
-The following remain open for Chapters 01–07 and across the English edition:
+The following remain open for Chapters 01–08 and across the English edition:
 
 - selected printed Mushaf and translation edition;
 - exact printed editions and page references for Tafsir works;

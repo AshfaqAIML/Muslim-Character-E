@@ -1,23 +1,23 @@
 # Course Status Ledger — English Edition
 
-**Snapshot basis:** master repository commit `a44a780480477e3757850af248b8b0ec460b117f`, 20 December 2026.
+**Snapshot basis:** master repository commit `6175a1e253a216a218a1f588ce00386cc5558da4`, 20 December 2026.
 **Urdu master package counts** were taken by direct file inspection of the master
 workspaces (chapter manuscript plus separate teacher answer key present); the master's
 central dashboard can lag workspace records — where they differ, workspace evidence
 governs. Live master status:
 [progress-status/README.md](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/README.md).
 
-**English manuscript status: In progress for A01 and A02; not started for the other 39
+**English manuscript status: In progress for A01, A02 and A03; not started for the other 38
 courses.** A01 Volume I has initial English editorial packages for Chapters 01–10
-(10 of 10), all pending scholarly review. A02 Volume I now has initial English
-editorial packages for Chapters 01–12 (12 of 12); the initial English package set is complete, with all human review gates pending.
-A02 online reference locators are identified as LOCATOR-CHECKED in master Batches 01–03,
-but printed-source collation, translation checks and qualified review remain pending. Chapter 12's
-six Qur'anic and two Hadith locators are recorded across Batches 01 and 03; five selected modern
-academic bibliography entries are METADATA-CHECKED in Batch 03. Full-text review and all human
-review gates remain open.
-The Urdu numbers below describe source material available for English work — not
-English progress.
+(10 of 10), all pending scholarly review. A02 Volume I has initial English editorial
+packages for Chapters 01–12 (12 of 12); its initial package set is complete, with all
+human review gates pending. A03 Volume I has an initial English editorial package for
+Chapter 01 (1 of 12); Chapters 02–12 are not started in English. Its three Qur'anic and
+two Hadith references are recorded in a preliminary source register. Online locator
+checks are not printed-source collation or scholarly approval. The A03 Urdu master
+workspace has 10 of 12 first drafts, separate answer keys and SVGs; that is source
+material for English work, not English progress. The Urdu numbers below describe source
+material available for English work — not English progress.
 
 ## School A — Foundations of Islam and Muslim Identity
 
@@ -25,7 +25,7 @@ English progress.
 |---|---|---|---|---|
 | A01 | Knowing Allah | Committed | None — planned | **In progress — Ch 01–10 initial editorial packages (10 / 10)** |
 | A02 | Foundations of Iman | Committed | 12 / 12 — draft completed | **Initial English package set complete — Ch 01–12 (12 / 12); all review gates pending** |
-| A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | Not started |
+| A03 | Understanding Islam | Committed | 10 / 12 — paused by owner | **In progress — Chapter 01 initial English editorial package (1 / 12)** |
 | A04 | The Quran: Revelation, Recitation and Sciences | Committed | None — planned | Not started |
 | A05 | Understanding the Quran: Tafsir and Thematic Study | Committed | 13 / 13 | Not started |
 | A06 | Understanding Hadith and the Sunnah | Committed | 14 / 14 | Not started |

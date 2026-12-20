@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" role="img" aria-labelledby="title desc">
+  <title id="title">Islam, Iman and Ihsan: three connected dimensions</title>
+  <desc id="desc">A non-depictive educational map based on the Hadith of Jibril reference. Three linked text panels explain Islam as foundational practices, Iman as foundational beliefs, and Ihsan as excellence and sincerity in worship. A shared base states that the three belong to one religion and support one another.</desc>
+  <rect x="24" y="24" width="1052" height="632" rx="28" fill="#f7f8fa" stroke="#263445" stroke-width="3"/>
+  <text x="550" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#172436">Islam, Iman and Ihsan</text>
+  <text x="550" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#48576a">Three connected dimensions introduced by the Hadith of Jibril</text>
+  <rect x="66" y="170" width="286" height="286" rx="20" fill="#eaf0f8" stroke="#45658c" stroke-width="2"/>
+  <text x="209" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#29466c">ISLAM</text>
+  <text x="209" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#263445">Foundational practices</text>
+  <text x="209" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#48576a">Declaration of faith</text>
+  <text x="209" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#48576a">Prayer · Zakah</text>
+  <text x="209" y="379" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#48576a">Ramadan fasting · Hajj</text>
+  <text x="209" y="423" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Practice and responsibility</text>
+  <rect x="407" y="170" width="286" height="286" rx="20" fill="#f5eee2" stroke="#8b6c35" stroke-width="2"/>
+  <text x="550" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#5b4520">IMAN</text>
+  <text x="550" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#263445">Foundational beliefs</text>
+  <text x="550" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#48576a">Allah · Angels · Books</text>
+  <text x="550" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#48576a">Messengers · Last Day</text>
+  <text x="550" y="379" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#48576a">Divine Decree</text>
+  <text x="550" y="423" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Belief and affirmation</text>
+  <rect x="748" y="170" width="286" height="286" rx="20" fill="#e9f2ec" stroke="#477657" stroke-width="2"/>
+  <text x="891" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#28563a">IHSAN</text>
+  <text x="891" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#263445">Excellence in worship</text>
+  <text x="891" y="321" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#48576a">Sincerity · Attention</text>
+  <text x="891" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#48576a">Humility · Good conduct</text>
+  <text x="891" y="379" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#48576a">Awareness of Allah</text>
+  <text x="891" y="423" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#48576a">Excellence and sincerity</text>
+  <path d="M352 312 H402 M693 312 H743" stroke="#34495e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M391 301 L404 312 L391 323 M732 301 L745 312 L732 323" fill="none" stroke="#34495e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="142" y="500" width="816" height="96" rx="20" fill="#18364e"/>
+  <text x="550" y="541" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">One religion · connected dimensions</text>
+  <text x="550" y="574" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#e7eef4">Belief, practice and sincerity support one another.</text>
+  <text x="550" y="625" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#48576a">Introductory learning map · not a complete technical definition</text>
+</svg>

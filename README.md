@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_1_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01 and A02: A01 has ten of ten initial packages; A02 has twelve of twelve. All remain initial editorial drafts pending the required reviews. The other 39 course manuscripts remain not started.
+English manuscript production is in progress for A01, A02 and A03: A01 has ten of ten initial packages; A02 has twelve of twelve; A03 has one of twelve. All remain initial editorial drafts pending the required reviews. The other 38 course manuscripts remain not started.
 
 ---
 
@@ -61,7 +61,7 @@ English manuscript production is in progress for A01 and A02: A01 has ten of ten
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%), initial editorial drafts pending scholarly review** |
+| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%); A03 Chapter 01 (1 / 12; 8.3%), initial editorial drafts pending review** |
 | Reviews | No scholarly, educational, editorial or safeguarding review recorded |
 | Web platform | None in this repository — the master platform's multilingual phase is not started |
 | Urdu master production (snapshot) | 18 workspaces · 215 of 232 initial chapter packages · 20 December 2026 |
@@ -231,6 +231,14 @@ A02 — The Foundations of Iman now has initial English chapter packages for Cha
 
 [Open the A02 English course index](./A02-FOUNDATIONS-OF-IMAN/README.md) · [Open the A02 Volume I chapter index](./A02-FOUNDATIONS-OF-IMAN/books/VOLUME-01/chapters/README.md)
 
+### English production — A03 in progress (1 of 12 initial packages; 8.3%)
+
+A03 — Understanding Islam now has an initial English editorial package for Chapter 01, **What Does It Mean to Be a Muslim?** The package includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. It is based on the Urdu-first master Chapter 1, its chapter outline and the scope/source plan; it is not a word-for-word translation. The manuscript introduces Islam, Iman and Ihsan through the Hadith of Jibril, identifies the five pillars and six articles of Iman at an introductory level, connects religious practice with character, and makes only a preliminary distinction between Shariah and Fiqh. It preserves the A01/A02/A08 course boundaries and does not issue personal fatwas.
+
+The source register lists three Qur'anic and two Hadith references. The master scope/source plan identifies online locators for Al 'Imran 3:19, Al-Baqarah 2:208, Sahih Muslim 8a and Sahih al-Bukhari 8; Al-Baqarah 2:177 is listed in the Chapter 1 master manuscript and has an online check recorded in the Chapter 3 source-plan section, but its use in Chapter 1 still requires Tafsir review. Locator checks do not establish printed-source collation, translation approval or scholar sign-off. The working Sunni/Hanafi orientation and South Asian Ahl-e-Sunnat/Barelvi framing remain pending formal advisory ratification. Printed-source, scholarly, educational, English-language, accessibility and safeguarding reviews remain open.
+
+[Open the A03 English course index](./A03-UNDERSTANDING-ISLAM/README.md) · [Open the A03 Volume I chapter index](./A03-UNDERSTANDING-ISLAM/books/VOLUME-01/chapters/README.md)
+
 ---
 
 ## Documentation index
@@ -265,7 +273,8 @@ or artwork.
 
 ---
 
- > **Project status.** The 41-course outline baseline is complete. A01 (10 / 10) and A02
-> (12 / 12) have initial English editorial packages, all pending the required reviews.
+  > **Project status.** The 41-course outline baseline is complete. A01 (10 / 10), A02
+> (12 / 12) and A03 (1 / 12) have initial English editorial packages, all pending the
+> required reviews.
 > No review has been recorded, and nothing in this repository is published or
 > scholar-approved. The Urdu-first master repository remains the controlling project.

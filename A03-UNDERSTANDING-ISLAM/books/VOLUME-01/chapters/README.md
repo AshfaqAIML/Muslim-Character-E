@@ -1,0 +1,49 @@
+# A03 — Volume I Chapter Index
+
+**Course:** A03 — Understanding Islam: Shariah, Fiqh, Iman and Ihsan  
+**Book:** *Living Islam: The Foundations, Structure and Practice of the Muslim Faith*  
+**School:** School A — Foundations of Islam and Muslim Identity  
+**Volume:** I — single planned core volume  
+**Target learners:** 11–19 years · Foundation II–Intermediate  
+**Status:** In progress — Chapter 01 of 12 has an initial English editorial package. All human review gates remain open.
+
+**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapter 01 is an English educational adaptation of the current Urdu-first manuscript, chapter outline and scope/source plan. Religious texts are cited by locator; no Arabic source text or unapproved translation is reproduced.
+
+## Chapter index
+
+| Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | English-edition status |
+|---:|---|---|---|---|---|---|
+| 01 | What Does It Mean to Be a Muslim? | [Manuscript](CHAPTER-01-WHAT-DOES-IT-MEAN-TO-BE-A-MUSLIM.md) | [Answer key](answer-keys/CHAPTER-01-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) | [Islam, Iman and Ihsan](visuals/CHAPTER-01-ISLAM-IMAN-IHSAN-MAP.svg) · [A03 course roadmap](visuals/CHAPTER-01-A03-COURSE-ROADMAP.svg) | Initial English editorial package; all review gates open |
+| 02 | The Meaning of Islam | — | — | — | — | Not started |
+| 03 | The Meaning of Iman | — | — | — | — | Not started |
+| 04 | The Meaning of Ihsan | — | — | — | — | Not started |
+| 05 | The Five Pillars of Islam | — | — | — | — | Not started |
+| 06 | Shariah: Divine Guidance for Human Life | — | — | — | — | Not started |
+| 07 | Fiqh: Understanding and Applying Islamic Rulings | — | — | — | — | Not started |
+| 08 | Why Do Sunni Muslims Follow Madhhabs? | — | — | — | — | Not started |
+| 09 | Introduction to the Hanafi School | — | — | — | — | Not started |
+| 10 | Ijma, Qiyas and Islamic Legal Reasoning | — | — | — | — | Not started |
+| 11 | Worship, Ethics and Social Responsibility | — | — | — | — | Not started |
+| 12 | Islam as a Complete Way of Life | — | — | — | — | Not started |
+
+## Chapter 01 package and review note
+
+The five Chapter 01 files are initial English editorial resources. They preserve the six outcomes in the Urdu-first manuscript and the outline's purpose of opening the course by asking what it means to be a Muslim through belief, belonging and practice. The sequence covers the meaning of Muslim and Islam; Qur'anic guidance; the Hadith of Jibril as a learning map; Islam and its five pillars; Iman and the six articles; Ihsan and excellence in worship; the connection between religious practice and character; an introductory distinction between Shariah and Fiqh; the twelve-chapter A03 roadmap; reflection; age-adjusted activities for learners aged 11–13 and 14–19; comprehension questions; key concepts; and chapter-end References and Further Reading.
+
+The master scope/source plan identifies the online locators for Al 'Imran 3:19, Al-Baqarah 2:208, Sahih Muslim 8a and Sahih al-Bukhari 8. Al-Baqarah 2:177 is listed in the master Chapter 1 manuscript; an online locator check appears in the Chapter 3 source-plan section and its contextual use in Chapter 1 still needs qualified Tafsir review. Online locator checks are not printed-source collation, translation approval or scholarly sign-off. The chapter preserves the long-report caution for Sahih Muslim 8a and the Bukhari in-book numbering note for Sahih al-Bukhari 8. Both SVGs are original, non-depictive and include title/description accessibility metadata.
+
+## Production state
+
+| Deliverable | Current status |
+|---|---|
+| Chapter 01 manuscript | Initial English editorial draft — pending scholarly and editorial review |
+| Chapter 01 teacher answer key | Initial teacher resource — pending educational review |
+| Chapter 01 source register | Preliminary; online locators recorded, printed-source collation pending |
+| Chapter 01 visuals | Two original non-depictive SVGs with accessibility descriptions |
+| Chapters 02–12 | Not started in the English edition |
+| Printed-source collation | Pending selection of Mushaf, Kanz-ul-Iman and Hadith editions |
+| Qualified scholarly review | Not recorded |
+| Educational, English-language and safeguarding review | Not recorded |
+| Publication approval | Not recorded |
+
+**Honesty note:** A chapter package is an initial editorial draft, not an approved text. A listed online locator does not prove printed wording, translation accuracy, Tafsir approval or scholarly endorsement.

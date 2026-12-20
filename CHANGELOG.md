@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (twenty-second delivery) — A03 Volume I: English Chapter 01
+
+- Added the first English editorial package for **A03 — Understanding Islam, Chapter 01: What Does It Mean to Be a Muslim?**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Islam / Iman / Ihsan map; A03 twelve-chapter roadmap).
+- Composed an English educational adaptation from the Urdu-first master Chapter 1, its chapter outline and the A03 scope/source plan. Preserved the learning outcomes and sequence: the meaning of Muslim and Islam; Qur'anic guidance; the Hadith of Jibril as a learning map; Islam and the five pillars; Iman and the six articles; Ihsan and excellence in worship; the connection between religious practice and character; an introductory distinction between Shariah and Fiqh; the twelve-chapter roadmap; reflection; age-adjusted activities for ages 11–13 and 14–19; comprehension questions; and References and Further Reading.
+- **Source and scope safeguards:** Three Qur'anic and two Hadith references appear in the preliminary source register. The master scope/source plan identifies online locators for Al 'Imran 3:19, Al-Baqarah 2:208, Sahih Muslim 8a and Sahih al-Bukhari 8. Al-Baqarah 2:177 is listed in the master Chapter 1 draft and has an online locator check recorded in the Chapter 3 source-plan section; its contextual use in Chapter 1 still needs qualified Tafsir review. Online locator checks do not establish printed Mushaf, Kanz-ul-Iman or Hadith-edition collation, translation approval or scholarly sign-off. The chapter avoids reproducing Arabic scripture, Hadith wording or unapproved translations. Shariah and Fiqh are explicitly introductory explanations, not fatwas. A01, A02 and A08 scope boundaries are preserved.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 1 of 12 initial English editorial packages (8.3%). The Urdu-first A03 master has ten of twelve first drafts, but this is source material rather than English-edition progress. All scholarly, printed-source, educational, language, accessibility and safeguarding gates remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 (twenty-first delivery) — A02 Volume I: English Chapter 12
 
 - Added the twelfth English editorial package for **A02 — The Foundations of Iman, Chapter 12: Introduction to Sunni Aqeedah and the Hanafi-Maturidi Tradition**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (Aqeedah / Fiqh / Kalam map; responsible Aqeedah learning path).

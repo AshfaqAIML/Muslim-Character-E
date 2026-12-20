@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (sixth delivery) — A01 Volume I: English Chapter 07
+
+- Added the initial English editorial package for **A01 — Knowing Allah, Chapter 07: Why Were Human Beings Created?**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (creation-to-purpose flow diagram; amanah and responsibility illustration).
+- Preserved the master's official title, purpose, three topic areas, learning objectives, key questions and personal purpose-statement activity. The chapter explains worship beyond formal rituals without dismissing prescribed worship, and connects permissible everyday actions with sincere intention and respect for others' rights.
+- **Aqeedah and source safeguards:** Qur'anic passages are cited by locator only; no Arabic scripture or word-for-word translation is reproduced. The discussions of *amanah* (33:72) and *khalifah* (2:30) remain introductory and explicitly require qualified tafsir/Aqeedah review. Human dignity, age-appropriate responsibility and the distinction between child tasks and adult duties are protected. No chapter-specific Hadith is used. All source leads remain UNVERIFIED.
+- Updated the A01 volume index, English progress dashboard, course status ledger, root README and changelog. A01 now has 7 of 10 initial English editorial packages. Chapters 01–07 remain pending scholarly review; Chapters 08–10 remain planned. No review, approval or publication is claimed.
+
 ## 20 December 2026 (fifth delivery) — A01 Volume I: English Chapter 06
 
 - Added the initial English editorial package for **A01 — Knowing Allah, Chapter 06: Signs of Allah in the Universe and Within Ourselves**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (signs in sky/water/living world; a respectful body-map learning activity).

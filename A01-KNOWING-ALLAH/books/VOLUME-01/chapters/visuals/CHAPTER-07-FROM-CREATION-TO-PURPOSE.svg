@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">From Creation to Purpose</title>
+  <desc id="desc">An original educational flow diagram with five linked stages: human life is created by Allah; the purpose is worship; worship shapes permissible everyday actions; people care for entrusted responsibilities; and worldly life points towards return to Allah and accountability. No divine or unseen figure is depicted. A footer explains that the diagram is a learning summary, not a Qur'anic translation or tafsir.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f2e9"/>
+      <stop offset="1" stop-color="#e7eee8"/>
+    </linearGradient>
+    <style>
+      .heading{font:700 40px Georgia,serif;fill:#173b35}
+      .subtitle{font:20px Arial,sans-serif;fill:#536a62}
+      .step{font:700 24px Georgia,serif;fill:#173b35}
+      .body{font:18px Arial,sans-serif;fill:#304b44}
+      .ref{font:16px Arial,sans-serif;fill:#6b5a48}
+      .number{font:700 21px Arial,sans-serif;fill:#fff}
+      .arrow{fill:none;stroke:#547b6a;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+      .panel{fill:#fffdf8;stroke:#b8cbbd;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1200" height="920" rx="30" fill="url(#bg)"/>
+  <text x="600" y="70" class="heading" text-anchor="middle">From Creation to Purpose</text>
+  <text x="600" y="110" class="subtitle" text-anchor="middle">A learning map for the central ideas of Chapter 07</text>
+
+  <rect x="110" y="160" width="980" height="112" rx="22" class="panel"/>
+  <circle cx="165" cy="216" r="27" fill="#2f6f62"/>
+  <text x="165" y="224" class="number" text-anchor="middle">1</text>
+  <text x="215" y="206" class="step">Human life is created by Allah</text>
+  <text x="215" y="239" class="body">We are created beings, dependent on our Creator.</text>
+  <text x="1045" y="239" class="ref" text-anchor="end">Qur'an 2:21–22</text>
+
+  <path d="M600 273 L600 309 M585 294 L600 310 L615 294" class="arrow"/>
+
+  <rect x="110" y="320" width="980" height="112" rx="22" class="panel"/>
+  <circle cx="165" cy="376" r="27" fill="#2f6f62"/>
+  <text x="165" y="384" class="number" text-anchor="middle">2</text>
+  <text x="215" y="366" class="step">Our purpose is worship</text>
+  <text x="215" y="399" class="body">Worship includes prescribed devotion and a life shaped by obedience.</text>
+  <text x="1045" y="399" class="ref" text-anchor="end">Qur'an 51:56</text>
+
+  <path d="M600 433 L600 469 M585 454 L600 470 L615 454" class="arrow"/>
+
+  <rect x="110" y="480" width="980" height="112" rx="22" class="panel"/>
+  <circle cx="165" cy="536" r="27" fill="#2f6f62"/>
+  <text x="165" y="544" class="number" text-anchor="middle">3</text>
+  <text x="215" y="526" class="step">Worship shapes everyday choices</text>
+  <text x="215" y="559" class="body">Permissible actions, sincere intention and respect for others' rights matter.</text>
+  <text x="1045" y="559" class="ref" text-anchor="end">Qur'an 6:162–163</text>
+
+  <path d="M600 593 L600 629 M585 614 L600 630 L615 614" class="arrow"/>
+
+  <rect x="110" y="640" width="980" height="112" rx="22" class="panel"/>
+  <circle cx="165" cy="696" r="27" fill="#2f6f62"/>
+  <text x="165" y="704" class="number" text-anchor="middle">4</text>
+  <text x="215" y="686" class="step">We care for entrusted responsibilities</text>
+  <text x="215" y="719" class="body">Care for self, people, learning and the shared world, within our abilities.</text>
+  <text x="1045" y="719" class="ref" text-anchor="end">Qur'an 2:30 · 33:72</text>
+
+  <path d="M600 753 L600 789 M585 774 L600 790 L615 774" class="arrow"/>
+
+  <rect x="110" y="800" width="980" height="78" rx="22" fill="#f4e8d7" stroke="#d4b995" stroke-width="2"/>
+  <circle cx="165" cy="839" r="25" fill="#8b6545"/>
+  <text x="165" y="847" class="number" text-anchor="middle">5</text>
+  <text x="215" y="834" class="step">Worldly life points towards return to Allah</text>
+  <text x="215" y="860" class="body">Our deeds matter; ultimate judgement belongs to Allah.</text>
+  <text x="1045" y="860" class="ref" text-anchor="end">Qur'an 23:115 · 67:2 · 99:7–8</text>
+  <text x="600" y="906" class="ref" text-anchor="middle">Teaching summary only · not a Qur'anic translation, tafsir or complete theological diagram</text>
+</svg>

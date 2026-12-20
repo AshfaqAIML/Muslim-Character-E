@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">Amanah: Responsibility for What Is Entrusted</title>
+  <desc id="desc">An original responsibility illustration. A central trust theme connects to four cards: care for oneself, respect for people and promises, responsible learning and work, and care for the shared world. A lower safeguard panel states that responsibilities must be age-appropriate, children are not responsible for adult burdens, and detailed Qur'anic interpretation requires qualified scholarship.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f1e7"/>
+      <stop offset="1" stop-color="#e5eee9"/>
+    </linearGradient>
+    <style>
+      .heading{font:700 39px Georgia,serif;fill:#183b35}
+      .sub{font:20px Arial,sans-serif;fill:#526a62}
+      .cardTitle{font:700 23px Georgia,serif;fill:#183b35}
+      .body{font:18px Arial,sans-serif;fill:#344d45}
+      .small{font:16px Arial,sans-serif;fill:#665746}
+      .card{fill:#fffdf8;stroke:#bfd0c3;stroke-width:2}
+      .connector{stroke:#668b78;stroke-width:5;fill:none;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="1200" height="920" rx="30" fill="url(#bg)"/>
+  <text x="600" y="70" class="heading" text-anchor="middle">Amanah: Responsibility for What Is Entrusted</text>
+  <text x="600" y="110" class="sub" text-anchor="middle">An introductory learning illustration · care, honesty and accountability</text>
+
+  <rect x="410" y="150" width="380" height="130" rx="24" fill="#e2eee5" stroke="#628b72" stroke-width="3"/>
+  <text x="600" y="202" class="cardTitle" text-anchor="middle">AMANAH</text>
+  <text x="600" y="237" class="body" text-anchor="middle">A trust or responsibility</text>
+
+  <path d="M600 280 L600 325 M600 325 L265 325 L265 375 M600 325 L935 325 L935 375 M600 325 L265 325 L265 605 M600 325 L935 325 L935 605" class="connector" opacity="0.7"/>
+
+  <rect x="65" y="380" width="400" height="180" rx="20" class="card"/>
+  <circle cx="115" cy="430" r="25" fill="#477b69"/>
+  <text x="115" y="438" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+  <text x="155" y="438" class="cardTitle">Self and body</text>
+  <text x="98" y="485" class="body">Care for health and learning</text>
+  <text x="98" y="516" class="body">in an age-appropriate way.</text>
+
+  <rect x="735" y="380" width="400" height="180" rx="20" class="card"/>
+  <circle cx="785" cy="430" r="25" fill="#477b69"/>
+  <text x="785" y="438" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+  <text x="825" y="438" class="cardTitle">People and promises</text>
+  <text x="768" y="485" class="body">Be honest, kind and careful</text>
+  <text x="768" y="516" class="body">with another person's trust.</text>
+
+  <rect x="65" y="610" width="400" height="180" rx="20" class="card"/>
+  <circle cx="115" cy="660" r="25" fill="#477b69"/>
+  <text x="115" y="668" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+  <text x="155" y="668" class="cardTitle">Learning and work</text>
+  <text x="98" y="715" class="body">Use time, knowledge and tools</text>
+  <text x="98" y="746" class="body">honestly and responsibly.</text>
+
+  <rect x="735" y="610" width="400" height="180" rx="20" class="card"/>
+  <circle cx="785" cy="660" r="25" fill="#477b69"/>
+  <text x="785" y="668" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+  <text x="825" y="668" class="cardTitle">The shared world</text>
+  <text x="768" y="715" class="body">Avoid waste and needless harm;</text>
+  <text x="768" y="746" class="body">respect shared resources.</text>
+
+  <rect x="65" y="820" width="1070" height="72" rx="17" fill="#f4e8d7" stroke="#d5b995" stroke-width="2"/>
+  <text x="95" y="850" class="cardTitle">Keep responsibility safe and fair</text>
+  <text x="95" y="877" class="small">Tasks must suit age and ability. Children do not carry adult burdens. Qur'anic meanings require qualified tafsir; this is a learning aid, not a complete definition.</text>
+  <text x="600" y="910" class="small" text-anchor="middle">No people, Prophets, angels, Allah or unseen realities are depicted.</text>
+</svg>

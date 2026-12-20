@@ -13,9 +13,9 @@
 | Chapter | Official title | Manuscript | Teacher answer key | Preliminary source register | Visuals | English-edition status |
 |---:|---|---|---|---|---|---|
 | 05 | Surah al-Hujurat: Society, Manners and Brotherhood | [Manuscript](CHAPTER-05-SURAH-AL-HUJURAT-SOCIETY-MANNERS-AND-BROTHERHOOD.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Social ethics code](visuals/CHAPTER-05-SOCIAL-ETHICS-CODE.svg) · [News verification workflow](visuals/CHAPTER-05-VERIFY-NEWS-FLOWCHART.svg) | Initial English editorial package; source and specialist review pending |
-| 06 | Controlled by the official Master Curriculum Catalogue | — | — | — | — | Not started |
-| 07 | Controlled by the official Master Curriculum Catalogue | — | — | — | — | Not started |
-| 08 | Controlled by the official Master Curriculum Catalogue | — | — | — | — | Not started |
+| 06 | Surah Luqman: Wisdom and Family Education | — | — | — | — | Not started |
+| 07 | Surah al-Isra: Moral and Social Responsibilities | — | — | — | — | Not started |
+| 08 | Surah al-Rahman: Mercy, Gratitude and Creation | — | — | — | — | Not started |
 
 ## Chapter 05 package and review note
 

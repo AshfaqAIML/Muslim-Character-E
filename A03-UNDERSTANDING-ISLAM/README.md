@@ -16,9 +16,9 @@ This is not an advanced Aqeedah, Tafsir, Hadith authentication, Usul al-Fiqh or 
 
 ## English-edition production
 
-**Status: In progress — Chapters 01–11 of 12 have initial English editorial packages (91.7%).**
+**Status: Initial English package set complete — Chapters 01–12 of 12 (100%); all human review and publication gates remain open.**
 
-Each completed package includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 01–10 adapt the Urdu-first master manuscripts and their controlling materials. Chapter 11 is an initial English educational draft prepared from the controlling outline and source plan because no Urdu master manuscript or teacher key was located. These are not word-for-word translations.
+Each completed package includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapters 01–10 adapt the Urdu-first master manuscripts and their controlling materials. Chapters 11–12 are initial English educational drafts prepared from the controlling outlines and source plan because no Urdu master manuscript or teacher key was located for either chapter. These are not word-for-word translations, and all human review gates remain open.
 
 The Urdu-first master workspace currently records first-draft manuscripts, separate answer keys and original SVG visuals for Chapters 01–10; Chapters 11–12 remain planned there. This master progress is source material for English work, not English-edition progress.
 
@@ -37,7 +37,7 @@ The Urdu-first master workspace currently records first-draft manuscripts, separ
 | 09 | Introduction to the Hanafi School | Initial editorial package — pending review |
 | 10 | Ijma, Qiyas and Islamic Legal Reasoning | Initial editorial package — pending review |
 | 11 | Worship, Ethics and Social Responsibility | Initial editorial package — pending review |
-| 12 | Islam as a Complete Way of Life | Not started |
+| 12 | Living Islam as a Complete Way of Life | Initial editorial package — pending review |
 
 ## Course and volume index
 
@@ -66,6 +66,12 @@ The source register records three Qur'anic and three Hadith locators. It notes t
 The five Chapter 11 resources form an initial English editorial package: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (worship-to-ethics flow; social-responsibilities checklist). The chapter follows the outline's three topics: worship that transforms; duties beyond the mosque; and signs of accepted worship. It connects Salah, fasting and Zakat with personal restraint and social care; covers parents, relatives, neighbours, community, honesty in trade and work; and includes a private one-week reflection audit. The text explicitly says that people cannot determine whether another person's worship has been accepted and must not use the lesson to judge faith or sincerity.
 
 The preliminary register records eight Qur'anic locators and three distinct Hadith teaching themes, with parallel collection references identified separately. The Hadith pages and Qur'anic locators were checked online on 20 December 2026. No Arabic or unapproved translation is quoted. Printed Mushaf, Kanz-ul-Iman and Hadith edition collation, Tafsir/Hadith-context review, qualified Sunni/Hanafi, educational, English-language, accessibility and safeguarding review remain pending. Since the Urdu-first master has an outline but no Chapter 11 manuscript or answer key, this package is an English draft from the controlling outline and source plan, not a translation or a claim that the Urdu master chapter is complete.
+
+## Chapter 12 package
+
+The five Chapter 12 resources complete the initial English package set for A03 Volume I: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (course synthesis diagram; curriculum journey map). The chapter follows the three official topics: one integrated picture; a lived synthesis; and where the learning journey continues. It revisits the Hadith of Jibril, connects Islam, Iman, Ihsan, Shariah and Fiqh, integrates knowledge, worship, character and service, and guides learners to plan realistic personal commitments and further study across Schools A–E.
+
+The preliminary source register records six Qur'anic locators and three Hadith reports (Sahih Muslim 8a, Sahih al-Bukhari 8 and Sahih al-Bukhari 1). It notes the longer context of Muslim 8a, the surrounding context of Al-An'am 6:162–163 and the need for Tafsir review of Al-Baqarah 2:208. No Arabic or unapproved translation is quoted. As with Chapter 11, no Urdu master Chapter 12 manuscript or teacher key was located; the English chapter is an initial draft from the controlling outline and source framework. Printed-source collation and all qualified scholarly, educational, English-language, accessibility and safeguarding reviews remain pending.
 
 ## Scope boundaries and course relationships
 

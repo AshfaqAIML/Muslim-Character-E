@@ -7,6 +7,14 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (thirty-third delivery) — A03 Volume I: English Chapter 12
+
+- Added the twelfth English editorial package for **A03 — Understanding Islam, Chapter 12: Living Islam as a Complete Way of Life**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (course synthesis diagram; curriculum journey map).
+- The Urdu-first master workspace contains the controlling Chapter 12 outline and course source framework, but no Urdu Chapter 12 manuscript or teacher answer key was located. The English package is therefore an initial educational draft from those controlling materials, not a translation of a completed master chapter.
+- Preserved the three official topics: one integrated picture; a lived synthesis; and where the journey continues. Revisited the Hadith of Jibril and the connected dimensions of Islam, Iman and Ihsan; connected Shariah and Fiqh with knowledge, worship, character and service; and included a realistic study plan with next pathways across Schools A–E.
+- **Source and scope controls:** The preliminary register records six Qur'anic locators and three Hadith reports (Sahih Muslim 8a, Sahih al-Bukhari 8 and Sahih al-Bukhari 1). The longer context of Muslim 8a, surrounding Qur'anic context and Bukhari 1's intention/migration example are retained. No Arabic or unapproved translation is quoted. The chapter is not a detailed legal manual and does not prescribe one compulsory next-course order.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 12 of 12 initial English editorial packages (100%). All scholarly, educational, English-language, accessibility and safeguarding gates remain open. Chapters 11–12 were drafted from controlling outlines/source materials because no corresponding Urdu master manuscripts or teacher keys were located. No approval or publication is claimed.
+
 ## 20 December 2026 (thirty-second delivery) — A03 Volume I: English Chapter 11
 
 - Added the eleventh English editorial package for **A03 — Understanding Islam, Chapter 11: Worship, Ethics and Social Responsibility**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (worship-to-ethics flow; social-responsibilities checklist).

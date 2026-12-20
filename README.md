@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_11_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_of_12-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01, A02 and A03: A01 has ten of ten initial packages; A02 has twelve of twelve; A03 has eleven of twelve. All remain initial editorial drafts pending the required reviews. The other 38 course manuscripts remain not started.
+English manuscript production is in progress for A01, A02 and A03: A01 has ten of ten initial packages; A02 has twelve of twelve; A03 has twelve of twelve. All remain initial editorial drafts pending the required reviews. The other 38 course manuscripts remain not started.
 
 ---
 
@@ -61,7 +61,7 @@ English manuscript production is in progress for A01, A02 and A03: A01 has ten o
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%); A03 Chapters 01–11 (11 / 12; 91.7%), initial editorial drafts pending review** |
+| English manuscripts | **In progress — A01 Chapters 01–10 (10 / 10); A02 Chapters 01–12 (12 / 12; 100%); A03 Chapters 01–12 (12 / 12; 100%), initial editorial drafts pending review** |
 | Reviews | No scholarly, educational, editorial or safeguarding review recorded |
 | Web platform | None in this repository — the master platform's multilingual phase is not started |
 | Urdu master production (snapshot) | 18 workspaces · 215 of 232 initial chapter packages · 20 December 2026 |
@@ -231,9 +231,9 @@ A02 — The Foundations of Iman now has initial English chapter packages for Cha
 
 [Open the A02 English course index](./A02-FOUNDATIONS-OF-IMAN/README.md) · [Open the A02 Volume I chapter index](./A02-FOUNDATIONS-OF-IMAN/books/VOLUME-01/chapters/README.md)
 
-### English production — A03 in progress (11 of 12 initial packages; 91.7%)
+### English production — A03 initial package set complete (12 of 12; all reviews pending)
 
-A03 — Understanding Islam now has initial English editorial packages for Chapters 01–11. Each package includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapter 01, **What Does It Mean to Be a Muslim?**, introduces the course map through Islam, Iman and Ihsan, the five pillars, and the introductory Shariah/Fiqh distinction while preserving the A01/A02/A08 boundaries.
+A03 — Understanding Islam now has initial English editorial packages for Chapters 01–12. Each package includes an English educational adaptation, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals. Chapter 01, **What Does It Mean to Be a Muslim?**, introduces the course map through Islam, Iman and Ihsan, the five pillars, and the introductory Shariah/Fiqh distinction while preserving the A01/A02/A08 boundaries.
 
 Chapter 02, **The Meaning of Islam**, follows the controlling outline's sequence: Islam as submission; the five pillars in outline; and submission in daily life. It explains why Islam should not be reduced to the single English word “peace”, discusses obedience with love and knowledge, introduces fitrah, and connects the pillars with daily, annual and lifelong rhythms and with choices, time, wealth and desires. Its two SVGs show the five-pillar structure and the pillars' life rhythms. It distinguishes submission to Allah from obedience to human authority and preserves the fuller treatment of the pillars for Chapter 05 and detailed rulings for A08.
 
@@ -263,6 +263,11 @@ The two original SVGs show the four elements of Qiyas and a conceptual diagram o
 Chapter 11, **Worship, Ethics and Social Responsibility**, follows the controlling outline's three topics: worship that transforms; duties beyond the mosque; and signs of accepted worship. It connects Salah with remembrance and restraint, fasting with Taqwa and self-control, and Zakat with generosity and care within its defined rules. It covers kindness to parents and relatives, neighbours and community members, and truthfulness in trade, study and work. The chapter adds a private one-week reflection audit. It explicitly avoids judging whether another person's worship has been accepted or assessing anyone's inner faith.
 
 The Chapter 11 preliminary register records eight Qur'anic locators and three distinct Hadith teaching themes, with parallel collection references grouped rather than double-counted. Two original SVGs show the worship-to-ethics relationship and everyday social responsibilities. The Urdu-first master contains the controlling outline and source plan but no Chapter 11 manuscript or teacher key; this English package was therefore drafted from those controlling materials, not translated from a master chapter. Online locator checks are not printed-source collation or scholarly approval. Qualified Sunni/Hanafi, Tafsir/Hadith, educational, English-language, accessibility and safeguarding reviews remain pending.
+
+
+Chapter 12, **Living Islam as a Complete Way of Life**, completes the initial English A03 package set. It follows the outline's three topics: one integrated picture; a lived synthesis; and where the learning journey continues. The manuscript revisits the Hadith of Jibril, connects Islam, Iman, Ihsan, Shariah and Fiqh, and brings together knowledge, worship, character, relationships and service. It offers a realistic personal study plan and introduces next learning stages in School A and Schools B–E. It is an integration chapter, not a complete ruling manual or an assertion that every learner must follow the same curriculum order.
+
+The Chapter 12 preliminary register records six Qur'anic locators and three Hadith reports: Sahih Muslim 8a, Sahih al-Bukhari 8 and Sahih al-Bukhari 1. It preserves the longer context of Muslim 8a, the five-pillar scope of Bukhari 8 and the intention/migration context of Bukhari 1. Two original SVGs provide the course synthesis and curriculum journey maps. As with Chapter 11, no Urdu master manuscript or teacher key was located; the English chapter was drafted from the controlling outline and source framework. Online locator checks do not establish printed-source collation or scholarly approval. All review gates remain open.
 
 [Open the A03 English course index](./A03-UNDERSTANDING-ISLAM/README.md) · [Open the A03 Volume I chapter index](./A03-UNDERSTANDING-ISLAM/books/VOLUME-01/chapters/README.md)
 
@@ -301,7 +306,7 @@ or artwork.
 ---
 
   > **Project status.** The 41-course outline baseline is complete. A01 (10 / 10), A02
-> (12 / 12) and A03 (11 / 12) have initial English editorial packages, all pending the
+> (12 / 12) and A03 (12 / 12) have initial English editorial packages, all pending the
 > required reviews.
 > No review has been recorded, and nothing in this repository is published or
 > scholar-approved. The Urdu-first master repository remains the controlling project.

@@ -5,9 +5,9 @@
 **School:** School A — Foundations of Islam and Muslim Identity  
 **Volume:** I — single planned core volume  
 **Target learners:** 11–19 years · Foundation II–Intermediate  
-**Status:** In progress — Chapters 01–11 of 12 have initial English editorial packages. All human review gates remain open.
+**Status:** Initial English package set complete — Chapters 01–12 of 12. All human review and publication gates remain open.
 
-**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–10 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Chapter 11 is an initial English educational draft derived from the controlling outline and source plan because no Urdu master manuscript or teacher key was located. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
+**Controlling sources:** The Urdu-first master repository controls the official course and chapter identity, chapter order, course boundaries, source policy and review requirements. Chapters 01–10 are English educational adaptations of the current Urdu-first manuscripts, chapter outlines and scope/source plan. Chapters 11–12 are initial English educational drafts derived from their controlling outlines and source plan because no Urdu master manuscripts or teacher keys were located for either chapter. Religious texts are cited by preliminary locator; no uncollated Arabic source text or unapproved translation is reproduced.
 
 ## Chapter index
 
@@ -24,7 +24,7 @@
 | 09 | Introduction to the Hanafi School | [Manuscript](CHAPTER-09-INTRODUCTION-TO-THE-HANAFI-SCHOOL.md) | [Answer key](answer-keys/CHAPTER-09-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) | [Hanafi timeline](visuals/CHAPTER-09-HANAFI-SCHOLARSHIP-TIMELINE.svg) · [Historical spread map](visuals/CHAPTER-09-HANAFI-HISTORICAL-SPREAD-MAP.svg) | Initial English editorial package; all review gates open |
 | 10 | Ijma, Qiyas and Islamic Legal Reasoning | [Manuscript](CHAPTER-10-IJMA-QIYAS-AND-ISLAMIC-LEGAL-REASONING.md) | [Answer key](answer-keys/CHAPTER-10-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) | [Qiyas worksheet](visuals/CHAPTER-10-FOUR-ELEMENTS-QIYAS-WORKSHEET.svg) · [Foundations diagram](visuals/CHAPTER-10-FOUNDATIONS-AND-LEGAL-METHODS.svg) | Initial English editorial package; all review gates open |
 | 11 | Worship, Ethics and Social Responsibility | [Manuscript](CHAPTER-11-WORSHIP-ETHICS-AND-SOCIAL-RESPONSIBILITY.md) | [Answer key](answer-keys/CHAPTER-11-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) | [Worship-to-ethics flow](visuals/CHAPTER-11-WORSHIP-TO-ETHICS-FLOW.svg) · [Social-responsibilities checklist](visuals/CHAPTER-11-SOCIAL-RESPONSIBILITIES-CHECKLIST.svg) | Initial English editorial package; all review gates open |
-| 12 | Islam as a Complete Way of Life | — | — | — | — | Not started |
+| 12 | Living Islam as a Complete Way of Life | [Manuscript](CHAPTER-12-LIVING-ISLAM-AS-A-COMPLETE-WAY-OF-LIFE.md) | [Answer key](answer-keys/CHAPTER-12-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) | [Course synthesis](visuals/CHAPTER-12-COURSE-SYNTHESIS-DIAGRAM.svg) · [Curriculum journey](visuals/CHAPTER-12-CURRICULUM-JOURNEY-MAP.svg) | Initial English editorial package; all review gates open |
 
 ## Chapter 01 package and review note
 
@@ -48,11 +48,10 @@ The preliminary register records three Qur'anic locators, five modern institutio
 
 | Deliverable | Current status |
 |---|---|
-| Chapter 01 manuscript | Initial English editorial draft — pending scholarly and editorial review |
-| Chapter 01 teacher answer key | Initial teacher resource — pending educational review |
-| Chapter 01 source register | Preliminary; online locators recorded, printed-source collation pending |
-| Chapter 01 visuals | Two original non-depictive SVGs with accessibility descriptions |
-| Chapters 02–12 | Not started in the English edition |
+| Chapters 01–12 manuscripts | Initial English educational drafts; all scholarly and editorial review gates remain open |
+| Chapters 01–12 teacher answer keys | Initial teacher resources; educational review remains open |
+| Chapters 01–12 source registers | Preliminary locator and reading records; printed-source collation remains pending |
+| Chapters 01–12 visuals | Two original non-depictive SVGs per chapter with accessibility descriptions |
 | Printed-source collation | Pending selection of Mushaf, Kanz-ul-Iman and Hadith editions |
 | Qualified scholarly review | Not recorded |
 | Educational, English-language and safeguarding review | Not recorded |
@@ -158,3 +157,10 @@ The preliminary register records three Qur'anic locators, ten modern academic re
 The five Chapter 11 files are an initial English educational package built from the Urdu-first outline and scope/source plan; no Urdu master manuscript or teacher key was located. The manuscript follows the three official topics: worship that transforms; duties beyond the mosque; and signs of accepted worship. It explains the ethical lessons of Salah, fasting and Zakat, then addresses family, neighbours, community, honesty in trade and work. It includes a private one-week audit of prayer and daily interactions. It does not claim that people can determine whether another person's worship has been accepted, nor does it judge individual faith or sincerity.
 
 The preliminary source register records eight Qur'anic locators and three distinct Hadith teaching themes, with parallel collection references grouped within those themes. Two original SVGs show the worship-to-ethics relationship and practical social duties. Both include title, description and image role metadata. Online locator checks were made on 20 December 2026; printed-source collation, qualified Tafsir/Hadith and Sunni/Hanafi review, educational, language, accessibility and safeguarding reviews remain open.
+
+
+## Chapter 12 package and review note
+
+The five Chapter 12 files complete the initial English editorial package set for A03 Volume I. The manuscript follows the official topics: one integrated picture; a lived synthesis; and where the learning journey continues. It revisits the Hadith of Jibril and the connected dimensions of Islam, Iman and Ihsan, then integrates Shariah, Fiqh, knowledge, worship, character and service. It includes a manageable personal study plan and a route map across Schools A–E. The chapter is a course synthesis, not a detailed ruling manual or a claim that every learner must follow the same next-course order.
+
+The source register records six Qur'anic locators and three Hadith reports. It preserves the longer context of Sahih Muslim 8a, the scope of Bukhari 8 and the intention/migration context of Bukhari 1. Qur'anic use of Al-Baqarah 2:208 is marked for context-sensitive Tafsir review; Al-An'am 6:162–163 is read in its surrounding passage. Two SVGs show the conceptual synthesis and curriculum journey. No Qur'anic Arabic or unapproved translation is reproduced. Printed-source collation, qualified scholarly review, educational, language, accessibility and safeguarding review remain pending. The Urdu-first master supplied the controlling outline, not a completed Chapter 12 manuscript or teacher key.

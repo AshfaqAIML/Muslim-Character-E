@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1040" viewBox="0 0 1400 1040" role="img" aria-labelledby="title desc">
+<title id="title">From Qur'anic guidance to responsible practice</title>
+<desc id="desc">An educational flow showing Qur'anic instruction to obey the Messenger, Prophetic teaching and explanation, transmitted Hadith reports that require source investigation, qualified scholarly explanation and legal understanding, and responsible practice. It is a learning map rather than a mechanical formula for deriving rulings.</desc>
+<rect width="1400" height="1040" fill="#f5f4ef"/>
+<rect x="35" y="28" width="1330" height="984" rx="28" fill="#fff" stroke="#d4d0c5" stroke-width="3"/>
+<text x="700" y="90" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#1f2937">From Qur'anic guidance to responsible practice</text>
+<text x="700" y="135" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" fill="#64748b">An introductory learning map — not a formula for deriving every ruling</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="230" y="185" width="940" height="125" rx="20" fill="#e8f0ea" stroke="#4e7960" stroke-width="4"/>
+<text x="700" y="235" font-size="31" font-weight="700" fill="#24543a">Qur'anic instruction</text>
+<text x="700" y="275" font-size="22" fill="#24543a">Obedience to Allah and the Messenger · 4:59, 4:80</text>
+<path d="M700 310 V350" stroke="#64748b" stroke-width="5"/>
+<path d="M685 335 L700 355 L715 335" fill="none" stroke="#64748b" stroke-width="5"/>
+<rect x="230" y="370" width="940" height="125" rx="20" fill="#e9eef7" stroke="#58759b" stroke-width="4"/>
+<text x="700" y="420" font-size="31" font-weight="700" fill="#294968">Prophetic teaching and explanation</text>
+<text x="700" y="460" font-size="22" fill="#294968">The Messenger's role in explaining revelation · 16:44</text>
+<path d="M700 495 V535" stroke="#64748b" stroke-width="5"/>
+<path d="M685 520 L700 540 L715 520" fill="none" stroke="#64748b" stroke-width="5"/>
+<rect x="230" y="555" width="940" height="140" rx="20" fill="#fbf3e5" stroke="#ad8548" stroke-width="4"/>
+<text x="700" y="605" font-size="31" font-weight="700" fill="#72501f">Transmitted Hadith reports</text>
+<text x="700" y="645" font-size="22" fill="#6b5a3e">Investigate source, chain, text, wording, context and variants</text>
+<path d="M700 695 V735" stroke="#64748b" stroke-width="5"/>
+<path d="M685 720 L700 740 L715 720" fill="none" stroke="#64748b" stroke-width="5"/>
+<rect x="230" y="755" width="940" height="125" rx="20" fill="#f0edf6" stroke="#8272a4" stroke-width="4"/>
+<text x="700" y="805" font-size="31" font-weight="700" fill="#51416e">Qualified scholarly explanation</text>
+<text x="700" y="845" font-size="22" fill="#51416e">Commentary, context, principles and legal reasoning</text>
+<text x="700" y="945" font-size="27" font-weight="700" fill="#314b59">Responsible practice with knowledge and good manners</text>
+</g>
+</svg>

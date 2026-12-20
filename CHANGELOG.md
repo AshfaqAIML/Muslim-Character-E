@@ -1,3 +1,10 @@
+## 20 December 2026 (next delivery) — A05 Volume III: English Chapter 12
+
+- Added the five-file initial English editorial package for **A05 — Accountability, Hope and the Hereafter**: learner manuscript, separate teacher answer key, preliminary source register, eight-term Hereafter glossary SVG and fear/hope balance SVG.
+- Adapted the Urdu-first Chapter 12 outline, manuscript, teacher answer key, source register and two visual plans. Preserved the three official topics: certainty of accounting; the balance of hope; and living towards the Meeting. The chapter covers the Qur'anic vocabulary of the Hereafter, the record of deeds and testimony, the Mizan, mercy and repentance, the reward of good deeds, remembering death and constructive self-review.
+- **Source safeguards:** the preliminary register records eighteen Qur'anic locator entries and one Hadith qudsi theme with two report locators: Sahih al-Bukhari 3194 and Sahih Muslim 2751a. The Hadith meaning is paraphrased; no wording is reproduced. Qur'an 39:53 is read with 39:54–55; hope is not detached from repentance and accountability; no unsupported physical details of the unseen Mizan or testimony are added; and no individual's final fate is declared. Fiqh details concerning people's rights and restitution remain case-specific. No source is marked VERIFIED; online locators do not establish printed-source collation.
+- Updated the A05 course README, Volume III chapter index, progress dashboard, course status ledger, root README and changelog. A05 English production now stands at **12 of 13 initial packages (92.3%)**. Printed-source collation and qualified Aqidah, Tafsir, Hadith, Hanafi Fiqh, English-language, educational, accessibility and safeguarding review remain pending. This is an editorial adaptation, not an approved translation.
+
 ## 20 December 2026 (next delivery) — A05 Volume III: English Chapter 11
 
 - Added the five-file initial English editorial package for **A05 — Knowledge, Reflection and Reason**: learner manuscript, separate teacher answer key, preliminary source register, five Qur'anic reflection cards SVG and six-stage Qur'anic study method SVG.

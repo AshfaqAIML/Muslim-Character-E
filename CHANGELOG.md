@@ -7,6 +7,13 @@ changelog; this file records the English edition only.
 
 
 
+## 20 December 2026 (twenty-ninth delivery) — A03 Volume I: English Chapter 08
+
+- Added the eighth English editorial package for **A03 — Understanding Islam, Chapter 08: Why Do Sunni Muslims Follow Madhhabs?**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (four-school reference table; Madhhab transmission network).
+- Composed an English educational adaptation from the Urdu-first master Chapter 08, the controlling outline and its separate teacher key. Preserved the outline's three topics: why Madhhabs exist; the four Sunni schools; and following a Madhhab today. Covered the meaning and development of a Madhhab, the role of students and later jurists, the Hanafi/Maliki/Shafi'i/Hanbali traditions, the benefits and limits of scholarly following, Taqlid, the project's Hanafi teaching framework and the ethics of disagreement.
+- **Historical and source safeguards:** The chapter acknowledges that other legal circles existed in early Islamic history and that the four schools developed through multiple generations of scholarship. Its transmission network is a learning map, not a literal genealogy or single-line descent. Three Qur'anic locators are used for contextual educational themes, not as direct and conclusive proof that every Muslim must follow one specific Madhhab. Ten modern academic reading leads and four classical/legal reading leads are registered as preliminary sources; abstracts and summaries are not treated as full-text review or fatwas. The four-school comparison, history, Taqlid terminology and proposed South Asian Ahl-e-Sunnat/Barelvi framing remain pending qualified review and formal advisory ratification.
+- Updated the A03 course README and Volume I chapter index, English progress dashboard, course status ledger, root README and changelog. A03 now has 8 of 12 initial English editorial packages (66.7%). Chapters 09–12 remain not started in English. All scholarly, educational, English-language, accessibility and safeguarding gates remain open. No approval or publication is claimed.
+
 ## 20 December 2026 (twenty-eighth delivery) — A03 Volume I: English Chapter 07
 
 - Added the seventh English editorial package for **A03 — Understanding Islam, Chapter 07: Fiqh: Understanding and Applying Islamic Law**: manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVG visuals (five broad categories of Fiqh rulings; Shariah-to-Fiqh flow).

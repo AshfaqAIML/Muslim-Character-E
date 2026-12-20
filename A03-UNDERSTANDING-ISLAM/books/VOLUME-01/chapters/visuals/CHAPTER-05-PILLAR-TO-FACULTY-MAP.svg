@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">The Five Pillars and the faculties they train</title>
+  <desc id="desc">A text-based educational diagram with five columns for Shahadah, Salah, Zakat, Sawm and Hajj. It maps Shahadah to heart, belief and identity; Salah to body and time; Zakat to wealth; Sawm to body, time and self-control; and Hajj to body, wealth, time and heart. The diagram explains that categories overlap and the mapping is an introductory teaching aid, not a strict one-to-one classification.</desc>
+  <rect x="24" y="24" width="1152" height="772" rx="28" fill="#f7f8fa" stroke="#25384a" stroke-width="3"/>
+  <text x="600" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#172536">The Five Pillars and What They Train</text>
+  <text x="600" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4a5a6a">One connected foundation of Muslim life</text>
+  <rect x="74" y="155" width="1052" height="68" rx="16" fill="#18364e"/>
+  <text x="600" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">BELIEF AND PRACTICE WORK TOGETHER</text>
+  <text x="600" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#e7eef4">The five pillars involve the heart, body, time and wealth in connected ways.</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="70" y="270" width="204" height="360" rx="18" fill="#e8eef7" stroke="#45658c" stroke-width="2.5"/>
+    <circle cx="172" cy="312" r="24" fill="#29466c"/><text x="172" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">1</text>
+    <text x="172" y="365" text-anchor="middle" font-size="23" font-weight="700" fill="#29466c">SHAHADAH</text>
+    <text x="172" y="411" text-anchor="middle" font-size="17" fill="#263445">Testimony of faith</text>
+    <path d="M100 440 H244" stroke="#9aaabd" stroke-width="2"/>
+    <text x="172" y="480" text-anchor="middle" font-size="18" font-weight="700" fill="#29466c">TRAINS</text>
+    <text x="172" y="518" text-anchor="middle" font-size="17" fill="#263445">Heart</text>
+    <text x="172" y="548" text-anchor="middle" font-size="17" fill="#263445">Belief</text>
+    <text x="172" y="578" text-anchor="middle" font-size="17" fill="#263445">Identity</text>
+
+    <rect x="292" y="270" width="204" height="360" rx="18" fill="#e9f2ec" stroke="#477657" stroke-width="2.5"/>
+    <circle cx="394" cy="312" r="24" fill="#28563a"/><text x="394" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">2</text>
+    <text x="394" y="365" text-anchor="middle" font-size="23" font-weight="700" fill="#28563a">SALAH</text>
+    <text x="394" y="411" text-anchor="middle" font-size="17" fill="#263445">Prescribed prayer</text>
+    <path d="M322 440 H466" stroke="#9cb8a4" stroke-width="2"/>
+    <text x="394" y="480" text-anchor="middle" font-size="18" font-weight="700" fill="#28563a">TRAINS</text>
+    <text x="394" y="518" text-anchor="middle" font-size="17" fill="#263445">Body</text>
+    <text x="394" y="548" text-anchor="middle" font-size="17" fill="#263445">Time</text>
+    <text x="394" y="578" text-anchor="middle" font-size="17" fill="#263445">Remembrance</text>
+
+    <rect x="514" y="270" width="204" height="360" rx="18" fill="#f5eee2" stroke="#8b6c35" stroke-width="2.5"/>
+    <circle cx="616" cy="312" r="24" fill="#5b4520"/><text x="616" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">3</text>
+    <text x="616" y="365" text-anchor="middle" font-size="23" font-weight="700" fill="#5b4520">ZAKAT</text>
+    <text x="616" y="411" text-anchor="middle" font-size="17" fill="#263445">Financial worship</text>
+    <path d="M544 440 H688" stroke="#c1ad86" stroke-width="2"/>
+    <text x="616" y="480" text-anchor="middle" font-size="18" font-weight="700" fill="#5b4520">TRAINS</text>
+    <text x="616" y="518" text-anchor="middle" font-size="17" fill="#263445">Wealth</text>
+    <text x="616" y="548" text-anchor="middle" font-size="17" fill="#263445">Responsibility</text>
+    <text x="616" y="578" text-anchor="middle" font-size="17" fill="#263445">Social care</text>
+
+    <rect x="736" y="270" width="204" height="360" rx="18" fill="#f1eaf6" stroke="#80618e" stroke-width="2.5"/>
+    <circle cx="838" cy="312" r="24" fill="#59416a"/><text x="838" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">4</text>
+    <text x="838" y="365" text-anchor="middle" font-size="23" font-weight="700" fill="#59416a">SAWM</text>
+    <text x="838" y="411" text-anchor="middle" font-size="17" fill="#263445">Ramadan fasting</text>
+    <path d="M766 440 H910" stroke="#b6a2c0" stroke-width="2"/>
+    <text x="838" y="480" text-anchor="middle" font-size="18" font-weight="700" fill="#59416a">TRAINS</text>
+    <text x="838" y="518" text-anchor="middle" font-size="17" fill="#263445">Body</text>
+    <text x="838" y="548" text-anchor="middle" font-size="17" fill="#263445">Time</text>
+    <text x="838" y="578" text-anchor="middle" font-size="17" fill="#263445">Self-control</text>
+
+    <rect x="958" y="270" width="172" height="360" rx="18" fill="#e8f0f2" stroke="#4c7784" stroke-width="2.5"/>
+    <circle cx="1044" cy="312" r="24" fill="#315d69"/><text x="1044" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#ffffff">5</text>
+    <text x="1044" y="365" text-anchor="middle" font-size="23" font-weight="700" fill="#315d69">HAJJ</text>
+    <text x="1044" y="411" text-anchor="middle" font-size="17" fill="#263445">Pilgrimage</text>
+    <path d="M982 440 H1106" stroke="#9cb6bd" stroke-width="2"/>
+    <text x="1044" y="480" text-anchor="middle" font-size="18" font-weight="700" fill="#315d69">TRAINS</text>
+    <text x="1044" y="518" text-anchor="middle" font-size="17" fill="#263445">Body</text>
+    <text x="1044" y="548" text-anchor="middle" font-size="17" fill="#263445">Wealth · time</text>
+    <text x="1044" y="578" text-anchor="middle" font-size="17" fill="#263445">Heart</text>
+  </g>
+  <rect x="80" y="668" width="1040" height="84" rx="16" fill="#edf1f4" stroke="#c2ccd4" stroke-width="1.5"/>
+  <text x="600" y="703" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#34495e">A learning map, not a rigid classification</text>
+  <text x="600" y="731" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">Every pillar involves belief and intention; the faculties overlap.</text>
+</svg>

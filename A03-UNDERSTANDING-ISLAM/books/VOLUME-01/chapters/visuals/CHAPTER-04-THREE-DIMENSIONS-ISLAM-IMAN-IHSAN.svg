@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">Islam, Iman and Ihsan: three connected dimensions</title>
+  <desc id="desc">A non-depictive staircase learning diagram showing Islam as submission and foundational practice, Iman as conviction in foundational truths, and Ihsan as excellence and awareness in worship and conduct. The stages are connected as one religion, not separate religions or a ranking of individual people. A note says that the terms can overlap in usage and the diagram is an introductory teaching aid.</desc>
+  <rect x="24" y="24" width="1152" height="732" rx="28" fill="#f7f8fa" stroke="#25384a" stroke-width="3"/>
+  <text x="600" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#172536">Islam, Iman and Ihsan</text>
+  <text x="600" y="116" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4a5a6a">Three connected dimensions within one religion</text>
+  <path d="M110 638 H370 V524 H625 V410 H880 V296 H1090" fill="none" stroke="#9aa7b2" stroke-width="14" stroke-linejoin="round"/>
+  <rect x="110" y="490" width="260" height="148" rx="18" fill="#e8eef7" stroke="#45658c" stroke-width="3"/>
+  <text x="240" y="530" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#29466c">ISLAM</text>
+  <text x="240" y="568" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#263445">Submission to Allah</text>
+  <text x="240" y="598" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Foundational practice</text>
+  <rect x="370" y="376" width="255" height="148" rx="18" fill="#e9f2ec" stroke="#477657" stroke-width="3"/>
+  <text x="497" y="416" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#28563a">IMAN</text>
+  <text x="497" y="454" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#263445">Conviction and affirmation</text>
+  <text x="497" y="484" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Six articles of belief</text>
+  <rect x="625" y="262" width="255" height="148" rx="18" fill="#f5eee2" stroke="#8b6c35" stroke-width="3"/>
+  <text x="752" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#5b4520">IHSAN</text>
+  <text x="752" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#263445">Excellence and awareness</text>
+  <text x="752" y="370" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#34495e">Worship and conduct</text>
+  <rect x="80" y="160" width="1040" height="66" rx="15" fill="#18364e"/>
+  <text x="600" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">ONE CONNECTED RELIGION</text>
+  <text x="600" y="211" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#e7eef4">Belief gives direction to practice; Ihsan guides the quality of worship and conduct.</text>
+  <rect x="908" y="262" width="212" height="148" rx="18" fill="#ffffff" stroke="#70838e" stroke-width="2"/>
+  <text x="1014" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#2b454e">LEARNING NOTE</text>
+  <text x="1014" y="338" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#34495e">A teaching map,</text>
+  <text x="1014" y="362" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#34495e">not a public rank</text>
+  <text x="1014" y="386" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#34495e">for individuals.</text>
+  <rect x="110" y="674" width="980" height="48" rx="12" fill="#edf1f4" stroke="#c2ccd4" stroke-width="1.5"/>
+  <text x="600" y="704" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#48576a">Introductory diagram · the terms may overlap in usage outside this teaching comparison.</text>
+</svg>

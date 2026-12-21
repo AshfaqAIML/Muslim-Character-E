@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="svgTitle svgDesc">
+  <title id="svgTitle">Early life of Muhammad, peace and blessings be upon him: sequence before revelation</title>
+  <desc id="svgDesc">A non-depictive, not-to-scale educational timeline. It orders traditional Seerah reports from birth and nursing through family care, work, trade, social pacts, the Black Stone arbitration and the approach to seclusion at Hira. Solid labels distinguish Hadith anchors from outlined labels for early Seerah reports. No exact years or ages are assigned.</desc>
+  <rect x="0" y="0" width="1200" height="760" rx="28" fill="#f7f4ed"/>
+  <text x="64" y="66" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#172d3a">Birth to the approach of revelation</text>
+  <text x="64" y="103" font-family="Arial, sans-serif" font-size="17" fill="#506571">A sequence of source-labelled events · chronological order only · not to scale</text>
+  <line x1="124" y1="170" x2="124" y2="670" stroke="#8da0a2" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="Arial, sans-serif" fill="#172d3a">
+    <circle cx="124" cy="180" r="13" fill="#2e6473"/>
+    <rect x="164" y="143" width="960" height="72" rx="14" fill="#ffffff" stroke="#2e6473" stroke-width="3"/>
+    <text x="190" y="174" font-size="19" font-weight="700">Birth in Makkah · traditionally linked with the Year of the Elephant</text>
+    <text x="190" y="198" font-size="15" fill="#506571">Early Seerah report; Monday is supported by Sahih Muslim 1162.</text>
+
+    <circle cx="124" cy="260" r="13" fill="#2e6473"/>
+    <rect x="164" y="223" width="960" height="72" rx="14" fill="#ffffff" stroke="#2e6473" stroke-width="3"/>
+    <text x="190" y="254" font-size="19" font-weight="700">Nursing and early care with Halimah al-Saʿdiyyah</text>
+    <text x="190" y="278" font-size="15" fill="#506571">Early Seerah account; individual blessing reports need separate verification.</text>
+
+    <circle cx="124" cy="340" r="13" fill="#2e6473"/>
+    <rect x="164" y="303" width="960" height="72" rx="14" fill="#ffffff" stroke="#2e6473" stroke-width="3"/>
+    <text x="190" y="334" font-size="19" font-weight="700">Aminah's death at al-Abwa' · care by ʿAbd al-Muttalib</text>
+    <text x="190" y="358" font-size="15" fill="#506571">Early Seerah sequence; ages are approximate and not shown as exact dates.</text>
+
+    <circle cx="124" cy="420" r="13" fill="#2e6473"/>
+    <rect x="164" y="383" width="960" height="72" rx="14" fill="#ffffff" stroke="#2e6473" stroke-width="3"/>
+    <text x="190" y="414" font-size="19" font-weight="700">Guardianship of Abu Talib · early work and experience</text>
+    <text x="190" y="438" font-size="15" fill="#506571">Family guardianship and trade details are described in Seerah reports.</text>
+
+    <circle cx="124" cy="500" r="13" fill="#ad7630"/>
+    <rect x="164" y="463" width="960" height="72" rx="14" fill="#fffaf0" stroke="#ad7630" stroke-width="3"/>
+    <text x="190" y="494" font-size="19" font-weight="700">Shepherding · a Hadith anchor</text>
+    <text x="190" y="518" font-size="15" fill="#506571">Sahih al-Bukhari 2262; no age or duration is specified in the report.</text>
+
+    <circle cx="124" cy="580" r="13" fill="#2e6473"/>
+    <rect x="164" y="543" width="960" height="72" rx="14" fill="#ffffff" stroke="#2e6473" stroke-width="3"/>
+    <text x="190" y="574" font-size="19" font-weight="700">Trade, Fijar reports, Ḥilf al-Fuḍūl and Black Stone arbitration</text>
+    <text x="190" y="598" font-size="15" fill="#506571">Early Seerah narratives; details, chronology and wording require collation.</text>
+
+    <circle cx="124" cy="660" r="13" fill="#2e6473"/>
+    <rect x="164" y="623" width="960" height="72" rx="14" fill="#ffffff" stroke="#2e6473" stroke-width="3"/>
+    <text x="190" y="654" font-size="19" font-weight="700">Seclusion at Hira approaches · next course stage: first revelation</text>
+    <text x="190" y="678" font-size="15" fill="#506571">Early Seerah report; the detailed revelation account is reserved for Chapter 04.</text>
+  </g>
+  <rect x="64" y="715" width="18" height="18" rx="4" fill="#ad7630"/>
+  <text x="92" y="730" font-family="Arial, sans-serif" font-size="14" fill="#506571">Hadith locator checked online; printed edition collation pending</text>
+  <rect x="600" y="715" width="18" height="18" rx="4" fill="#ffffff" stroke="#2e6473" stroke-width="3"/>
+  <text x="628" y="730" font-family="Arial, sans-serif" font-size="14" fill="#506571">Early Seerah report; scholarly review pending</text>
+</svg>

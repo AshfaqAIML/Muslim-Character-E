@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">Muḥaddith and faqīh: related scholarly responsibilities</title>
+<desc id="desc">Two overlapping circles compare the Hadith scholar's focus on transmission and evaluation with the jurist's focus on legal indication and applying proofs. The shared centre lists source reading, language, context and careful attribution. Both roles support one another.</desc>
+<rect width="1200" height="780" fill="#f7f8fa"/>
+<text x="60" y="62" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#172033">Two connected scholarly responsibilities</text>
+<text x="60" y="98" font-family="Arial,sans-serif" font-size="18" fill="#465268">Different questions, one careful study of revelation and evidence</text>
+<circle cx="450" cy="395" r="245" fill="#dce9f8" fill-opacity=".92" stroke="#557ba9" stroke-width="4"/>
+<circle cx="750" cy="395" r="245" fill="#e2efe7" fill-opacity=".92" stroke="#5b8b70" stroke-width="4"/>
+<g font-family="Arial,sans-serif" fill="#172033">
+<text x="340" y="230" text-anchor="middle" font-size="28" font-weight="700">Muḥaddith</text>
+<text x="340" y="266" text-anchor="middle" font-size="19" font-weight="700">Transmission &amp; criticism</text>
+<text x="295" y="325" text-anchor="middle" font-size="19">• Sources and routes</text>
+<text x="295" y="360" text-anchor="middle" font-size="19">• Chains and transmitters</text>
+<text x="295" y="395" text-anchor="middle" font-size="19">• Variant wordings</text>
+<text x="295" y="430" text-anchor="middle" font-size="19">• Hidden defects</text>
+<text x="295" y="465" text-anchor="middle" font-size="19">• Critical assessments</text>
+<text x="860" y="230" text-anchor="middle" font-size="28" font-weight="700">Faqīh</text>
+<text x="860" y="266" text-anchor="middle" font-size="19" font-weight="700">Meaning &amp; legal reasoning</text>
+<text x="900" y="325" text-anchor="middle" font-size="19">• Wording and indication</text>
+<text x="900" y="360" text-anchor="middle" font-size="19">• General / specific</text>
+<text x="900" y="395" text-anchor="middle" font-size="19">• Context and scope</text>
+<text x="900" y="430" text-anchor="middle" font-size="19">• Other legal proofs</text>
+<text x="900" y="465" text-anchor="middle" font-size="19">• Application of rulings</text>
+<rect x="440" y="510" width="320" height="150" rx="18" fill="#fff" stroke="#64748b" stroke-width="3"/>
+<text x="600" y="545" text-anchor="middle" font-size="21" font-weight="700">Shared ground</text>
+<text x="600" y="579" text-anchor="middle" font-size="17">Careful source reading</text>
+<text x="600" y="607" text-anchor="middle" font-size="17">Language · context · attribution</text>
+<text x="600" y="635" text-anchor="middle" font-size="17">Evidence examined together</text>
+</g>
+<rect x="170" y="700" width="860" height="48" rx="12" fill="#172033"/>
+<text x="600" y="731" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#fff">A sound chain and a legal ruling answer related, but not identical, questions.</text>
+</svg>

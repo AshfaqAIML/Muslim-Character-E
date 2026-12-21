@@ -32,7 +32,7 @@ Do not label a chapter verified, approved or publication-ready until the corresp
 
 ## Chapter 08 scope and safeguards
 
-The initial adaptation introduces the five commonly stated conditions of ṣaḥīḥ; ṣaḥīḥ/ḥasan li-dhātihi and li-ghayrihi; the broad range of ḍaʿīf; the difference between ḍaʿīf jiddan and mawḍūʿ; corroboration and its limits; disagreement in grading; and the distinction between authenticity grading and juristic use. Learners analyse teacher-prepared case cards with named scholarly assessments; no independent grading is assigned. The source register records seven online research leads and classical works for future print collation. Selected print editions, Arabic definitions, qualified Hadith and fiqh review, English proofreading, educational and accessibility review remain pending.
+The initial adaptation introduces the five commonly stated conditions of ṣaḥīḥ; ṣaḥīḥ/ḥasan li-dhātihi and li-ghayrihi; the broad range of ḍaʿīf; the difference between ḍaʿīf jiddan and mawḍūʿ; corroboration and its limits; disagreement in grading; and the distinction between authenticity grading and juristic use. Learners analyse teacher-prepared case cards with named scholarly assessments; no independent grading is assigned. The source register records seven online research leads, each labelled NEEDS-SCHOLAR-REVIEW, and classical works for future print collation. The source-status audit found that these labels were missing from the English register and has now added them; none is marked VERIFIED. Selected print editions, Arabic definitions, qualified Hadith and fiqh review, English proofreading, educational and accessibility review remain pending.
 
 
 ## Chapter 09 scope and safeguards

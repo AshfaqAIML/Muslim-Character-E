@@ -86,5 +86,6 @@ Use the following formative criteria. Apply the course-level assessment model on
 - The phrase “one Ummah” requires context. It does not mean all signatories were members of one religion.
 - Do not equate the Sahifah automatically with a modern constitution, modern citizenship system or a contemporary political programme.
 - The classroom charter is a modern educational adaptation, not a legal, religious or historical document.
+- Preserve the course cross-references: E01 (The Prophet ﷺ and the Early Community) for the wider early-community study, and E06 for governance. Do not let this Seerah chapter replace either course.
 - Do not grade personal piety, family circumstances, religious identity or sincerity. Reflection is optional and private.
 - Obtain qualified historical, Seerah, Hadith, Tafsir/Aqidah, educational and safeguarding review before publication.

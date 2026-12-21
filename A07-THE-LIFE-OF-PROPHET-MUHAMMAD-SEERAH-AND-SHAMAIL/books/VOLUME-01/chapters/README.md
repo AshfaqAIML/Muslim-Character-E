@@ -6,7 +6,7 @@
 
 ## English editorial status
 
-**4 / 9 proposed Volume I chapters have initial English packages.** Chapters 01–04 each include a learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. Chapters 05–09 are not started in the English edition. These counts describe English editorial drafts only; they do not imply scholarly approval or publication.
+**5 / 9 proposed Volume I chapters have initial English packages.** Chapters 01–05 each include a learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. Chapters 06–09 are not started in the English edition. These counts describe English editorial drafts only; they do not imply scholarly approval or publication.
 
 | Chapter | Official title | English package status |
 |---:|---|---|
@@ -14,7 +14,7 @@
 | 02 | The Birth and Early Life of Muhammad ﷺ | [Learner manuscript](CHAPTER-02-BIRTH-AND-EARLY-LIFE-OF-MUHAMMAD.md) · [Teacher key](answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Birth-to-revelation timeline](visuals/CHAPTER-02-BIRTH-TO-REVELATION-TIMELINE.svg) · [Makkah and Hijaz schematic map](visuals/CHAPTER-02-MAKKAH-AND-HIJAZ-SCHEMATIC-MAP.svg) — initial package; review pending |
 | 03 | Marriage to Khadijah رضي الله عنها | [Learner manuscript](CHAPTER-03-MARRIAGE-TO-KHADIJAH.md) · [Teacher key](answer-keys/CHAPTER-03-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Khadijah character profile](visuals/CHAPTER-03-KHADIJAH-CHARACTER-PROFILE.svg) · [Marriage and household framework](visuals/CHAPTER-03-MAKKAH-HOUSEHOLD-CONTEXT.svg) — initial package; review pending |
 | 04 | The First Revelation | [Learner manuscript](CHAPTER-04-THE-FIRST-REVELATION.md) · [Teacher key](answer-keys/CHAPTER-04-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) · [First revelation sequence](visuals/CHAPTER-04-FIRST-REVELATION-SEQUENCE.svg) · [Early believers gallery](visuals/CHAPTER-04-EARLY-BELIEVERS-GALLERY.svg) — initial package; review pending |
-| 05 | The Early Muslim Community | Not started |
+| 05 | The Early Muslim Community | [Learner manuscript](CHAPTER-05-THE-EARLY-MUSLIM-COMMUNITY.md) · [Teacher key](answer-keys/CHAPTER-05-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) · [Dar al-Arqam learning framework](visuals/CHAPTER-05-DAR-AL-ARQAM-LEARNING-FRAMEWORK.svg) · [Early community social diversity](visuals/CHAPTER-05-EARLY-COMMUNITY-SOCIAL-DIVERSITY.svg) — initial package; review pending |
 | 06 | Persecution and Patience in Makkah | Not started |
 | 07 | Migration to Abyssinia | Not started |
 | 08 | The Isra and Mi'raj | Not started |
@@ -35,6 +35,10 @@ Chapter 03, **Marriage to Khadijah رضي الله عنها**, adapts the Urdu-f
 ## Chapter 04 scope and safeguards
 
 Chapter 04, **The First Revelation**, adapts the Urdu-first master outline, teacher key and source register. It keeps *Sahih al-Bukhari* 3 (Hira, the first command to recite, Khadijah's reassurance and Waraqa) separate from Bukhari 4 (a later encounter after a pause and the opening of al-Muddaththir). Qur'anic locators are al-ʿAlaq 96:1–5 and al-Muddaththir 74:1–5, with 26:214 and 73:1–10 as contextual references only; no unapproved Qur'anic Arabic or translation is reproduced. The duration of the pause is not fixed. Khadijah, Abu Bakr, ʿAli and Zayd are named as an introductory group of early believers, without a definitive ranking; the Dar al-Arqam account remains an early Seerah report requiring separate source assessment. The register includes two primary Hadith locators, four Qur'anic references, five classical Seerah source areas and two modern contextual works. Two accessible non-depictive SVGs distinguish the Hadith sequence and show the early-believer names without implying an order. Print collation and qualified review remain pending.
+
+## Chapter 05 scope and safeguards
+
+Chapter 05, **The Early Muslim Community**, adapts the Urdu-first master outline, manuscript, separate teacher key and source register. It covers the quiet or limited phase of early da'wah, the reported teaching and gathering role of Dar al-Arqam, and the community's social diversity through Abu Bakr, Bilal, Ammar and his family, and early Muslim women including Khadijah and Umm Ayman. The familiar three-year framework is treated as a broad traditional chronology, not a precise event-by-event timeline. Dar al-Arqam is described as a reported early gathering and learning place; no complete attendance list, fixed timetable or modern institutional structure is asserted. Early-convert lists are not ranked as an undisputed sequence. Qur'anic locators al-An'am 6:52, al-Nahl 16:125 and al-Hujurat 49:13 are used as ethical guidance in their own contexts, not direct historical evidence for a named gathering. The only Hadith locator is Bukhari 3 as a cross-reference for Khadijah's reassurance after the first revelation; it does not authenticate the other Seerah reports. The register includes six Qur'anic locator entries, one cross-reference Hadith locator, seven classical Seerah/biographical research areas and four modern academic/contextual leads. Two original accessible, non-depictive SVGs show a conceptual learning framework and textual social-diversity examples. Print collation, source-by-source verification, qualified Seerah/Hadith/Aqidah review and all human review gates remain pending.
 
 ## Review rule
 

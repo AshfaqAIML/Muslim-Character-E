@@ -15,13 +15,13 @@ Expected answer: preservation includes listening, memorisation, observation, pra
 
 ### Writing during the Prophetic period
 
-Expected answer: reports about Abdullah ibn Amr ibn al-As indicate that he wrote material heard from the Prophet ﷺ, and a report associated with Abu Shah is commonly cited as permission to write. These are research locators that need exact printed-edition collation.
+Expected answer: keep the reports separate. *Sahih al-Bukhari* 112 is commonly used as a locator for the specific request that a sermon be written for Abu Shah. *Sunan Abi Dawud* 3646 is commonly cited for Abdullah ibn Amr's writing and the permission he asked about. A separate report in *Sahih al-Bukhari* 113 has Abu Hurayrah mention Abdullah's writing. These reports have different contexts and should not be combined into one event, wording or chain. Exact printed-edition collation remains pending.
 
 Do not state that every Companion wrote Hadith, that a complete Prophetic-era book survives unchanged, or that the exact contents of *al-Sahifah al-Sadiqah* are fully settled by this introductory chapter.
 
 ### Reports concerning restrictions on writing
 
-Expected answer: reports commonly cited from Sahih Muslim appear to restrict writing from the Prophet ﷺ other than the Qur'an, while other reports indicate permission in particular circumstances. Scholars discuss context, chronology, scope and reconciliation. Learners should not independently decide the final reconciliation.
+Expected answer: the report commonly located as *Sahih Muslim* 3004 (from Abu Sa'id al-Khudri) is a distinct report from the Abu Shah writing request and the Abdullah ibn Amr reports. Scholars discuss context, chronology, scope and reconciliation. Learners should neither merge the reports nor independently decide the final reconciliation.
 
 ### Early caliphal caution
 

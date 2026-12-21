@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">A careful study card for Hanafi legal reasoning</title>
+<desc id="desc">A flow diagram begins with identifying a primary proof, examines its establishment, wording and context, compares it with other proofs, then studies relevant legal principles and the juristic conclusion. It ends with attribution and a warning to refer practical rulings to qualified scholars.</desc>
+<rect width="1200" height="900" fill="#fbfaf7"/>
+<text x="60" y="62" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#172033">A careful study card for Hanafi legal reasoning</text>
+<text x="60" y="98" font-family="Arial,sans-serif" font-size="18" fill="#465268">A learning framework — not a mechanical fatwa formula</text>
+<g font-family="Arial,sans-serif">
+<rect x="330" y="140" width="540" height="78" rx="15" fill="#dce9f8" stroke="#557ba9" stroke-width="2"/>
+<text x="600" y="172" text-anchor="middle" font-size="22" font-weight="700" fill="#172033">Identify the primary proof</text>
+<text x="600" y="199" text-anchor="middle" font-size="17" fill="#334155">Qur'an · Hadith · Companion report</text>
+<path d="M600 218 V248" stroke="#64748b" stroke-width="3"/>
+<rect x="330" y="248" width="540" height="78" rx="15" fill="#e2efe7" stroke="#5b8b70" stroke-width="2"/>
+<text x="600" y="280" text-anchor="middle" font-size="22" font-weight="700" fill="#172033">Examine establishment — Thubūt</text>
+<text x="600" y="307" text-anchor="middle" font-size="17" fill="#334155">Source · chain · transmitters · variants</text>
+<path d="M600 326 V356" stroke="#64748b" stroke-width="3"/>
+<rect x="330" y="356" width="540" height="78" rx="15" fill="#f4eadb" stroke="#a98758" stroke-width="2"/>
+<text x="600" y="388" text-anchor="middle" font-size="22" font-weight="700" fill="#172033">Examine indication — Dalālah</text>
+<text x="600" y="415" text-anchor="middle" font-size="17" fill="#334155">Wording · language · general/specific · context</text>
+<path d="M600 434 V464" stroke="#64748b" stroke-width="3"/>
+<rect x="330" y="464" width="540" height="78" rx="15" fill="#eee7f5" stroke="#8a70aa" stroke-width="2"/>
+<text x="600" y="496" text-anchor="middle" font-size="22" font-weight="700" fill="#172033">Compare the body of evidence</text>
+<text x="600" y="523" text-anchor="middle" font-size="17" fill="#334155">Other Sunnah · Qur'an · established consensus</text>
+<path d="M600 542 V572" stroke="#64748b" stroke-width="3"/>
+<rect x="150" y="572" width="900" height="116" rx="15" fill="#e7eff1" stroke="#668d9d" stroke-width="2"/>
+<text x="600" y="605" text-anchor="middle" font-size="22" font-weight="700" fill="#172033">Study relevant legal principles</text>
+<g fill="#334155" font-size="18" text-anchor="middle">
+<text x="290" y="645">Ijmāʿ</text><text x="450" y="645">Qiyās</text><text x="600" y="645">ʿUrf</text><text x="750" y="645">Jamʿ / Tarjīḥ</text><text x="925" y="645">Mursal / Khabar</text>
+</g>
+<path d="M600 688 V718" stroke="#64748b" stroke-width="3"/>
+<rect x="330" y="718" width="540" height="78" rx="15" fill="#fff0d9" stroke="#b28a47" stroke-width="2"/>
+<text x="600" y="750" text-anchor="middle" font-size="22" font-weight="700" fill="#172033">Record the juristic conclusion</text>
+<text x="600" y="777" text-anchor="middle" font-size="17" fill="#334155">Name the school, scholar, source and disagreement</text>
+</g>
+<rect x="150" y="825" width="900" height="48" rx="12" fill="#172033"/>
+<text x="600" y="856" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#fff">For real cases, refer to qualified scholars — this card is not a fatwa.</text>
+</svg>

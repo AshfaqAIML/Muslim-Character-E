@@ -130,27 +130,28 @@ Abū Muḥammad ʿAbd al-Raḥmān ibn Muḥammad Ibn Abī Ḥātim al-Rāzī (d
 
 ### Al-Mizzī: Tahdhīb al-Kamāl
 
-Jamāl al-Dīn Yūsuf al-Mizzī (d. 742 AH / 1341 CE) authored *Tahdhīb al-Kamāl fī Asmāʾ al-Rijāl*, a substantial biographical work associated with transmitters found in major Hadith collections. Entries may gather names, *kunyah*, lineage, teachers, students and critical statements.
+Jamāl al-Dīn Yūsuf al-Mizzī (d. 742 AH / 1341 CE) authored *Tahdhīb al-Kamāl fī Asmāʾ al-Rijāl*. He reworked and expanded the earlier *al-Kamāl fī Asmāʾ al-Rijāl* of ʿAbd al-Ghanī al-Maqdisī, correcting and rearranging the material and adding many narrator biographies. Entries may gather names, *kunyah*, lineage, teachers, students and critical statements.
 
 ### Al-Dhahabī and related works
 
-Shams al-Dīn al-Dhahabī (d. 748 AH / 1348 CE) produced important works in narrator biography and criticism, including *Tadhhīb al-Tahdhīb* and *al-Kāshif*. Do not confuse *Tadhhīb* with Ibn Ḥajar's differently titled *Tahdhīb al-Tahdhīb*.
+Shams al-Dīn al-Dhahabī (d. 748 AH / 1348 CE) produced several works connected with al-Mizzī's *Tahdhīb al-Kamāl*. One is *Tadhhīb Tahdhīb al-Kamāl fī Asmāʾ al-Rijāl*, often cited in shortened form as *Tadhhīb al-Tahdhīb*. Another is the separate *al-Kāshif fī maʿrifat man lahu riwāyah fī al-Kutub al-Sittah*. The titles must be distinguished carefully: al-Dhahabī's shortened *Tadhhīb al-Tahdhīb* is not Ibn Ḥajar's different work, *Tahdhīb al-Tahdhīb*.
 
 ### Ibn Ḥajar: Tahdhīb al-Tahdhīb and Taqrīb al-Tahdhīb
 
-Aḥmad ibn ʿAlī Ibn Ḥajar al-ʿAsqalānī (d. 852 AH / 1449 CE) authored *Tahdhīb al-Tahdhīb* and the shorter *Taqrīb al-Tahdhīb*. The latter is an abridgement and provides concise biographical summaries. A short descriptor in *Taqrīb* is not the whole history of a narrator's assessments or the evidence about every individual report.
+Aḥmad ibn ʿAlī Ibn Ḥajar al-ʿAsqalānī (d. 852 AH / 1449 CE) authored *Tahdhīb al-Tahdhīb*, an abridgement of al-Mizzī's work that also adds substantial material, and the shorter *Taqrīb al-Tahdhīb*, which abridges Ibn Ḥajar's *Tahdhīb*. A short descriptor in *Taqrīb* is not the whole history of a narrator's assessments or the evidence about every individual report.
 
 
 The titles are similar, but the books are not interchangeable:
 
 | Work | Author | Introductory description |
 |---|---|---|
-| *Tahdhīb al-Kamāl* | Al-Mizzī | Large biographical reference |
-| *Tadhhīb al-Tahdhīb* | Al-Dhahabī | Related abridging/biographical work; verify exact edition and title |
-| *Tahdhīb al-Tahdhīb* | Ibn Ḥajar | Later biographical work drawing on earlier rijāl literature |
-| *Taqrīb al-Tahdhīb* | Ibn Ḥajar | Shorter abridgement |
+| *al-Kamāl fī Asmāʾ al-Rijāl* | ʿAbd al-Ghanī al-Maqdisī | Earlier narrator reference reworked and expanded by al-Mizzī |
+| *Tahdhīb al-Kamāl fī Asmāʾ al-Rijāl* | Al-Mizzī | Corrected, rearranged and substantially expanded biographical reference |
+| *Tadhhīb Tahdhīb al-Kamāl fī Asmāʾ al-Rijāl* (shortened as *Tadhhīb al-Tahdhīb*) | Al-Dhahabī | A distinct abridging/biographical work based on al-Mizzī's reference |
+| *Tahdhīb al-Tahdhīb* | Ibn Ḥajar | Separate abridgement of al-Mizzī's work with substantial additions |
+| *Taqrīb al-Tahdhīb* | Ibn Ḥajar | Shorter abridgement of Ibn Ḥajar's *Tahdhīb al-Tahdhīb* |
 
-The family tree above is an orientation aid, not a complete history of rijāl literature.
+The titles form related but distinct works. In simplified form: *al-Kamāl* (al-Maqdisī) → *Tahdhīb al-Kamāl* (al-Mizzī), which is the basis for later works by al-Dhahabī and Ibn Ḥajar. Al-Dhahabī's *al-Kāshif* is a separate related reference, not another title for his *Tadhhīb*. The family table is an orientation aid, not a complete history of rijāl literature.
 
 ## What may appear in a narrator entry?
 
@@ -262,7 +263,7 @@ The two systems should not be declared identical. Hadith scholarship has its own
 3. Can an honest narrator have weak retention? Explain.
 4. Why are a narrator's teachers, students and dates relevant?
 5. What kind of material may be found in *al-Jarḥ wa al-Taʿdīl* and *Tahdhīb al-Kamāl*?
-6. How are *Tahdhīb al-Tahdhīb* and *Taqrīb al-Tahdhīb* related, and who authored them?
+6. What is the difference between al-Dhahabī's *Tadhhīb Tahdhīb al-Kamāl* and Ibn Ḥajar's *Tahdhīb al-Tahdhīb*? How is *Taqrīb al-Tahdhīb* related?
 7. Why should a critic's technical terms not be treated as identical across all scholars?
 8. What should a learner do when two critics appear to disagree?
 9. Why must a digital rijāl entry be checked against the full source and selected edition?

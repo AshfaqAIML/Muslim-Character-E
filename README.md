@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_13_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_14_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -61,8 +61,8 @@ English manuscript production is in progress for A01–A06: A01 has 10/10 initia
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 13 / 14; initial editorial drafts pending review** |
-### English production — A06 Chapters 01–13 of 14: initial packages committed; review pending
+| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 14 / 14; initial editorial drafts pending review** |
+### English production — A06 Chapters 01–14 of 14: initial packages committed; review pending
 
 Chapter 03, **The Prophet's Companions as Transmitters**, follows the controlling chapter outline and covers the Companions as first witnesses and transmitters, oral and written learning, women transmitters including Aisha and Umm Salamah, Qur'anic praise (9:100; 48:18; 48:29; 59:8–10), the Sunni principle of Companion uprightness and careful treatment of fitnah-era history. Its two original accessible SVGs are text-based and non-depictive. Its Hadith register records the best-generations report as a digital locator (Bukhari 2652; Muslim 2533), with exact wording and numbering awaiting printed-edition collation. The manuscript distinguishes Companion uprightness from infallibility and from automatic authentication of every attributed report.
 

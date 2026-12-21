@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Five daily prayers in the Isra and Mi'raj narrative</title>
+<desc id="desc">A non-depictive flow diagram summarising the Hadith account that fifty prayers were initially prescribed, the Prophet sought repeated reductions after counsel from Musa, and five daily prayers remained with a reward of fifty. This is a teaching summary, not a quotation.</desc>
+<rect width="1200" height="760" fill="#f5f6f8"/>
+<text x="600" y="66" font-family="Arial,sans-serif" font-size="34" font-weight="700" text-anchor="middle" fill="#243247">THE GIFT OF SALAH</text>
+<text x="600" y="103" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#5a687a">A paraphrased sequence from the Mi'raj Hadith accounts</text>
+<rect x="390" y="150" width="420" height="108" rx="18" fill="#f2e8da" stroke="#997648" stroke-width="3"/>
+<text x="600" y="193" font-family="Arial,sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#614823">50 prayers</text>
+<text x="600" y="227" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#614823">Initial number in the narrated account</text>
+<path d="M600 260 V315" stroke="#6b7788" stroke-width="5"/>
+<path d="M588 303 L600 319 L612 303" fill="none" stroke="#6b7788" stroke-width="5"/>
+<rect x="280" y="330" width="640" height="132" rx="18" fill="#e9eef6" stroke="#657f9e" stroke-width="3"/>
+<text x="600" y="374" font-family="Arial,sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#2c4665">Counsel during the return</text>
+<text x="600" y="412" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#2c4665">Musa عليه السلام is reported to advise that the community</text>
+<text x="600" y="439" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#2c4665">would find the initial number difficult.</text>
+<path d="M600 464 V522" stroke="#6b7788" stroke-width="5"/>
+<path d="M588 510 L600 526 L612 510" fill="none" stroke="#6b7788" stroke-width="5"/>
+<rect x="390" y="538" width="420" height="118" rx="18" fill="#e5efe6" stroke="#628568" stroke-width="3"/>
+<text x="600" y="582" font-family="Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#31583a">5 daily prayers</text>
+<text x="600" y="618" font-family="Arial,sans-serif" font-size="18" text-anchor="middle" fill="#31583a">Remain obligatory; reward of 50</text>
+<text x="600" y="704" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#657084">Hadith teaching summary · not a verbatim quotation · exact report variants need collation</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Madinah community institutions — conceptual city plan</title>
+<desc id="desc">A conceptual, not-to-scale diagram of five connected functions in the early Madinan community: mosque for worship and learning, market for livelihood and honest trade, Adhan for prayer rhythm, brotherhood linking Muhajirun and Ansar, and the Sahifah for shared obligations and dispute processes. It is not an archaeological city map and depicts no people.</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#25344a">MADINAH — COMMUNITY INSTITUTIONS</text>
+<text x="600" y="94" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#657184">مدینہ منورہ · Conceptual plan, not an archaeological map</text>
+
+<rect x="408" y="140" width="384" height="152" rx="24" fill="#e7edf6" stroke="#5c7698" stroke-width="3"/>
+<text x="600" y="185" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#29415f">MOSQUE · مسجد</text>
+<text x="600" y="225" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#29415f">Worship · learning · gathering</text>
+<text x="600" y="257" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#526987">Bukhari 3932</text>
+
+<path d="M600 294 V348 M600 348 H256 V382 M600 348 V382 M600 348 H944 V382" fill="none" stroke="#788597" stroke-width="4"/>
+<path d="M244 369 L256 385 L268 369 M588 369 L600 385 L612 369 M932 369 L944 385 L956 369" fill="none" stroke="#788597" stroke-width="4"/>
+
+<rect x="78" y="400" width="350" height="132" rx="20" fill="#e8f0e8" stroke="#6d8c73" stroke-width="3"/>
+<text x="253" y="444" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#32583a">MARKET · سوق</text>
+<text x="253" y="480" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#32583a">Livelihood · honest exchange</text>
+<text x="253" y="508" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#56765c">Bukhari 3780 · 2079</text>
+
+<rect x="425" y="400" width="350" height="132" rx="20" fill="#f2eadf" stroke="#a18355" stroke-width="3"/>
+<text x="600" y="444" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#614b2b">ADHAN · اذان</text>
+<text x="600" y="480" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#614b2b">Public call · prayer rhythm</text>
+<text x="600" y="508" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#806841">Bukhari 603–604 · Tirmidhi 189</text>
+
+<rect x="772" y="400" width="350" height="132" rx="20" fill="#f0e9f4" stroke="#9076a7" stroke-width="3"/>
+<text x="947" y="444" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#57436b">BROTHERHOOD · مواخات</text>
+<text x="947" y="480" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#57436b">Muhajirun ↔ Ansar</text>
+<text x="947" y="508" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#725d87">Bukhari 3780 · Qur'an 59:9</text>
+
+<path d="M253 534 V574 H600 M600 534 V574 M947 534 V574 H600" fill="none" stroke="#788597" stroke-width="4"/>
+<path d="M588 562 L600 578 L612 562" fill="none" stroke="#788597" stroke-width="4"/>
+
+<rect x="245" y="590" width="710" height="116" rx="22" fill="#fff" stroke="#53677e" stroke-width="3"/>
+<text x="600" y="632" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#25344a">SAHIFAH · صحیفہ</text>
+<text x="600" y="668" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#37465a">Shared obligations · religious distinction · defence · dispute process</text>
+<text x="600" y="692" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#68778b">Early documentary tradition · structure and recensions debated</text>
+</svg>

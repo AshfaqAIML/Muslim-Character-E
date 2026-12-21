@@ -3,7 +3,7 @@
 **Volume:** I — Introduction to Hadith and Sunnah (proposed allocation; ratification pending)  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters:** 6  
-**English editorial package status:** 3 / 6 (50%)
+**English editorial package status:** 6 / 6 (100%)
 
 | Chapter | Title | Learner manuscript | Teacher answer key | Source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -37,7 +37,7 @@ The preliminary register identifies Qur'an 9:100, 48:18, 48:29 and 59:8–10, an
 
 ## Chapter 04 source and review note
 
-The preliminary register lists Sahih al-Bukhari 112–113 and Sahih Muslim 3004 as digital discovery locators for writing reports; exact wording, routes, chapter placement and numbering require printed-edition collation. It distinguishes Prophetic-period writing from the later collection initiative associated with Umar ibn Abd al-Aziz, and marks the report about Umar ibn al-Khattab's deliberation for source criticism. The manuscript does not quote Hadith wording or independently grade reports. Its two original SVGs are non-depictive and include accessible title and description metadata. Printed-source collation, qualified Hadith and early-Hadith-history review, English proofreading, educational review and accessibility review remain pending.
+The preliminary register records separate digital discovery locators for the Abu Shah writing request (*Sahih al-Bukhari* 112), Abdullah ibn Amr's writing (*Sunan Abi Dawud* 3646), Abu Hurayrah's separate mention of Abdullah's writing (*Sahih al-Bukhari* 113), and the report commonly cited as restricting writing (*Sahih Muslim* 3004). These reports must not be merged; exact wording, routes, chapter placement and numbering require printed-edition collation. The manuscript distinguishes Prophetic-period writing from the later collection initiative associated with Umar ibn Abd al-Aziz, and treats the report about Umar ibn al-Khattab's deliberation as a historical claim requiring source criticism. The manuscript does not quote Hadith wording or independently grade reports. Its two original SVGs are non-depictive and include accessible title and description metadata. Printed-source collation, qualified Hadith and early-Hadith-history review, English proofreading, educational review and accessibility review remain pending.
 
 ## Chapter 05 source and review note
 

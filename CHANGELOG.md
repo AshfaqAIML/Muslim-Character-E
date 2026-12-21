@@ -529,3 +529,12 @@ changelog; this file records the English edition only.
   **Not started**. The Urdu master snapshot (18 workspaces, 215 of 232 initial chapter
   packages) is recorded in the course status ledger as source material for future
   English work — not as English progress.
+
+
+## 2026-12-21 — A06 Chapter 06: The Sanad and Matn
+
+- Added the learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVG visuals.
+- Covered sanad/isnad and matn, transmission expressions, attribution categories versus chain continuity, Bukhari 1 chain-reading practice and ijazah.
+- Recorded academic research on matn criticism and source-citation verification, comparative transmission history and classical works for future collation.
+- Updated the A06 course README, Volume I chapter index, root README, progress dashboard and course-status ledger. A06 now has **6 / 14 initial English packages (42.9%)**; Volume I has **6 / 6 (100%)**.
+- Printed-edition collation, qualified Hadith review, language proofreading, educational review and accessibility review remain pending. No scholarly approval or publication is claimed.

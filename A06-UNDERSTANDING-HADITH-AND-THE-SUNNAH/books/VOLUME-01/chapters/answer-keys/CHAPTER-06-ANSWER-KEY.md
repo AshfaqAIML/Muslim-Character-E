@@ -4,7 +4,7 @@
 
 **A06 — Understanding Hadith and the Sunnah · Volume I**
 
-> **Teacher note:** This key supports classroom discussion; it is not a Hadith grading guide. Do not ask learners to authenticate reports independently. The example from *Ṣaḥīḥ al-Bukhārī* 1 remains subject to printed-edition collation and qualified review.
+> **Teacher note:** This key supports classroom discussion; it is not a Hadith grading guide. Do not ask learners to authenticate reports independently. The example from *Ṣaḥīḥ al-Bukhārī* 1 remains subject to printed-edition collation and qualified review. The chain chronology uses provisional death-date anchors; ʿAlqamah's reported death date is disputed, and chronology alone does not establish direct hearing.
 
 ## Learning checks
 
@@ -20,6 +20,7 @@
 10. **Unfamiliar wording:** Personal reaction is not a technical criterion. Learners must compare routes and wordings, consult language and context, and refer specialist questions to qualified scholars.
 11. **Ijazah:** It is authorisation to transmit specified material within a scholarly relationship. It does not automatically establish mastery, complete understanding or the authenticity of every report.
 12. **Responsible citation:** Record collection, edition/recension, book, chapter, numbering, volume/page where available, exact wording or a clearly labelled paraphrase, and the named scholar/source for any grading.
+13. **Dating a chain:** Death dates can help test broad chronological compatibility and identify questions for further research. They do not by themselves prove a meeting, hearing, continuity, narrator reliability or authenticity. Alqamah's death date is disputed; retain the disagreement rather than selecting one year without evidence.
 
 ## Suggested assessment rubric
 
@@ -30,7 +31,8 @@
 | Reads the sample chain in order | 4 | Names are placed in the correct sequence |
 | Explains transmission expressions cautiously | 3 | Gives basic meanings and avoids overclaiming |
 | Explains ijazah and source responsibility | 3 | Understands scope and limits |
-| **Total** | **18** | |
+| Uses chronology cautiously | 2 | Distinguishes chronological possibility from proof of direct transmission |
+| **Total** | **20** | |
 
 ## Practical worksheet — teacher guidance
 

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1020" viewBox="0 0 1440 1020" role="img" aria-labelledby="title desc">
+  <title id="title">Tribal society and trade networks in pre-Islamic Arabia</title>
+  <desc id="desc">A non-depictive relationship diagram. A central panel presents tribal affiliation as one major source of identity and mutual support. Connected panels show protection and alliances, settlements and oases, pastoral mobility, markets and caravan commerce, poetry and oral memory, religious diversity, and northern frontier links with Byzantine and Sasanian powers. Dashed connectors indicate broad relationships, not a fixed social system or exact trade route.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f6f2}.ink{fill:#1b2938}.muted{fill:#526477}.central{fill:#e9f0f8;stroke:#7895b8;stroke-width:3}.cardA{fill:#edf4ee;stroke:#82a18b;stroke-width:2}.cardB{fill:#fbf0e4;stroke:#b99269;stroke-width:2}.cardC{fill:#f0edf7;stroke:#9b8bb7;stroke-width:2}.title{font:700 35px Arial,sans-serif;fill:#1b2938}.sub{font:400 19px Arial,sans-serif;fill:#526477}.h{font:700 23px Arial,sans-serif;fill:#1b2938}.t{font:400 17px Arial,sans-serif;fill:#314254}.small{font:400 15px Arial,sans-serif;fill:#526477}.connector{stroke:#8090a0;stroke-width:3;stroke-dasharray:8 8;fill:none}.pill{fill:#fff;stroke:#cbd3dc;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="bg" width="1440" height="1020"/>
+  <text class="title" x="720" y="68" text-anchor="middle">Tribal society and trade networks</text>
+  <text class="sub" x="720" y="105" text-anchor="middle">A simplified view of relationships — not a single uniform system or a fixed route map</text>
+
+  <path class="connector" d="M720 450 L720 290 M505 485 L360 330 M935 485 L1080 330 M500 610 L360 770 M940 610 L1080 770 M720 675 L720 825"/>
+
+  <rect class="central" x="490" y="405" width="460" height="270" rx="24"/>
+  <text class="h" x="720" y="455" text-anchor="middle">Tribal affiliation</text>
+  <text class="t" x="720" y="495" text-anchor="middle">One major source of social identity</text>
+  <text class="t" x="720" y="535" text-anchor="middle">Kinship · belonging · mutual support</text>
+  <text class="t" x="720" y="575" text-anchor="middle">Leadership · alliances · agreements</text>
+  <text class="t" x="720" y="615" text-anchor="middle">Protection and cooperation — but also</text>
+  <text class="t" x="720" y="642" text-anchor="middle">possible partisanship and conflict</text>
+
+  <rect class="cardA" x="70" y="170" width="420" height="230" rx="20"/>
+  <text class="h" x="105" y="218">Protection and alliances</text>
+  <text class="t" x="105" y="263">• Mutual assistance in hardship</text>
+  <text class="t" x="105" y="299">• Agreements and allied groups</text>
+  <text class="t" x="105" y="335">• Support for guests and allies</text>
+  <text class="small" x="105" y="373">Practices differed across communities.</text>
+
+  <rect class="cardB" x="950" y="170" width="420" height="230" rx="20"/>
+  <text class="h" x="985" y="218">Trade and markets</text>
+  <text class="t" x="985" y="263">• Caravans and regional exchange</text>
+  <text class="t" x="985" y="299">• Makkah's sanctuary and commerce</text>
+  <text class="t" x="985" y="335">• Fairs, goods and information</text>
+  <text class="small" x="985" y="373">Exact routes and volumes require research.</text>
+
+  <rect class="cardC" x="70" y="690" width="420" height="225" rx="20"/>
+  <text class="h" x="105" y="738">Settlements and livelihoods</text>
+  <text class="t" x="105" y="783">• Oases and date cultivation</text>
+  <text class="t" x="105" y="819">• Agriculture where water allowed</text>
+  <text class="t" x="105" y="855">• Pastoral and seasonal movement</text>
+  <text class="small" x="105" y="888">The peninsula was not only empty desert.</text>
+
+  <rect class="cardA" x="950" y="690" width="420" height="225" rx="20"/>
+  <text class="h" x="985" y="738">Poetry and oral memory</text>
+  <text class="t" x="985" y="783">• Praise, criticism and public memory</text>
+  <text class="t" x="985" y="819">• Shared language and expression</text>
+  <text class="t" x="985" y="855">• Reports of events and alliances</text>
+  <text class="small" x="985" y="888">Attributions and dates still need checking.</text>
+
+  <rect class="pill" x="500" y="150" width="440" height="145" rx="18"/>
+  <text class="h" x="720" y="195" text-anchor="middle">Religious diversity</text>
+  <text class="t" x="720" y="235" text-anchor="middle">Idolatrous practices in some places;</text>
+  <text class="t" x="720" y="263" text-anchor="middle">Hanif ideal, and Jewish / Christian communities</text>
+  <text class="small" x="720" y="282" text-anchor="middle">in particular regions, not uniformly everywhere.</text>
+
+  <rect class="pill" x="500" y="825" width="440" height="105" rx="18"/>
+  <text class="h" x="720" y="867" text-anchor="middle">Northern frontier connections</text>
+  <text class="t" x="720" y="900" text-anchor="middle">Arab groups linked parts of Arabia with Byzantine and Sasanian power.</text>
+
+  <text class="small" x="720" y="975" text-anchor="middle">Dashed connectors show broad relationships, not a complete map or fixed historical route.</text>
+</svg>

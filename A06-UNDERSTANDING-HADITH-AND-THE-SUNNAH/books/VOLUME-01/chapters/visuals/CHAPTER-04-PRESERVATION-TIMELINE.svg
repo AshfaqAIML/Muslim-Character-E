@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Early preservation of Hadith: broad timeline</title>
+<desc id="desc">A horizontal timeline showing five broad stages from the Prophetic period to the second Islamic century: oral and practical learning with some writing; Companion transmission; Successor teaching networks and personal sheets; the collection initiative associated with Umar ibn Abd al-Aziz; and increasingly organised compilations. Dates are approximate and the stages overlap.</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="60" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#17324d">Early preservation of Hadith</text>
+<text x="60" y="108" font-family="Arial,sans-serif" font-size="19" fill="#526273">A broad learning timeline · not a year-by-year chronology</text>
+<line x1="105" y1="210" x2="1090" y2="210" stroke="#56758a" stroke-width="8" stroke-linecap="round"/>
+<g fill="#17324d" stroke="#f7f5ef" stroke-width="5">
+<circle cx="125" cy="210" r="17"/><circle cx="365" cy="210" r="17"/><circle cx="605" cy="210" r="17"/><circle cx="845" cy="210" r="17"/><circle cx="1080" cy="210" r="17"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#17324d">
+<text x="125" y="170" font-size="20" text-anchor="middle" font-weight="700">610–632 CE</text>
+<text x="365" y="170" font-size="20" text-anchor="middle" font-weight="700">632–661 CE</text>
+<text x="605" y="170" font-size="20" text-anchor="middle" font-weight="700">1st century AH</text>
+<text x="845" y="170" font-size="20" text-anchor="middle" font-weight="700">99–101 AH</text>
+<text x="1080" y="170" font-size="20" text-anchor="middle" font-weight="700">2nd century AH</text>
+</g>
+<g>
+<rect x="45" y="265" width="205" height="310" rx="18" fill="#e3edf1" stroke="#9bb6c4" stroke-width="2"/>
+<rect x="285" y="265" width="205" height="310" rx="18" fill="#e9eee4" stroke="#aab99b" stroke-width="2"/>
+<rect x="525" y="265" width="205" height="310" rx="18" fill="#f2eadb" stroke="#c9b48d" stroke-width="2"/>
+<rect x="765" y="265" width="205" height="310" rx="18" fill="#eee5ef" stroke="#bba6bf" stroke-width="2"/>
+<rect x="995" y="265" width="160" height="310" rx="18" fill="#e4e9f2" stroke="#a6b4cc" stroke-width="2"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#203448">
+<text x="65" y="310" font-size="22" font-weight="700">Prophetic period</text>
+<text x="65" y="350" font-size="18"><tspan x="65" dy="0">Hearing, observing,</tspan><tspan x="65" dy="27">memorising, practising</tspan><tspan x="65" dy="27">and teaching; some</tspan><tspan x="65" dy="27">writing is reported.</tspan></text>
+<text x="305" y="310" font-size="22" font-weight="700">Companion era</text>
+<text x="305" y="350" font-size="18"><tspan x="305" dy="0">Transmission continues</tspan><tspan x="305" dy="27">through teaching,</tspan><tspan x="305" dy="27">memory, travel and</tspan><tspan x="305" dy="27">written records.</tspan></text>
+<text x="545" y="310" font-size="22" font-weight="700">Networks &amp; sheets</text>
+<text x="545" y="350" font-size="18"><tspan x="545" dy="0">Successor learning</tspan><tspan x="545" dy="27">circles, students and</tspan><tspan x="545" dy="27">personal ṣuḥuf; regional</tspan><tspan x="545" dy="27">transmission expands.</tspan></text>
+<text x="785" y="310" font-size="22" font-weight="700">Collection initiative</text>
+<text x="785" y="350" font-size="18"><tspan x="785" dy="0">Umar ibn Abd al-Aziz</tspan><tspan x="785" dy="27">is associated with</tspan><tspan x="785" dy="27">directing scholars and</tspan><tspan x="785" dy="27">officials to collect.</tspan></text>
+<text x="1015" y="310" font-size="21" font-weight="700">Compilations</text>
+<text x="1015" y="350" font-size="18"><tspan x="1015" dy="0">Increasingly</tspan><tspan x="1015" dy="27">organised</tspan><tspan x="1015" dy="27">collections</tspan><tspan x="1015" dy="27">develop.</tspan></text>
+</g>
+<rect x="60" y="625" width="1080" height="78" rx="14" fill="#17324d"/>
+<text x="85" y="658" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#ffffff">Remember</text>
+<text x="85" y="685" font-family="Arial,sans-serif" font-size="17" fill="#ffffff">These stages overlap. Preservation did not begin with one caliph or one later collection.</text>
+</svg>

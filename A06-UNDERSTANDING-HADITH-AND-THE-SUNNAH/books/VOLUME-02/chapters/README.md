@@ -5,7 +5,7 @@
 
 ## Editorial status
 
-**3 / 8 initial English packages (37.5%).** Chapters 07–09 have initial five-file editorial packages. This is not scholarly approval, a verified translation or a publication release. All human review gates remain open.
+**4 / 8 initial English packages (50%).** Chapters 07–10 have initial five-file editorial packages. This is not scholarly approval, a verified translation or a publication release. All human review gates remain open.
 
 ## Chapter sequence
 
@@ -14,7 +14,7 @@
 | 07 | The Science of Hadith Narrators | [Learner manuscript](CHAPTER-07-THE-SCIENCE-OF-HADITH-NARRATORS.md) · [Teacher key](answer-keys/CHAPTER-07-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) · [ʿAdālah/ḍabṭ dimensions](visuals/CHAPTER-07-NARRATOR-REVIEW-DIMENSIONS.svg) · [Rijāl entry anatomy](visuals/CHAPTER-07-RIJAL-ENTRY-ANATOMY.svg) — initial package; review pending |
 | 08 | Sahih, Hasan and Da'if | [Learner manuscript](CHAPTER-08-SAHIH-HASAN-AND-DAIF.md) · [Teacher key](answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Five ṣaḥīḥ conditions](visuals/CHAPTER-08-SAHIH-CONDITIONS-CHECKLIST.svg) · [Hadith grade map](visuals/CHAPTER-08-GRADE-SPECTRUM.svg) — initial package; review pending |
 | 09 | Fabricated Narrations and Their Detection | [Learner manuscript](CHAPTER-09-FABRICATED-NARRATIONS-AND-DETECTION.md) · [Teacher key](answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Research indicators, not verdicts](visuals/CHAPTER-09-RESEARCH-INDICATORS-NOT-VERDICTS.svg) · [Two historical cases](visuals/CHAPTER-09-TWO-HISTORICAL-CASES.svg) — initial package; review pending |
-| 10 | The Six Major Sunni Collections | Not started |
+| 10 | The Six Major Sunni Collections | [Learner manuscript](CHAPTER-10-SIX-MAJOR-SUNNI-COLLECTIONS.md) · [Teacher key](answer-keys/CHAPTER-10-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) · [Six collection profiles](visuals/CHAPTER-10-SIX-COLLECTION-PROFILES.svg) · [Compiler timeline](visuals/CHAPTER-10-COMPILER-TIMELINE.svg) — initial package; review pending |
 | 11 | Understanding Hadith Commentaries | Not started |
 | 12 | Hadith and Hanafi Jurisprudential Reasoning | Not started |
 | 13 | How to Research and Cite a Hadith | Not started |
@@ -37,3 +37,8 @@ The initial adaptation introduces the five commonly stated conditions of ṣaḥ
 ## Chapter 09 scope and safeguards
 
 Chapter 09, **Fabricated Narrations and Their Detection**, adapts the Urdu-first master manuscript, separate teacher key and preliminary source register. It distinguishes *mawḍūʿ* from *ḍaʿīf* and *ḍaʿīf jiddan*; introduces chain and text indicators as research prompts, not verdicts; and explains the difference between a report's grade and a transmitter's intention. It presents documented motives with careful limits on generalisation, two bounded historical case studies (the Qazvin Forty-report collection and the Abū ʿIṣmah account), and a seven-step workflow for checking forwarded religious quotations. The practical activity uses teacher-prepared case cards with attributed scholarly assessments; learners do not grade reports independently. The seven-entry register carries online locator leads and classical primary-source routes, with exact print editions and cited passages still pending collation. Two original accessible SVGs distinguish indicators from verdicts and map the two limited historical cases. Qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending.
+
+
+## Chapter 10 scope and safeguards
+
+Chapter 10, **The Six Major Sunni Collections**, adapts the Urdu-first master manuscript, outline and preliminary source register. It introduces the *Kutub al-Sittah* and *Ṣaḥīḥayn*, explains the broad distinctions among *Jāmiʿ*, *Sunan*, *Musnad* and *Muṣannaf*, and profiles the six compilers and their collections. It carefully distinguishes the Ṣaḥīḥayn from the four Sunan, avoids assigning one global grade to any collection, and explains the historical development of Ibn Mājah's place in the six-book convention. The practical example uses six digital locators for the report family on intention to teach edition-aware citation, not to claim one identical wording or chain. The source register carries seventeen source/locator entries; exact printed editions and all print collation remain pending. Two original accessible SVGs show collection profiles and a compiler death-date timeline; the latter is not a compilation or canonisation chronology. Qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending.

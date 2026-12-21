@@ -1,3 +1,16 @@
+# 21 December 2026 — A06 Volume II: Chapter 14 — Applying the Sunnah Responsibly
+
+- Added the final initial English five-file editorial package for **A06 — Chapter 14: Applying the Sunnah Responsibly**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (one-month Sunnah practice tracker; source-to-practice course synthesis).
+- Adapted the Urdu-first master Chapter 14 manuscript, chapter outline and source register. Preserved the capstone purpose: moving from Hadith source literacy and interpretation to balanced daily practice, with teacher guidance, gentle teaching and adab.
+- Distinguished Hadith transmission status (*thubūt*), textual indication (*dalālah*), juristic classification and personal application. Introduced Hanafi legal ranks as an introductory teaching aid, not a fatwa guide. The Friday-ghusl example is explicitly referred to qualified Hanafi review.
+- Recorded six Qur'anic anchor passages and seven Hadith locators. Kept al-Tirmidhī's compiler comments for 3447 and 3895 separate from modern platform grading labels. Added entry-specific NEEDS-SCHOLAR-REVIEW status to all six Qur'anic, seven Hadith and three contemporary Hanafi research leads; no source is marked VERIFIED. The source register notes that one master review-gate line says six Hadith locators although the detailed register contains seven (H1–H7), and uses the detailed count.
+- The one-month practical activity uses three manageable, source-located practices with teacher guidance; the journal is private and adjustable, not a piety score or compulsory ritual. Personal family disclosures are not required.
+- Corrected the Volume II chapter index to a single ordered sequence of Chapters 07–14, removing duplicated Chapter 13 rows. Updated the A06 course README, progress dashboard, course-status ledger, root README and this changelog.
+- A06 now has **14 / 14 initial English packages (100%)**; the proposed Volume II allocation has **8 / 8 (100%)**. Volume allocation remains subject to curriculum-owner ratification. All five Chapter 14 files remain initial editorial drafts; exact print editions, approved translations, qualified Hadith/Hanafi fiqh/Tafsir review, proofreading, educational and accessibility review remain pending. No scholarly approval or publication is claimed.
+- Master snapshot inspected: `AshfaqAIML/Muslim-Character` commit `f624576a9d6b96afb8471e8766d9d588243053ba`.
+
+---
+
 # 21 December 2026 — A06 Volume II: Chapter 08 source-register audit
 
 - Audited the existing English package for **A06 — Chapter 08: Ṣaḥīḥ, Ḥasan and Ḍaʿīf** against the controlling Urdu-first Chapter 08 outline, manuscript and source register. The learner manuscript, separate teacher key, preliminary source register and two original accessible SVGs were already present; no duplicate chapter files were created.

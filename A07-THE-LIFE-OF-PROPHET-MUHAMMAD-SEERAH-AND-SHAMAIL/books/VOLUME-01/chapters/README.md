@@ -6,14 +6,14 @@
 
 ## English editorial status
 
-**3 / 9 proposed Volume I chapters have initial English packages.** Chapters 01–03 each include a learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. Chapters 04–09 are not started in the English edition. These counts describe English editorial drafts only; they do not imply scholarly approval or publication.
+**4 / 9 proposed Volume I chapters have initial English packages.** Chapters 01–04 each include a learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. Chapters 05–09 are not started in the English edition. These counts describe English editorial drafts only; they do not imply scholarly approval or publication.
 
 | Chapter | Official title | English package status |
 |---:|---|---|
 | 01 | Arabia Before the Prophetic Mission | [Learner manuscript](CHAPTER-01-ARABIA-BEFORE-THE-PROPHETIC-MISSION.md) · [Teacher key](answer-keys/CHAPTER-01-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Regional orientation map](visuals/CHAPTER-01-ARABIA-REGIONAL-ORIENTATION.svg) · [Tribal society and trade networks](visuals/CHAPTER-01-TRIBAL-SOCIETY-AND-TRADE.svg) — initial package; review pending |
 | 02 | The Birth and Early Life of Muhammad ﷺ | [Learner manuscript](CHAPTER-02-BIRTH-AND-EARLY-LIFE-OF-MUHAMMAD.md) · [Teacher key](answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Birth-to-revelation timeline](visuals/CHAPTER-02-BIRTH-TO-REVELATION-TIMELINE.svg) · [Makkah and Hijaz schematic map](visuals/CHAPTER-02-MAKKAH-AND-HIJAZ-SCHEMATIC-MAP.svg) — initial package; review pending |
 | 03 | Marriage to Khadijah رضي الله عنها | [Learner manuscript](CHAPTER-03-MARRIAGE-TO-KHADIJAH.md) · [Teacher key](answer-keys/CHAPTER-03-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) · [Khadijah character profile](visuals/CHAPTER-03-KHADIJAH-CHARACTER-PROFILE.svg) · [Marriage and household framework](visuals/CHAPTER-03-MAKKAH-HOUSEHOLD-CONTEXT.svg) — initial package; review pending |
-| 04 | The First Revelation | Not started |
+| 04 | The First Revelation | [Learner manuscript](CHAPTER-04-THE-FIRST-REVELATION.md) · [Teacher key](answer-keys/CHAPTER-04-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) · [First revelation sequence](visuals/CHAPTER-04-FIRST-REVELATION-SEQUENCE.svg) · [Early believers gallery](visuals/CHAPTER-04-EARLY-BELIEVERS-GALLERY.svg) — initial package; review pending |
 | 05 | The Early Muslim Community | Not started |
 | 06 | Persecution and Patience in Makkah | Not started |
 | 07 | Migration to Abyssinia | Not started |
@@ -31,6 +31,10 @@ Chapter 02, **The Birth and Early Life of Muhammad ﷺ**, adapts the Urdu-first 
 ## Chapter 03 scope and safeguards
 
 Chapter 03, **Marriage to Khadijah رضي الله عنها**, adapts the Urdu-first master manuscript, outline, separate teacher key and source register. It presents the broad Seerah narrative of the commercial connection, proposal, marriage and household while qualifying details such as Maysarah's account, exact ages, dower and children's order. Its Hadith register separates *Sahih al-Bukhari* 3 (first revelation and Khadijah's reassurance), Bukhari 3815 (virtue), Bukhari 3817 and Muslim 2435 (frequent remembrance), Muslim 2436 (no other marriage during her lifetime), and Bukhari 3820 (glad tidings of a house in Paradise). Bukhari 3896 is carefully described as a historical statement transmitted from ʿUrwah, not a Prophetic statement. A modern study's argument about the age forty is recorded as one academic reconstruction, not adopted as settled fact. The register includes six Hadith locators, four general Qur'anic context locators, four classical historical/genealogical sources and two modern academic leads; print collation and qualified review remain pending. Two non-depictive SVGs provide a character-and-sources profile and an abstract household/support framework.
+
+## Chapter 04 scope and safeguards
+
+Chapter 04, **The First Revelation**, adapts the Urdu-first master outline, teacher key and source register. It keeps *Sahih al-Bukhari* 3 (Hira, the first command to recite, Khadijah's reassurance and Waraqa) separate from Bukhari 4 (a later encounter after a pause and the opening of al-Muddaththir). Qur'anic locators are al-ʿAlaq 96:1–5 and al-Muddaththir 74:1–5, with 26:214 and 73:1–10 as contextual references only; no unapproved Qur'anic Arabic or translation is reproduced. The duration of the pause is not fixed. Khadijah, Abu Bakr, ʿAli and Zayd are named as an introductory group of early believers, without a definitive ranking; the Dar al-Arqam account remains an early Seerah report requiring separate source assessment. The register includes two primary Hadith locators, four Qur'anic references, five classical Seerah source areas and two modern contextual works. Two accessible non-depictive SVGs distinguish the Hadith sequence and show the early-believer names without implying an order. Print collation and qualified review remain pending.
 
 ## Review rule
 

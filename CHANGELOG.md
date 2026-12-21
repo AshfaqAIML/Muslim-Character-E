@@ -1,3 +1,15 @@
+# 21 December 2026 — A06 Volume II: Chapter 08 source-register audit
+
+- Audited the existing English package for **A06 — Chapter 08: Ṣaḥīḥ, Ḥasan and Ḍaʿīf** against the controlling Urdu-first Chapter 08 outline, manuscript and source register. The learner manuscript, separate teacher key, preliminary source register and two original accessible SVGs were already present; no duplicate chapter files were created.
+- Confirmed that the English manuscript preserves the master scope: five commonly stated conditions of ṣaḥīḥ; ṣaḥīḥ/ḥasan li-dhātihi and li-ghayrihi; the broad range of ḍaʿīf; the distinction between ḍaʿīf jiddan and mawḍūʿ; limits on corroboration; differences in grading; and the distinction between Hadith grading and juristic use.
+- Confirmed key safeguards: learners use teacher-prepared case cards with attributed scholarly assessments and do not independently grade reports; chain quantity is not treated as automatic corroboration; the use of weak reports in faḍāʾil al-aʿmāl is presented as a disputed issue with qualified conditions, not universal consensus; and a Hadith grade is not treated as a legal ruling.
+- Found that the seven source entries in the English preliminary register lacked the evidence-status labels required by AGENTS.md and the Edition Charter. Added individual **NEEDS-SCHOLAR-REVIEW** labels with entry-specific caveats. No source is marked VERIFIED. Classical print editions, exact Arabic definitions and page-level collation remain pending.
+- Read back both existing SVGs. They retain accessible `<title>` and `<desc>` metadata; the grade-spectrum visual explicitly avoids presenting mawḍūʿ as simply the lowest point on a linear weakness scale. No visual changes were needed.
+- Reconciled the A06 landing page, proposed Volume II chapter index, course-status ledger and root README. The original-delivery count recorded at Chapter 08's first delivery was 8 / 14; the current A06 total remains **13 / 14 (92.9%)**, with proposed Volume II at **7 / 8 (87.5%)**. No package-count change results from this audit.
+- Outstanding: select exact editions of *Muqaddimat Ibn al-Ṣalāḥ*, *Nuzhat al-Naẓar*, *Tadrīb al-Rāwī* and other approved manuals; collate Arabic definitions and page references; obtain qualified Hadith and Hanafi fiqh review, English/Arabic proofreading, educational and accessibility review. This remains an initial English editorial adaptation, not scholarly approval or a publication release.
+
+---
+
 # 21 December 2026 — A06 Volume II: Chapter 07 narrator-reference bibliography audit
 
 - Audited the existing five-file English package for **A06 — Chapter 07: The Science of Hadith Narrators** against the controlling Urdu-first Chapter 07 outline and source register. The learner manuscript, teacher key, preliminary source register and two original SVGs were already present; no duplicate files were created.

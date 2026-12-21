@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+<title id="title">Layers on a Hadith study page</title>
+<desc id="desc">An educational stack separating the transmitted Hadith text and chain from translation, compiler heading, commentary, marginal note, editor note and student note. Each layer has its own author or source.</desc>
+<rect width="1200" height="850" fill="#f7f8fa"/>
+<text x="60" y="64" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#172033">Layers on a Hadith study page</text>
+<text x="60" y="100" font-family="Arial,sans-serif" font-size="18" fill="#465268">Keep the source and author of every layer visible</text>
+<g font-family="Arial,sans-serif">
+<rect x="120" y="145" width="960" height="82" rx="14" fill="#dce9f8" stroke="#557ba9" stroke-width="2"/>
+<text x="155" y="180" font-size="24" font-weight="700" fill="#172033">1. Original report — Matn</text>
+<text x="155" y="207" font-size="17" fill="#334155">The transmitted wording in the cited collection</text>
+<rect x="120" y="240" width="960" height="70" rx="14" fill="#e1efe7" stroke="#5b8b70" stroke-width="2"/>
+<text x="155" y="270" font-size="23" font-weight="700" fill="#172033">2. Chain — Isnād</text>
+<text x="155" y="295" font-size="17" fill="#334155">The transmitters and route for this report</text>
+<rect x="120" y="323" width="960" height="70" rx="14" fill="#f4eadb" stroke="#a98758" stroke-width="2"/>
+<text x="155" y="353" font-size="23" font-weight="700" fill="#172033">3. Translation</text>
+<text x="155" y="378" font-size="17" fill="#334155">A rendering by a named translator — not the Arabic original</text>
+<rect x="120" y="406" width="960" height="70" rx="14" fill="#eee7f5" stroke="#8a70aa" stroke-width="2"/>
+<text x="155" y="436" font-size="23" font-weight="700" fill="#172033">4. Compiler's chapter heading</text>
+<text x="155" y="461" font-size="17" fill="#334155">The collection's arrangement — not automatically Hadith wording</text>
+<rect x="120" y="489" width="960" height="70" rx="14" fill="#f7e7e9" stroke="#a36e7b" stroke-width="2"/>
+<text x="155" y="519" font-size="23" font-weight="700" fill="#172033">5. Commentary — Sharḥ</text>
+<text x="155" y="544" font-size="17" fill="#334155">Explanation attributed to the named commentator</text>
+<rect x="120" y="572" width="960" height="70" rx="14" fill="#e7eff1" stroke="#668d9d" stroke-width="2"/>
+<text x="155" y="602" font-size="23" font-weight="700" fill="#172033">6. Marginalia / editor's note</text>
+<text x="155" y="627" font-size="17" fill="#334155">A separate scholar's note or modern editorial intervention</text>
+<rect x="120" y="655" width="960" height="70" rx="14" fill="#fff0d9" stroke="#b28a47" stroke-width="2"/>
+<text x="155" y="685" font-size="23" font-weight="700" fill="#172033">7. Student's own note</text>
+<text x="155" y="710" font-size="17" fill="#334155">A personal summary — clearly labelled, not an independent source</text>
+</g>
+<rect x="120" y="755" width="960" height="56" rx="12" fill="#172033"/>
+<text x="155" y="790" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Attribution is part of accuracy: never merge these layers.</text>
+</svg>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1040" viewBox="0 0 1400 1040" role="img" aria-labelledby="title desc">
+<title id="title">Reading a Hadith chain: guided practice using Sahih al-Bukhari 1</title>
+<desc id="desc">A non-figurative text exercise listing the transmitters in Sahih al-Bukhari 1 from compiler towards source, identifying common transmission expressions, separating the matn and warning learners not to assign their own authenticity grade.</desc>
+<rect width="1400" height="1040" fill="#fbfaf7"/>
+<text x="700" y="58" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#192736">CHAIN-READING PRACTICE</text>
+<text x="700" y="98" text-anchor="middle" font-family="Arial" font-size="20" fill="#566676">Digital locator example · Ṣaḥīḥ al-Bukhārī 1 · Book 1, Hadith 1</text>
+<rect x="80" y="140" width="1240" height="555" rx="24" fill="#eef3f8" stroke="#5c7d9b" stroke-width="3"/>
+<text x="125" y="190" font-family="Arial" font-size="26" font-weight="700" fill="#244a69">READ FROM COMPILER TOWARDS SOURCE</text>
+<g fill="#fff" stroke="#8ba6bc" stroke-width="2">
+<rect x="130" y="230" width="540" height="84" rx="12"/><rect x="730" y="230" width="540" height="84" rx="12"/>
+<rect x="130" y="350" width="540" height="84" rx="12"/><rect x="730" y="350" width="540" height="84" rx="12"/>
+<rect x="130" y="470" width="540" height="84" rx="12"/><rect x="730" y="470" width="540" height="84" rx="12"/>
+<rect x="430" y="590" width="540" height="70" rx="12" fill="#dce8f1"/>
+</g>
+<g font-family="Arial" fill="#243747" text-anchor="middle">
+<text x="400" y="264" font-size="21" font-weight="700">1 · Imām al-Bukhārī</text><text x="400" y="292" font-size="16">المصنّف</text>
+<text x="1000" y="264" font-size="21" font-weight="700">2 · al-Ḥumaydī ʿAbdullāh b. al-Zubayr</text><text x="1000" y="292" font-size="16">الحميدي عبد الله بن الزبير</text>
+<text x="1000" y="384" font-size="21" font-weight="700">3 · Sufyān b. ʿUyaynah</text><text x="1000" y="412" font-size="16">سفيان بن عيينة</text>
+<text x="400" y="384" font-size="21" font-weight="700">4 · Yaḥyā b. Saʿīd al-Anṣārī</text><text x="400" y="412" font-size="16">يحيى بن سعيد الأنصاري</text>
+<text x="400" y="504" font-size="21" font-weight="700">5 · Muḥammad b. Ibrāhīm al-Taymī</text><text x="400" y="532" font-size="16">محمد بن إبراهيم التيمي</text>
+<text x="1000" y="504" font-size="21" font-weight="700">6 · ʿAlqamah b. Waqqāṣ al-Laythī</text><text x="1000" y="532" font-size="16">علقمة بن وقاص الليثي</text>
+<text x="700" y="620" font-size="21" font-weight="700">7 · ʿUmar b. al-Khaṭṭāb → the Prophet ﷺ</text><text x="700" y="644" font-size="15">عمر بن الخطاب → رسول الله ﷺ</text>
+</g>
+<g fill="none" stroke="#456e8d" stroke-width="3">
+<path d="M670 272 H720 M712 264 L720 272 L712 280"/><path d="M1000 314 V340 M992 332 L1000 340 L1008 332"/><path d="M730 392 H680 M688 384 L680 392 L688 400"/><path d="M400 434 V460 M392 452 L400 460 L408 452"/><path d="M670 512 H720 M712 504 L720 512 L712 520"/><path d="M1000 554 C1000 575 970 580 950 600"/>
+</g>
+<rect x="80" y="730" width="590" height="205" rx="20" fill="#edf3e9" stroke="#6c8759" stroke-width="3"/>
+<text x="120" y="780" font-family="Arial" font-size="24" font-weight="700" fill="#415c32">TRANSMISSION EXPRESSIONS</text>
+<text x="130" y="825" font-family="Arial" font-size="20" fill="#2c4224">حدثنا · ḥaddathanā</text><text x="130" y="856" font-family="Arial" font-size="17" fill="#526171">He narrated to us</text>
+<text x="390" y="825" font-family="Arial" font-size="20" fill="#2c4224">أخبرني · akhbaranī</text><text x="390" y="856" font-family="Arial" font-size="17" fill="#526171">He informed me</text>
+<text x="130" y="902" font-family="Arial" font-size="20" fill="#2c4224">سمعت · samiʿtu — I heard</text>
+<rect x="710" y="730" width="610" height="205" rx="20" fill="#fff3df" stroke="#b58b47" stroke-width="3"/>
+<text x="750" y="780" font-family="Arial" font-size="24" font-weight="700" fill="#73521d">MATN BEGINS AFTER THE CHAIN</text>
+<text x="1015" y="830" text-anchor="middle" font-family="Arial" font-size="19" fill="#62491f">The report's wording follows the statement</text>
+<text x="1015" y="862" text-anchor="middle" font-family="Arial" font-size="19" fill="#62491f">that ʿUmar heard the Messenger of Allah ﷺ.</text>
+<text x="1015" y="901" text-anchor="middle" font-family="Arial" font-size="16" fill="#62491f">Identify it in the exact source; do not guess the boundary.</text>
+<text x="700" y="990" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#7c5323">Digital locator teaching aid; compare the selected printed edition before final use.</text>
+</svg>

@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_7_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_8_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01–A06: A01 has 10/10 initial packages; A02 12/12; A03 12/12; A04 13/13; A05 13/13; and A06 7/14. All remain initial editorial drafts pending required reviews. The other 35 course manuscripts remain not started.
+English manuscript production is in progress for A01–A06: A01 has 10/10 initial packages; A02 12/12; A03 12/12; A04 13/13; A05 13/13; and A06 8/14. All remain initial editorial drafts pending required reviews. The other 35 course manuscripts remain not started.
 
 ---
 
@@ -61,8 +61,8 @@ English manuscript production is in progress for A01–A06: A01 has 10/10 initia
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 7 / 14; initial editorial drafts pending review** |
-### English production — A06 Chapters 01–07 of 14: initial packages committed; review pending
+| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 8 / 14; initial editorial drafts pending review** |
+### English production — A06 Chapters 01–08 of 14: initial packages committed; review pending
 
 Chapter 05, **The Development of Hadith Collections**, adds a learner manuscript, separate teacher key, preliminary source register and two accessible SVGs: a six-book reference chart and a musnad/muṣannaf comparison. It distinguishes narrator-based and subject-based arrangements, presents the *Muwaṭṭaʾ* as one of the earliest major surviving works rather than making an unqualified earliest-text claim, and introduces al-Bukhari, Muslim, the four Sunan and ijazah. It gives approximate compiler death dates and explains that the familiar six-book grouping developed historically; some earlier lists included the *Muwaṭṭaʾ* instead of Ibn Majah. The source register records academic orientation sources and classical works for collation. Printed editions and recensions, full bibliographical details, classical commentary, qualified Hadith review, English proofreading, educational and accessibility review remain pending.
 
@@ -343,3 +343,6 @@ or artwork.
 
 
 Chapter 07, **The Science of Hadith Narrators**, adds the learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs in proposed Volume II. It introduces *ʿilm al-rijāl* and *al-jarḥ wa al-taʿdīl*, distinguishes *ʿadālah* from *ḍabṭ*, maps major biographical-reference works and explains why critic statements must be attributed and contextualised. Its supervised practical exercise selects three names from the digital chain of *Ṣaḥīḥ al-Bukhārī* 1; no new narrator grades are assigned. The source register records academic/online research leads, a digital catalogue locator for Ibn Abī Ḥātim's *al-Jarḥ wa al-Taʿdīl* and classical references for future print collation. A06 now has 7 of 14 initial English packages (50%). Printed-edition collation, three narrator entries, qualified Hadith review, English proofreading, educational and accessibility review remain pending.
+
+
+Chapter 08, **Ṣaḥīḥ, Ḥasan and Ḍaʿīf**, adds an initial English five-file package adapted from the Urdu-first master manuscript, outline, teacher key and source register. It explains the five commonly stated conditions of ṣaḥīḥ; the four subdivisions ṣaḥīḥ/ḥasan li-dhātihi and li-ghayrihi; the broad range of weak reports; the distinction between ḍaʿīf jiddan and mawḍūʿ; corroboration limits; grading disagreement; and why a Hadith grade does not by itself settle juristic use. Practical work uses teacher-prepared case cards with attributed scholarly assessments; learners do not grade reports independently. Its preliminary register records seven online research leads and classical works for future print collation. Two original accessible SVGs map the five conditions and the non-linear relationship among accepted, weak and fabricated categories. A06 now has 8 of 14 initial English packages (57.1%). Printed editions, Arabic definitions, qualified Hadith and fiqh review, English proofreading, educational and accessibility review remain pending.

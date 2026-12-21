@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Remembering the early Makkan believers: dignity and steadfastness</title>
+  <desc id="desc">A non-depictive memorial learning page using names and source categories, not portraits or scenes. It distinguishes Sumayyah, remembered in Sunni historical tradition as the first martyr, from Bilal, who endured persecution and was later freed by Abu Bakr, and from members of the family of Yasir. All biographical details require source-specific review.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ee}.ink{fill:#20313d;font-family:Arial,sans-serif}.muted{fill:#536471;font-family:Arial,sans-serif}.head{font-size:33px;font-weight:700}.sub{font-size:18px}.label{font-size:23px;font-weight:700}.body{font-size:17px}.small{font-size:15px}.panel{fill:#fff;stroke:#263b4a;stroke-width:2}.green{fill:#e8efe9;stroke:#2c614e;stroke-width:2}.sand{fill:#f4ead4;stroke:#8b6932;stroke-width:2}.blue{fill:#e7edf3;stroke:#45677b;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <text class="ink head" x="60" y="68">Remembering the early Makkan believers</text>
+  <text class="muted sub" x="60" y="102">A respectful, source-aware memorial · names and learning, not portraits or dramatic scenes</text>
+
+  <rect class="panel" x="60" y="145" width="1080" height="92" rx="16"/>
+  <text class="ink label" x="600" y="184" text-anchor="middle">Dignity · Faith · Justice · Support for the vulnerable</text>
+  <text class="muted body" x="600" y="213" text-anchor="middle">Historical remembrance must not turn suffering into spectacle or encourage revenge.</text>
+
+  <rect class="sand" x="60" y="276" width="330" height="232" rx="18"/>
+  <text class="ink label" x="225" y="322" text-anchor="middle">Sumayyah رضي الله عنها</text>
+  <text class="muted body" x="225" y="363" text-anchor="middle">Remembered in Sunni</text>
+  <text class="muted body" x="225" y="389" text-anchor="middle">historical tradition as</text>
+  <text class="muted body" x="225" y="415" text-anchor="middle">the first martyr of Islam</text>
+  <text class="muted small" x="225" y="465" text-anchor="middle">Early Seerah / biography</text>
+  <text class="muted small" x="225" y="487" text-anchor="middle">Details and attributions vary</text>
+
+  <rect class="blue" x="435" y="276" width="330" height="232" rx="18"/>
+  <text class="ink label" x="600" y="322" text-anchor="middle">Yasir and Ammar رضي الله عنهما</text>
+  <text class="muted body" x="600" y="363" text-anchor="middle">A family remembered in</text>
+  <text class="muted body" x="600" y="389" text-anchor="middle">Seerah reports among those</text>
+  <text class="muted body" x="600" y="415" text-anchor="middle">who faced severe pressure</text>
+  <text class="muted small" x="600" y="465" text-anchor="middle">Early Seerah / biography</text>
+  <text class="muted small" x="600" y="487" text-anchor="middle">Source-by-source review needed</text>
+
+  <rect class="green" x="810" y="276" width="330" height="232" rx="18"/>
+  <text class="ink label" x="975" y="322" text-anchor="middle">Bilal رضي الله عنه</text>
+  <text class="muted body" x="975" y="363" text-anchor="middle">Remembered for endurance;</text>
+  <text class="muted body" x="975" y="389" text-anchor="middle">Bukhari 3754 records that</text>
+  <text class="muted body" x="975" y="415" text-anchor="middle">Abu Bakr freed him</text>
+  <text class="muted small" x="975" y="465" text-anchor="middle">Hadith for manumission;</text>
+  <text class="muted small" x="975" y="487" text-anchor="middle">Seerah for persecution details</text>
+
+  <rect class="panel" x="120" y="560" width="960" height="120" rx="18"/>
+  <text class="ink label" x="600" y="604" text-anchor="middle">What a responsible memorial should do</text>
+  <text class="muted body" x="600" y="640" text-anchor="middle">Name the source type · distinguish established and uncertain details · avoid graphic imagery</text>
+  <text class="muted body" x="600" y="665" text-anchor="middle">Remember the oppressed · help people facing injustice · reject vengeance and humiliation</text>
+
+  <rect x="60" y="730" width="1080" height="130" rx="14" fill="#e9e5dc" stroke="#7d7568" stroke-width="1.5"/>
+  <text class="ink small" x="90" y="765">Source note</text>
+  <text class="muted small" x="90" y="797">The first-martyr identification belongs to Sunni historical tradition and is discussed in modern textual scholarship.</text>
+  <text class="muted small" x="90" y="824">Bukhari 3754 supports Abu Bakr's freeing of Bilal, not the reported details of Bilal's persecution.</text>
+  <text class="muted small" x="90" y="847">No portrait, human figure, torture scene, exact dialogue or claim of complete biographical coverage is made.</text>
+</svg>

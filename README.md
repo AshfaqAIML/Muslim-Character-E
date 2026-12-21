@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_14_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_14_A07_1_of_16-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01–A06: A01 has 10/10 initial packages; A02 12/12; A03 12/12; A04 13/13; A05 13/13; and A06 14/14. All remain initial editorial drafts pending required reviews. The other 35 course manuscripts remain not started.
+English manuscript production is in progress for A01–A07: A01 has 10/10 initial packages; A02 12/12; A03 12/12; A04 13/13; A05 13/13; A06 14/14; and A07 1/16. All remain initial editorial drafts pending required reviews. The other 34 course manuscripts remain not started.
 
 ---
 
@@ -61,7 +61,13 @@ English manuscript production is in progress for A01–A06: A01 has 10/10 initia
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 14 / 14; initial editorial drafts pending review** |
+| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 14 / 14; A07 1 / 16; initial editorial drafts pending review** |
+### English production — A07 Chapter 01: first English package committed; review pending
+
+A07 — **The Life of Prophet Muhammad ﷺ: Seerah and Shama'il** — now has its first English five-file editorial package in proposed Volume I, Chapter 01, **Arabia Before the Prophetic Mission**. The learner manuscript, separate teacher key, preliminary source register and two original accessible SVGs adapt the Urdu-first master manuscript and chapter outline. The chapter introduces Arabia's regional, tribal, economic and religious diversity; Makkah's sanctuary and commercial links; the Qur'anic account of Ibrahim and Ismail عليهما السلام and the House; the Qur'anic concept of *ḥanīfiyyah*; Jewish and Christian communities in particular regions; and the influence of Byzantine and Sasanian power on northern frontier regions. It avoids blanket claims about all Arabs, exact ancient trade routes, or universal prevalence of social customs. The chapter uses ten Qur'anic locator references and intentionally includes no standalone Hadith quotation. Its six early Seerah/historical leads and three modern academic/reference leads are marked NEEDS-SCHOLAR-REVIEW. The master index's second linked SVG was not retrievable at its indexed path, so the English edition created an original visual from the master outline's requirement. The Volume I designation remains provisional under D-03, and the proposed Parts grouping remains open under D-04. A07 has **1 / 16 initial English packages (6.25%)**; Chapters 02–16 are not started in English. Printed-source collation, approved translation selection, qualified Seerah/Hadith/Aqidah review, English proofreading, educational, safeguarding and accessibility review remain pending.
+
+[Open the A07 English course index](./A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/README.md) · [Open the A07 proposed Volume I chapter index](./A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/books/VOLUME-01/chapters/README.md)
+
 ### English production — A06 Chapters 01–14 of 14: initial packages committed; review pending
 
 Chapter 03, **The Prophet's Companions as Transmitters**, follows the controlling chapter outline and covers the Companions as first witnesses and transmitters, oral and written learning, women transmitters including Aisha and Umm Salamah, Qur'anic praise (9:100; 48:18; 48:29; 59:8–10), the Sunni principle of Companion uprightness and careful treatment of fitnah-era history. Its two original accessible SVGs are text-based and non-depictive. Its Hadith register records the best-generations report as a digital locator (Bukhari 2652; Muslim 2533), with exact wording and numbering awaiting printed-edition collation. The manuscript distinguishes Companion uprightness from infallibility and from automatic authentication of every attributed report.

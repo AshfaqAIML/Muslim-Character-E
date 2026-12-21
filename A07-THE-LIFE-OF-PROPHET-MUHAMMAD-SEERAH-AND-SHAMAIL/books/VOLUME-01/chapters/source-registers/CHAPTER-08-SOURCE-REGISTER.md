@@ -71,7 +71,7 @@ Hadith numbers below are common online/digital locators, not substitutes for the
 
 - **Core Qur'anic statement:** al-Isra 17:1 directly states the night journey from al-Masjid al-Haram to al-Masjid al-Aqsa and that Allah showed His servant signs. Do not attribute all detailed Hadith events to this verse.
 - **Isra and Mi'raj terminology:** distinguish the journey to Bayt al-Maqdis from the ascent through the heavens. Explain that traditional teaching commonly connects them while early texts can preserve distinct narrative presentations.
-- **Physical/spiritual question:** this concerns theological interpretation. The manuscript should follow the course's Sunni/Hanafi scholarly review and not present an online article as a binding doctrinal authority.
+- **Physical/spiritual question:** the course's Sunni/Hanafi teaching position affirms the journey in body and soul while awake. The chapter's manuscript states this as the curriculum's confessional teaching framework and requires qualified Aqidah review. Modern academic discussion is recorded as contextual study, not as a substitute for the course's appointed Sunni authorities.
 - **Al-Buraq:** mention only as named in Hadith reports. Do not embellish its appearance beyond a selected, checked report.
 - **Meetings with Prophets:** if listing the sequence, identify the particular narration followed. Other reports vary in some details; do not flatten them into one uniform version.
 - **Sidrat al-Muntaha:** Qur'an 53:13–18 is a related Qur'anic passage. Do not state without Tafsir review that it narrates every stage of Mi'raj exactly as later summaries describe.
@@ -81,6 +81,13 @@ Hadith numbers below are common online/digital locators, not substitutes for the
 - **Annual observances:** describe as later community practices where relevant. Do not make an unreviewed legal judgement for or against a specific gathering; obtain qualified Sunni/Hanafi Fiqh review.
 - **Sacred geography:** distinguish the Qur'anic designation and traditional site from the changing architectural history of the modern compound. Do not imply that present buildings existed in their current form in the Prophetic period.
 - **Visuals:** no portraits, silhouettes or depictions of the Prophet ﷺ, Companions, angels, al-Buraq, divine realities or the unseen heavens. Use abstract, source-labelled diagrams only.
+
+## Sunni/Hanafi doctrinal and teaching references
+
+| ID | Work / locator | Intended use | Evidence status / caution |
+|---|---|---|---|
+| D01 | Imam Abu Ja'far al-Tahawi, *al-'Aqidah al-Tahawiyyah*, passage affirming the Mi'raj as true and the Prophet's ﷺ ascension in person and while awake; online Hanafi teaching locator: https://islamqa.org/hanafi/askimam/125950/ | A classical Sunni doctrinal anchor for the course's teaching that the Mi'raj was bodily and in a waking state | CLASSICAL DOCTRINAL TEXT — PRINT CHECK PENDING. Obtain and collate a selected reliable Arabic edition and an approved Urdu explanation/translation; the online answer is a locator only. |
+| D02 | Dar-ul-Ifta Ahl-e-Sunnat, “Was the Mi'raaj physical or spiritual?” (2019): https://www.dawateislami.net/magazine/en/dar-ul-ifta-ahl-e-sunnat/meraj-physical-or-spiritual | Contemporary Ahl-e-Sunnat/Barelvi teaching summary citing al-Khazīn, *Naseem al-Riyad*, *Fatawa Razawiyyah* and other works | CONTEMPORARY FATWA / TEACHING LOCATOR — NEEDS QUALIFIED REVIEW. Verify every classical quotation against its original edition; do not reproduce the online translation without approval. |
 
 ## Online research locators consulted
 

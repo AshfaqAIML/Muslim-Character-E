@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_11_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_12_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -61,8 +61,8 @@ English manuscript production is in progress for A01–A06: A01 has 10/10 initia
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 11 / 14; initial editorial drafts pending review** |
-### English production — A06 Chapters 01–11 of 14: initial packages committed; review pending
+| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 12 / 14; initial editorial drafts pending review** |
+### English production — A06 Chapters 01–12 of 14: initial packages committed; review pending
 
 Chapter 05, **The Development of Hadith Collections**, adds a learner manuscript, separate teacher key, preliminary source register and two accessible SVGs: a six-book reference chart and a musnad/muṣannaf comparison. It distinguishes narrator-based and subject-based arrangements, presents the *Muwaṭṭaʾ* as one of the earliest major surviving works rather than making an unqualified earliest-text claim, and introduces al-Bukhari, Muslim, the four Sunan and ijazah. It gives approximate compiler death dates and explains that the familiar six-book grouping developed historically; some earlier lists included the *Muwaṭṭaʾ* instead of Ibn Majah. The source register records academic orientation sources and classical works for collation. Printed editions and recensions, full bibliographical details, classical commentary, qualified Hadith review, English proofreading, educational and accessibility review remain pending.
 
@@ -354,3 +354,8 @@ Chapter 09, **Fabricated Narrations and Their Detection**, adapts the Urdu-first
 ### A06 Chapter 11 — Understanding Hadith Commentaries
 
 Chapter 11 adds the initial five-file English editorial package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. It introduces the tasks of Hadith commentary and selected works (*Fatḥ al-Bārī*, al-Nawawī's commentary on Ṣaḥīḥ Muslim, *ʿAwn al-Maʿbūd*, *Tuḥfat al-Aḥwadhī* and *Badhl al-Majhūd*). It teaches learners to distinguish the original report, chain, translation, compiler heading, commentary, marginalia, editor's note and student note. The applied Bukhārī 1 exercise is for attribution and source literacy, not independent chain grading or a fatwa. The preliminary register includes academic and bibliographical leads; exact printed editions, title-page checks and page collation remain pending. The attribution of *ʿAwn al-Maʿbūd* is flagged for print verification. Qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending. A06 now has **11 / 14 initial English packages**; proposed Volume II has **5 / 8**.
+
+
+### A06 Chapter 12 — Hadith and Hanafi Jurisprudential Reasoning
+
+Chapter 12 adds an initial five-file English editorial package: learner manuscript, separate teacher answer key, fourteen-entry preliminary source register and two original accessible SVGs. It distinguishes Hadith transmission/authentication (*thubūt*) from legal indication (*dalālah*), and introduces the roles of muḥaddith and faqīh, Qur'an and Sunnah, *ijmāʿ*, *qiyās*, *ʿurf*, *istiḥsān*, *khabar al-wāḥid*, *mursal*, reconciliation and *tarjīḥ*. Its historical treatment of Abū Ḥanīfah avoids polemical generalisations and distinguishes direct attribution from later *takhrīj*. The *khiyār al-majlis* example uses digital Bukhārī 2107 and Muslim 1531a locators to teach legal interpretation, not rejection of Hadith or a practical fatwa. A primary Hanafi fiqh passage expressly addressing the issue remains to be selected and collated. Exact printed editions, qualified Hadith and Hanafi Usul/fiqh review, Arabic/English proofreading, educational and accessibility review remain pending. A06 now has **12 / 14 initial English packages**; proposed Volume II has **6 / 8**.

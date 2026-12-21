@@ -5,9 +5,9 @@
 
 ## Editorial status
 
-The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–04 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 05–16 are not started in English.
+The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–05 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 06–16 are not started in English.
 
-This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–04 are placed under the proposed Volume I working path for navigation only; that path does not ratify the allocation.
+This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–05 are placed under the proposed Volume I working path for navigation only; that path does not ratify the allocation.
 
 ## Course documents
 
@@ -33,6 +33,11 @@ This is an English editorial adaptation of the Urdu-first master, not an approve
 - [Chapter 04 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-04-SOURCE-REGISTER.md)
 - [First revelation sequence diagram](books/VOLUME-01/chapters/visuals/CHAPTER-04-FIRST-REVELATION-SEQUENCE.svg)
 - [Early believers source-aware gallery](books/VOLUME-01/chapters/visuals/CHAPTER-04-EARLY-BELIEVERS-GALLERY.svg)
+- [Chapter 05 learner manuscript — The Early Muslim Community](books/VOLUME-01/chapters/CHAPTER-05-THE-EARLY-MUSLIM-COMMUNITY.md)
+- [Chapter 05 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-05-ANSWER-KEY.md)
+- [Chapter 05 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-05-SOURCE-REGISTER.md)
+- [Dar al-Arqam learning framework](books/VOLUME-01/chapters/visuals/CHAPTER-05-DAR-AL-ARQAM-LEARNING-FRAMEWORK.svg)
+- [Early community social diversity diagram](books/VOLUME-01/chapters/visuals/CHAPTER-05-EARLY-COMMUNITY-SOCIAL-DIVERSITY.svg)
 
 ## Course structure and boundaries
 
@@ -58,7 +63,8 @@ A07 owns the Seerah and Shama'il study of the Prophet's ﷺ life, character and 
 | Chapter 02 — The Birth and Early Life of Muhammad ﷺ | Initial five-file editorial package; review pending |
 | Chapter 03 — Marriage to Khadijah رضي الله عنها | Initial five-file editorial package; review pending |
 | Chapter 04 — The First Revelation | Initial five-file editorial package; review pending |
-| Chapters 05–16 | Not started |
+| Chapter 05 — The Early Muslim Community | Initial five-file editorial package; review pending |
+| Chapters 06–16 | Not started |
 | Printed-source and Qur'an-translation collation | Pending |
 | Qualified Seerah/Hadith/Aqidah review | Pending |
 | Educational, safeguarding, English-language and accessibility review | Pending |

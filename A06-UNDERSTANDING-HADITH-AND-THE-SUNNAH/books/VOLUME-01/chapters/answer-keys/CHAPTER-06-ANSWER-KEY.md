@@ -22,17 +22,18 @@
 12. **Responsible citation:** Record collection, edition/recension, book, chapter, numbering, volume/page where available, exact wording or a clearly labelled paraphrase, and the named scholar/source for any grading.
 13. **Dating a chain:** Death dates can help test broad chronological compatibility and identify questions for further research. They do not by themselves prove a meeting, hearing, continuity, narrator reliability or authenticity. Alqamah's death date is disputed; retain the disagreement rather than selecting one year without evidence.
 
-## Suggested assessment rubric
+## Suggested formative feedback criteria
 
-| Criterion | Marks | Evidence |
-|---|---:|---|
-| Correctly identifies sanad and matn | 4 | Separates chain from reported wording |
-| Distinguishes attribution from continuity | 4 | Does not confuse maqtuʿ with munqatiʿ |
-| Reads the sample chain in order | 4 | Names are placed in the correct sequence |
-| Explains transmission expressions cautiously | 3 | Gives basic meanings and avoids overclaiming |
-| Explains ijazah and source responsibility | 3 | Understands scope and limits |
-| Uses chronology cautiously | 2 | Distinguishes chronological possibility from proof of direct transmission |
-| **Total** | **20** | |
+Use these criteria to guide feedback on the chapter exercises. They are not a numerical mark scheme or a new course weighting system. Apply the assessment distribution adopted in the Master Curriculum Catalogue when recording formal course results.
+
+| Criterion | Expected evidence |
+|---|---|
+| Identifies sanad and matn | Separates the chain from the reported wording |
+| Distinguishes attribution from continuity | Does not confuse *maqtuʿ* with *munqatiʿ* |
+| Reads the sample chain in order | Places the named transmitters correctly |
+| Explains transmission expressions cautiously | Gives introductory meanings and avoids overclaiming |
+| Explains ijazah and source responsibility | Understands the scope and limits of authorisation |
+| Uses chronology cautiously | Distinguishes chronological possibility from proof of direct transmission |
 
 ## Practical worksheet — teacher guidance
 

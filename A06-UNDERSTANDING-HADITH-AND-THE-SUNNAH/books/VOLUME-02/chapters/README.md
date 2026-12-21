@@ -5,7 +5,7 @@
 
 ## Editorial status
 
-**2 / 8 initial English packages (25%).** Chapters 07–08 have initial five-file editorial packages. This is not scholarly approval, a verified translation or a publication release. All human review gates remain open.
+**3 / 8 initial English packages (37.5%).** Chapters 07–09 have initial five-file editorial packages. This is not scholarly approval, a verified translation or a publication release. All human review gates remain open.
 
 ## Chapter sequence
 
@@ -13,7 +13,7 @@
 |---:|---|---|
 | 07 | The Science of Hadith Narrators | [Learner manuscript](CHAPTER-07-THE-SCIENCE-OF-HADITH-NARRATORS.md) · [Teacher key](answer-keys/CHAPTER-07-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) · [ʿAdālah/ḍabṭ dimensions](visuals/CHAPTER-07-NARRATOR-REVIEW-DIMENSIONS.svg) · [Rijāl entry anatomy](visuals/CHAPTER-07-RIJAL-ENTRY-ANATOMY.svg) — initial package; review pending |
 | 08 | Sahih, Hasan and Da'if | [Learner manuscript](CHAPTER-08-SAHIH-HASAN-AND-DAIF.md) · [Teacher key](answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Five ṣaḥīḥ conditions](visuals/CHAPTER-08-SAHIH-CONDITIONS-CHECKLIST.svg) · [Hadith grade map](visuals/CHAPTER-08-GRADE-SPECTRUM.svg) — initial package; review pending |
-| 09 | Fabricated Narrations and Their Detection | Not started |
+| 09 | Fabricated Narrations and Their Detection | [Learner manuscript](CHAPTER-09-FABRICATED-NARRATIONS-AND-DETECTION.md) · [Teacher key](answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Research indicators, not verdicts](visuals/CHAPTER-09-RESEARCH-INDICATORS-NOT-VERDICTS.svg) · [Two historical cases](visuals/CHAPTER-09-TWO-HISTORICAL-CASES.svg) — initial package; review pending |
 | 10 | The Six Major Sunni Collections | Not started |
 | 11 | Understanding Hadith Commentaries | Not started |
 | 12 | Hadith and Hanafi Jurisprudential Reasoning | Not started |
@@ -32,3 +32,8 @@ Do not label a chapter verified, approved or publication-ready until the corresp
 ## Chapter 08 scope and safeguards
 
 The initial adaptation introduces the five commonly stated conditions of ṣaḥīḥ; ṣaḥīḥ/ḥasan li-dhātihi and li-ghayrihi; the broad range of ḍaʿīf; the difference between ḍaʿīf jiddan and mawḍūʿ; corroboration and its limits; disagreement in grading; and the distinction between authenticity grading and juristic use. Learners analyse teacher-prepared case cards with named scholarly assessments; no independent grading is assigned. The source register records seven online research leads and classical works for future print collation. Selected print editions, Arabic definitions, qualified Hadith and fiqh review, English proofreading, educational and accessibility review remain pending.
+
+
+## Chapter 09 scope and safeguards
+
+Chapter 09, **Fabricated Narrations and Their Detection**, adapts the Urdu-first master manuscript, separate teacher key and preliminary source register. It distinguishes *mawḍūʿ* from *ḍaʿīf* and *ḍaʿīf jiddan*; introduces chain and text indicators as research prompts, not verdicts; and explains the difference between a report's grade and a transmitter's intention. It presents documented motives with careful limits on generalisation, two bounded historical case studies (the Qazvin Forty-report collection and the Abū ʿIṣmah account), and a seven-step workflow for checking forwarded religious quotations. The practical activity uses teacher-prepared case cards with attributed scholarly assessments; learners do not grade reports independently. The seven-entry register carries online locator leads and classical primary-source routes, with exact print editions and cited passages still pending collation. Two original accessible SVGs distinguish indicators from verdicts and map the two limited historical cases. Qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending.

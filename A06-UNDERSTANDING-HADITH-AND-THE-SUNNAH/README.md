@@ -7,7 +7,7 @@
 
 ## Editorial status
 
-The Urdu-first master course contains initial packages for all 14 chapters. The English repository is beginning a separate editorial adaptation. **Chapter 01 of 14** currently has an initial five-file English package. It is not an approved translation, scholarly approval or publication release.
+The Urdu-first master course contains initial packages for all 14 chapters. The English repository is beginning a separate editorial adaptation. **Chapters 01–02 of 14** currently have initial five-file English packages. It is not an approved translation, scholarly approval or publication release.
 
 The proposed volume allocation is Volume I, Chapters 01–06 (Introduction to Hadith and Sunnah), and Volume II, Chapters 07–14 (Hadith methodology, authentication and research). The master records the volume and parts grouping as proposals awaiting curriculum-owner ratification; do not describe them as formally approved.
 
@@ -16,7 +16,7 @@ The proposed volume allocation is Volume I, Chapters 01–06 (Introduction to Ha
 | Chapter | Official title | English package status |
 |---:|---|---|
 | 01 | Why the Sunnah Matters | [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-01-WHY-THE-SUNNAH-MATTERS.md) · [Teacher key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md) · [Sunnah/Hadith terms](books/VOLUME-01/chapters/visuals/CHAPTER-01-SUNNAH-HADITH-TERMS.svg) · [Qur'anic authority flow](books/VOLUME-01/chapters/visuals/CHAPTER-01-QURANIC-AUTHORITY-FLOW.svg) — initial package; review pending |
-| 02 | Hadith and Its Relationship With the Qur'an | Not started |
+| 02 | Hadith and Its Relationship With the Qur'an | [Learner manuscript](books/VOLUME-01/chapters/CHAPTER-02-HADITH-AND-ITS-RELATIONSHIP-WITH-THE-QURAN.md) · [Teacher key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md) · [Source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md) · [Qur'an–Sunnah relationship](books/VOLUME-01/chapters/visuals/CHAPTER-02-QURAN-SUNNAH-RELATIONSHIP.svg) · [Apparent-conflict research flow](books/VOLUME-01/chapters/visuals/CHAPTER-02-APPARENT-CONFLICT-FLOW.svg) — initial package; review pending |
 | 03 | The Prophet's Companions as Transmitters | Not started |
 | 04 | The Early Preservation of Hadith | Not started |
 | 05 | The Development of Hadith Collections | Not started |
@@ -43,6 +43,6 @@ The proposed volume allocation is Volume I, Chapters 01–06 (Introduction to Ha
 
 ## Current English production
 
-**1 / 14 initial English packages.** Chapter 01 adapts the Urdu-first outline, manuscript, separate teacher key and source register. It records three Qur'anic locators (4:59, 4:80, 16:44) and two Sahih al-Bukhari digital locators (7280, 631). English meanings are original paraphrases. Printed collation and qualified Hadith, Tafsir/Aqidah, Hanafi, language, educational and accessibility reviews remain pending.
+**2 / 14 initial English packages (14.3%).** Chapter 01 adapts the Urdu-first outline, manuscript, separate teacher key and source register. Chapter 02 adapts the controlling outline, Urdu learner manuscript, separate teacher answer key and source register; it records eight Qur'anic and six Hadith digital locators, including Bukhari 8 and 631, Muslim 1297, 2065c and 1513, and Tirmidhi 2120. The chapter distinguishes confirmation, explanation/detail and additional Prophetic guidance, and treats apparent conflict and the bequest/inheritance case as supervised study rather than learner fatwa. English meanings are original paraphrases. Printed collation and qualified Hadith, Tafsir/Aqidah, Hanafi, language, educational and accessibility reviews remain pending.
 
 See the [Volume I chapter index](books/VOLUME-01/chapters/README.md) and the [English progress dashboard](../progress-status/README.md).

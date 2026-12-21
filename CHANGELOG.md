@@ -1,3 +1,17 @@
+# 21 December 2026 — A06 Volume I: Chapter 05 package audit and bibliography refinement
+
+- Audited the existing five-file English package for **A06 — Chapter 05: The Development of Hadith Collections** against the controlling Urdu-first Chapter 05 outline and source register. The package was already present; no duplicate learner manuscript, answer key or SVG files were created.
+- Confirmed the learner manuscript covers *musnad* and *muṣannaf* arrangements, the *Muwaṭṭaʾ* and its recensions, the two Ṣaḥīḥs, the four Sunan, the historically developed Six Books grouping, and *samāʿ*, *qirāʾah / ʿarḍ* and *ijāzah*. It uses approximate compiler death dates and avoids Hadith counts without edition-specific counting methods.
+- Confirmed the manuscript's careful treatment of the *Muwaṭṭaʾ* as one of the earliest major surviving works rather than uncritically repeating the outline's “earliest surviving” wording. It also records the South Asian Hadith scholarship cross-reference and points to later study of *Badhl al-Majhūd* without treating the subcontinent as one uniform scholarly tradition.
+- Aligned the teacher answer key with that South Asian cross-reference and preserved its caution that learners are not expected to memorise an unselected regional canon.
+- Expanded the preliminary source register's academic bibliography and evidence labels. It records Shahab Ahmed's *Encyclopaedia Iranica* entry; Ghassan Abdul-Jabbar's Wiley chapter and DOI; Asep Nahrul Musadad's 2026 journal article and DOI; the Diyanet institutional reference; and Scott C. Lucas's *Religion Compass* article and publisher DOI. The Lucas record is explicitly limited to publisher metadata and abstract pending full-text review. No lead is treated as print-collated or scholar-approved.
+- Corrected the A06 course README's Chapter 13 table row: the five-file package is present in Volume II, so it must not be labelled “Not started.” Chapter 14 remains the one package not yet present.
+- Synchronized the A06 course README, Volume I chapter index and root README with the expanded bibliography. Volume I remains 6 / 6 (100%), Volume II 7 / 8 (87.5%), and A06 13 / 14 (92.9%). The dashboard and course-status ledger retain the same 13 / 14 count.
+- The two existing SVGs were retained: the six-book reference chart and the musnad/muṣannaf comparison. Both are text-based and have accessible title/description metadata.
+- Outstanding: selected printed editions and recension collation; bibliographical and compiler-date verification; qualified Hadith and historical review; English proofreading; educational and accessibility review. This package remains an initial English editorial adaptation, not a verified translation, scholarly-approved chapter or publication release.
+
+---
+
 # 21 December 2026 — A06 Chapter 05 content audit and source-register alignment
 
 - Audited the existing five-file English package for **A06 — Chapter 05: The Development of Hadith Collections** against the controlling Urdu master outline, A06 course blueprint and Chapter 05 master source register. All five package files already existed on `main`; this pass revised the package and tracking records in place, without creating duplicate manuscripts or visuals.

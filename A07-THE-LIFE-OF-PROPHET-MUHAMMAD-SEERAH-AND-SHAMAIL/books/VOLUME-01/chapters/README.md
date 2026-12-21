@@ -6,7 +6,7 @@
 
 ## English editorial status
 
-**7 / 9 proposed Volume I chapters have initial English packages.** Chapters 01–07 each include a learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. Chapters 08–09 are not started in the English edition. These counts describe English editorial drafts only; they do not imply scholarly approval or publication.
+**8 / 9 proposed Volume I chapters have initial English packages.** Chapters 01–08 each include a learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. Chapter 09 is not started in the English edition. These counts describe English editorial drafts only; they do not imply scholarly approval or publication.
 
 | Chapter | Official title | English package status |
 |---:|---|---|
@@ -17,7 +17,7 @@
 | 05 | The Early Muslim Community | [Learner manuscript](CHAPTER-05-THE-EARLY-MUSLIM-COMMUNITY.md) · [Teacher key](answer-keys/CHAPTER-05-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) · [Dar al-Arqam learning framework](visuals/CHAPTER-05-DAR-AL-ARQAM-LEARNING-FRAMEWORK.svg) · [Early community social diversity](visuals/CHAPTER-05-EARLY-COMMUNITY-SOCIAL-DIVERSITY.svg) — initial package; review pending |
 | 06 | Persecution and Patience in Makkah | [Learner manuscript](CHAPTER-06-PERSECUTION-AND-PATIENCE-IN-MAKKAH.md) · [Teacher key](answer-keys/CHAPTER-06-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) · [Persecution and boycott thematic sequence](visuals/CHAPTER-06-PERSECUTION-AND-BOYCOTT-THEMATIC-TIMELINE.svg) · [Makkan martyrs memorial](visuals/CHAPTER-06-MAKKAN-MARTYRS-AND-STEADFASTNESS-MEMORIAL.svg) — initial package; review pending |
 | 07 | Migration to Abyssinia | [Learner manuscript](CHAPTER-07-MIGRATION-TO-ABYSSINIA.md) · [Teacher key](answer-keys/CHAPTER-07-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) · [Abyssinia and Aksum regional orientation](visuals/CHAPTER-07-ABYSSINIA-AKSUM-REGIONAL-ORIENTATION.svg) · [Najashi court account source flow](visuals/CHAPTER-07-NAJASHI-COURT-ACCOUNT-SOURCE-FLOW.svg) — initial package; review pending |
-| 08 | The Isra and Mi'raj | Not started |
+| 08 | The Isra and Mi'raj | [Learner manuscript](CHAPTER-08-THE-ISRA-AND-MIRAJ.md) · [Teacher key](answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Isra/Mi'raj conceptual overview](visuals/CHAPTER-08-ISRA-MIRAJ-CONCEPTUAL-OVERVIEW.svg) · [Five prayers Hadith sequence](visuals/CHAPTER-08-FIVE-PRAYERS-HADITH-SEQUENCE.svg) — initial package; review pending |
 | 09 | The Pledges of Aqabah and Hijrah | Not started |
 
 ## Chapter 01 scope and safeguards
@@ -47,6 +47,10 @@ Chapter 06, **Persecution and Patience in Makkah**, adapts the Urdu-first master
 ## Chapter 07 scope and safeguards
 
 Chapter 07, **Migration to Abyssinia**, adapts the Urdu-first master outline, manuscript, separate teacher key and source register. It covers the traditional account of the migration for protection, the initial and later movements, the title Najashi, the Quraysh delegation, the address attributed to Ja'far ibn Abi Talib and the report of a recitation from Surah Maryam. Ja'far's address is paraphrased and never presented as a verbatim transcript; no exact migrant count, personal identification of Najashi or exact recited verse range is asserted. Abyssinia is treated as a historical region and kingdom associated in modern scholarship with Aksum, not as a direct synonym for one present-day country. The two accessible SVGs are an approximate regional orientation (no route, port or ancient border is claimed) and a textual sequence of the reported court account. The source register records the modern debate: Hylén (2024) considers the migration likely while questioning some court details; Reynolds (2026) argues that the evidence for the migration narrative itself is weak; Görke and Schoeler's work is used for early source transmission. These are distinct scholarly positions, not a settled consensus. Hadith reports concerning the Negus's later death and funeral prayer are not used as proof of the full migration or court narrative. Printed-source collation and qualified Seerah/Hadith/Aqidah review remain pending.
+
+## Chapter 08 scope and safeguards
+
+Chapter 08, **The Isra and Mi'raj**, adapts the course's Qur'an- and Hadith-led scope. It distinguishes al-Isra, the night journey from al-Masjid al-Haram to al-Masjid al-Aqsa in Qur'an 17:1, from al-Mi'raj, the ascension described in Hadith reports. It covers the meetings with earlier Prophets, Sidrat al-Muntaha and the prescription of five daily prayers through source-labelled Hadith references, while noting that narration details and sequence vary. The exact date is not fixed; 27 Rajab is recorded as a widespread devotional association, not a proven historical date. The two original accessible non-depictive SVGs provide a source-category overview and a conceptual sequence for the prayer prescription. The source register distinguishes Qur'an, Hadith, Seerah, Tafsir, later devotional custom and modern academic discussion, including studies of differences in the presentation of Isra and Mi'raj. No Prophets, angels, al-Buraq or unseen realities are depicted. Printed-source collation, qualified Sunni/Hanafi Seerah/Hadith/Aqidah and fiqh review remain pending.
 
 ## Review rule
 

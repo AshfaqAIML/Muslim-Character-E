@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">The early believers: a source-aware introductory gallery</title>
+  <desc id="desc">A text-only, non-depictive learning diagram naming Khadijah, Abu Bakr, Ali ibn Abi Talib and Zayd ibn Harithah as people named in early accounts of the first Muslim community. The cards do not claim a definitive order. A lower panel explains that categories such as first woman, first adult man, first boy or first household member differ between reports. No human figures are represented.</desc>
+  <rect width="1200" height="780" rx="28" fill="#f7f4ed"/>
+  <text x="62" y="65" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#172d3a">The early believers</text>
+  <text x="62" y="103" font-family="Arial, sans-serif" font-size="17" fill="#526874">Introductory names in early Seerah accounts · not a ranked chronology</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="62" y="150" width="520" height="180" rx="18" fill="#fff" stroke="#2d6876" stroke-width="3"/>
+    <text x="92" y="192" font-size="24" font-weight="700" fill="#172d3a">Khadijah رضي الله عنها</text>
+    <text x="92" y="229" font-size="17" fill="#526874">The first wife of the Prophet ﷺ and a central</text>
+    <text x="92" y="256" font-size="17" fill="#526874">supporter after the first revelation.</text>
+    <text x="92" y="300" font-size="14" font-weight="700" fill="#2d6876">Bukhari 3 + early Seerah tradition</text>
+
+    <rect x="618" y="150" width="520" height="180" rx="18" fill="#fff" stroke="#2d6876" stroke-width="3"/>
+    <text x="648" y="192" font-size="24" font-weight="700" fill="#172d3a">Abu Bakr رضي الله عنه</text>
+    <text x="648" y="229" font-size="17" fill="#526874">A close companion and one of the early</text>
+    <text x="648" y="256" font-size="17" fill="#526874">believers named in historical accounts.</text>
+    <text x="648" y="300" font-size="14" font-weight="700" fill="#2d6876">Early Seerah / biographical reports</text>
+
+    <rect x="62" y="360" width="520" height="180" rx="18" fill="#fff" stroke="#2d6876" stroke-width="3"/>
+    <text x="92" y="402" font-size="24" font-weight="700" fill="#172d3a">Ali ibn Abi Talib رضي الله عنه</text>
+    <text x="92" y="439" font-size="17" fill="#526874">A young member of the Prophet's ﷺ household</text>
+    <text x="92" y="466" font-size="17" fill="#526874">and one of the early Muslims in Seerah accounts.</text>
+    <text x="92" y="510" font-size="14" font-weight="700" fill="#2d6876">Early Seerah / biographical reports</text>
+
+    <rect x="618" y="360" width="520" height="180" rx="18" fill="#fff" stroke="#2d6876" stroke-width="3"/>
+    <text x="648" y="402" font-size="24" font-weight="700" fill="#172d3a">Zayd ibn Harithah رضي الله عنه</text>
+    <text x="648" y="439" font-size="17" fill="#526874">A close companion and member of the Prophet's ﷺ</text>
+    <text x="648" y="466" font-size="17" fill="#526874">household, named among the early believers.</text>
+    <text x="648" y="510" font-size="14" font-weight="700" fill="#2d6876">Early Seerah / biographical reports</text>
+
+    <rect x="62" y="578" width="1076" height="132" rx="18" fill="#fff7e9" stroke="#b47e39" stroke-width="3"/>
+    <text x="92" y="619" font-size="21" font-weight="700" fill="#6c4b20">Why this is not a ranking</text>
+    <text x="92" y="652" font-size="16" fill="#5f584e">Early sources use different categories: first woman, first adult man, first boy,</text>
+    <text x="92" y="679" font-size="16" fill="#5f584e">first household member or first within a group. Compare traditions; do not force one order.</text>
+  </g>
+  <text x="62" y="750" font-family="Arial, sans-serif" font-size="14" fill="#526874">The gallery is an introductory selection, not a complete list of early Muslims. Historical review remains pending.</text>
+</svg>

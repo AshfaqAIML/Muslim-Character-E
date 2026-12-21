@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Responsible workflow for reading a Hadith commentary</title>
+<desc id="desc">A seven-step vertical workflow: identify the source, read the wording, identify the translation, name the commentary, identify its question, attribute each opinion, and record limits or refer specialist issues to qualified scholars.</desc>
+<rect width="1200" height="900" fill="#fbfaf7"/>
+<text x="60" y="64" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#172033">A responsible commentary-reading workflow</text>
+<text x="60" y="100" font-family="Arial,sans-serif" font-size="18" fill="#465268">Follow the source trail before writing your summary</text>
+<g font-family="Arial,sans-serif">
+<g transform="translate(120 140)">
+<rect width="960" height="78" rx="14" fill="#e3edf9" stroke="#557ba9" stroke-width="2"/>
+<circle cx="42" cy="39" r="24" fill="#557ba9"/><text x="42" y="47" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">1</text>
+<text x="86" y="34" font-size="22" font-weight="700" fill="#172033">Identify the primary source</text><text x="86" y="61" font-size="17" fill="#334155">Collection, compiler, book, chapter and report locator</text>
+</g>
+<path d="M600 218 V235" stroke="#64748b" stroke-width="3"/>
+<g transform="translate(120 235)">
+<rect width="960" height="78" rx="14" fill="#e5f0e8" stroke="#5b8b70" stroke-width="2"/>
+<circle cx="42" cy="39" r="24" fill="#5b8b70"/><text x="42" y="47" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">2</text>
+<text x="86" y="34" font-size="22" font-weight="700" fill="#172033">Read the transmitted wording</text><text x="86" y="61" font-size="17" fill="#334155">Keep the Arabic text and each route distinct</text>
+</g>
+<path d="M600 313 V330" stroke="#64748b" stroke-width="3"/>
+<g transform="translate(120 330)">
+<rect width="960" height="78" rx="14" fill="#f4eadb" stroke="#a98758" stroke-width="2"/>
+<circle cx="42" cy="39" r="24" fill="#a98758"/><text x="42" y="47" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">3</text>
+<text x="86" y="34" font-size="22" font-weight="700" fill="#172033">Identify the translation</text><text x="86" y="61" font-size="17" fill="#334155">Record the translator and edition where available</text>
+</g>
+<path d="M600 408 V425" stroke="#64748b" stroke-width="3"/>
+<g transform="translate(120 425)">
+<rect width="960" height="78" rx="14" fill="#eee7f5" stroke="#8a70aa" stroke-width="2"/>
+<circle cx="42" cy="39" r="24" fill="#8a70aa"/><text x="42" y="47" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">4</text>
+<text x="86" y="34" font-size="22" font-weight="700" fill="#172033">Name the commentary and author</text><text x="86" y="61" font-size="17" fill="#334155">For example, Fatḥ al-Bārī — Ibn Ḥajar</text>
+</g>
+<path d="M600 503 V520" stroke="#64748b" stroke-width="3"/>
+<g transform="translate(120 520)">
+<rect width="960" height="78" rx="14" fill="#f7e7e9" stroke="#a36e7b" stroke-width="2"/>
+<circle cx="42" cy="39" r="24" fill="#a36e7b"/><text x="42" y="47" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">5</text>
+<text x="86" y="34" font-size="22" font-weight="700" fill="#172033">Identify the commentator's question</text><text x="86" y="61" font-size="17" fill="#334155">Language, chain, routes, heading, context or legal discussion?</text>
+</g>
+<path d="M600 598 V615" stroke="#64748b" stroke-width="3"/>
+<g transform="translate(120 615)">
+<rect width="960" height="78" rx="14" fill="#e7eff1" stroke="#668d9d" stroke-width="2"/>
+<circle cx="42" cy="39" r="24" fill="#668d9d"/><text x="42" y="47" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">6</text>
+<text x="86" y="34" font-size="22" font-weight="700" fill="#172033">Attribute every opinion</text><text x="86" y="61" font-size="17" fill="#334155">Separate the commentator, quoted scholar and editor's note</text>
+</g>
+<path d="M600 693 V710" stroke="#64748b" stroke-width="3"/>
+<g transform="translate(120 710)">
+<rect width="960" height="94" rx="14" fill="#fff0d9" stroke="#b28a47" stroke-width="2"/>
+<circle cx="42" cy="47" r="24" fill="#b28a47"/><text x="42" y="55" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">7</text>
+<text x="86" y="39" font-size="22" font-weight="700" fill="#172033">State limits and refer specialist questions</text><text x="86" y="69" font-size="17" fill="#334155">Do not grade chains or issue a fatwa from an introductory exercise</text>
+</g>
+</g>
+<text x="120" y="850" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#8a3d25">A careful summary names its source, author, edition and limits.</text>
+</svg>

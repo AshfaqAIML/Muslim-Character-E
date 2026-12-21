@@ -1,3 +1,15 @@
+# 21 December 2026 — A07 Chapter 05: The Early Muslim Community
+
+- Added the initial English five-file Chapter 05 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible, non-depictive SVGs (Dar al-Arqam learning framework; early-community social diversity diagram).
+- Adapted the controlling Urdu-first Chapter 05 outline, manuscript, teacher key and source register. Preserved the three themes: the early personal/limited call; Dar al-Arqam as a reported gathering and teaching place; and the social diversity of the first Muslim community.
+- Kept the traditional three-year framework broad rather than converting it into a precise chronology. Did not rank the earliest converts, invent a complete Dar al-Arqam attendance record, or reproduce unsupported dramatic persecution scenes or dialogue.
+- Used Qur'anic locators al-An'am 6:52, al-Nahl 16:125 and al-Hujurat 49:13 as guidance in their own contexts, not as direct historical reports. Used Bukhari 3 only as a cross-reference to Khadijah's reassurance after the first revelation. No chapter-specific Hadith matn is quoted.
+- Recorded Ibn Hisham, Ibn Sa'd and al-Tabari as classical Seerah/biographical research leads, and Watt, al-Tabari's English translation, an Al-Idah journal article and a Cambridge chapter as modern/research locators. All require print collation and qualified review.
+- Updated the A07 English course README and proposed Volume I chapter index. The Volume I allocation remains provisional under D-03; the proposed three-part grouping remains open under D-04.
+- Updated the progress dashboard, course-status ledger and root README. A07 now has **5 / 16 initial English chapter packages (31.25%)**; Chapters 06–16 remain not started in English. All content remains an initial English editorial adaptation, not an approved translation, scholar-approved chapter or publication release.
+
+---
+
 # 21 December 2026 — A07 Chapter 04: The First Revelation
 
 - Added the initial English five-file Chapter 04 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible, non-depictive SVGs (first-revelation sequence; early-believers source-aware gallery).

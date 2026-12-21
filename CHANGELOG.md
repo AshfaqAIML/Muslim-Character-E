@@ -1,3 +1,14 @@
+# 21 December 2026 — A06 Volume II: English Chapter 11
+
+- Added the five-file initial English editorial package for **A06 — Chapter 11: Understanding Hadith Commentaries**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (commentary layers; responsible reading workflow).
+- Followed the controlling Urdu-first master manuscript, outline and source register. Covered the tasks of *sharḥ al-ḥadīth*; selected commentaries on the Ṣaḥīḥayn and Sunan; and responsible separation of report text, chain, translation, compiler heading, commentary, marginalia, editor's note and learner note.
+- Introduced *Fatḥ al-Bārī*, al-Nawawī's commentary on Ṣaḥīḥ Muslim, *ʿAwn al-Maʿbūd*, *Tuḥfat al-Aḥwadhī* and *Badhl al-Majhūd*. The *ʿAwn al-Maʿbūd* author attribution follows a 2023 research lead identifying Muḥammad Ashraf al-ʿAẓīmābādī, with printed title-page collation still pending.
+- Used Ṣaḥīḥ al-Bukhārī 1 and a *Fatḥ al-Bārī* study locator to teach source attribution only. The register warns that an AI-written digital study aid is not Ibn Ḥajar's wording. No independent chain grading or legal ruling is assigned.
+- Updated the A06 course README, Volume II chapter index, progress dashboard, course-status ledger, root README and changelog. A06 now has **11 / 14** initial English packages; proposed Volume II has **5 / 8**.
+- Exact printed editions, title-page verification, page collation, qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending.
+
+---
+
 # 21 December 2026 — A06 Volume II: English Chapter 10
 
 - Added the five-file initial English editorial package for **A06 — Chapter 10: The Six Major Sunni Collections**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (six collection profiles; compiler timeline).

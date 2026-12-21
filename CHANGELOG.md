@@ -1,3 +1,13 @@
+# 21 December 2026 — A06 Volume II: English Chapter 10
+
+- Added the five-file initial English editorial package for **A06 — Chapter 10: The Six Major Sunni Collections**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (six collection profiles; compiler timeline).
+- Followed the controlling master manuscript, outline and source register. Covered the six compilers; *Ṣaḥīḥayn*, *Jāmiʿ*, *Sunan*, *Musnad* and *Muṣannaf*; other major Hadith works; choosing collections for research; and edition-aware citation.
+- Preserved key distinctions: the six-book list is a historical scholarly convention; Ibn Mājah's inclusion developed over time; the shorter *al-Mujtabā/al-Sughrā* is normally meant for al-Nasāʾī; the Ṣaḥīḥayn have a special standing; and the four Sunan are not presented as collections in which every report is ṣaḥīḥ. No global authenticity ranking or independent report grading is offered.
+- Included six digital locators for the intention report-family solely as a numbering/citation exercise; routes and wordings are not represented as identical. Printed editions, Arabic collation and specialist Hadith review remain pending.
+- Updated the A06 course README, Volume II chapter index, progress dashboard, course-status ledger, root README and changelog. A06 now has **10 / 14** initial English packages; proposed Volume II has **4 / 8**.
+
+---
+
 # 21 December 2026 — A06 Volume I: English Chapter 05
 
 - Added the five-file initial English editorial package for **A06 — Understanding Hadith and the Sunnah, Chapter 05: The Development of Hadith Collections**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (six-book reference chart; musnad/muṣannaf comparison).

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="mapTitle mapDesc">
+  <title id="mapTitle">Schematic orientation map of Makkah and selected Hijaz locations</title>
+  <desc id="mapDesc">A simplified, not-to-scale orientation diagram of western Arabia. Makkah is shown south of Yathrib, later called Madinah. Al-Abwa is marked in the general corridor between them because Seerah accounts associate it with Aminah's death on the return journey. No historical travel route, exact coordinates or location for Banu Sa'd is asserted.</desc>
+  <rect width="1200" height="760" rx="28" fill="#f7f4ed"/>
+  <text x="64" y="66" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#172d3a">Makkah and selected Hijaz locations</text>
+  <text x="64" y="103" font-family="Arial, sans-serif" font-size="17" fill="#506571">Orientation only · not to scale · no exact historical route is represented</text>
+  <rect x="64" y="140" width="1072" height="548" rx="22" fill="#eef2ed" stroke="#c4d0c9" stroke-width="2"/>
+  <path d="M190 210 C255 280 230 390 320 470 C380 520 365 600 450 650" fill="none" stroke="#9ab5bc" stroke-width="48" opacity=".45"/>
+  <path d="M190 210 C255 280 230 390 320 470 C380 520 365 600 450 650" fill="none" stroke="#6e929b" stroke-width="2" stroke-dasharray="7 10"/>
+  <text x="100" y="185" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#35545e">WESTERN ARABIA / HIJAZ</text>
+  <g font-family="Arial, sans-serif">
+    <circle cx="680" cy="260" r="17" fill="#2e6473"/>
+    <text x="712" y="255" font-size="23" font-weight="700" fill="#172d3a">Yathrib (later Madinah)</text>
+    <text x="712" y="284" font-size="16" fill="#506571">North of Makkah in this orientation</text>
+
+    <circle cx="560" cy="425" r="14" fill="#ad7630"/>
+    <text x="590" y="420" font-size="21" font-weight="700" fill="#172d3a">Al-Abwa'</text>
+    <text x="590" y="448" font-size="16" fill="#506571">Associated in Seerah reports with Aminah's death</text>
+
+    <circle cx="440" cy="595" r="17" fill="#2e6473"/>
+    <text x="472" y="590" font-size="23" font-weight="700" fill="#172d3a">Makkah</text>
+    <text x="472" y="619" font-size="16" fill="#506571">Birthplace and setting for the chapter's youth narratives</text>
+  </g>
+  <path d="M680 285 L560 408 L440 577" stroke="#6d7f7a" stroke-width="3" stroke-dasharray="8 9" fill="none" opacity=".7"/>
+  <text x="765" y="390" font-family="Arial, sans-serif" font-size="16" fill="#506571">Schematic north–south relationship</text>
+  <text x="765" y="417" font-family="Arial, sans-serif" font-size="15" fill="#506571">The dashed line is a visual guide,</text>
+  <text x="765" y="441" font-family="Arial, sans-serif" font-size="15" fill="#506571">not a reconstructed travel itinerary.</text>
+  <rect x="765" y="485" width="300" height="105" rx="14" fill="#fffaf0" stroke="#d9c49c" stroke-width="2"/>
+  <text x="788" y="520" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#6e4b1c">Banu Saʿd</text>
+  <text x="788" y="548" font-family="Arial, sans-serif" font-size="14" fill="#665845">Named in the nursing reports.</text>
+  <text x="788" y="572" font-family="Arial, sans-serif" font-size="14" fill="#665845">No precise location is plotted.</text>
+  <g transform="translate(1020 185)" stroke="#35545e" fill="none" stroke-width="3">
+    <path d="M0 45 L0 0 M-10 12 L0 0 L10 12"/>
+  </g>
+  <text x="1008" y="250" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#35545e">N</text>
+  <text x="64" y="724" font-family="Arial, sans-serif" font-size="14" fill="#506571">Locations are broad references from Seerah literature; exact historical routes and the Banu Saʿd locality require separate source work.</text>
+</svg>

@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_4_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_5_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -61,8 +61,10 @@ English manuscript production is in progress for A01–A06: A01 has 10/10 initia
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 4 / 14; initial editorial drafts pending review** |
-### English production — A06 Chapters 01–04 of 14: initial packages committed; review pending
+| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 5 / 14; initial editorial drafts pending review** |
+### English production — A06 Chapters 01–05 of 14: initial packages committed; review pending
+
+Chapter 05, **The Development of Hadith Collections**, adds a learner manuscript, separate teacher key, preliminary source register and two accessible SVGs: a six-book reference chart and a musnad/muṣannaf comparison. It distinguishes narrator-based and subject-based arrangements, presents the *Muwaṭṭaʾ* as one of the earliest major surviving works rather than making an unqualified earliest-text claim, and introduces al-Bukhari, Muslim, the four Sunan and ijazah. It gives approximate compiler death dates and explains that the familiar six-book grouping developed historically; some earlier lists included the *Muwaṭṭaʾ* instead of Ibn Majah. The source register records academic orientation sources and classical works for collation. Printed editions and recensions, full bibliographical details, classical commentary, qualified Hadith review, English proofreading, educational and accessibility review remain pending.
 
 Chapter 04, **The Early Preservation of Hadith**, adds a learner manuscript, separate teacher key, preliminary source register and two original accessible SVGs (broad preservation timeline; learning-to-collection flow). It follows the controlling outline and distinguishes oral/practical preservation, Prophetic-period writing, reports that appear to restrict writing, early caliphal caution and the collection initiative associated with Umar ibn Abd al-Aziz. Bukhari 112–113 and Muslim 3004 are provisional digital locators only; exact wording, routes, report forms and commentary remain to be collated. The timeline uses approximate periods and does not imply that preservation began with one order or one collection. Printed-source collation and qualified Hadith, historical, language, educational and accessibility review remain pending.
 

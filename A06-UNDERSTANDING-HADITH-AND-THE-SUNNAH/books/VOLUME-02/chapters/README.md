@@ -23,7 +23,7 @@
 
 ## Chapter 07 scope and safeguards
 
-The initial adaptation introduces *ʿilm al-rijāl*, *al-jarḥ wa al-taʿdīl*, *ʿadālah* and *ḍabṭ*, narrator biographical entries, the Tahdhīb family of works, common descriptive terms, critic disagreement and ethical limits. Three names from the digital chain of *Ṣaḥīḥ al-Bukhārī* 1 are assigned for supervised research only; no new narrator grades are given. The source register records academic and online research leads, a digital catalogue locator and classical works for future print collation. Selected editions, three narrator entries, qualified Hadith review, English proofreading, educational review and accessibility review remain pending.
+The initial adaptation introduces *ʿilm al-rijāl*, *al-jarḥ wa al-taʿdīl*, *ʿadālah* and *ḍabṭ*, narrator biographical entries, common descriptive terms, critic disagreement and ethical limits. Three names from the digital chain of *Ṣaḥīḥ al-Bukhārī* 1 are assigned for supervised research only; no new narrator grades are given. The source-family map now distinguishes al-Mizzī's *Tahdhīb al-Kamāl*, al-Dhahabī's *Tadhhīb Tahdhīb al-Kamāl* (shortened as *Tadhhīb al-Tahdhīb*) and Ibn Ḥajar's separate *Tahdhīb al-Tahdhīb* / *Taqrīb al-Tahdhīb*. The expanded register has eleven online/catalogue leads with NEEDS-SCHOLAR-REVIEW labels; classical works and unselected editions remain UNVERIFIED. Selected editions and the three narrator entries are still uncollated; qualified Hadith, English, educational and accessibility review remain pending.
 
 ## Review rule
 

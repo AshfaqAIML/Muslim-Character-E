@@ -216,7 +216,9 @@ A book's arrangement makes some kinds of research easier than others. Write a sh
 - **Jāmiʿ:** a collection intended to cover a broad range of subjects.
 - **Al-Ṣaḥīḥayn:** the two Ṣaḥīḥs of al-Bukhari and Muslim.
 - **Al-Kutub al-Sittah:** the familiar six-book Sunni Hadith grouping.
-- **Samāʿ:** receiving Hadith by hearing a teacher recite or dictate it.\n- **Qirāʾah / ʿarḍ:** reading Hadith material to a teacher for listening and possible correction.\n- **Ijāzah:** authorisation to transmit specified material through a recognised scholarly relationship.
+- **Samāʿ:** receiving Hadith by hearing a teacher recite or dictate it.
+- **Qirāʾah / ʿarḍ:** reading Hadith material to a teacher for listening and possible correction.
+- **Ijāzah:** authorisation to transmit specified material through a recognised scholarly relationship.
 - **Riwayah:** transmission or narration.
 - **Recension:** a particular transmitted version or form of a text.
 

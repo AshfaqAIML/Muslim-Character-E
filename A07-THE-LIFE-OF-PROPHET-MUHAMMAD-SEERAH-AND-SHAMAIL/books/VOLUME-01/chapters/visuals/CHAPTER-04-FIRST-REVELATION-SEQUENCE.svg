@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">The first revelation: source-labelled narrative sequence</title>
+  <desc id="desc">A non-depictive timeline distinguishing Sahih al-Bukhari 3, which narrates seclusion at Hira, the first command to recite, Khadijah's reassurance and Waraqa's response, from Sahih al-Bukhari 4, which narrates a later event after a pause and connects it with al-Muddaththir 74:1–5. No exact date or pause duration is shown. No Prophet or angel is depicted.</desc>
+  <rect width="1200" height="820" rx="28" fill="#f7f4ed"/>
+  <text x="62" y="66" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#172d3a">The first revelation and the later resumption</text>
+  <text x="62" y="104" font-family="Arial, sans-serif" font-size="17" fill="#526874">Two distinct Hadith reports · chronological sequence · no exact date or pause duration</text>
+  <line x1="120" y1="165" x2="120" y2="686" stroke="#9aaca8" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="Arial, sans-serif">
+    <circle cx="120" cy="190" r="14" fill="#2d6876"/>
+    <rect x="162" y="148" width="970" height="88" rx="16" fill="#fff" stroke="#2d6876" stroke-width="3"/>
+    <text x="190" y="181" font-size="21" font-weight="700" fill="#172d3a">1 · Seclusion at Hira</text>
+    <text x="190" y="210" font-size="16" fill="#526874">Bukhari 3 — true dreams, periods of retreat and worship at the cave.</text>
+
+    <circle cx="120" cy="290" r="14" fill="#2d6876"/>
+    <rect x="162" y="248" width="970" height="88" rx="16" fill="#fff" stroke="#2d6876" stroke-width="3"/>
+    <text x="190" y="281" font-size="21" font-weight="700" fill="#172d3a">2 · The command to recite</text>
+    <text x="190" y="310" font-size="16" fill="#526874">Bukhari 3 · Qur'an 96:1–5 — first revealed passage in the traditional account.</text>
+
+    <circle cx="120" cy="390" r="14" fill="#2d6876"/>
+    <rect x="162" y="348" width="970" height="88" rx="16" fill="#fff" stroke="#2d6876" stroke-width="3"/>
+    <text x="190" y="381" font-size="21" font-weight="700" fill="#172d3a">3 · Return home, Khadijah's reassurance and Waraqa</text>
+    <text x="190" y="410" font-size="16" fill="#526874">Bukhari 3 — the known character of the Prophet ﷺ and Waraqa's response.</text>
+
+    <circle cx="120" cy="490" r="14" fill="#b47e39"/>
+    <rect x="162" y="448" width="970" height="88" rx="16" fill="#fffaf0" stroke="#b47e39" stroke-width="3"/>
+    <text x="190" y="481" font-size="21" font-weight="700" fill="#172d3a">4 · A pause in revelation</text>
+    <text x="190" y="510" font-size="16" fill="#526874">Mentioned in Bukhari 3 and the setting of Bukhari 4 · duration not fixed here.</text>
+
+    <circle cx="120" cy="590" r="14" fill="#2d6876"/>
+    <rect x="162" y="548" width="970" height="88" rx="16" fill="#fff" stroke="#2d6876" stroke-width="3"/>
+    <text x="190" y="581" font-size="21" font-weight="700" fill="#172d3a">5 · Later encounter and renewed revelation</text>
+    <text x="190" y="610" font-size="16" fill="#526874">Bukhari 4 · Qur'an 74:1–5 — the command to rise and warn.</text>
+
+    <circle cx="120" cy="690" r="14" fill="#6b6286"/>
+    <rect x="162" y="648" width="970" height="88" rx="16" fill="#f3f0f6" stroke="#8a7b9d" stroke-width="3"/>
+    <text x="190" y="681" font-size="21" font-weight="700" fill="#172d3a">6 · The early circle of believers</text>
+    <text x="190" y="710" font-size="16" fill="#526874">Early Seerah reports — names and relative order require source comparison.</text>
+  </g>
+  <rect x="62" y="765" width="1070" height="32" rx="10" fill="#e8eeeb"/>
+  <text x="82" y="787" font-family="Arial, sans-serif" font-size="14" fill="#49615e">Keep the Hira event (Bukhari 3) distinct from the later al-Muddaththir event (Bukhari 4).</text>
+</svg>

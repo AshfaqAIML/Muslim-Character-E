@@ -107,6 +107,11 @@ Numbering below follows common digital locators and must be compared with the pr
 - Arjomand (2009): https://doi.org/10.1017/S002074380999033X
 - Donner (2010): https://doi.org/10.4159/9780674056268-010
 
+## Course cross-references
+
+- **E01 — The Prophet ﷺ and the Early Community:** related course for the broader study of the Prophet's ﷺ relationship with the early community. A07 Chapter 10 keeps its Seerah focus and does not duplicate the full E01 course.
+- **E06 — Governance:** related course for wider governance concepts. A07 Chapter 10 summarises the Sahifah in its early Madinan Seerah setting and does not present modern constitutional theory or a legal ruling.
+
 ## Outstanding verification work
 
 - [ ] Select the exact printed Mushaf and approved translation; collate Q01–Q10 and record the Tafsir used for contextual passages.

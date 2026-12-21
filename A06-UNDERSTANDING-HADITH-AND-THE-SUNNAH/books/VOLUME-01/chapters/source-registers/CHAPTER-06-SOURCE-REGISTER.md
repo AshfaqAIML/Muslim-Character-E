@@ -18,7 +18,7 @@
 **Evidence-status rule:** Each lead below is provisional. `NEEDS-SCHOLAR-REVIEW` means the locator has been inspected for editorial orientation but still requires specialist assessment and, where relevant, printed-edition collation. No source in this register is marked `VERIFIED`.
 
 | Source | Contribution | Limitations | Evidence status |
-|---|---|---||---|
+|---|---|---|---|---|
 | Jonathan A. C. Brown, “How We Know Early Ḥadīth Critics Did Matn Criticism and Why It’s So Hard to Find,” *Islamic Law and Society* 15, no. 2 (2008), 143–184. DOI: https://doi.org/10.1163/156851908X290574 | Provides examples and an argued case that early Sunni critics did engage in matn criticism; supports avoiding the absolute claim that they ignored texts | One scholarly argument; assess the full article, evidence and counterarguments rather than presenting it as uncontested consensus  | NEEDS-SCHOLAR-REVIEW — online locator only; selected print/classical source collation pending |
 | Mutaz al-Khatib, “Hadith Criticism between Traditionists and Jurisprudents,” in *Modern Hadith Studies* (Edinburgh University Press, 2020), pp. 129–150. https://edinburghuniversitypress.com/pub/media/ebooks/9781474441810.pdf | Explains debates about matn criticism and the relationship between chain and text evaluation | Chapter-level academic discussion; check full context and bibliographical details before formal citation  | NEEDS-SCHOLAR-REVIEW — online locator only; selected print/classical source collation pending |
 | Mairaj Syed, Danny Halawi and Behnam Sadeghi, “Verifying Source Citations in the Hadith Literature,” *Journal of Medieval Worlds* 1, no. 3 (2019). https://online.ucpress.edu/jmw/article/1/3/5/51002/Verifying-Source-Citations-in-the-Hadith | Discusses transmitter relationships, digital Hadith datasets and the need to verify source citations | Findings concern the dataset and methods studied; do not generalise a numerical error rate to all digital Hadith resources  | NEEDS-SCHOLAR-REVIEW — online locator only; selected print/classical source collation pending |
@@ -40,7 +40,7 @@ The English manuscript lists the chain from al-Bukhārī through al-Ḥumaydī, 
 ## Classical works to collate
 
 | Work | Relevance | Required check | Evidence status |
-|---|---|---||---|
+|---|---|---|---|---|
 | Ibn al-Ṣalāḥ, *Muqaddimat Ibn al-Ṣalāḥ* | Foundational later manual of Hadith terminology; definitions and categories | Select edition; verify exact chapter and wording  | UNVERIFIED — selected print edition not yet identified |
 | Ibn Ḥajar al-ʿAsqalānī, *Nuzhat al-Naẓar* | Technical terminology, chain continuity and report categories | Collate terminology, distinctions and examples in a selected edition  | UNVERIFIED — selected print edition not yet identified |
 | Al-Suyūṭī, *Tadrīb al-Rāwī* | Later synthesis of Hadith methodology | Identify edition and relevant sections  | UNVERIFIED — selected print edition not yet identified |
@@ -98,7 +98,7 @@ Used for: a provisional chronology anchor with the date disagreement made explic
 ### B6 — ʿAlqamah ibn Waqqāṣ al-Laythī: disputed death reports
 
 **Al-Dhahabī, *Siyar Aʿlām al-Nubalāʾ*, vol. 4, biographical entry for ʿAlqamah ibn Waqqāṣ al-Laythī.**  
-Online text locator: https://www.al-eman.com/  
+Online text locator: https://www.al-eman.com/%D8%A7%D9%84%D9%83%D8%AA%D8%A8/%D8%B3%D9%8A%D8%B1%20%D8%A3%D8%B9%D9%84%D8%A7%D9%85%20%D8%A7%D9%84%D9%86%D8%A8%D9%84%D8%A7%D8%A1/i950%26n1950%26p1  
 A digitised text of the entry preserves several reported death dates, including 61, 62, 65 and 72 AH, and does not justify presenting one exact year as undisputed.  
 Used for: explicitly showing the uncertainty in the timeline rather than silently selecting one report.  
 **Evidence status:** NEEDS-SCHOLAR-REVIEW — online text locator only; identify and collate the exact printed edition and its variant reports.

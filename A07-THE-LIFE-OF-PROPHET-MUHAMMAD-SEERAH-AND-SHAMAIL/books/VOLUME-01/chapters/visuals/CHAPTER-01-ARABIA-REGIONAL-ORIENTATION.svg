@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960" role="img" aria-labelledby="title desc">
+  <title id="title">Arabian Peninsula regional orientation before the Prophetic mission</title>
+  <desc id="desc">A schematic educational locator map. It labels the Red Sea, Persian Gulf and Arabian Sea; broad regions of northern Arabia, Hijaz, Najd, Yemen and Oman; and Makkah, Yathrib or Madinah and Ta'if. Dashed lines show only broad illustrative directions towards Syria and Yemen. The map is not to scale and does not claim exact ancient boundaries, caravan routes or stopping places.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f5ef}.land{fill:#ead9b8;stroke:#917a57;stroke-width:4}.sea{fill:#deedf2;stroke:#8db4c2;stroke-width:2}.title{font:700 34px Arial,sans-serif;fill:#1d2b3a}.sub{font:400 18px Arial,sans-serif;fill:#536476}.region{font:700 24px Arial,sans-serif;fill:#6f5637}.city{font:700 19px Arial,sans-serif;fill:#26374a}.water{font:700 21px Arial,sans-serif;fill:#366b83}.note{font:400 16px Arial,sans-serif;fill:#435466}.route{stroke:#ad6a33;stroke-width:4;stroke-dasharray:12 10;fill:none;stroke-linecap:round}.dot{fill:#9e4438;stroke:#fff;stroke-width:3}.legend{fill:#fff;stroke:#c8d0d9;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="960"/>
+  <text class="title" x="700" y="68" text-anchor="middle">Arabia Before the Prophetic Mission</text>
+  <text class="sub" x="700" y="104" text-anchor="middle">Regional orientation only · schematic, not to scale</text>
+
+  <path class="sea" d="M70 205 Q155 170 232 224 L308 610 L270 800 L85 760 Z"/>
+  <path class="sea" d="M1075 240 Q1195 215 1325 285 L1325 650 L1170 610 L1110 450 Z"/>
+  <path class="sea" d="M310 820 Q620 775 1000 815 L1110 910 L245 910 Z"/>
+  <text class="water" x="120" y="485" transform="rotate(-78 120 485)">Red Sea</text>
+  <text class="water" x="1210" y="435" transform="rotate(78 1210 435)">Persian Gulf</text>
+  <text class="water" x="680" y="875" text-anchor="middle">Arabian Sea</text>
+
+  <path class="land" d="M390 185 L560 145 L760 170 L930 255 L1035 380 L1010 535 L925 680 L790 785 L605 760 L475 665 L390 535 L335 370 Z"/>
+  <text class="region" x="700" y="265" text-anchor="middle">Northern Arabia</text>
+  <text class="region" x="720" y="445" text-anchor="middle">Najd</text>
+  <text class="region" x="470" y="500" text-anchor="middle">Hijaz</text>
+  <text class="region" x="610" y="690" text-anchor="middle">Yemen</text>
+  <text class="region" x="910" y="600" text-anchor="middle">Oman</text>
+
+  <circle class="dot" cx="485" cy="480" r="10"/>
+  <text class="city" x="505" y="476">Makkah</text>
+  <circle class="dot" cx="445" cy="375" r="9"/>
+  <text class="city" x="465" y="369">Yathrib / Madinah</text>
+  <circle class="dot" cx="414" cy="435" r="8"/>
+  <text class="city" x="315" y="430">Ta'if</text>
+
+  <path class="route" d="M505 455 Q555 340 650 220"/>
+  <path class="route" d="M500 505 Q540 590 610 680"/>
+  <text class="note" x="685" y="210">Towards Syria</text>
+  <text class="note" x="630" y="730">Towards Yemen</text>
+
+  <rect class="legend" x="835" y="720" width="480" height="175" rx="16"/>
+  <text class="city" x="865" y="758">How to read this map</text>
+  <circle class="dot" cx="876" cy="792" r="8"/>
+  <text class="note" x="900" y="798">Place marker: broad location only</text>
+  <path class="route" d="M855 832 H920"/>
+  <text class="note" x="940" y="838">Dashed line: illustrative direction only</text>
+  <text class="note" x="865" y="875">Boundaries, routes and stops are not exact or to scale.</text>
+  <text class="sub" x="700" y="936" text-anchor="middle">A07 · Chapter 01 · English educational adaptation</text>
+</svg>

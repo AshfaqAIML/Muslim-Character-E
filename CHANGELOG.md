@@ -1,3 +1,14 @@
+# 21 December 2026 — A06 Volume I: English Chapter 03 verification and progress reconciliation
+
+- Inspected the live A06 consolidated outline, course README, Volume I chapter index, Chapter 03 learner manuscript, separate teacher answer key, preliminary source register and both SVG learning visuals.
+- Confirmed all five Chapter 03 package files are already present on `main`; no duplicate chapter files were created.
+- Confirmed the Chapter 03 content scope: the Companions as first transmitters; oral and written learning; women transmitters including Aisha and Umm Salamah; selected Qur'anic praise; the mainstream Sunni principle of Companion uprightness without infallibility or automatic authentication of every attributed report; and careful handling of fitnah-era history.
+- Reconciled the English progress count to **3 / 14 (21.4%)** from the first three chapter packages; the Volume I chapter index records **3 / 6 (50%)**. Corrected the A06 course README, Volume I chapter index, English progress dashboard and course-status ledger, replacing stale and contradictory counts.
+- Chapter 03 digital source locators (Qur'an 9:100, 48:18, 48:29 and 59:8–10; the best-generations report commonly numbered Bukhari 2652 and Muslim 2533) remain locator leads, not printed-edition verification.
+- Outstanding: selected printed editions and exact source collation; qualified Hadith, Sunni Aqidah, Tafsir and early-Islamic-history review; English proofreading; educational and accessibility review. No scholarly approval or publication is claimed.
+
+---
+
 # 21 December 2026 — A06 Volume II: English Chapter 13
 
 - Added the initial five-file English editorial package for **A06 — Chapter 13: How to Research and Cite a Hadith**: learner manuscript, separate teacher answer key, eight-source register and two accessible SVGs (takhrīj research workflow; Hadith citation template).

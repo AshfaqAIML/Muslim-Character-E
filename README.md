@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_8_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_10_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 

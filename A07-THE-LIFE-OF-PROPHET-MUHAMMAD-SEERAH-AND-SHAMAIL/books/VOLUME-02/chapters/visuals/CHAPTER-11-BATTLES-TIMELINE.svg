@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 820" role="img" aria-labelledby="title desc">
+  <title id="title">Battles of the Madinan period — study timeline</title>
+  <desc id="desc">A non-depictive horizontal timeline in English and Urdu. It places Badr in 2 AH or 624 CE, Uhud in 3 AH or 625 CE, and the Trench or Confederates in 5 AH or 627 CE. A later note places Hudaybiyyah in 6 AH as the next chapter and Hunayn and Taif after the Opening of Makkah in 8 AH. The graphic is a study aid, not a complete chronology or a tactical map.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#64748b;stroke-width:2}.line{stroke:#334155;stroke-width:8;stroke-linecap:round}.node{fill:#fff;stroke:#0f172a;stroke-width:5}.late{fill:#f1f5f9;stroke:#64748b;stroke-width:2;stroke-dasharray:8 6}
+      .h{font:700 34px Arial,sans-serif;fill:#0f172a}.sub{font:600 24px Arial,sans-serif;fill:#334155}.date{font:700 27px Arial,sans-serif;fill:#0f172a}.body{font:21px Arial,sans-serif;fill:#1e293b}.urdu{font:24px 'Noto Nastaliq Urdu','Noto Sans Arabic',Arial,sans-serif;fill:#0f172a}.small{font:17px Arial,sans-serif;fill:#475569}.tag{font:700 18px Arial,sans-serif;fill:#334155}
+    </style>
+  </defs>
+  <rect class="bg" width="1500" height="820" rx="28"/>
+  <text class="h" x="70" y="75">The Madinan engagements | مدینہ کے اہم معرکے</text>
+  <text class="sub" x="70" y="118">A broad chronology — not every expedition is shown</text>
+  <line class="line" x1="170" y1="300" x2="1325" y2="300"/>
+  <g>
+    <circle class="node" cx="260" cy="300" r="20"/>
+    <rect class="panel" x="85" y="175" width="350" height="100" rx="18"/>
+    <text class="date" x="115" y="214">2 AH · 624 CE</text>
+    <text class="sub" x="115" y="250">Badr | بدر</text>
+    <text class="urdu" x="115" y="335">غزوۂ بدر</text>
+    <text class="body" x="115" y="375">Major confrontation</text>
+    <text class="body" x="115" y="408">Caravan context; Quraysh force</text>
+    <text class="small" x="115" y="442">Qur'an: al-Anfal 8:5–19</text>
+  </g>
+  <g>
+    <circle class="node" cx="735" cy="300" r="20"/>
+    <rect class="panel" x="555" y="175" width="360" height="100" rx="18"/>
+    <text class="date" x="585" y="214">3 AH · 625 CE</text>
+    <text class="sub" x="585" y="250">Uhud | أُحد</text>
+    <text class="urdu" x="585" y="335">غزوۂ اُحد</text>
+    <text class="body" x="585" y="375">Archers and discipline</text>
+    <text class="body" x="585" y="408">A setback and Qur'anic reflection</text>
+    <text class="small" x="585" y="442">Qur'an: Ali Imran 3:121–152</text>
+  </g>
+  <g>
+    <circle class="node" cx="1205" cy="300" r="20"/>
+    <rect class="panel" x="1025" y="175" width="390" height="100" rx="18"/>
+    <text class="date" x="1055" y="214">5 AH · 627 CE</text>
+    <text class="sub" x="1055" y="250">Khandaq / al-Ahzab</text>
+    <text class="urdu" x="1055" y="335">غزوۂ خندق / احزاب</text>
+    <text class="body" x="1055" y="375">Coalition siege of Madinah</text>
+    <text class="body" x="1055" y="408">Trench and collective preparation</text>
+    <text class="small" x="1055" y="442">Qur'an: al-Ahzab 33:9–27</text>
+  </g>
+  <rect class="late" x="85" y="520" width="1330" height="215" rx="20"/>
+  <text class="tag" x="120" y="565">LATER CONTEXT — NOT PART OF THE THREE MAIN ENGAGEMENTS ABOVE</text>
+  <text class="date" x="120" y="615">6 AH · 628 CE</text>
+  <text class="sub" x="330" y="615">Hudaybiyyah | حدیبیہ</text>
+  <text class="body" x="330" y="650">Truce and its consequences — studied in Chapter 12</text>
+  <line x1="790" y1="585" x2="790" y2="685" stroke="#94a3b8" stroke-width="2"/>
+  <text class="date" x="850" y="615">After the Opening of Makkah</text>
+  <text class="sub" x="850" y="650">Hunayn and Ta'if | حنین اور طائف</text>
+  <text class="body" x="850" y="685">Later events; not treated in detail here</text>
+  <text class="small" x="85" y="775">Dates are broad conventional placements. Schematic educational timeline only; not to scale and not a battlefield map.</text>
+</svg>

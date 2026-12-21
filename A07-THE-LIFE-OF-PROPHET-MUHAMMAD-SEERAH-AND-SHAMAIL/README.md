@@ -5,9 +5,9 @@
 
 ## Editorial status
 
-The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–10 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 11–16 are not started in English.
+The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–11 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 12–16 are not started in English.
 
-This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–09 are placed under the proposed Volume I working path and Chapter 10 under the proposed Volume II working path for navigation only; neither path ratifies the allocation.
+This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–09 are placed under the proposed Volume I working path and Chapters 10–11 under the proposed Volume II working path for navigation only; neither path ratifies the allocation.
 
 ## Course documents
 
@@ -65,6 +65,12 @@ This is an English editorial adaptation of the Urdu-first master, not an approve
 - [Madinah community institutions diagram](books/VOLUME-02/chapters/visuals/CHAPTER-10-MADINAH-COMMUNITY-INSTITUTIONS.svg)
 - [Sahifah of Madinah thematic summary](books/VOLUME-02/chapters/visuals/CHAPTER-10-SAHIFAH-MADINAH-THEMATIC-SUMMARY.svg)
 
+- [Chapter 11 learner manuscript — The Battles and Major Challenges](books/VOLUME-02/chapters/CHAPTER-11-THE-BATTLES-AND-MAJOR-CHALLENGES.md)
+- [Chapter 11 teacher answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-11-ANSWER-KEY.md)
+- [Chapter 11 source register](books/VOLUME-02/chapters/source-registers/CHAPTER-11-SOURCE-REGISTER.md)
+- [Battles timeline](books/VOLUME-02/chapters/visuals/CHAPTER-11-BATTLES-TIMELINE.svg)
+- [Rules of engagement card](books/VOLUME-02/chapters/visuals/CHAPTER-11-RULES-OF-ENGAGEMENT-CARD.svg)
+
 ## Course structure and boundaries
 
 The master course has 16 chapters. The official chapter numbering and titles are fixed by the Master Curriculum Catalogue. The three volume themes are recorded in the master Books & Manuscript Catalogue, but the chapter-to-volume allocation is a proposal (D-03), and the three-part grouping is also a proposal (D-04). Neither is formally approved. Do not silently convert these proposals into approved structure.
@@ -95,7 +101,8 @@ A07 owns the Seerah and Shama'il study of the Prophet's ﷺ life, character and 
 | Chapter 08 — The Isra and Mi'raj | Initial five-file editorial package; review pending |
 | Chapter 09 — The Pledges of Aqabah and Hijrah | Initial five-file editorial package; review pending |
 | Chapter 10 — Establishing the Muslim Community in Madinah | Initial five-file editorial package; review pending |
-| Chapters 11–16 | Not started |
+| Chapter 11 — The Battles and Major Challenges | Initial five-file editorial package; review pending |
+| Chapters 12–16 | Not started |
 | Printed-source collation and source-critical review | Pending |
 | Qualified Seerah/Hadith/Aqidah review | Pending |
 | Educational, safeguarding, English-language and accessibility review | Pending |

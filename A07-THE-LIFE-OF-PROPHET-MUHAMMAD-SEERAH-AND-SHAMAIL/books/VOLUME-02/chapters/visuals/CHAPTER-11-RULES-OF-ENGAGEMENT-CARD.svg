@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 940" role="img" aria-labelledby="title desc">
+  <title id="title">Ethical limits and safe conduct in the chapter's source framework</title>
+  <desc id="desc">A non-depictive bilingual rules card. Six labelled panels summarise: do not transgress, protect women and children from being targeted, grant protection and safe passage, honour agreements, treat captives with care and verify envoy rules before teaching detailed claims. Each panel names a Qur'anic or Hadith locator where one is used. The card is an educational summary, not a complete legal code or fatwa.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f8fafc}.card{fill:#fff;stroke:#64748b;stroke-width:2}.head{font:700 34px Arial,sans-serif;fill:#0f172a}.intro{font:21px Arial,sans-serif;fill:#334155}.num{font:700 24px Arial,sans-serif;fill:#fff}.title{font:700 25px Arial,sans-serif;fill:#0f172a}.urdu{font:23px 'Noto Nastaliq Urdu','Noto Sans Arabic',Arial,sans-serif;fill:#0f172a}.body{font:19px Arial,sans-serif;fill:#1e293b}.ref{font:700 17px Arial,sans-serif;fill:#475569}.foot{font:17px Arial,sans-serif;fill:#475569}
+    </style>
+  </defs>
+  <rect class="bg" width="1500" height="940" rx="28"/>
+  <text class="head" x="70" y="72">Ethical limits and safe conduct | جنگ میں اخلاقی حدود اور امان</text>
+  <text class="intro" x="70" y="116">Source-led teaching points — not a complete code of Islamic law</text>
+  <g>
+    <rect class="card" x="70" y="165" width="650" height="190" rx="20"/>
+    <circle cx="120" cy="218" r="25" fill="#334155"/><text class="num" x="112" y="227">1</text>
+    <text class="title" x="165" y="220">Do not transgress</text>
+    <text class="urdu" x="165" y="258">زیادتی اور حد سے تجاوز نہ کرو</text>
+    <text class="body" x="105" y="303">Fighting remains bounded by a prohibition on</text>
+    <text class="body" x="105" y="330">transgression; read the verses in context.</text>
+    <text class="ref" x="570" y="330">Q 2:190</text>
+  </g>
+  <g>
+    <rect class="card" x="780" y="165" width="650" height="190" rx="20"/>
+    <circle cx="830" cy="218" r="25" fill="#334155"/><text class="num" x="822" y="227">2</text>
+    <text class="title" x="875" y="220">Protect non-combatants</text>
+    <text class="urdu" x="875" y="258">عورتوں اور بچوں کو نشانہ نہ بناؤ</text>
+    <text class="body" x="815" y="303">The cited reports record the prohibition on</text>
+    <text class="body" x="815" y="330">killing women and children in war.</text>
+    <text class="ref" x="1280" y="330">Bukhari 3014–15</text>
+  </g>
+  <g>
+    <rect class="card" x="70" y="390" width="650" height="190" rx="20"/>
+    <circle cx="120" cy="443" r="25" fill="#334155"/><text class="num" x="112" y="452">3</text>
+    <text class="title" x="165" y="445">Grant protection and safe passage</text>
+    <text class="urdu" x="165" y="483">امان دو اور محفوظ مقام تک پہنچاؤ</text>
+    <text class="body" x="105" y="528">A person who seeks protection is to be granted</text>
+    <text class="body" x="105" y="555">security and escorted to safety.</text>
+    <text class="ref" x="570" y="555">Q 9:6</text>
+  </g>
+  <g>
+    <rect class="card" x="780" y="390" width="650" height="190" rx="20"/>
+    <circle cx="830" cy="443" r="25" fill="#334155"/><text class="num" x="822" y="452">4</text>
+    <text class="title" x="875" y="445">Honour agreements</text>
+    <text class="urdu" x="875" y="483">معاہدوں کی پابندی کرو</text>
+    <text class="body" x="815" y="528">Keep the terms of agreements with those</text>
+    <text class="body" x="815" y="555">who have honoured them.</text>
+    <text class="ref" x="1280" y="555">Q 9:4</text>
+  </g>
+  <g>
+    <rect class="card" x="70" y="615" width="650" height="190" rx="20"/>
+    <circle cx="120" cy="668" r="25" fill="#334155"/><text class="num" x="112" y="677">5</text>
+    <text class="title" x="165" y="670">Care for captives</text>
+    <text class="urdu" x="165" y="708">قیدیوں کے ساتھ ذمہ داری اور بھلائی</text>
+    <text class="body" x="105" y="753">Study release and ransom in their context;</text>
+    <text class="body" x="105" y="780">do not reduce prisoners to trophies.</text>
+    <text class="ref" x="570" y="780">Q 47:4 · Bukhari 3046</text>
+  </g>
+  <g>
+    <rect class="card" x="780" y="615" width="650" height="190" rx="20"/>
+    <circle cx="830" cy="668" r="25" fill="#334155"/><text class="num" x="822" y="677">6</text>
+    <text class="title" x="875" y="670">Verify envoy-specific rulings</text>
+    <text class="urdu" x="875" y="708">ایلچیوں کے احکام مستند حوالوں سے جانچو</text>
+    <text class="body" x="815" y="753">Respect safe communication; add a detailed</text>
+    <text class="body" x="815" y="780">Prophetic precedent only after source review.</text>
+    <text class="ref" x="1280" y="780">Review pending</text>
+  </g>
+  <text class="foot" x="70" y="865">Teaching summary only. Not a fatwa, modern legal code or permission for private violence. Qualified Seerah, Hadith and Fiqh review required.</text>
+</svg>

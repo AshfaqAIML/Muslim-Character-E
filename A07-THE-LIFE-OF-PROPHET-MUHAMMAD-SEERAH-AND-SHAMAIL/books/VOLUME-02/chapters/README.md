@@ -6,15 +6,21 @@
 
 ## English editorial status
 
-**1 / 5 proposed Volume II chapters has an initial English package.** Chapter 10 includes a learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. Chapters 11–14 are not started in the English edition. These counts describe initial English editorial drafts only; they do not imply scholarly approval or publication.
+**2 / 5 proposed Volume II chapters have initial English packages.** Chapter 10 and Chapter 11 each include a learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. Chapters 12–14 are not started in the English edition. These counts describe initial English editorial drafts only; they do not imply scholarly approval or publication.
 
 | Chapter | Official title | English package status |
 |---:|---|---|
 | 10 | Establishing the Muslim Community in Madinah | [Learner manuscript](CHAPTER-10-ESTABLISHING-THE-MUSLIM-COMMUNITY-IN-MADINAH.md) · [Teacher key](answer-keys/CHAPTER-10-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) · [Madinah community institutions diagram](visuals/CHAPTER-10-MADINAH-COMMUNITY-INSTITUTIONS.svg) · [Sahifah thematic summary](visuals/CHAPTER-10-SAHIFAH-MADINAH-THEMATIC-SUMMARY.svg) — initial package; review pending |
-| 11 | The Battles and Major Challenges | Not started |
+| 11 | The Battles and Major Challenges | [Learner manuscript](CHAPTER-11-THE-BATTLES-AND-MAJOR-CHALLENGES.md) · [Teacher key](answer-keys/CHAPTER-11-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) · [Battles timeline](visuals/CHAPTER-11-BATTLES-TIMELINE.svg) · [Rules of engagement card](visuals/CHAPTER-11-RULES-OF-ENGAGEMENT-CARD.svg) — initial package; review pending |
 | 12 | Hudaybiyyah and the Growth of Islam | Not started |
 | 13 | The Opening of Makkah | Not started |
 | 14 | The Final Years and Farewell Pilgrimage | Not started |
+
+## Chapter 11 scope and safeguards
+
+Chapter 11, **The Battles and Major Challenges**, studies the Quraysh conflict and caravan context without hiding the Badr caravan episode; distinguishes treaty obligations from blanket allegations of treaty-breaking; and treats Badr (2 AH / 624 CE), Uhud (3 AH / 625 CE) and Khandaq (5 AH / 627 CE) through different Qur'anic, Hadith and Seerah evidence. It explains limits on conduct, safe passage, the dignity of the dead and the treatment of captives. The popular literacy-for-ransom account is explicitly a source-check item, not a verified Sahih Hadith. Chapter 12's Hudaybiyyah truce is kept in its own chapter. Both visuals are non-depictive and accessible: a broad historical timeline and an ethical-limits card.
+
+The manuscript includes Badr's caravan-interception context alongside the wider post-Hijrah conflict; it does not make blanket claims that all agreements were broken. Qur'an 9:4 is treated as treaty ethics, not a direct explanation of Badr. The literacy-for-ransom narrative remains unverified pending collation of its earliest source. Bukhari 3014–3015, 4043–4044, 4101, 1343–1348 and 3046 are research locators only until checked in selected printed editions. Envoy-specific legal claims require a verified precedent and specialist review; Qur'an 9:6 is used for safe conduct, not misrepresented as a complete envoy code.
 
 ## Chapter 10 scope and safeguards
 

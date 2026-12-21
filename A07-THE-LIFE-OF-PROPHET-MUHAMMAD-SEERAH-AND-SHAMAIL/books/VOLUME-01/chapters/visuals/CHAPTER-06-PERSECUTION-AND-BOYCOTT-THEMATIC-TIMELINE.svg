@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Persecution and boycott in the Makkan period: a source-aware thematic sequence</title>
+  <desc id="desc">A non-depictive thematic sequence showing forms of opposition, vulnerability related to clan protection, the reported boycott associated with Shi'b Abi Talib, and later remembrance. The diagram intentionally avoids exact dates and does not state that all clans relocated or that a fully documented physical siege is certain.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ee}.ink{fill:#20313d;font-family:Arial,sans-serif}.muted{fill:#536471;font-family:Arial,sans-serif}.head{font-size:33px;font-weight:700}.sub{font-size:18px}.label{font-size:22px;font-weight:700}.body{font-size:17px}.small{font-size:15px}.panel{fill:#fff;stroke:#263b4a;stroke-width:2}.green{fill:#e8efe9;stroke:#2c614e;stroke-width:2}.sand{fill:#f4ead4;stroke:#8b6932;stroke-width:2}.blue{fill:#e7edf3;stroke:#45677b;stroke-width:2}.line{stroke:#64717a;stroke-width:3;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <text class="ink head" x="60" y="68">Opposition and the boycott: a thematic sequence</text>
+  <text class="muted sub" x="60" y="102">Makkan period · source-aware orientation, not a dated chronology</text>
+
+  <rect class="panel" x="60" y="136" width="1080" height="104" rx="16"/>
+  <text class="ink label" x="600" y="178" text-anchor="middle">The early Muslim community grows</text>
+  <text class="muted body" x="600" y="211" text-anchor="middle">The sources describe different responses and different levels of vulnerability</text>
+
+  <path class="line" d="M600 240 V278 M600 278 H230 V310 M600 278 V310 M600 278 H970 V310"/>
+  <rect class="green" x="60" y="310" width="340" height="172" rx="16"/>
+  <text class="ink label" x="230" y="352" text-anchor="middle">Verbal and social pressure</text>
+  <text class="muted body" x="230" y="390" text-anchor="middle">Mockery, insults and</text>
+  <text class="muted body" x="230" y="416" text-anchor="middle">attempts to isolate believers</text>
+  <text class="muted small" x="230" y="454" text-anchor="middle">Qur'anic context + Seerah reports</text>
+
+  <rect class="sand" x="430" y="310" width="340" height="172" rx="16"/>
+  <text class="ink label" x="600" y="352" text-anchor="middle">Economic and family pressure</text>
+  <text class="muted body" x="600" y="390" text-anchor="middle">Threats to livelihood, kinship</text>
+  <text class="muted body" x="600" y="416" text-anchor="middle">and social protection</text>
+  <text class="muted small" x="600" y="454" text-anchor="middle">Early historical reports + scholarship</text>
+
+  <rect class="blue" x="800" y="310" width="340" height="172" rx="16"/>
+  <text class="ink label" x="970" y="352" text-anchor="middle">Physical mistreatment</text>
+  <text class="muted body" x="970" y="390" text-anchor="middle">Reported for some vulnerable</text>
+  <text class="muted body" x="970" y="416" text-anchor="middle">believers and households</text>
+  <text class="muted small" x="970" y="454" text-anchor="middle">Seerah / biographical reports</text>
+
+  <path class="line" d="M600 482 V530"/>
+  <rect class="panel" x="170" y="530" width="860" height="132" rx="18"/>
+  <text class="ink label" x="600" y="572" text-anchor="middle">Boycott associated with Shi'b Abi Talib</text>
+  <text class="muted body" x="600" y="607" text-anchor="middle">Early reports describe social and economic restrictions affecting Banu Hashim</text>
+  <text class="muted body" x="600" y="633" text-anchor="middle">and related kin groups; details of relocation and siege remain debated.</text>
+
+  <path class="line" d="M600 662 V710"/>
+  <rect class="green" x="170" y="710" width="860" height="98" rx="16"/>
+  <text class="ink label" x="600" y="750" text-anchor="middle">Historical remembrance and ethical lessons</text>
+  <text class="muted body" x="600" y="781" text-anchor="middle">Honour those who suffered; preserve evidence distinctions; oppose injustice without vengeance.</text>
+
+  <rect x="60" y="832" width="1080" height="48" rx="10" fill="#e9e5dc" stroke="#7d7568" stroke-width="1.5"/>
+  <text class="ink small" x="600" y="862" text-anchor="middle">Chronology note: the familiar “about three years” framework is approximate; this diagram makes no exact date claim.</text>
+</svg>

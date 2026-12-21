@@ -150,7 +150,7 @@ The same chain can be considered in the opposite direction: from the earliest so
 | 7 | al-Ḥumaydī ʿAbdullāh ibn al-Zubayr | 219 AH |
 | 8 | Imām al-Bukhārī | 256 AH |
 
-The biographical references and disagreements behind these anchors are listed as B1–B7 in the Chapter 06 source register. The dates help learners ask whether the broad chronology is possible. **They do not prove that two transmitters met, that a particular hearing occurred, that every chain link is established, or that a report is authentic.** Those questions require evidence from transmission wording, biographical relationships, source comparison and qualified Hadith scholarship. In particular, do not replace the disputed death reports for ʿAlqamah with one falsely certain year.
+The biographical references and disagreements for the named transmitters' death dates are listed as B1–B7 in the Chapter 06 source register. The Prophet's ﷺ and ʿUmar's chronological anchors remain to be collated against the Ibn Saʿd source lead in that register. The dates help learners ask whether the broad chronology is possible. **They do not prove that two transmitters met, that a particular hearing occurred, that every chain link is established, or that a report is authentic.** Those questions require evidence from transmission wording, biographical relationships, source comparison and qualified Hadith scholarship. In particular, do not replace the disputed death reports for ʿAlqamah with one falsely certain year.
 
 ## Why the isnad became a distinctive scholarly discipline
 

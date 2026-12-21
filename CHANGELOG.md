@@ -1,3 +1,16 @@
+# 21 December 2026 — A07 Chapter 07: Migration to Abyssinia
+
+- Added the initial English five-file Chapter 07 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible, non-depictive SVGs (Abyssinia/Aksum regional orientation; Najashi court account source flow).
+- Adapted the controlling Urdu-first Chapter 07 outline, manuscript, teacher key and source register. Preserved the three themes: the migration for protection; Ja'far ibn Abi Talib's address and the reported recitation from Surah Maryam; and lessons about asylum, justice and interfaith dialogue.
+- Kept Ja'far's address as a paraphrase, not a verbatim transcript. Treated Najashi as a royal title, not a confirmed personal name; did not assign an exact migrant count, exact verse range, port, landing place or travel route.
+- Presented Abyssinia as a historical regional and political term associated in modern scholarship with Aksum, without equating ancient borders with a modern nation-state.
+- Recorded the modern source-critical debate without presenting a consensus: Torsten Hylén (2024) considers the migration likely while suggesting some court details may be later additions; Gabriel Said Reynolds (2026) argues that the evidence for the migration narrative itself is weak; Görke and Schoeler's study (2024; online 2025) examines early transmission traditions.
+- Kept the Hadith reports about the Negus's later death/funeral prayer separate from the full migration and court narrative. No uncollated Qur'anic Arabic or unapproved translation is reproduced.
+- Updated the A07 English course README and proposed Volume I chapter index. Volume I remains provisional under D-03; the proposed three-part grouping remains open under D-04.
+- Updated the progress dashboard, course-status ledger and root README. A07 now has **7 / 16 initial English chapter packages (43.75%)**; Chapters 08–16 remain not started in English. All content remains an initial English editorial adaptation, not an approved translation, scholar-approved chapter or publication release.
+
+---
+
 # 21 December 2026 — A07 Chapter 06: Persecution and Patience in Makkah
 
 - Added the initial English five-file Chapter 06 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible, non-depictive SVGs (persecution/boycott thematic sequence; Makkan martyrs and steadfastness memorial).

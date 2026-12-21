@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+  <title id="title">A diverse early Muslim community</title>
+  <desc id="desc">A non-depictive, text-based diagram showing examples of early Muslims from different social and family circumstances: Abu Bakr, Bilal, Ammar and his family, and women including Khadijah and Umm Ayman. The diagram separates examples from general categories and warns that each biographical detail needs its own source.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ee}.ink{fill:#20313d;font-family:Arial,sans-serif}.muted{fill:#536471;font-family:Arial,sans-serif}.head{font-size:34px;font-weight:700}.sub{font-size:19px}.label{font-size:24px;font-weight:700}.body{font-size:18px}.small{font-size:16px}.panel{fill:#fff;stroke:#263b4a;stroke-width:2}.green{fill:#e8efe9;stroke:#2c614e;stroke-width:2}.sand{fill:#f4ead4;stroke:#8b6932;stroke-width:2}.blue{fill:#e7edf3;stroke:#45677b;stroke-width:2}.line{stroke:#63717a;stroke-width:2.5;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="880"/>
+  <text class="ink head" x="60" y="76">A diverse early Muslim community</text>
+  <text class="muted sub" x="60" y="112">Textual examples of different circumstances — not portraits or a complete membership list</text>
+
+  <rect class="panel" x="60" y="155" width="1080" height="112" rx="18"/>
+  <text class="ink label" x="600" y="202" text-anchor="middle">One community, different circumstances</text>
+  <text class="muted body" x="600" y="236" text-anchor="middle">Faith and mutual responsibility crossed lines of wealth, freedom, family influence and gender</text>
+
+  <path class="line" d="M600 267 V320 M190 320 H1010 M190 320 V360 M463 320 V360 M737 320 V360 M1010 320 V360"/>
+
+  <rect class="green" x="60" y="360" width="260" height="210" rx="16"/>
+  <text class="ink label" x="190" y="405" text-anchor="middle">Abu Bakr</text>
+  <text class="muted body" x="190" y="445" text-anchor="middle">A free and influential</text>
+  <text class="muted body" x="190" y="473" text-anchor="middle">Makkan companion</text>
+  <text class="muted small" x="190" y="520" text-anchor="middle">Early believer; invitation</text>
+  <text class="muted small" x="190" y="542" text-anchor="middle">lists require comparison</text>
+
+  <rect class="sand" x="340" y="360" width="260" height="210" rx="16"/>
+  <text class="ink label" x="470" y="405" text-anchor="middle">Bilal</text>
+  <text class="muted body" x="470" y="445" text-anchor="middle">An enslaved believer</text>
+  <text class="muted body" x="470" y="473" text-anchor="middle">with limited protection</text>
+  <text class="muted small" x="470" y="520" text-anchor="middle">Remembered for faith</text>
+  <text class="muted small" x="470" y="542" text-anchor="middle">and steadfastness</text>
+
+  <rect class="blue" x="620" y="360" width="260" height="210" rx="16"/>
+  <text class="ink label" x="750" y="405" text-anchor="middle">Ammar and family</text>
+  <text class="muted body" x="750" y="445" text-anchor="middle">A household facing</text>
+  <text class="muted body" x="750" y="473" text-anchor="middle">serious pressure</text>
+  <text class="muted small" x="750" y="520" text-anchor="middle">Ammar, Yasir and</text>
+  <text class="muted small" x="750" y="542" text-anchor="middle">Sumayyah رضي الله عنهم</text>
+
+  <rect class="green" x="900" y="360" width="240" height="210" rx="16"/>
+  <text class="ink label" x="1020" y="405" text-anchor="middle">Women</text>
+  <text class="muted body" x="1020" y="445" text-anchor="middle">Khadijah and</text>
+  <text class="muted body" x="1020" y="473" text-anchor="middle">Umm Ayman</text>
+  <text class="muted small" x="1020" y="520" text-anchor="middle">Individual roles require</text>
+  <text class="muted small" x="1020" y="542" text-anchor="middle">biographical evidence</text>
+
+  <path class="line" d="M190 570 V622 H600 M470 570 V622 M750 570 V622 M1020 570 V622 H600 V652"/>
+  <rect class="panel" x="270" y="652" width="660" height="110" rx="16"/>
+  <text class="ink label" x="600" y="694" text-anchor="middle">Shared ethical principle</text>
+  <text class="muted body" x="600" y="729" text-anchor="middle">Social status is not the measure of a person's worth before Allah.</text>
+
+  <rect x="60" y="790" width="1080" height="60" rx="10" fill="#e9e5dc" stroke="#7d7568" stroke-width="1.5"/>
+  <text class="ink small" x="600" y="815" text-anchor="middle">Source caution: this is a teaching selection, not a definitive ranking, exhaustive list or claim</text>
+  <text class="ink small" x="600" y="837" text-anchor="middle">that all named people shared the same chronology or social experience.</text>
+</svg>

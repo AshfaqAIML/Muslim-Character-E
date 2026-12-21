@@ -3,7 +3,7 @@
 **Volume:** I — Introduction to Hadith and Sunnah (proposed allocation; ratification pending)  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters:** 6  
-**English editorial package status:** 5 / 6 (83.3%)
+**English editorial package status:** 6 / 6 (100%)
 
 | Chapter | Title | Learner manuscript | Teacher answer key | Source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | 03 | The Prophet's Companions as Transmitters | [Manuscript](CHAPTER-03-THE-PROPHETS-COMPANIONS-AS-TRANSMITTERS.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Transmission generations](visuals/CHAPTER-03-COMPANION-TRANSMISSION-GENERATIONS.svg) · [Transmitter learning cards](visuals/CHAPTER-03-COMPANION-TRANSMITTERS-LEARNING-CARDS.svg) | Initial English editorial adaptation; review pending |
 | 04 | The Early Preservation of Hadith | [Manuscript](CHAPTER-04-THE-EARLY-PRESERVATION-OF-HADITH.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Preservation timeline](visuals/CHAPTER-04-PRESERVATION-TIMELINE.svg) · [Sahifah-to-collection flow](visuals/CHAPTER-04-SAHIFAH-TO-COLLECTION-FLOW.svg) | Initial English editorial adaptation; review pending |
 | 05 | The Development of Hadith Collections | [Manuscript](CHAPTER-05-THE-DEVELOPMENT-OF-HADITH-COLLECTIONS.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Six-book chart](visuals/CHAPTER-05-SIX-BOOKS-REFERENCE-CHART.svg) · [Musnad/muṣannaf comparison](visuals/CHAPTER-05-MUSNAD-MUSANNAF-COMPARISON.svg) | Initial English editorial adaptation; review pending |
-| 06 | The Sanad and Matn | — | — | — | — | Not started |
+| 06 | The Sanad and Matn | [Manuscript](CHAPTER-06-THE-SANAD-AND-MATN.md) | [Answer key](answer-keys/CHAPTER-06-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) | [Sanad/matn anatomy](visuals/CHAPTER-06-SANAD-MATN-ANATOMY.svg) · [Chain-reading practice](visuals/CHAPTER-06-CHAIN-READING-PRACTICE.svg) | Initial English editorial adaptation; review pending |
 
 ## Chapter 01 source and review note
 
@@ -42,3 +42,7 @@ The preliminary register lists Sahih al-Bukhari 112–113 and Sahih Muslim 3004 
 ## Chapter 05 source and review note
 
 The preliminary register records academic/institutional orientation sources on collection history and classical works for future collation. It distinguishes musnad (Companion-based arrangement) from muṣannaf (subject-based arrangement), and describes the *Muwaṭṭaʾ* as one of the earliest major surviving works rather than making an unqualified claim about the earliest surviving Hadith text. The familiar six-book grouping is presented as a historical convention; compiler dates are approximate death dates. The Nasa'i *Kubra* and *Sughra / Mujtaba* are distinguished. No Hadith wording is quoted or individual report graded. Printed editions and recensions, full bibliographical details, classical commentary, qualified Hadith review, language, educational and accessibility review remain pending.
+
+## Chapter 06 source and review note
+
+The preliminary register identifies *Ṣaḥīḥ al-Bukhārī* 1 as a digital locator for chain-reading practice, not a print-verified citation. It records academic studies on matn criticism and source-citation verification, a comparative study of chains of tradition, and classical Hadith-methodology works for future collation. The manuscript separates attribution (*marfuʿ*, *mawquf*, *maqtuʿ*) from continuity (*muttasil*, *munqatiʿ*), distinguishes *maqtuʿ* from *munqatiʿ*, and does not equate *marfuʿ* with *sahih*. It rejects subjective report grading and the absolute claim that classical critics ignored matn. Both original SVGs are non-depictive and include accessible title and description metadata. Printed-source collation, qualified Hadith review, language proofreading, educational review and accessibility review remain pending.

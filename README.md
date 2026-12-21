@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_14_A07_3_of_16-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_14_A07_4_of_16-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -50,7 +50,7 @@ in two coordinated repositories:
   the master project so that English textbook production can begin from the same
   approved chapter structures, titles and source frameworks.
 
-English manuscript production is in progress for A01–A07: A01 has 10/10 initial packages; A02 12/12; A03 12/12; A04 13/13; A05 13/13; A06 14/14; and A07 3/16. All remain initial editorial drafts pending required reviews. The other 34 course manuscripts remain not started.
+English manuscript production is in progress for A01–A07: A01 has 10/10 initial packages; A02 12/12; A03 12/12; A04 13/13; A05 13/13; A06 14/14; and A07 4/16. All remain initial editorial drafts pending required reviews. The other 34 course manuscripts remain not started.
 
 ---
 
@@ -61,10 +61,10 @@ English manuscript production is in progress for A01–A07: A01 has 10/10 initia
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 14 / 14; A07 3 / 16; initial editorial drafts pending review** |
-### English production — A07 Chapters 01–03: initial English packages committed; review pending
+| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 14 / 14; A07 4 / 16; initial editorial drafts pending review** |
+### English production — A07 Chapters 01–04: initial English packages committed; review pending
 
-A07 — **The Life of Prophet Muhammad ﷺ: Seerah and Shama'il** — now has initial English five-file editorial packages for Chapters 01–03 in the proposed Volume I navigation. Chapter 01 introduces Arabia's regional, tribal, economic and religious diversity, with limits on historical generalisation and ten Qur'anic locators. Chapter 02 distinguishes *Sahih Muslim* 1162 and *Sahih al-Bukhari* 2262 from early Seerah reports on the birth period, nursing, guardianship, trade, Fijar, Ḥilf al-Fuḍūl and Black Stone arbitration. Chapter 03, **Marriage to Khadijah رضي الله عنها**, distinguishes Bukhari 3 (first revelation and Khadijah's reassurance), Bukhari 3815 (virtue), Bukhari 3817 and Muslim 2435 (remembrance), Muslim 2436 (no other marriage during her lifetime), and Bukhari 3820 (glad tidings). Bukhari 3896 is identified as a historical statement transmitted from ʿUrwah, not a Prophetic statement. Marriage, age, dower, children and Year of Sorrow details remain qualified; the age of forty is not presented as settled. Each chapter has a learner manuscript, separate teacher key, preliminary source register and two original accessible, non-depictive SVGs. The proposed three-volume and three-part structures remain open under D-03 and D-04. A07 has **3 / 16 initial English packages (18.75%)**; Chapters 04–16 remain not started in English. Printed-source collation, approved translation selection, qualified Seerah/Hadith/Aqidah review, English proofreading, educational, safeguarding and accessibility review remain pending.
+A07 — **The Life of Prophet Muhammad ﷺ: Seerah and Shama'il** — now has initial English five-file editorial packages for Chapters 01–04 in the proposed Volume I navigation. Chapter 01 introduces Arabia's regional, tribal, economic and religious diversity with limits on historical generalisation. Chapter 02 distinguishes the Monday birth report in *Sahih Muslim* 1162 and the shepherding report in Bukhari 2262 from early Seerah reports on birth chronology and youth. Chapter 03 covers the marriage to Khadijah and separates the Bukhari and Muslim reports on first revelation, virtue, remembrance and the glad tidings, while qualifying marriage-age and family details. Chapter 04, **The First Revelation**, distinguishes Bukhari 3 (Hira, Khadijah's reassurance and Waraqa) from Bukhari 4 (later encounter after a pause and al-Muddaththir). The pause duration is not asserted. The earliest believers are named without a definitive ranking, and Dar al-Arqam remains a historical Seerah account requiring further verification. Each chapter has a learner manuscript, separate teacher key, preliminary source register and two original accessible, non-depictive SVGs. The proposed three-volume and three-part structures remain open under D-03 and D-04. A07 has **4 / 16 initial English packages (25%)**; Chapters 05–16 remain not started in English. Printed-source collation, approved translation selection, qualified Seerah/Hadith/Aqidah review, English proofreading, educational, safeguarding and accessibility review remain pending.
 
 [Open the A07 English course index](./A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/README.md) · [Open the A07 proposed Volume I chapter index](./A07-THE-LIFE-OF-PROPHET-MUHAMMAD-SEERAH-AND-SHAMAIL/books/VOLUME-01/chapters/README.md)
 

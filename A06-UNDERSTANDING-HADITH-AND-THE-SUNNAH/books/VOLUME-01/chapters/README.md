@@ -3,7 +3,7 @@
 **Volume:** I — Introduction to Hadith and Sunnah (proposed allocation; ratification pending)  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters:** 6  
-**English editorial package status:** 6 / 6 (100%)
+**English editorial package status:** 3 / 6 (50%)
 
 | Chapter | Title | Learner manuscript | Teacher answer key | Source register | Visuals | Status |
 |---:|---|---|---|---|---|---|

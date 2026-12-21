@@ -547,3 +547,12 @@ changelog; this file records the English edition only.
 - The practical exercise selects three names from the digital chain of Ṣaḥīḥ al-Bukhārī 1 for supervised research only. No new narrator grades are assigned. The register records online/academic research leads and an NYU digital catalogue locator for Ibn Abī Ḥātim's *al-Jarḥ wa al-Taʿdīl*, with printed entry collation pending.
 - Updated the A06 course index, new Volume II chapter index, root README, progress dashboard, course-status ledger and changelog. A06 now has **7 / 14 initial English packages (50%)**; Volume I remains 6 / 6, and Volume II has its first English package.
 - Selected print editions, three narrator entries, qualified Hadith review, English proofreading, educational review and accessibility review remain pending. No scholarly approval or publication is claimed.
+
+
+## 21 December 2026 — A06 Volume II: English Chapter 08
+
+- Added the five-file initial English editorial package for **A06 — Ṣaḥīḥ, Ḥasan and Ḍaʿīf**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (five ṣaḥīḥ conditions; non-linear Hadith grade map).
+- Adapted the Urdu-first master manuscript, Chapter 08 outline, teacher key and source register. Preserved the five commonly stated conditions of ṣaḥīḥ; the ṣaḥīḥ/ḥasan li-dhātihi and li-ghayrihi subdivisions; the broad range of weakness; ḍaʿīf jiddan versus mawḍūʿ; limits of corroboration; grading disagreement; and the distinction between Hadith grading and juristic use.
+- The practical activity uses teacher-prepared case cards with named, sourced scholarly assessments. Learners do not grade reports independently. The source register carries seven online research leads and classical works for future print collation; it does not claim printed-page verification.
+- Updated the A06 course README, Volume II chapter index, progress dashboard, course-status ledger, root README and changelog. A06 now has **8 / 14 initial English packages (57.1%)**; proposed Volume II has 2 / 8 English packages.
+- Selected print editions, Arabic definitions, qualified Hadith and fiqh review, English proofreading, educational and accessibility review remain pending. No scholarly approval or publication is claimed.

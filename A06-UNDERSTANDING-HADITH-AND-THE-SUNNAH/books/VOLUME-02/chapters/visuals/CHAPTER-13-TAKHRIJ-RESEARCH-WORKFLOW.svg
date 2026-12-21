@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Hadith takhrij research workflow</title>
+  <desc id="desc">Eight sequential steps: preserve the exact quotation; search by wording, narrator or subject; locate the original source; record matn and isnad separately; compare other routes and wordings; consult named grading authorities; check context and commentary; verify and publish a traceable citation. A final caution says source location is not the same as authentication.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f5ef}.ink{fill:#172333}.muted{fill:#526174}.card{fill:#fff;stroke:#cad3df;stroke-width:2}.blue{fill:#e9f1fb;stroke:#7897c2;stroke-width:2}.green{fill:#eaf4ed;stroke:#7ea48e;stroke-width:2}.amber{fill:#fbf0e5;stroke:#b58e68;stroke-width:2}.title{font:700 34px Arial,sans-serif;fill:#172333}.sub{font:400 19px Arial,sans-serif;fill:#526174}.h{font:700 21px Arial,sans-serif;fill:#172333}.t{font:400 16px Arial,sans-serif;fill:#263549}.num{font:700 19px Arial,sans-serif;fill:#fff}.circle{fill:#172333}.line{stroke:#718095;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}.pill{fill:#172333}.pillt{font:700 17px Arial,sans-serif;fill:#fff}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="900"/>
+  <text class="title" x="70" y="76">A practical Hadith research workflow</text>
+  <text class="sub" x="70" y="113">From an unverified quotation to a traceable source record — without guessing a grade.</text>
+
+  <rect class="blue" x="70" y="155" width="560" height="132" rx="18"/>
+  <circle class="circle" cx="112" cy="197" r="24"/><text class="num" x="112" y="204" text-anchor="middle">1</text>
+  <text class="h" x="155" y="198">Preserve the quotation</text>
+  <text class="t" x="155" y="237">Save exact wording, language and where you found it.</text>
+  <text class="t" x="155" y="264">Mark whether it is a translation or a paraphrase.</text>
+
+  <rect class="blue" x="770" y="155" width="560" height="132" rx="18"/>
+  <circle class="circle" cx="812" cy="197" r="24"/><text class="num" x="812" y="204" text-anchor="middle">2</text>
+  <text class="h" x="855" y="198">Search by more than one route</text>
+  <text class="t" x="855" y="237">Arabic phrase · distinctive word · Companion · topic.</text>
+  <text class="t" x="855" y="264">Use indexes, print and digital tools as finding aids.</text>
+
+  <path class="line" d="M350 287 V322 H700"/>
+  <path class="line" d="M1050 287 V322 H700"/>
+  <rect class="card" x="420" y="322" width="560" height="112" rx="18"/>
+  <circle class="circle" cx="463" cy="378" r="24"/><text class="num" x="463" y="385" text-anchor="middle">3</text>
+  <text class="h" x="505" y="373">Locate the original source</text>
+  <text class="t" x="505" y="405">Collection · Kitāb · Bāb · source-specific number</text>
+
+  <path class="line" d="M700 434 V462"/>
+  <rect class="green" x="70" y="462" width="560" height="132" rx="18"/>
+  <circle class="circle" cx="112" cy="504" r="24"/><text class="num" x="112" y="511" text-anchor="middle">4</text>
+  <text class="h" x="155" y="505">Record matn and isnad</text>
+  <text class="t" x="155" y="544">Keep the exact text and chain separate.</text>
+  <text class="t" x="155" y="571">Do not combine different transmission routes.</text>
+
+  <rect class="green" x="770" y="462" width="560" height="132" rx="18"/>
+  <circle class="circle" cx="812" cy="504" r="24"/><text class="num" x="812" y="511" text-anchor="middle">5</text>
+  <text class="h" x="855" y="505">Compare other sources and variants</text>
+  <text class="t" x="855" y="544">Record extra words, omissions and route differences.</text>
+  <text class="t" x="855" y="571">Check edition-specific numbering.</text>
+
+  <path class="line" d="M350 594 V625 H700"/>
+  <path class="line" d="M1050 594 V625 H700"/>
+  <rect class="card" x="420" y="625" width="560" height="108" rx="18"/>
+  <circle class="circle" cx="463" cy="679" r="24"/><text class="num" x="463" y="686" text-anchor="middle">6</text>
+  <text class="h" x="505" y="675">Consult grading authorities</text>
+  <text class="t" x="505" y="707">Name the scholar, work and exact report/chain assessed.</text>
+
+  <path class="line" d="M700 733 V756"/>
+  <rect class="amber" x="70" y="756" width="560" height="92" rx="18"/>
+  <circle class="circle" cx="112" cy="802" r="24"/><text class="num" x="112" y="809" text-anchor="middle">7</text>
+  <text class="h" x="155" y="799">Check context and commentary</text>
+  <text class="t" x="155" y="828">Separate the report from translation and sharh.</text>
+
+  <rect class="amber" x="770" y="756" width="560" height="92" rx="18"/>
+  <circle class="circle" cx="812" cy="802" r="24"/><text class="num" x="812" y="809" text-anchor="middle">8</text>
+  <text class="h" x="855" y="799">Verify the final citation</text>
+  <text class="t" x="855" y="828">Record edition/URL, numbering, date and any limits.</text>
+
+  <rect class="pill" x="340" y="860" width="720" height="32" rx="16"/>
+  <text class="pillt" x="700" y="883" text-anchor="middle">SOURCE LOCATION ≠ AUTHENTICATION ≠ FATWA</text>
+</svg>

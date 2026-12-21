@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1050" viewBox="0 0 1400 1050" role="img" aria-labelledby="title desc">
+<title id="title">Anatomy of a rijal biographical dictionary entry</title>
+<desc id="desc">A generic non-depictive diagram showing possible fields in a narrator biography: identity, generation and dates, places, teachers, students, transmission circumstances, critical statements, disagreement and bibliographic locator. Not a reproduction of a real entry.</desc>
+<rect width="1400" height="1050" fill="#fbfaf7"/>
+<text x="700" y="60" text-anchor="middle" font-family="Arial" font-size="35" font-weight="700" fill="#1c2b39">ANATOMY OF A RIJĀL ENTRY</text>
+<text x="700" y="102" text-anchor="middle" font-family="Arial" font-size="20" fill="#596a78">A general research map · not every reference contains every field</text>
+<rect x="350" y="145" width="700" height="115" rx="18" fill="#eaf1f8" stroke="#577c9b" stroke-width="3"/>
+<text x="700" y="190" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#315b7c">IDENTITY</text>
+<text x="700" y="225" text-anchor="middle" font-family="Arial" font-size="19" fill="#344b60">Name · Kunyah · Lineage · Laqab · Nisbah</text>
+<g fill="#fff" stroke="#8ba6bc" stroke-width="2">
+<rect x="80" y="330" width="370" height="150" rx="16"/><rect x="515" y="330" width="370" height="150" rx="16"/><rect x="950" y="330" width="370" height="150" rx="16"/>
+<rect x="80" y="550" width="370" height="150" rx="16"/><rect x="515" y="550" width="370" height="150" rx="16"/><rect x="950" y="550" width="370" height="150" rx="16"/>
+</g>
+<g font-family="Arial" text-anchor="middle" fill="#243747">
+<text x="265" y="380" font-size="23" font-weight="700">Generation &amp; dates</text><text x="265" y="420" font-size="18">Ṭabaqah · birth/death</text><text x="265" y="449" font-size="18">approximate chronology</text>
+<text x="700" y="380" font-size="23" font-weight="700">Places &amp; travel</text><text x="700" y="420" font-size="18">Cities · residence</text><text x="700" y="449" font-size="18">journeys · transmission setting</text>
+<text x="1135" y="380" font-size="23" font-weight="700">Teachers</text><text x="1135" y="420" font-size="18">Who transmitted to them?</text><text x="1135" y="449" font-size="18">Meeting/hearing evidence</text>
+<text x="265" y="600" font-size="23" font-weight="700">Students</text><text x="265" y="640" font-size="18">Who transmitted from them?</text><text x="265" y="669" font-size="18">Names · routes · context</text>
+<text x="700" y="600" font-size="23" font-weight="700">Transmission circumstances</text><text x="700" y="640" font-size="18">Memory · written source · period</text><text x="700" y="669" font-size="18">teacher-specific variation</text>
+<text x="1135" y="600" font-size="23" font-weight="700">Critics' statements</text><text x="1135" y="640" font-size="18">Exact words · named critic</text><text x="1135" y="669" font-size="18">disagreement · stated reasons</text>
+</g>
+<g fill="none" stroke="#6b879e" stroke-width="3">
+<path d="M700 260 V295 H265 V320 M700 295 V320 M700 295 H1135 V320"/>
+<path d="M700 295 V515 H265 V540 M700 515 V540 M700 515 H1135 V540"/>
+</g>
+<rect x="170" y="765" width="1060" height="125" rx="18" fill="#edf3e9" stroke="#698858" stroke-width="3"/>
+<text x="700" y="810" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#415f32">BIBLIOGRAPHIC LOCATOR</text>
+<text x="700" y="850" text-anchor="middle" font-family="Arial" font-size="19" fill="#344b2c">Work · author · edition · volume · page or entry number · publication details</text>
+<text x="700" y="950" text-anchor="middle" font-family="Arial" font-size="17" fill="#7c5323">Generic teaching diagram only · check the full entry and selected edition</text>
+</svg>

@@ -73,7 +73,7 @@ The essential Qur'anic point remains that Allah took His servant by night from t
 
 **Mi'raj** refers to the ascension described in the Hadith literature. The reports describe the Prophet ﷺ being taken through the heavens, with Jibril عليه السلام accompanying him. At the gates of the heavens, questions and permissions are mentioned in the narrated accounts.
 
-The term should not be confused with the Isra. The Isra names the night journey to al-Masjid al-Aqsa, while Mi'raj names the ascent. Muslim teaching commonly presents them as parts of the same extraordinary night, while early narrative sources also preserve them in distinct forms. The chapter's source register records this distinction.
+The term should not be confused with the Isra. The Isra names the night journey to al-Masjid al-Aqsa, while Mi'raj names the ascent. Muslim teaching commonly presents them as parts of the same extraordinary night, while early narrative sources also preserve them in distinct forms. The course's Sunni/Hanafi editorial framework presents the Isra and Mi'raj as a real miracle, with the Prophet ﷺ taken in body and soul while awake; this is the established position to be affirmed in the selected Ahl al-Sunnah teaching sources and checked by the appointed Aqidah reviewer. The chapter's source register records distinctions in how the narratives are organised.
 
 ### Meeting earlier Prophets عليهم السلام
 
@@ -135,7 +135,7 @@ The event is a matter of faith for Muslims, grounded in the Qur'anic verse and t
 
 ### Was it on 27 Rajab?
 
-Many communities associate the Isra and Mi'raj with the 27th night of Rajab. This date is widely known in devotional calendars and public teaching. However, the early reports and historical discussions do not establish one universally agreed date. Classical scholars recorded several proposals, and later scholars have continued to discuss them.
+Many communities associate the Isra and Mi'raj with the 27th night of Rajab. This date is widely known in devotional calendars and public teaching. However, the early reports and historical discussions do not establish one universally agreed date. Classical scholars recorded several proposals, and later scholars have continued to discuss them. The chapter therefore distinguishes a devotional calendar custom from a date proven by a sound, decisive historical report.
 
 Therefore, this chapter does not state 27 Rajab as a proven historical date. A community may hold a devotional gathering on a customary date, but that custom should not be confused with certainty about when the event occurred or with an independently established Prophetic instruction to observe a special annual ceremony.
 
@@ -159,7 +159,7 @@ Four categories should be kept distinct:
 - **Seerah and historical narratives:** reports about public reaction, chronology and associated episodes.
 - **Later devotional customs:** gatherings, poems, calendars and local practices that developed in Muslim communities.
 
-A practice can be meaningful to a community without every detail of its historical explanation being established as a Hadith or a Prophetic command. Questions of worship and legal status should be referred to qualified scholars.
+A practice can be meaningful to a community without every detail of its historical explanation being established as a Hadith or a Prophetic command. Questions of worship and legal status should be referred to qualified Sunni/Hanafi scholars. This chapter does not issue a ruling for or against any particular gathering.
 
 ## The continuing lessons of Isra and Mi'raj
 

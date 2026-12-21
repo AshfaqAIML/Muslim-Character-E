@@ -140,7 +140,6 @@ Shams al-Dīn al-Dhahabī (d. 748 AH / 1348 CE) produced important works in narr
 
 Aḥmad ibn ʿAlī Ibn Ḥajar al-ʿAsqalānī (d. 852 AH / 1449 CE) authored *Tahdhīb al-Tahdhīb* and the shorter *Taqrīb al-Tahdhīb*. The latter is an abridgement and provides concise biographical summaries. A short descriptor in *Taqrīb* is not the whole history of a narrator's assessments or the evidence about every individual report.
 
-<box-placeholder />
 
 The titles are similar, but the books are not interchangeable:
 

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Hadith citation template</title>
+  <desc id="desc">A visual template comparing a printed edition citation, a digital citation and a separately attributed grading. It lists collection, book, chapter, hadith number, editor, publisher, year, volume, page, URL, platform numbering and grading scholar/source. Blank fields must be filled only after checking the source.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f5ef}.ink{fill:#172333}.muted{fill:#526174}.card{fill:#fff;stroke:#cad3df;stroke-width:2}.blue{fill:#e9f1fb;stroke:#7897c2;stroke-width:2}.green{fill:#eaf4ed;stroke:#7da48e;stroke-width:2}.amber{fill:#fbf0e5;stroke:#b58e68;stroke-width:2}.title{font:700 34px Arial,sans-serif;fill:#172333}.sub{font:400 19px Arial,sans-serif;fill:#526174}.h{font:700 24px Arial,sans-serif;fill:#172333}.t{font:400 18px Arial,sans-serif;fill:#263549}.s{font:400 16px Arial,sans-serif;fill:#526174}.pill{fill:#172333}.pillt{font:700 17px Arial,sans-serif;fill:#fff}.line{stroke:#cad3df;stroke-width:2}
+    </style>
+  </defs>
+  <rect class="bg" width="1400" height="900"/>
+  <text class="title" x="70" y="76">A traceable Hadith citation</text>
+  <text class="sub" x="70" y="113">A reader should be able to find the exact report and identify the edition you used.</text>
+
+  <rect class="blue" x="70" y="155" width="610" height="325" rx="20"/>
+  <text class="h" x="105" y="202">Printed edition — citation record</text>
+  <text class="t" x="105" y="249">Collection and compiler</text>
+  <line class="line" x1="105" y1="263" x2="645" y2="263"/>
+  <text class="t" x="105" y="298">Kitāb and Bāb</text>
+  <line class="line" x1="105" y1="312" x2="645" y2="312"/>
+  <text class="t" x="105" y="347">Hadith number (this edition's system)</text>
+  <line class="line" x1="105" y1="361" x2="645" y2="361"/>
+  <text class="t" x="105" y="396">Editor · publisher · city · year/edition</text>
+  <line class="line" x1="105" y1="410" x2="645" y2="410"/>
+  <text class="t" x="105" y="445">Volume and page (checked copy)</text>
+
+  <rect class="green" x="720" y="155" width="610" height="325" rx="20"/>
+  <text class="h" x="755" y="202">Digital source — citation record</text>
+  <text class="t" x="755" y="249">Collection · Kitāb · Bāb</text>
+  <line class="line" x1="755" y1="263" x2="1295" y2="263"/>
+  <text class="t" x="755" y="298">Current number and in-book number</text>
+  <line class="line" x1="755" y1="312" x2="1295" y2="312"/>
+  <text class="t" x="755" y="347">Platform and stable report URL</text>
+  <line class="line" x1="755" y1="361" x2="1295" y2="361"/>
+  <text class="t" x="755" y="396">Access date and language/translation</text>
+  <line class="line" x1="755" y1="410" x2="1295" y2="410"/>
+  <text class="t" x="755" y="445">State that this is a digital locator</text>
+
+  <rect class="amber" x="70" y="520" width="1260" height="230" rx="20"/>
+  <text class="h" x="105" y="570">Grading record — keep it separate from the source citation</text>
+  <text class="t" x="105" y="617">Grading authority: named Hadith scholar / compiler / institution</text>
+  <text class="t" x="105" y="655">Work and exact place: title · volume/page or report/chain locator</text>
+  <text class="t" x="105" y="693">Scope: which wording, route or chain received this judgement?</text>
+  <text class="s" x="105" y="724">If the authority or source is unknown, record “not yet verified”; do not invent a grade.</text>
+
+  <rect class="pill" x="260" y="785" width="880" height="78" rx="22"/>
+  <text class="pillt" x="700" y="818" text-anchor="middle">NEVER GUESS A PAGE, NUMBER, EDITION OR GRADING AUTHORITY</text>
+  <text class="pillt" x="700" y="844" text-anchor="middle">A clear limitation is better than a false citation.</text>
+</svg>

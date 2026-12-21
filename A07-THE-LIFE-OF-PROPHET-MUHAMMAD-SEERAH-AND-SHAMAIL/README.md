@@ -5,9 +5,9 @@
 
 ## Editorial status
 
-The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–02 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 03–16 are not started in English.
+The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–03 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 04–16 are not started in English.
 
-This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–02 are placed under the proposed Volume I working path for navigation only; that path does not ratify the allocation.
+This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–03 are placed under the proposed Volume I working path for navigation only; that path does not ratify the allocation.
 
 ## Course documents
 
@@ -17,7 +17,17 @@ This is an English editorial adaptation of the Urdu-first master, not an approve
 - [Chapter 01 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
 - [Chapter 01 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
 - [Regional orientation map](books/VOLUME-01/chapters/visuals/CHAPTER-01-ARABIA-REGIONAL-ORIENTATION.svg)
-- [Tribal society and trade networks diagram](books/VOLUME-01/chapters/visuals/CHAPTER-01-TRIBAL-SOCIETY-AND-TRADE.svg)\n- [Chapter 02 learner manuscript — The Birth and Early Life of Muhammad ﷺ](books/VOLUME-01/chapters/CHAPTER-02-BIRTH-AND-EARLY-LIFE-OF-MUHAMMAD.md)\n- [Chapter 02 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)\n- [Chapter 02 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)\n- [Birth-to-revelation timeline](books/VOLUME-01/chapters/visuals/CHAPTER-02-BIRTH-TO-REVELATION-TIMELINE.svg)\n- [Makkah and Hijaz schematic map](books/VOLUME-01/chapters/visuals/CHAPTER-02-MAKKAH-AND-HIJAZ-SCHEMATIC-MAP.svg)
+- [Tribal society and trade networks diagram](books/VOLUME-01/chapters/visuals/CHAPTER-01-TRIBAL-SOCIETY-AND-TRADE.svg)
+- [Chapter 02 learner manuscript — The Birth and Early Life of Muhammad ﷺ](books/VOLUME-01/chapters/CHAPTER-02-BIRTH-AND-EARLY-LIFE-OF-MUHAMMAD.md)
+- [Chapter 02 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-02-ANSWER-KEY.md)
+- [Chapter 02 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-02-SOURCE-REGISTER.md)
+- [Birth-to-revelation timeline](books/VOLUME-01/chapters/visuals/CHAPTER-02-BIRTH-TO-REVELATION-TIMELINE.svg)
+- [Chapter 03 learner manuscript — Marriage to Khadijah رضي الله عنها](books/VOLUME-01/chapters/CHAPTER-03-MARRIAGE-TO-KHADIJAH.md)
+- [Chapter 03 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-03-ANSWER-KEY.md)
+- [Chapter 03 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-03-SOURCE-REGISTER.md)
+- [Khadijah character and virtues profile](books/VOLUME-01/chapters/visuals/CHAPTER-03-KHADIJAH-CHARACTER-PROFILE.svg)
+- [Marriage and household framework](books/VOLUME-01/chapters/visuals/CHAPTER-03-MAKKAH-HOUSEHOLD-CONTEXT.svg)
+- [Makkah and Hijaz schematic map](books/VOLUME-01/chapters/visuals/CHAPTER-02-MAKKAH-AND-HIJAZ-SCHEMATIC-MAP.svg)
 
 ## Course structure and boundaries
 
@@ -40,7 +50,9 @@ A07 owns the Seerah and Shama'il study of the Prophet's ﷺ life, character and 
 | Work item | English status |
 |---|---|
 | Chapter 01 — Arabia Before the Prophetic Mission | Initial five-file editorial package; review pending |
-| Chapters 02–16 | Not started |
+| Chapter 02 — The Birth and Early Life of Muhammad ﷺ | Initial five-file editorial package; review pending |
+| Chapter 03 — Marriage to Khadijah رضي الله عنها | Initial five-file editorial package; review pending |
+| Chapters 04–16 | Not started |
 | Printed-source and Qur'an-translation collation | Pending |
 | Qualified Seerah/Hadith/Aqidah review | Pending |
 | Educational, safeguarding, English-language and accessibility review | Pending |

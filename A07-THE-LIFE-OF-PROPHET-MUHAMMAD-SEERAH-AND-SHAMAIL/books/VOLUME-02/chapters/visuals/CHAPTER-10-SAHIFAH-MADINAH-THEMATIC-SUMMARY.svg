@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Sahifah of Madinah — thematic summary of the preserved document</title>
+<desc id="desc">A bilingual thematic summary of the Sahifah of Madinah: shared community framework, distinct religious identities, mutual responsibilities, security and defence obligations, justice and dispute settlement. This is an educational paraphrase of themes in the preserved recensions, not a verbatim translation or a numbered list of articles.</desc>
+<rect width="1200" height="820" fill="#f7f5ef"/>
+<text x="600" y="56" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#25344a">SAHIFAH OF MADINAH — THEMATIC SUMMARY</text>
+<text x="600" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#657184">صحیفۂ مدینہ · Themes in the preserved recensions</text>
+
+<rect x="90" y="132" width="1020" height="92" rx="18" fill="#e7edf6" stroke="#5c7698" stroke-width="3"/>
+<text x="600" y="171" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#29415f">SHARED COMMUNITY · مشترک ذمہ داری</text>
+<text x="600" y="201" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#29415f">Participating groups accept a framework of mutual obligations.</text>
+
+<rect x="90" y="248" width="490" height="132" rx="18" fill="#e8f0e8" stroke="#6d8c73" stroke-width="3"/>
+<text x="335" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#32583a">RELIGIOUS DISTINCTION</text>
+<text x="335" y="326" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#32583a">مذہبی امتیاز کا احترام</text>
+<text x="335" y="356" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#56765c">Different religious identities are recognised.</text>
+
+<rect x="620" y="248" width="490" height="132" rx="18" fill="#f2eadf" stroke="#a18355" stroke-width="3"/>
+<text x="865" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#614b2b">MUTUAL RESPONSIBILITY</text>
+<text x="865" y="326" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#614b2b">باہمی ذمہ داریاں</text>
+<text x="865" y="356" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#806841">Groups retain duties and obligations.</text>
+
+<path d="M335 382 V412 H600 M865 382 V412 H600 V438" fill="none" stroke="#788597" stroke-width="4"/>
+<path d="M588 426 L600 442 L612 426" fill="none" stroke="#788597" stroke-width="4"/>
+
+<rect x="90" y="454" width="490" height="132" rx="18" fill="#f0e9f4" stroke="#9076a7" stroke-width="3"/>
+<text x="335" y="498" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#57436b">SECURITY AND DEFENCE</text>
+<text x="335" y="532" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#57436b">امن اور دفاع</text>
+<text x="335" y="562" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#725d87">Shared duties in the terms of the pact.</text>
+
+<rect x="620" y="454" width="490" height="132" rx="18" fill="#f8e9e6" stroke="#a97870" stroke-width="3"/>
+<text x="865" y="498" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#6d3d37">JUSTICE AND DISPUTES</text>
+<text x="865" y="532" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#6d3d37">انصاف اور تنازعات کا حل</text>
+<text x="865" y="562" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#91605a">Rules on wrongdoing and dispute settlement.</text>
+
+<rect x="90" y="626" width="1020" height="136" rx="18" fill="#fff" stroke="#c4bfb4" stroke-width="2"/>
+<text x="600" y="666" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#25344a">READ THE SOURCE CAREFULLY</text>
+<text x="600" y="704" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#465467">The surviving text appears in more than one early recension.</text>
+<text x="600" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#465467">Scholars debate whether it is one agreement or connected documents.</text>
+<text x="600" y="790" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#657184">Educational paraphrase only · not a translation · not a numbered article list</text>
+</svg>

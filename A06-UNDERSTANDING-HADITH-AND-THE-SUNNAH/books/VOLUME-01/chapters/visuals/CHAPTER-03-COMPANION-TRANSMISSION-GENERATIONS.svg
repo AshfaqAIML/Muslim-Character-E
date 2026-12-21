@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Generations in the transmission of the Sunnah</title>
+<desc id="desc">A non-depictive flow diagram. The Prophet's Companions learn through hearing, observation, practice and writing, then teach the next generation. The Successors learn from Companions and transmit to later scholars, who compare chains and reports. The diagram is a simplified educational model, not a complete chain for every Hadith.</desc>
+<rect width="1200" height="700" fill="#f7f8fb"/>
+<text x="600" y="58" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#17233b">Transmission across generations</text>
+<text x="600" y="92" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#46536b">A simplified learning pathway — not a single chain of every report</text>
+<g font-family="sans-serif">
+<rect x="70" y="150" width="300" height="330" rx="22" fill="#e7eefb" stroke="#365b9d" stroke-width="3"/>
+<text x="220" y="198" text-anchor="middle" font-size="24" font-weight="700" fill="#17366e">Companions</text>
+<text x="220" y="230" text-anchor="middle" font-size="17" fill="#17366e">(al-Ṣaḥābah)</text>
+<g font-size="18" fill="#17233b">
+<text x="105" y="292">• Hearing</text><text x="105" y="334">• Observation</text><text x="105" y="376">• Practice</text><text x="105" y="418">• Memory and writing</text><text x="105" y="460">• Teaching</text>
+</g>
+<rect x="450" y="150" width="300" height="330" rx="22" fill="#e7f4ee" stroke="#34765a" stroke-width="3"/>
+<text x="600" y="198" text-anchor="middle" font-size="24" font-weight="700" fill="#18543b">Successors</text>
+<text x="600" y="230" text-anchor="middle" font-size="17" fill="#18543b">(al-Tābiʿūn)</text>
+<g font-size="18" fill="#17233b">
+<text x="485" y="292">• Learning from Companions</text><text x="485" y="334">• Asking and comparing</text><text x="485" y="376">• Memorising and recording</text><text x="485" y="418">• Teaching students</text><text x="485" y="460">• Preserving chains</text>
+</g>
+<rect x="830" y="150" width="300" height="330" rx="22" fill="#fff0df" stroke="#a66a22" stroke-width="3"/>
+<text x="980" y="198" text-anchor="middle" font-size="24" font-weight="700" fill="#74420d">Later scholars</text>
+<text x="980" y="230" text-anchor="middle" font-size="17" fill="#74420d">Hadith specialists</text>
+<g font-size="18" fill="#17233b">
+<text x="865" y="292">• Collecting reports</text><text x="865" y="334">• Comparing chains</text><text x="865" y="376">• Comparing wording</text><text x="865" y="418">• Identifying defects</text><text x="865" y="460">• Explaining evidence</text>
+</g>
+<g stroke="#26364f" stroke-width="4" fill="none"><path d="M380 315 H435"/><path d="M425 305 L438 315 L425 325"/><path d="M760 315 H815"/><path d="M805 305 L818 315 L805 325"/></g>
+<rect x="155" y="545" width="890" height="95" rx="18" fill="#ffffff" stroke="#9aa7b8" stroke-width="2"/>
+<text x="600" y="580" text-anchor="middle" font-size="20" font-weight="700" fill="#17233b">Across every stage</text>
+<text x="600" y="613" text-anchor="middle" font-size="17" fill="#34445e">Accuracy · responsible teaching · source checking · preservation of context</text>
+</g>
+</svg>

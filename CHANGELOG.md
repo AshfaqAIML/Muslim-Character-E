@@ -1,3 +1,10 @@
+# 21 December 2026 — A06 Volume I: English Chapter 03
+
+- Added the five-file initial English editorial package for **A06 — Understanding Hadith and the Sunnah, Chapter 03: The Prophet's Companions as Transmitters**: learner manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs (transmission across generations; Companion transmitter learning cards).
+- Followed the controlling Chapter 03 outline: the Companions as the first generation of witnesses; hearing, observation, memory, practice, teaching and writing; women transmitters including Aisha and Umm Salamah; Qur'anic testimony; fair distinction between scholarly isnad criticism and sectarian attack; and historically careful treatment of fitnah-era events.
+- The preliminary register identifies Qur'an 9:100, 48:18, 48:29 and 59:8–10 and a best-generations report locator commonly numbered Bukhari 2652 and Muslim 2533. These are discovery locators, not printed-edition collation. No Hadith wording is quoted. The manuscript distinguishes the Sunni principle of Companion uprightness from infallibility and from automatic authentication of every report attributed to a Companion.
+- Updated the A06 course README, Volume I chapter index, progress dashboard, course status ledger, root README and changelog. A06 now has **3 of 14 initial English packages (21.4%)**; Volume I has **3 of 6 (50.0%)**. Printed-source collation, qualified Hadith, Sunni Aqidah, Tafsir and early-Islamic-history review, language proofreading, educational and accessibility review remain pending. No approval or publication is claimed.
+
 # 21 December 2026 — A06 Volume I: English Chapter 02
 
 - Added the initial five-file English editorial package for **A06 — Understanding Hadith and the Sunnah, Chapter 02: Hadith and Its Relationship With the Qur'an**: learner manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs (Qur'an–Sunnah relationship; apparent-conflict research flow).

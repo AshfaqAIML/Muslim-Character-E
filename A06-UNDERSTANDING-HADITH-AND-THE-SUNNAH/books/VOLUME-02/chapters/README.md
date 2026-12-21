@@ -5,7 +5,7 @@
 
 ## Editorial status
 
-**4 / 8 initial English packages (50%).** Chapters 07–10 have initial five-file editorial packages. This is not scholarly approval, a verified translation or a publication release. All human review gates remain open.
+**5 / 8 initial English packages (62.5%).** Chapters 07–11 have initial five-file editorial packages. This is not scholarly approval, a verified translation or a publication release. All human review gates remain open.
 
 ## Chapter sequence
 
@@ -15,7 +15,7 @@
 | 08 | Sahih, Hasan and Da'if | [Learner manuscript](CHAPTER-08-SAHIH-HASAN-AND-DAIF.md) · [Teacher key](answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Five ṣaḥīḥ conditions](visuals/CHAPTER-08-SAHIH-CONDITIONS-CHECKLIST.svg) · [Hadith grade map](visuals/CHAPTER-08-GRADE-SPECTRUM.svg) — initial package; review pending |
 | 09 | Fabricated Narrations and Their Detection | [Learner manuscript](CHAPTER-09-FABRICATED-NARRATIONS-AND-DETECTION.md) · [Teacher key](answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Research indicators, not verdicts](visuals/CHAPTER-09-RESEARCH-INDICATORS-NOT-VERDICTS.svg) · [Two historical cases](visuals/CHAPTER-09-TWO-HISTORICAL-CASES.svg) — initial package; review pending |
 | 10 | The Six Major Sunni Collections | [Learner manuscript](CHAPTER-10-SIX-MAJOR-SUNNI-COLLECTIONS.md) · [Teacher key](answer-keys/CHAPTER-10-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) · [Six collection profiles](visuals/CHAPTER-10-SIX-COLLECTION-PROFILES.svg) · [Compiler timeline](visuals/CHAPTER-10-COMPILER-TIMELINE.svg) — initial package; review pending |
-| 11 | Understanding Hadith Commentaries | Not started |
+| 11 | Understanding Hadith Commentaries | [Learner manuscript](CHAPTER-11-UNDERSTANDING-HADITH-COMMENTARIES.md) · [Teacher key](answer-keys/CHAPTER-11-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) · [Commentary layers](visuals/CHAPTER-11-COMMENTARY-LAYERS.svg) · [Reading workflow](visuals/CHAPTER-11-READING-WORKFLOW.svg) — initial package; review pending |
 | 12 | Hadith and Hanafi Jurisprudential Reasoning | Not started |
 | 13 | How to Research and Cite a Hadith | Not started |
 | 14 | Applying the Sunnah Responsibly | Not started |
@@ -42,3 +42,8 @@ Chapter 09, **Fabricated Narrations and Their Detection**, adapts the Urdu-first
 ## Chapter 10 scope and safeguards
 
 Chapter 10, **The Six Major Sunni Collections**, adapts the Urdu-first master manuscript, outline and preliminary source register. It introduces the *Kutub al-Sittah* and *Ṣaḥīḥayn*, explains the broad distinctions among *Jāmiʿ*, *Sunan*, *Musnad* and *Muṣannaf*, and profiles the six compilers and their collections. It carefully distinguishes the Ṣaḥīḥayn from the four Sunan, avoids assigning one global grade to any collection, and explains the historical development of Ibn Mājah's place in the six-book convention. The practical example uses six digital locators for the report family on intention to teach edition-aware citation, not to claim one identical wording or chain. The source register carries seventeen source/locator entries; exact printed editions and all print collation remain pending. Two original accessible SVGs show collection profiles and a compiler death-date timeline; the latter is not a compilation or canonisation chronology. Qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending.
+
+
+## Chapter 11 scope and safeguards
+
+Chapter 11, **Understanding Hadith Commentaries**, adapts the Urdu-first master manuscript, outline and preliminary source register. It introduces the tasks of *sharḥ al-ḥadīth*: language and grammar, chain/narrator notes, variant routes, compiler chapter headings, apparent differences and scholarly benefits. It profiles *Fatḥ al-Bārī*, al-Nawawī's commentary on Ṣaḥīḥ Muslim, *ʿAwn al-Maʿbūd*, *Tuḥfat al-Aḥwadhī* and *Badhl al-Majhūd*. It carefully distinguishes the *matn*, *isnād*, translation, compiler heading, commentary, marginal note, editor's note and learner's own note. The applied exercise uses the digital locator Ṣaḥīḥ al-Bukhārī 1 with *Fatḥ al-Bārī* to teach attribution, not independent chain grading or legal rulings. The ten-entry source register records academic, bibliographical and digital research leads, with exact print editions and page-level collation pending. Two original accessible SVGs explain the commentary layers and responsible reading workflow. Qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending.

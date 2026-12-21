@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="title desc">
+  <title id="title">Abyssinia and Aksum: regional orientation</title>
+  <desc id="desc">A non-depictive schematic showing Makkah on the Arabian side of the Red Sea and the Aksumite core in the northern Horn of Africa, within areas of modern northern Ethiopia and Eritrea. A dashed band indicates only a broad reported crossing direction, not a verified route, port or destination point. Ancient political boundaries are not represented.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ee}.ink{fill:#20313d;font-family:Arial,sans-serif}.muted{fill:#536471;font-family:Arial,sans-serif}.head{font-size:34px;font-weight:700}.sub{font-size:18px}.label{font-size:23px;font-weight:700}.body{font-size:18px}.small{font-size:15px}.panel{fill:#fff;stroke:#263b4a;stroke-width:2}.land{fill:#e8e5d8;stroke:#69746e;stroke-width:2}.sea{fill:#dcebf2;stroke:#7396a7;stroke-width:2}.core{fill:#f4ead4;stroke:#8b6932;stroke-width:3}.line{stroke:#536471;stroke-width:3;fill:none}.dash{stroke:#8b6932;stroke-width:4;stroke-dasharray:12 10;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="850"/>
+  <text class="ink head" x="60" y="68">Abyssinia and Aksum: regional orientation</text>
+  <text class="muted sub" x="60" y="103">A broad geographical aid — not a modern-border map or a reconstructed migration route</text>
+
+  <rect class="panel" x="60" y="135" width="1080" height="535" rx="18"/>
+  <path class="land" d="M120 210 L350 170 L470 205 L515 310 L470 430 L390 520 L200 485 L115 370 Z"/>
+  <path class="land" d="M700 180 L1080 170 L1090 310 L1025 395 L930 470 L850 430 L770 330 Z"/>
+  <path class="sea" d="M510 182 C550 245 545 300 575 350 C610 400 600 460 650 510 L730 465 C685 405 690 352 660 305 C625 248 630 207 610 175 Z"/>
+  <path class="sea" d="M410 500 C500 470 575 475 640 525 C710 580 780 590 860 550 L900 620 L410 620 Z"/>
+
+  <text class="muted label" x="255" y="255" text-anchor="middle">North-East Africa</text>
+  <text class="muted small" x="255" y="284" text-anchor="middle">Horn of Africa region</text>
+  <text class="muted label" x="890" y="248" text-anchor="middle">Arabian Peninsula</text>
+  <text class="muted small" x="890" y="279" text-anchor="middle">Western Arabia</text>
+  <text class="muted label" x="602" y="356" text-anchor="middle" transform="rotate(76 602 356)">RED SEA</text>
+  <text class="muted small" x="655" y="563" text-anchor="middle">Gulf of Aden / southern sea approaches</text>
+
+  <rect class="core" x="230" y="330" width="275" height="125" rx="16"/>
+  <text class="ink label" x="367" y="371" text-anchor="middle">Aksumite core</text>
+  <text class="muted body" x="367" y="405" text-anchor="middle">Northern highlands</text>
+  <text class="muted small" x="367" y="432" text-anchor="middle">Modern N. Ethiopia / Eritrea area</text>
+
+  <rect class="panel" x="805" y="340" width="230" height="95" rx="16"/>
+  <text class="ink label" x="920" y="381" text-anchor="middle">Makkah</text>
+  <text class="muted small" x="920" y="411" text-anchor="middle">Western Arabia</text>
+
+  <path class="dash" d="M805 430 C740 455 700 455 640 460 C585 465 560 455 505 430"/>
+  <text class="ink small" x="680" y="488" text-anchor="middle">Broad reported sea-crossing direction</text>
+
+  <rect x="85" y="575" width="1030" height="70" rx="12" fill="#f1eee5" stroke="#8a8375" stroke-width="1.5"/>
+  <text class="ink body" x="600" y="603" text-anchor="middle">Historical sources use “Abyssinia”; modern scholarship often relates the court tradition to Aksum.</text>
+  <text class="muted small" x="600" y="628" text-anchor="middle">The ancient kingdom's reach changed over time; its borders are not drawn here.</text>
+
+  <rect x="60" y="700" width="1080" height="95" rx="14" fill="#e9e5dc" stroke="#7d7568" stroke-width="1.5"/>
+  <text class="ink small" x="90" y="731">Source and route caution</text>
+  <text class="muted small" x="90" y="759">The schematic marks relative regions only. It does not identify a confirmed port, landing place, ship route, distance</text>
+  <text class="muted small" x="90" y="780">or the exact territory of the ruler named in the early Seerah tradition.</text>
+</svg>

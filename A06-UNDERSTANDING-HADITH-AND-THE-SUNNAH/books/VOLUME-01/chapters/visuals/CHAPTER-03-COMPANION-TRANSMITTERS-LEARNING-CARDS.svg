@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Examples of Companion transmitters and their learning contributions</title>
+<desc id="desc">A text-based educational graphic, not portraits. It names Aisha, Umm Salamah, Abu Hurayrah, Abdullah ibn Umar and Anas ibn Malik as examples of well-known Companion transmitters. It gives broad learning contexts only; individual reports and numerical totals must be checked in reliable sources.</desc>
+<rect width="1200" height="760" fill="#f7f8fb"/>
+<text x="600" y="60" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#17233b">Companion transmitters: learning examples</text>
+<text x="600" y="95" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#46536b">Names and broad themes — not a ranking by narration count</text>
+<g font-family="sans-serif">
+<g fill="#e7eefb" stroke="#365b9d" stroke-width="2">
+<rect x="65" y="145" width="330" height="210" rx="20"/><rect x="435" y="145" width="330" height="210" rx="20"/><rect x="805" y="145" width="330" height="210" rx="20"/>
+</g>
+<g fill="#e7f4ee" stroke="#34765a" stroke-width="2">
+<rect x="250" y="405" width="330" height="210" rx="20"/><rect x="620" y="405" width="330" height="210" rx="20"/>
+</g>
+<g fill="#17366e" font-size="23" font-weight="700" text-anchor="middle">
+<text x="230" y="195">Aisha</text><text x="600" y="195">Umm Salamah</text><text x="970" y="195">Abu Hurayrah</text>
+</g>
+<g fill="#18543b" font-size="23" font-weight="700" text-anchor="middle"><text x="415" y="455">Abdullah ibn Umar</text><text x="785" y="455">Anas ibn Malik</text></g>
+<g fill="#26364f" font-size="17" text-anchor="middle">
+<text x="230" y="240"><tspan x="230">Household knowledge, worship,</tspan><tspan x="230" dy="26">Prophetic conduct and explanation</tspan></text>
+<text x="600" y="240"><tspan x="600">Household and community reports;</tspan><tspan x="600" dy="26">women's scholarly transmission</tspan></text>
+<text x="970" y="240"><tspan x="970">A prominent transmitter whose</tspan><tspan x="970" dy="26">reports require chain-level study</tspan></text>
+<text x="415" y="500"><tspan x="415">Reports on worship, conduct</tspan><tspan x="415" dy="26">and practice</tspan></text>
+<text x="785" y="500"><tspan x="785">Long companionship and reports</tspan><tspan x="785" dy="26">about Prophetic daily life</tspan></text>
+</g>
+<rect x="100" y="660" width="1000" height="65" rx="14" fill="#fff0df" stroke="#a66a22" stroke-width="2"/>
+<text x="600" y="687" text-anchor="middle" font-size="17" font-weight="700" fill="#74420d">Research task: select a specific report and verify its chain, wording,</text>
+<text x="600" y="710" text-anchor="middle" font-size="17" fill="#74420d">collection reference and context. These cards do not establish totals or rankings.</text>
+</g>
+</svg>

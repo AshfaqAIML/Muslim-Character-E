@@ -1,3 +1,15 @@
+# 21 December 2026 — A07 Chapter 03: Marriage to Khadijah رضي الله عنها
+
+- Added the initial English five-file Chapter 03 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible, non-depictive SVGs (Khadijah character-and-sources profile; marriage and household support framework).
+- Adapted the controlling Urdu-first Chapter 03 manuscript, individual outline, answer key and source register. Preserved the outline's three learning areas: proposal and marriage; Khadijah's faith, character and support; and practical lessons from the marriage.
+- Corrected and separated Hadith claim mapping. *Sahih al-Bukhari* 3 is used for the first-revelation account and Khadijah's reassurance; Bukhari 3815 for the virtue report about Maryam and Khadijah; Bukhari 3817 and *Sahih Muslim* 2435 for frequent remembrance; Muslim 2436 for no other marriage during her lifetime; and Bukhari 3820 for the glad tidings of a house in Paradise. Bukhari 3896 is labelled as a historical statement transmitted from ʿUrwah, not a Prophetic statement.
+- Preserved uncertainty in early Seerah and genealogical narratives concerning the trade journey, proposal, intermediaries, exact marriage age, dower, children and the Year of Sorrow. The common age of forty is not presented as an uncontested fact; the 2023 Redhwan Karim article is recorded as one modern academic argument, not as settled consensus.
+- Added source controls for six Hadith locators, four general Qur'anic context references, four classical historical/genealogical works and two modern academic leads. Online locators and abstracts are research aids; selected printed editions, exact translations, report variants and qualified Seerah/Hadith review remain pending.
+- Updated the A07 English course README and proposed Volume I index. The working Volume I allocation remains provisional under D-03, and the proposed three-part grouping remains open under D-04.
+- Updated the progress dashboard, course-status ledger and root README. A07 now has **3 / 16 initial English chapter packages (18.75%)**; Chapters 04–16 remain not started in English. All material remains an initial English editorial adaptation, not a verified translation, scholar-approved chapter or publication release.
+
+---
+
 # 21 December 2026 — A07 Chapter 02: The Birth and Early Life of Muhammad ﷺ
 
 - Added the initial English five-file Chapter 02 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (birth-to-revelation sequence timeline; Makkah and Hijaz schematic orientation map).

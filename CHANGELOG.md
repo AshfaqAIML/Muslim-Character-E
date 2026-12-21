@@ -1,3 +1,17 @@
+# 21 December 2026 — A07 Chapter 06: Persecution and Patience in Makkah
+
+- Added the initial English five-file Chapter 06 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible, non-depictive SVGs (persecution/boycott thematic sequence; Makkan martyrs and steadfastness memorial).
+- Adapted the controlling Urdu-first Chapter 06 outline, manuscript, teacher key and source register. Preserved the themes of verbal, economic, family and physical pressure; the experiences reported for Bilal and the family of Yasir; the boycott associated with Shi'b Abi Talib; patience and compulsion; and remembrance of Sumayyah.
+- Checked the Hadith claim mapping: *Sahih al-Bukhari* 3754 records ʿUmar's praise of Abu Bakr for freeing Bilal. It is not a narrative of Bilal's persecution. The latter remains labelled as early Seerah reporting.
+- Kept Sumayyah's first-martyr identification within Sunni historical tradition; did not treat it as a quotation from Bukhari 3754 or present disputed details of her death as established.
+- Added modern research context from W. Montgomery Watt, Rafia Riaz's 2024 analysis of two Shi'b Abi Talib source traditions, and Samia Touati's 2021 textual study of female martyr traditions. The source register records the distinct purposes and limitations of these works.
+- Kept the boycott account cautious: sources differ on relocation into Shi'b Abi Talib, whether “siege” is the right description, clan designation wording and duration. The familiar “about three years” framework is not converted into exact chronology. The popular termites/document account is not treated as established.
+- Used Qur'anic locators 2:153, 3:186, 6:10, 16:106 and 29:2–3 without reproducing uncollated Arabic or an unapproved translation. No individual legal ruling on coercion is supplied.
+- Updated the A07 English course README and proposed Volume I chapter index. Volume I remains provisional under D-03; the proposed three-part grouping remains open under D-04.
+- Updated the progress dashboard, course-status ledger and root README. A07 now has **6 / 16 initial English chapter packages (37.5%)**; Chapters 07–16 remain not started in English. All content remains an initial English editorial adaptation, not an approved translation, scholar-approved chapter or publication release.
+
+---
+
 # 21 December 2026 — A07 Chapter 05: The Early Muslim Community
 
 - Added the initial English five-file Chapter 05 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible, non-depictive SVGs (Dar al-Arqam learning framework; early-community social diversity diagram).

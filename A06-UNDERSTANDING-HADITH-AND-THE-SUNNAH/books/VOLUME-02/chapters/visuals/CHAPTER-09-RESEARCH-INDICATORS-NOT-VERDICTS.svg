@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Hadith research indicators are not verdicts</title>
+<desc id="desc">A two-column diagram separates chain indicators from text indicators. Both lead to a specialist comparison stage, not an automatic fabricated verdict.</desc>
+<rect width="1200" height="820" fill="#f7f8fa"/>
+<text x="600" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#172033">Research indicators — not verdicts</text>
+<text x="600" y="100" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#4b5563">A clue begins an inquiry; it does not complete a Hadith judgment.</text>
+<rect x="65" y="145" width="500" height="430" rx="22" fill="#e8f0fb" stroke="#315b8a" stroke-width="3"/>
+<rect x="635" y="145" width="500" height="430" rx="22" fill="#fdf0e5" stroke="#a75b24" stroke-width="3"/>
+<text x="315" y="195" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#23466f">CHAIN · ISNĀD</text>
+<text x="885" y="195" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#87451d">TEXT · MATN</text>
+<g font-family="Arial,sans-serif" font-size="20" fill="#172033">
+<text x="105" y="250">• Confession: context and scope</text>
+<text x="105" y="305">• Impossible meeting chronology</text>
+<text x="105" y="360">• Named critic's transmitter judgment</text>
+<text x="105" y="415">• Constructed or appropriated chain</text>
+<text x="675" y="250">• Disproportionate promise or threat</text>
+<text x="675" y="305">• Firm historical impossibility</text>
+<text x="675" y="360">• Conflict requiring comparison</text>
+<text x="675" y="415">• Specialist linguistic/style analysis</text>
+<text x="675" y="470">• Specific future-date claims</text>
+</g>
+<path d="M315 575 V625 H600 V660" fill="none" stroke="#315b8a" stroke-width="5" stroke-linecap="round"/>
+<path d="M885 575 V625 H600" fill="none" stroke="#a75b24" stroke-width="5" stroke-linecap="round"/>
+<rect x="300" y="660" width="600" height="105" rx="20" fill="#172033"/>
+<text x="600" y="704" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#ffffff">Compare routes, context and evidence</text>
+<text x="600" y="739" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#dce5f2">Qualified specialist judgment — never an automatic label</text>
+</svg>

@@ -3,7 +3,7 @@
 **Volume:** I — Introduction to Hadith and Sunnah (proposed allocation; ratification pending)  
 **Course:** A06 — Understanding Hadith and the Sunnah  
 **Planned chapters:** 6  
-**English editorial package status:** 4 / 6 (66.7%)
+**English editorial package status:** 5 / 6 (83.3%)
 
 | Chapter | Title | Learner manuscript | Teacher answer key | Source register | Visuals | Status |
 |---:|---|---|---|---|---|---|
@@ -11,7 +11,7 @@
 | 02 | Hadith and Its Relationship With the Qur'an | [Manuscript](CHAPTER-02-HADITH-AND-ITS-RELATIONSHIP-WITH-THE-QURAN.md) | [Answer key](answer-keys/CHAPTER-02-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-02-SOURCE-REGISTER.md) | [Qur'an–Sunnah relationship](visuals/CHAPTER-02-QURAN-SUNNAH-RELATIONSHIP.svg) · [Apparent-conflict research flow](visuals/CHAPTER-02-APPARENT-CONFLICT-FLOW.svg) | Initial English editorial adaptation; review pending |
 | 03 | The Prophet's Companions as Transmitters | [Manuscript](CHAPTER-03-THE-PROPHETS-COMPANIONS-AS-TRANSMITTERS.md) | [Answer key](answer-keys/CHAPTER-03-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-03-SOURCE-REGISTER.md) | [Transmission generations](visuals/CHAPTER-03-COMPANION-TRANSMISSION-GENERATIONS.svg) · [Transmitter learning cards](visuals/CHAPTER-03-COMPANION-TRANSMITTERS-LEARNING-CARDS.svg) | Initial English editorial adaptation; review pending |
 | 04 | The Early Preservation of Hadith | [Manuscript](CHAPTER-04-THE-EARLY-PRESERVATION-OF-HADITH.md) | [Answer key](answer-keys/CHAPTER-04-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-04-SOURCE-REGISTER.md) | [Preservation timeline](visuals/CHAPTER-04-PRESERVATION-TIMELINE.svg) · [Sahifah-to-collection flow](visuals/CHAPTER-04-SAHIFAH-TO-COLLECTION-FLOW.svg) | Initial English editorial adaptation; review pending |
-| 05 | The Development of Hadith Collections | — | — | — | — | Not started |
+| 05 | The Development of Hadith Collections | [Manuscript](CHAPTER-05-THE-DEVELOPMENT-OF-HADITH-COLLECTIONS.md) | [Answer key](answer-keys/CHAPTER-05-ANSWER-KEY.md) | [Source register](source-registers/CHAPTER-05-SOURCE-REGISTER.md) | [Six-book chart](visuals/CHAPTER-05-SIX-BOOKS-REFERENCE-CHART.svg) · [Musnad/muṣannaf comparison](visuals/CHAPTER-05-MUSNAD-MUSANNAF-COMPARISON.svg) | Initial English editorial adaptation; review pending |
 | 06 | The Sanad and Matn | — | — | — | — | Not started |
 
 ## Chapter 01 source and review note
@@ -38,3 +38,7 @@ The preliminary register identifies Qur'an 9:100, 48:18, 48:29 and 59:8–10, an
 ## Chapter 04 source and review note
 
 The preliminary register lists Sahih al-Bukhari 112–113 and Sahih Muslim 3004 as digital discovery locators for writing reports; exact wording, routes, chapter placement and numbering require printed-edition collation. It distinguishes Prophetic-period writing from the later collection initiative associated with Umar ibn Abd al-Aziz, and marks the report about Umar ibn al-Khattab's deliberation for source criticism. The manuscript does not quote Hadith wording or independently grade reports. Its two original SVGs are non-depictive and include accessible title and description metadata. Printed-source collation, qualified Hadith and early-Hadith-history review, English proofreading, educational review and accessibility review remain pending.
+
+## Chapter 05 source and review note
+
+The preliminary register records academic/institutional orientation sources on collection history and classical works for future collation. It distinguishes musnad (Companion-based arrangement) from muṣannaf (subject-based arrangement), and describes the *Muwaṭṭaʾ* as one of the earliest major surviving works rather than making an unqualified claim about the earliest surviving Hadith text. The familiar six-book grouping is presented as a historical convention; compiler dates are approximate death dates. The Nasa'i *Kubra* and *Sughra / Mujtaba* are distinguished. No Hadith wording is quoted or individual report graded. Printed editions and recensions, full bibliographical details, classical commentary, qualified Hadith review, language, educational and accessibility review remain pending.

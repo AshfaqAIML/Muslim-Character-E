@@ -1,3 +1,15 @@
+# 21 December 2026 — A06 Chapter 04 source correction and package-count reconciliation
+
+- Audited A06 Chapter 04 against the controlling Urdu master chapter outline and Chapter 04 source register. The five-file English package already existed on `main`; this pass revised it in place rather than creating duplicate files.
+- Corrected an important evidence distinction in the learner manuscript and teacher key: **Bukhari 112** is the distinct report concerning the request to write a sermon for Abu Shah; **Abu Dawud 3646** is the locator for Abdullah ibn Amr's writing and the permission he asked about; **Bukhari 113** is Abu Hurayrah's separate mention of Abdullah's writing; **Muslim 3004** is the report commonly cited in discussions of restricting writing. These are not one report, event or chain.
+- Expanded the preliminary source register with the four separate Hadith locators, source-form cautions, historical research leads for the Umar ibn al-Khattab report and the Umar ibn Abd al-Aziz collection initiative, and limited academic leads from Nabia Abbott and Cambridge. No locator is represented as printed-edition collation or a scholarly verdict.
+- Read-back verified the learner manuscript, separate teacher key, expanded source register and both original accessible SVGs. Both SVGs retain title and description metadata; no imagery of Prophets or other prohibited subjects is introduced.
+- **Corrective progress reconciliation:** a previous entry reported A06 as 3 / 14 and Volume I as 3 / 6. That count was based on a stale index header and was incorrect. Direct GitHub directory inventory confirms complete five-file packages for Volume I Chapters 01–06 (6 / 6) and Volume II Chapters 07–13 (7 / 8), for **A06 13 / 14 (92.9%)**. Chapter 14, Applying the Sunnah Responsibly, is not yet present. The earlier 3 / 14 and 3 / 6 figures are superseded.
+- Reconciled the A06 course README and ordered chapter table, Volume I index (6 / 6), English progress dashboard, course-status ledger, root README and this changelog.
+- Outstanding: selected printed editions and exact wording/route collation; qualified Hadith and historical review, including the reconciliation of writing reports and historical attributions; English proofreading; educational and accessibility review. No scholarly approval or publication is claimed.
+
+---
+
 # 21 December 2026 — A06 Volume I: English Chapter 03 verification and progress reconciliation
 
 - Inspected the live A06 consolidated outline, course README, Volume I chapter index, Chapter 03 learner manuscript, separate teacher answer key, preliminary source register and both SVG learning visuals.

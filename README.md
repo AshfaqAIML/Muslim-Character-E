@@ -9,7 +9,7 @@
 > textbook production.
 
 [![Curriculum](https://img.shields.io/badge/outlines-41_of_41_courses-2f9e6e)](./progress-status/README.md)
-[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_10_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
+[![English manuscripts](https://img.shields.io/badge/english_manuscripts-A01_10_A02_12_A03_12_A04_13_A05_13_A06_11_of_14-d97706)](./progress-status/09-progress-tracking/course-status.md)
 [![Status](https://img.shields.io/badge/status-English_production_in_progress-3178c6)](./CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-none_granted-d97706)](./LICENSE-STATUS.md)
 
@@ -61,8 +61,8 @@ English manuscript production is in progress for A01–A06: A01 has 10/10 initia
 | Outline baseline | 41 of 41 course outline documents committed — `██████████ 100%` |
 | Curriculum | 5 schools · 5 learner pathways · 36 parent courses + 5 Young Explorers editions |
 | Chapter coverage in the baseline | 553 chapter entries — every planned chapter of the 41 courses — consolidated in the 41 documents |
-| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 9 / 14; initial editorial drafts pending review** |
-### English production — A06 Chapters 01–09 of 14: initial packages committed; review pending
+| English manuscripts | **In progress — A01 10 / 10; A02 12 / 12; A03 12 / 12; A04 13 / 13; A05 13 / 13; A06 11 / 14; initial editorial drafts pending review** |
+### English production — A06 Chapters 01–11 of 14: initial packages committed; review pending
 
 Chapter 05, **The Development of Hadith Collections**, adds a learner manuscript, separate teacher key, preliminary source register and two accessible SVGs: a six-book reference chart and a musnad/muṣannaf comparison. It distinguishes narrator-based and subject-based arrangements, presents the *Muwaṭṭaʾ* as one of the earliest major surviving works rather than making an unqualified earliest-text claim, and introduces al-Bukhari, Muslim, the four Sunan and ijazah. It gives approximate compiler death dates and explains that the familiar six-book grouping developed historically; some earlier lists included the *Muwaṭṭaʾ* instead of Ibn Majah. The source register records academic orientation sources and classical works for collation. Printed editions and recensions, full bibliographical details, classical commentary, qualified Hadith review, English proofreading, educational and accessibility review remain pending.
 
@@ -349,3 +349,8 @@ Chapter 08, **Ṣaḥīḥ, Ḥasan and Ḍaʿīf**, adds an initial English fiv
 
 
 Chapter 09, **Fabricated Narrations and Their Detection**, adapts the Urdu-first master manuscript, separate teacher key and preliminary source register. It distinguishes *mawḍūʿ* from *ḍaʿīf* and *ḍaʿīf jiddan*; introduces chain and text indicators as research prompts, not verdicts; and explains the difference between a report's grade and a transmitter's intention. It presents documented motives with careful limits on generalisation, two bounded historical case studies (the Qazvin Forty-report collection and the Abū ʿIṣmah account), and a seven-step workflow for checking forwarded religious quotations. The practical activity uses teacher-prepared case cards with attributed scholarly assessments; learners do not grade reports independently. The seven-entry register carries online locator leads and classical primary-source routes, with exact print editions and cited passages still pending collation. Two original accessible SVGs distinguish indicators from verdicts and map the two limited historical cases. Qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending. A06 now has **9 / 14 initial English packages (64.3%)**; proposed Volume II has 3 / 8 packages.
+
+
+### A06 Chapter 11 — Understanding Hadith Commentaries
+
+Chapter 11 adds the initial five-file English editorial package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. It introduces the tasks of Hadith commentary and selected works (*Fatḥ al-Bārī*, al-Nawawī's commentary on Ṣaḥīḥ Muslim, *ʿAwn al-Maʿbūd*, *Tuḥfat al-Aḥwadhī* and *Badhl al-Majhūd*). It teaches learners to distinguish the original report, chain, translation, compiler heading, commentary, marginalia, editor's note and student note. The applied Bukhārī 1 exercise is for attribution and source literacy, not independent chain grading or a fatwa. The preliminary register includes academic and bibliographical leads; exact printed editions, title-page checks and page collation remain pending. The attribution of *ʿAwn al-Maʿbūd* is flagged for print verification. Qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending. A06 now has **11 / 14 initial English packages**; proposed Volume II has **5 / 8**.

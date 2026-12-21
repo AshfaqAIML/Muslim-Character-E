@@ -1,3 +1,14 @@
+# 21 December 2026 — A07 Chapter 02: The Birth and Early Life of Muhammad ﷺ
+
+- Added the initial English five-file Chapter 02 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (birth-to-revelation sequence timeline; Makkah and Hijaz schematic orientation map).
+- Adapted the controlling Urdu-first Chapter 02 manuscript, individual outline, answer key and source register. Preserved the three-topic scope: birth and early years; work and trade; and the formation of a reputation for trust.
+- Kept evidentiary categories distinct. The manuscript uses *Sahih Muslim* 1162 for Monday as the birth weekday and *Sahih al-Bukhari* 2262 for shepherding. It does not claim that either report establishes an exact lunar birth date, Gregorian year, age or duration. The Year of the Elephant, nursing, family guardianship, trade, Fijar, Ḥilf al-Fuḍūl and Black Stone arbitration remain labelled as early Seerah/historical reports with variant and review cautions.
+- Added the academic chronology lead by Lawrence I. Conrad and retained the source register's edition-specific verification requirements. Online Hadith and article locators are research aids; printed Mushaf/translation, Hadith and classical Seerah editions have not yet been selected or collated. Every historical and academic entry remains subject to qualified review; no source is labelled fully VERIFIED.
+- Updated the A07 course README and proposed Volume I index. The proposed Volume I and three-part structures remain provisional under D-03 and D-04; the working folder path does not ratify the allocation.
+- Updated the progress dashboard, course-status ledger and root README. A07 now has **2 / 16 initial English chapter packages (12.5%)**; Chapters 03–16 remain not started in English. All content remains an initial English editorial adaptation, not a verified translation, scholar-approved chapter or publication release.
+
+---
+
 # 21 December 2026 — A07 Chapter 01: Arabia Before the Prophetic Mission
 
 - Added the first initial English five-file package for **A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il**, Chapter 01: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs.

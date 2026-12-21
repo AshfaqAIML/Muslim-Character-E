@@ -5,7 +5,7 @@
 
 ## Editorial status
 
-**5 / 8 initial English packages (62.5%).** Chapters 07–11 have initial five-file editorial packages. This is not scholarly approval, a verified translation or a publication release. All human review gates remain open.
+**6 / 8 initial English packages (75%).** Chapters 07–12 have initial five-file editorial packages. This is not scholarly approval, a verified translation or a publication release. All human review gates remain open.
 
 ## Chapter sequence
 
@@ -16,7 +16,7 @@
 | 09 | Fabricated Narrations and Their Detection | [Learner manuscript](CHAPTER-09-FABRICATED-NARRATIONS-AND-DETECTION.md) · [Teacher key](answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Research indicators, not verdicts](visuals/CHAPTER-09-RESEARCH-INDICATORS-NOT-VERDICTS.svg) · [Two historical cases](visuals/CHAPTER-09-TWO-HISTORICAL-CASES.svg) — initial package; review pending |
 | 10 | The Six Major Sunni Collections | [Learner manuscript](CHAPTER-10-SIX-MAJOR-SUNNI-COLLECTIONS.md) · [Teacher key](answer-keys/CHAPTER-10-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) · [Six collection profiles](visuals/CHAPTER-10-SIX-COLLECTION-PROFILES.svg) · [Compiler timeline](visuals/CHAPTER-10-COMPILER-TIMELINE.svg) — initial package; review pending |
 | 11 | Understanding Hadith Commentaries | [Learner manuscript](CHAPTER-11-UNDERSTANDING-HADITH-COMMENTARIES.md) · [Teacher key](answer-keys/CHAPTER-11-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) · [Commentary layers](visuals/CHAPTER-11-COMMENTARY-LAYERS.svg) · [Reading workflow](visuals/CHAPTER-11-READING-WORKFLOW.svg) — initial package; review pending |
-| 12 | Hadith and Hanafi Jurisprudential Reasoning | Not started |
+| 12 | Hadith and Hanafi Jurisprudential Reasoning | [Learner manuscript](CHAPTER-12-HADITH-AND-HANAFI-JURISPRUDENTIAL-REASONING.md) · [Teacher key](answer-keys/CHAPTER-12-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) · [Muḥaddith and faqīh](visuals/CHAPTER-12-MUHADDITH-FAQIH-ROLES.svg) · [Hanafi reasoning card](visuals/CHAPTER-12-HANAFI-USUL-RULES.svg) — initial package; specialist review pending |
 | 13 | How to Research and Cite a Hadith | Not started |
 | 14 | Applying the Sunnah Responsibly | Not started |
 
@@ -47,3 +47,8 @@ Chapter 10, **The Six Major Sunni Collections**, adapts the Urdu-first master ma
 ## Chapter 11 scope and safeguards
 
 Chapter 11, **Understanding Hadith Commentaries**, adapts the Urdu-first master manuscript, outline and preliminary source register. It introduces the tasks of *sharḥ al-ḥadīth*: language and grammar, chain/narrator notes, variant routes, compiler chapter headings, apparent differences and scholarly benefits. It profiles *Fatḥ al-Bārī*, al-Nawawī's commentary on Ṣaḥīḥ Muslim, *ʿAwn al-Maʿbūd*, *Tuḥfat al-Aḥwadhī* and *Badhl al-Majhūd*. It carefully distinguishes the *matn*, *isnād*, translation, compiler heading, commentary, marginal note, editor's note and learner's own note. The applied exercise uses the digital locator Ṣaḥīḥ al-Bukhārī 1 with *Fatḥ al-Bārī* to teach attribution, not independent chain grading or legal rulings. The ten-entry source register records academic, bibliographical and digital research leads, with exact print editions and page-level collation pending. Two original accessible SVGs explain the commentary layers and responsible reading workflow. Qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending.
+
+
+## Chapter 12 scope and safeguards
+
+Chapter 12, **Hadith and Hanafi Jurisprudential Reasoning**, adapts the Urdu-first master manuscript, teacher key, outline and fourteen-source register. It distinguishes Hadith transmission/authentication (*thubūt*) from legal indication (*dalālah*), and introduces the roles of muḥaddith and faqīh, Qur'an and Sunnah, *ijmāʿ*, *qiyās*, *ʿurf*, *istiḥsān*, *khabar al-wāḥid*, *mursal*, reconciliation and *tarjīḥ*. It treats Abū Ḥanīfah's historical record and the school's Hadith/Athar literature with attribution safeguards, including the complex transmission history of Musnad recensions and the role of Zufar as a student/transmitter rather than an unverified book author. The applied *khiyār al-majlis* example uses Bukhārī 2107 and Muslim 1531a to demonstrate interpretive difference, not rejection of Hadith or a practical fatwa. The exact primary Hanafi fiqh passage for this example remains to be selected and collated. Two original accessible SVGs illustrate the distinct but connected scholarly roles and a study framework. Exact print editions, qualified Hadith and Hanafi Usul/fiqh review, Arabic/English proofreading, educational and accessibility review remain pending.

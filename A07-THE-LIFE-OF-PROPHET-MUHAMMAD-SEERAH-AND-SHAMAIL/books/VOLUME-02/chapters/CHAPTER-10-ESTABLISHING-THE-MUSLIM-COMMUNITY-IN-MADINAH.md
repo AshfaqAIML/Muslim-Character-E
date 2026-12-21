@@ -169,7 +169,7 @@ These are scholarly interpretations. They do not remove the document's importanc
 
 The Sahifah is relevant to the study of governance because it shows an early attempt to regulate relations among groups, identify shared responsibilities, preserve distinct religious identities and provide a way to handle disputes and security.
 
-The course's E06 unit on governance may explore broader questions of public authority and institutions. This chapter remains focused on the Seerah: the Prophet's ﷺ leadership and the early community in Madinah. It does not attempt to answer all modern constitutional or political questions.
+The course's E06 unit on governance may explore broader questions of public authority and institutions. This chapter remains focused on the Seerah: the Prophet's ﷺ leadership and the early community in Madinah. It does not attempt to answer all modern constitutional or political questions. The E01 course, **The Prophet ﷺ and the Early Community**, is a related cross-reference for broader study of the Prophet's ﷺ relationship with the early community. This chapter keeps its own focus on the three topics in the A07 outline: the mosque, brotherhood and Sahifah.
 
 ## How did the Prophet ﷺ unite Madinah's groups?
 

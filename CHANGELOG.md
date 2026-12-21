@@ -1,3 +1,16 @@
+# 21 December 2026 — A07 Chapter 01: Arabia Before the Prophetic Mission
+
+- Added the first initial English five-file package for **A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il**, Chapter 01: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs.
+- Adapted the controlling Urdu-first master manuscript, Chapter 01 outline, teacher key and source register. Preserved the chapter's three-topic sequence: Arabia's world; beliefs before Islam; and a world awaiting a prophet. The draft covers geographical and economic diversity, tribal identity and protection, poetry and oral memory, Makkah's sanctuary and commerce, the Qur'anic account of Ibrahim and Ismail عليهما السلام and the House, *ḥanīfiyyah*, Jewish and Christian communities in some regions, Byzantine/Sasanian frontier influence, social strengths and injustices, and the broad Quraysh/Banu Hashim affiliation of the Prophet ﷺ.
+- Preserved the master's source restraint: ten Qur'anic locator references, no standalone Hadith quotation, and no generated Arabic scripture or unapproved word-for-word translation. Six early Seerah/historical works and three modern academic/reference leads are individually labelled NEEDS-SCHOLAR-REVIEW; no item is marked VERIFIED. Claims about trade scale, exact routes, named Hanifs, prevalence of social practices and detailed distant genealogy remain qualified or deferred.
+- The English source register adds entry-specific evidence labels and records exact print editions, report-level source collation, Qur'an translation selection, qualified Seerah/Hadith/Aqidah and Tafsir review, English proofreading, educational, safeguarding and accessibility work as pending.
+- Added a regional orientation schematic and a tribal-society/trade-network diagram, both non-depictive and accessible with title/description metadata. The second SVG named in the master Volume I index could not be retrieved at its indexed path; the English diagram is an original adaptation of the master outline's visual brief, not a copy of that missing asset.
+- Created the A07 English course README and proposed Volume I chapter index. Preserved the official 16-chapter numbering. Chapter 01's Volume I path is provisional because D-03 (volume allocation) and D-04 (Parts grouping) remain open in the master.
+- Updated the English progress dashboard, course-status ledger, root README and this changelog. A07 now has **1 / 16 initial English chapter packages (6.25%)**; Chapters 02–16 remain not started in English. All A07 content remains an initial English editorial adaptation, not a verified translation, scholar-approved chapter or publication release.
+- Master snapshot inspected: `AshfaqAIML/Muslim-Character` commit `e70a8d3e1cfd2bb3a08175f727e7f4cba2309466`.
+
+---
+
 # 21 December 2026 — A06 Volume II: Chapter 14 — Applying the Sunnah Responsibly
 
 - Added the final initial English five-file editorial package for **A06 — Chapter 14: Applying the Sunnah Responsibly**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (one-month Sunnah practice tracker; source-to-practice course synthesis).

@@ -1,3 +1,12 @@
+## 21 December 2026 — A07 Chapter 09: The Pledges of Aqabah and Hijrah
+
+- Added the initial English five-file editorial package for **A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il, Chapter 09: The Pledges of Aqabah and Hijrah**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible non-depictive SVGs (schematic Hijrah sequence map; bilingual Aqabah pledges comparison).
+- Distinguished the First Pledge's moral terms, preserved in *Sahih al-Bukhari* 18/3892, from the Second Pledge's protection commitment, which is recorded chiefly in early Seerah literature. Common participant totals are attributed to their source traditions rather than treated as universally settled.
+- Covered Mus'ab ibn Umayr's teaching mission; Qur'anic references to Quraysh's plot (8:30) and the cave (9:40); the cave stay and journey reports in Bukhari 3905, 3653 and 3906; arrival at Quba; and the Hijri calendar's development. Ali's entrusted-property role and Dar al-Nadwah details remain attributed to Seerah reports, not to Qur'an 8:30 or the cited travel Hadith.
+- The route visual is sequence-based and schematic, not a precise route reconstruction. The chapter does not assert one exact Quba arrival day and distinguishes the actual journey in Rabi' al-Awwal from the Hijri calendar's Muharram year-opening and later administrative standardisation.
+- Updated the A07 course README, proposed Volume I chapter index, root README, progress dashboard, course-status ledger and this changelog. A07 now has **9 / 16 initial English packages (56.25%)**; proposed Volume I has **9 / 9 (100%)**. Chapters 10–16 remain not started in English. D-03 and D-04 remain open.
+- Printed-source collation, Qur'an checks, qualified Seerah/Hadith/Aqidah review, English proofreading, educational, safeguarding and accessibility reviews remain pending. No scholarly approval or publication is claimed.
+
 ## 21 December 2026 — A07 Chapter 08: The Isra and Mi'raj
 
 - Added the initial English five-file editorial package for **A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il, Chapter 08: The Isra and Mi'raj**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible non-depictive SVGs (source-aware conceptual overview; five-prayers Hadith sequence).

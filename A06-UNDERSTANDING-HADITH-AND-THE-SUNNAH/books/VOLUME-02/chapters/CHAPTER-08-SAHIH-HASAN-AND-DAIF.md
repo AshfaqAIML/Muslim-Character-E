@@ -48,7 +48,6 @@ In the commonly taught later technical definition, a **ṣaḥīḥ li-dhātihi*
 
 **ʿAdam al-ʿillah al-qādiḥah (عدم العلة القادحة) — absence of a damaging hidden defect.** The chain or text has no concealed defect that materially undermines a report which may appear sound at first glance. Identifying such a defect can require detailed comparison of routes and specialist knowledge of transmitters.
 
-<AsyncImage query=""/>
 ![The five conditions commonly stated for a sahih Hadith](visuals/CHAPTER-08-SAHIH-CONDITIONS-CHECKLIST.svg)
 
 *Figure 1. A learning checklist of five commonly stated conditions; it is not an automatic grading test.*

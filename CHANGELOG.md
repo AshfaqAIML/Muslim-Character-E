@@ -1,3 +1,16 @@
+# 21 December 2026 — A06 Volume I: Chapter 06 chronology audit and source-register refinement
+
+- Audited the existing five-file English package for **A06 — Chapter 06: The Sanad and Matn** against the controlling Urdu-first chapter outline and source register. The learner manuscript, teacher key, source register and two original SVGs were already present; no duplicate files were created.
+- Confirmed the chapter's core distinctions: sanad/isnad versus matn; attribution categories (*marfuʿ*, *mawquf*, *maqtuʿ*) versus chain continuity (*muttasil*, *munqatiʿ*); *maqtuʿ* versus *munqatiʿ*; and *marfuʿ* versus an authenticity grade. The package retains its limits against learner-led Hadith grading and subjective rejection of unfamiliar wording.
+- Filled the master-outline gap in the sample-chain activity by adding a chronology table ordered from the Prophet ﷺ towards the compiler. The table uses approximate death-date anchors, not dates of transmission. It explicitly records conflicting reports for ʿAlqamah ibn Waqqāṣ and warns that chronological possibility does not establish a meeting, hearing, connected chain, narrator reliability or authenticity.
+- Added a thirteenth review question and teacher-key answer on how to use chronology cautiously. Updated the assessment rubric from 18 to 20 marks to include this learning outcome; the key's teacher note identifies remaining biographical source collation.
+- Expanded the source register with seven biographical research leads for the named transmitters; added evidence-status labels to online research and classical-work tables; retained NEEDS-SCHOLAR-REVIEW for online leads and UNVERIFIED for classical editions not yet selected. Added Ibn Saʿd's *al-Ṭabaqāt al-Kubrā* as a classical collation lead for the Prophet's ﷺ and ʿUmar's chronological anchors. Corrected table separators and replaced the generic al-Dhahabī web locator with the specific digitised entry URL.
+- Read-back verified the learner chronology and thirteenth question, teacher-key answer and 20-mark rubric, seven biographical leads, evidence-status labels, and two existing accessible SVGs. The SVGs were retained unchanged; both have accessible title and description metadata.
+- Reconciled the A06 course README, Volume I chapter index, progress dashboard and course-status ledger. Counts are unchanged: Volume I **6 / 6 (100%)**, proposed Volume II **7 / 8 (87.5%)**, and A06 **13 / 14 (92.9%)**. Chapter 14, **Applying the Sunnah Responsibly**, remains the only A06 package not yet present.
+- Outstanding: exact printed editions and Bukhari 1 chain collation; biographical collation, especially the disputed death reports for ʿAlqamah and the Prophet/ʿUmar chronology; qualified Hadith specialist review; Arabic/English proofreading; educational and accessibility review. This remains an initial English editorial adaptation, not a verified translation, scholarly-approved chapter or publication release.
+
+---
+
 # 21 December 2026 — A06 Volume I: Chapter 05 package audit and bibliography refinement
 
 - Audited the existing five-file English package for **A06 — Chapter 05: The Development of Hadith Collections** against the controlling Urdu-first Chapter 05 outline and source register. The package was already present; no duplicate learner manuscript, answer key or SVG files were created.

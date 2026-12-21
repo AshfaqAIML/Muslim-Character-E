@@ -538,3 +538,12 @@ changelog; this file records the English edition only.
 - Recorded academic research on matn criticism and source-citation verification, comparative transmission history and classical works for future collation.
 - Updated the A06 course README, Volume I chapter index, root README, progress dashboard and course-status ledger. A06 now has **6 / 14 initial English packages (42.9%)**; Volume I has **6 / 6 (100%)**.
 - Printed-edition collation, qualified Hadith review, language proofreading, educational review and accessibility review remain pending. No scholarly approval or publication is claimed.
+
+
+## 21 December 2026 — A06 Volume II: English Chapter 07
+
+- Added the five-file initial English editorial package for **A06 — The Science of Hadith Narrators**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (ʿadālah/ḍabṭ dimensions; rijāl-entry anatomy).
+- Followed the Urdu-first master outline and manuscript: ʿilm al-rijāl; al-jarḥ wa al-taʿdīl; ʿadālah and ḍabṭ; narrator biography fields; the Tahdhīb family of works; critic disagreement; print/digital research; and ethical limits.
+- The practical exercise selects three names from the digital chain of Ṣaḥīḥ al-Bukhārī 1 for supervised research only. No new narrator grades are assigned. The register records online/academic research leads and an NYU digital catalogue locator for Ibn Abī Ḥātim's *al-Jarḥ wa al-Taʿdīl*, with printed entry collation pending.
+- Updated the A06 course index, new Volume II chapter index, root README, progress dashboard, course-status ledger and changelog. A06 now has **7 / 14 initial English packages (50%)**; Volume I remains 6 / 6, and Volume II has its first English package.
+- Selected print editions, three narrator entries, qualified Hadith review, English proofreading, educational review and accessibility review remain pending. No scholarly approval or publication is claimed.

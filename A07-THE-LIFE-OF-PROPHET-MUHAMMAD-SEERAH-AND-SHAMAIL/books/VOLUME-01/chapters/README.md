@@ -6,7 +6,7 @@
 
 ## English editorial status
 
-**8 / 9 proposed Volume I chapters have initial English packages.** Chapters 01–08 each include a learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. Chapter 09 is not started in the English edition. These counts describe English editorial drafts only; they do not imply scholarly approval or publication.
+**9 / 9 proposed Volume I chapters have initial English packages.** Chapters 01–09 each include a learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs. These counts describe English editorial drafts only; they do not imply scholarly approval or publication. These counts describe English editorial drafts only; they do not imply scholarly approval or publication.
 
 | Chapter | Official title | English package status |
 |---:|---|---|
@@ -18,7 +18,7 @@
 | 06 | Persecution and Patience in Makkah | [Learner manuscript](CHAPTER-06-PERSECUTION-AND-PATIENCE-IN-MAKKAH.md) · [Teacher key](answer-keys/CHAPTER-06-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-06-SOURCE-REGISTER.md) · [Persecution and boycott thematic sequence](visuals/CHAPTER-06-PERSECUTION-AND-BOYCOTT-THEMATIC-TIMELINE.svg) · [Makkan martyrs memorial](visuals/CHAPTER-06-MAKKAN-MARTYRS-AND-STEADFASTNESS-MEMORIAL.svg) — initial package; review pending |
 | 07 | Migration to Abyssinia | [Learner manuscript](CHAPTER-07-MIGRATION-TO-ABYSSINIA.md) · [Teacher key](answer-keys/CHAPTER-07-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-07-SOURCE-REGISTER.md) · [Abyssinia and Aksum regional orientation](visuals/CHAPTER-07-ABYSSINIA-AKSUM-REGIONAL-ORIENTATION.svg) · [Najashi court account source flow](visuals/CHAPTER-07-NAJASHI-COURT-ACCOUNT-SOURCE-FLOW.svg) — initial package; review pending |
 | 08 | The Isra and Mi'raj | [Learner manuscript](CHAPTER-08-THE-ISRA-AND-MIRAJ.md) · [Teacher key](answer-keys/CHAPTER-08-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-08-SOURCE-REGISTER.md) · [Isra/Mi'raj conceptual overview](visuals/CHAPTER-08-ISRA-MIRAJ-CONCEPTUAL-OVERVIEW.svg) · [Five prayers Hadith sequence](visuals/CHAPTER-08-FIVE-PRAYERS-HADITH-SEQUENCE.svg) — initial package; review pending |
-| 09 | The Pledges of Aqabah and Hijrah | Not started |
+| 09 | The Pledges of Aqabah and Hijrah | [Learner manuscript](CHAPTER-09-THE-PLEDGES-OF-AQABAH-AND-HIJRAH.md) · [Teacher key](answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Hijrah sequence map](visuals/CHAPTER-09-HIJRAH-SEQUENCE-MAP.svg) · [Aqabah pledges comparison](visuals/CHAPTER-09-AQABAH-PLEDGES-COMPARISON.svg) — initial package; review pending |
 
 ## Chapter 01 scope and safeguards
 
@@ -55,6 +55,10 @@ Chapter 08, **The Isra and Mi'raj**, adapts the course's Qur'an- and Hadith-led 
 ## Chapter 08 scope and safeguards
 
 Chapter 08, **The Isra and Mi'raj**, distinguishes al-Isra, the night journey described in Qur'an 17:1, from al-Mi'raj, the ascension described in Hadith reports. In the course's Sunni/Hanafi framework, the event is taught as a real miracle in body and soul while awake, subject to qualified Aqidah review. The chapter covers meetings with earlier Prophets, Sidrat al-Muntaha and the prescription of five daily prayers with source-specific caveats. It does not assert 27 Rajab as a proven historical date. Two original accessible non-depictive SVGs provide a source-category overview and a conceptual prayer-prescription sequence. The source register distinguishes Qur'an, Hadith, Seerah, Tafsir, later devotional custom and modern academic discussion. No Prophets, angels, al-Buraq or unseen realities are depicted. Printed-source collation, qualified Sunni/Hanafi Seerah/Hadith/Aqidah and Fiqh review remain pending.
+
+## Chapter 09 scope and safeguards
+
+Chapter 09, **The Pledges of Aqabah and Hijrah**, adapts the controlling Urdu-first outline and preserves the three-topic sequence: Yathrib's response to the message; the migration from Makkah; and the meaning of Hijrah. It distinguishes the initial meeting of a small Yathrib group from the two formal pledges, and separates the First Pledge's moral terms (Bukhari 18/3892) from the Second Pledge's protection commitment preserved in early Seerah accounts. The manuscript covers Mus'ab ibn Umayr's teaching work, Quraysh's plot (Qur'an 8:30), Ali's entrusted-property task as a Seerah report, the Cave of Thawr (Qur'an 9:40; Bukhari 3905 and 3653), Suraqah (Bukhari 3906), and arrival at Quba. It does not assert one exact arrival day, route track or waypoint. It distinguishes the Hijrah year from the later formal standardisation of the Hijri calendar and notes that Muharram begins the calendar year although the migration occurred in Rabi' al-Awwal. The two original accessible non-depictive SVGs are a schematic route-sequence map and a bilingual comparison of the two Aqabah pledges. Qur'an, Hadith, Seerah, Tafsir and modern route reconstruction are kept in separate evidence categories; printed collation and qualified review remain pending.
 
 ## Review rule
 

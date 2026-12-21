@@ -76,6 +76,17 @@ The manuscript does not quote Qur'anic or Hadith text, reproduce a publisher's U
 - **Limit:** not a primary source. Verify individual historical claims against classical biographies and collection introductions. Do not present its collection-count statistics as fixed totals.
 - **Evidence status:** **NEEDS-SCHOLAR-REVIEW**.
 
+### S5 — Scott C. Lucas, “Major Topics of the Hadith”
+
+- **Reference:** Scott C. Lucas, “Major Topics of the Hadith,” *Religion Compass*, vol. 2, no. 2 (2008), pp. 226–239.
+- **DOI / publisher page:** https://doi.org/10.1111/j.1749-8171.2007.00058.x
+- **Online record:** https://compass.onlinelibrary.wiley.com/doi/10.1111/j.1749-8171.2007.00058.x
+- **Relevant material:** a broad orientation to the contents of canonical Sunni Hadith collections and the subject areas represented in them.
+- **Use:** supplementary orientation only; it is not a primary source for the historical development of collection arrangements or compiler criteria.
+- **Limit:** publisher metadata and abstract were consulted; inspect the complete article and its argument before relying on any detailed claim or quoting it.
+- **Evidence status:** **NEEDS-SCHOLAR-REVIEW**.
+
+
 ## Core fact-check notes
 
 - Here, *musnad* and *muṣannaf* describe arrangements, not grades of authenticity. A work's title or order does not authenticate each narration.

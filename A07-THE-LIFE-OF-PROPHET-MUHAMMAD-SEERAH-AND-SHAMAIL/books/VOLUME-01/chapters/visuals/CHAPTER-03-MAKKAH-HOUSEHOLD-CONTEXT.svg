@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+  <title id="title">Marriage, household and mutual-support framework</title>
+  <desc id="desc">A text-only educational framework connecting trust and honesty, mutual respect, reassurance and counsel, family responsibility, service and loyalty. A side panel separates source types: Sahih reports, early Seerah narratives and educational reflections. It contains no people, home interior or religious figure depiction.</desc>
+  <rect width="1200" height="780" rx="28" fill="#f7f4ed"/>
+  <text x="60" y="65" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#172d3a">Marriage and household: a framework for reflection</text>
+  <text x="60" y="103" font-family="Arial, sans-serif" font-size="17" fill="#536875">Lessons from the reported relationship · not a fiqh ruling chart</text>
+  <rect x="60" y="150" width="760" height="550" rx="24" fill="#eef2ed" stroke="#b9c9c0" stroke-width="2"/>
+  <rect x="286" y="183" width="310" height="75" rx="16" fill="#234c4a"/>
+  <text x="441" y="213" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#fff">Mutual trust</text>
+  <text x="441" y="237" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#e8f0ec">honesty · reliability · respect</text>
+  <path d="M441 258 V300 M441 300 L222 340 M441 300 L660 340" stroke="#748d85" stroke-width="4" fill="none"/>
+  <rect x="105" y="340" width="310" height="92" rx="15" fill="#fff" stroke="#2e6473" stroke-width="2"/>
+  <text x="260" y="376" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#172d3a">Respect and agreement</text>
+  <text x="260" y="403" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#536875">hear · consult · value contribution</text>
+  <rect x="485" y="340" width="290" height="92" rx="15" fill="#fff" stroke="#2e6473" stroke-width="2"/>
+  <text x="630" y="376" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#172d3a">Care and responsibility</text>
+  <text x="630" y="403" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#536875">family · children · shared duties</text>
+  <path d="M260 432 V475 L441 512 M630 432 V475 L441 512" stroke="#748d85" stroke-width="4" fill="none"/>
+  <rect x="198" y="512" width="486" height="90" rx="16" fill="#fffaf0" stroke="#b58a48" stroke-width="3"/>
+  <text x="441" y="549" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3a">Support in hardship</text>
+  <text x="441" y="576" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#536875">listen · reassure · seek wise counsel</text>
+  <rect x="275" y="627" width="332" height="48" rx="13" fill="#dce8e3"/>
+  <text x="441" y="657" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#234c4a">Loyalty and gratitude</text>
+  <path d="M441 602 V627" stroke="#748d85" stroke-width="4"/>
+
+  <rect x="850" y="150" width="290" height="550" rx="24" fill="#fff" stroke="#d0d6d1" stroke-width="2"/>
+  <text x="875" y="190" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172d3a">Keep source types clear</text>
+  <rect x="875" y="224" width="240" height="100" rx="13" fill="#fffaf0" stroke="#b58a48" stroke-width="2"/>
+  <text x="895" y="257" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#805c28">Hadith reports</text>
+  <text x="895" y="283" font-family="Arial, sans-serif" font-size="14" fill="#536875">First revelation, virtue,</text>
+  <text x="895" y="305" font-family="Arial, sans-serif" font-size="14" fill="#536875">remembrance and glad tidings</text>
+  <rect x="875" y="350" width="240" height="110" rx="13" fill="#f0f5f5" stroke="#2e6473" stroke-width="2"/>
+  <text x="895" y="383" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#2e6473">Early Seerah reports</text>
+  <text x="895" y="409" font-family="Arial, sans-serif" font-size="14" fill="#536875">Trade, proposal, ages,</text>
+  <text x="895" y="431" font-family="Arial, sans-serif" font-size="14" fill="#536875">marriage and family details</text>
+  <rect x="875" y="486" width="240" height="125" rx="13" fill="#f5f0f6" stroke="#9277a1" stroke-width="2"/>
+  <text x="895" y="519" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#624b70">Learning reflections</text>
+  <text x="895" y="545" font-family="Arial, sans-serif" font-size="14" fill="#536875">Practical lessons on</text>
+  <text x="895" y="567" font-family="Arial, sans-serif" font-size="14" fill="#536875">communication and mutual</text>
+  <text x="895" y="589" font-family="Arial, sans-serif" font-size="14" fill="#536875">support, not legal rulings</text>
+  <text x="875" y="650" font-family="Arial, sans-serif" font-size="14" fill="#536875">All require careful wording;</text>
+  <text x="875" y="672" font-family="Arial, sans-serif" font-size="14" fill="#536875">print and scholar review pending.</text>
+  <text x="60" y="748" font-family="Arial, sans-serif" font-size="14" fill="#536875">Abstract diagram only. Refer detailed marital rights and duties to Courses C01–C02 and qualified scholarship.</text>
+</svg>

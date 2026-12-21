@@ -37,11 +37,12 @@ Narrator criticism is not permission for personal attack. Record only substantia
 ## Source-family relationships
 
 - **Ibn Abī Ḥātim al-Rāzī:** *al-Jarḥ wa al-Taʿdīl*.
-- **Al-Mizzī:** *Tahdhīb al-Kamāl fī Asmāʾ al-Rijāl*.
-- **Al-Dhahabī:** *Tadhhīb al-Tahdhīb* and *al-Kāshif* among related works.
-- **Ibn Ḥajar al-ʿAsqalānī:** *Tahdhīb al-Tahdhīb* and its shorter abridgement *Taqrīb al-Tahdhīb*.
+- **ʿAbd al-Ghanī al-Maqdisī:** the earlier *al-Kamāl fī Asmāʾ al-Rijāl*.
+- **Al-Mizzī:** *Tahdhīb al-Kamāl fī Asmāʾ al-Rijāl*, a corrected, rearranged and expanded work based on *al-Kamāl*.
+- **Al-Dhahabī:** *Tadhhīb Tahdhīb al-Kamāl fī Asmāʾ al-Rijāl* (often shortened to *Tadhhīb al-Tahdhīb*) and the separate *al-Kāshif fī maʿrifat man lahu riwāyah fī al-Kutub al-Sittah*.
+- **Ibn Ḥajar al-ʿAsqalānī:** *Tahdhīb al-Tahdhīb*, an abridgement of al-Mizzī's work with additions, and its shorter abridgement *Taqrīb al-Tahdhīb*.
 
-Titles and editorial histories must be checked against the selected editions. Do not confuse *Tahdhīb al-Kamāl*, *Tadhhīb al-Tahdhīb*, *Tahdhīb al-Tahdhīb* and *Taqrīb al-Tahdhīb*.
+Titles and editorial histories must be checked against the selected editions. Do not confuse al-Mizzī's *Tahdhīb al-Kamāl*, al-Dhahabī's full title *Tadhhīb Tahdhīb al-Kamāl* (also shortened to *Tadhhīb al-Tahdhīb*), and Ibn Ḥajar's separate *Tahdhīb al-Tahdhīb* and *Taqrīb al-Tahdhīb*.
 
 ## Narrator-entry anatomy
 
@@ -68,7 +69,7 @@ This is not a universal standardized ladder. Early critics did not always use a 
 3. **Can an honest narrator have weak memory?** Yes. Honesty does not automatically establish precision.
 4. **Why examine teachers and students?** To identify a narrator, investigate transmission links, chronology and the scope of a report.
 5. **What do the major works do?** They preserve biographical and narrator-evaluation material, but their scopes and methods differ.
-6. **How do Ibn Ḥajar's works relate?** *Taqrīb al-Tahdhīb* is a shorter abridgement of *Tahdhīb al-Tahdhīb*.
+6. **How are the similarly named works related?** Al-Dhahabī's *Tadhhīb Tahdhīb al-Kamāl* (shortened as *Tadhhīb al-Tahdhīb*) is distinct from Ibn Ḥajar's *Tahdhīb al-Tahdhīb*. Ibn Ḥajar's *Taqrīb al-Tahdhīb* is a shorter abridgement of his own *Tahdhīb al-Tahdhīb*.
 7. **Are technical terms identical for every critic?** No. Identify the critic, convention and context.
 8. **What if critics disagree?** Record both statements with sources and leave reconciliation/preponderance to qualified specialist study.
 9. **Why verify digital entries?** Search snippets can omit context, confuse names or obscure edition differences.

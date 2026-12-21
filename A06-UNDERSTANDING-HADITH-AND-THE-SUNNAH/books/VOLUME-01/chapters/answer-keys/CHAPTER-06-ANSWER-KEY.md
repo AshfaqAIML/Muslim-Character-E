@@ -4,7 +4,7 @@
 
 **A06 — Understanding Hadith and the Sunnah · Volume I**
 
-> **Teacher note:** This key supports classroom discussion; it is not a Hadith grading guide. Do not ask learners to authenticate reports independently. The example from *Ṣaḥīḥ al-Bukhārī* 1 remains subject to printed-edition collation and qualified review. The chain chronology uses provisional death-date anchors; ʿAlqamah's reported death date is disputed, and chronology alone does not establish direct hearing.
+> **Teacher note:** This key supports classroom discussion; it is not a Hadith grading guide. Do not ask learners to authenticate reports independently. The example from *Ṣaḥīḥ al-Bukhārī* 1 remains subject to printed-edition collation and qualified review. The chain chronology uses provisional death-date anchors; ʿAlqamah's reported death date is disputed, and chronology alone does not establish direct hearing. The Prophet's ﷺ and ʿUmar's chronological anchors still require collation against the selected classical biographical/historical edition.
 
 ## Learning checks
 

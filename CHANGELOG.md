@@ -1,3 +1,10 @@
+# 21 December 2026 — A06 Volume I: English Chapter 04
+
+- Added the five-file initial English editorial package for **A06 — Understanding Hadith and the Sunnah, Chapter 04: The Early Preservation of Hadith**: learner manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs (broad preservation timeline; learning-to-collection flow).
+- Followed the controlling Chapter 04 outline: Prophetic-period memorisation and writing; the reports that appear to restrict writing considered alongside reports of permission; source-critical treatment of early caliphal caution; the collection initiative associated with Umar ibn Abd al-Aziz; and the gradual movement from personal sheets and teaching networks to organised collections.
+- The preliminary register lists Bukhari 112–113 and Muslim 3004 as provisional digital discovery locators only. No Hadith wording is quoted or graded. The Umar ibn al-Khattab deliberation account and the Umar ibn Abd al-Aziz collection initiative are clearly marked for historical/source verification. The timeline uses broad periods and avoids unsupported exact dates.
+- Updated the A06 course landing page, Volume I chapter index, progress dashboard, course-status ledger, root README and changelog. A06 now has **4 / 14** initial English packages; Volume I has **4 / 6**. Printed-source collation and qualified Hadith, historical, language, educational and accessibility review remain pending. No approval or publication is claimed.
+
 # 21 December 2026 — A06 Volume I: English Chapter 03
 
 - Added the five-file initial English editorial package for **A06 — Understanding Hadith and the Sunnah, Chapter 03: The Prophet's Companions as Transmitters**: learner manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs (transmission across generations; Companion transmitter learning cards).

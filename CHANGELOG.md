@@ -1,3 +1,11 @@
+## 21 December 2026 — A07 Chapter 08: The Isra and Mi'raj
+
+- Added the initial English five-file editorial package for **A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il, Chapter 08: The Isra and Mi'raj**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible non-depictive SVGs (source-aware conceptual overview; five-prayers Hadith sequence).
+- Distinguishes al-Isra, the night journey stated in Qur'an 17:1, from al-Mi'raj, the ascension described in Hadith reports. The course's Sunni/Hanafi teaching framework affirms the event as a real miracle in body and soul while awake, with qualified Aqidah review pending. The manuscript covers the meetings with earlier Prophets, Sidrat al-Muntaha and the prescription of five daily prayers while noting variations between reports.
+- The chapter does not present 27 Rajab as a proven historical date and separates Qur'an, Hadith, Seerah, Tafsir, later devotional custom and modern academic discussion. Modern leads include Albayrak and Al Shueily (2022), Lukaa and Chiab (2025), and a Cambridge Core study on the meaning and narrative development of Isra; these require full-text and bibliographic review.
+- Updated the A07 course README, proposed Volume I chapter index, root README, progress dashboard and course-status ledger. A07 now has **8 / 16 initial English packages (50%)**; proposed Volume I has **8 / 9 (88.9%)**. Chapter 09 remains not started in English.
+- Selected printed editions, Qur'an text and translation checks, Hadith collation, qualified Sunni/Hanafi Seerah/Hadith/Aqidah and Fiqh review, English proofreading, educational, safeguarding and accessibility reviews remain pending. No scholarly approval or publication is claimed.
+
 # 21 December 2026 — A07 Chapter 07: Migration to Abyssinia
 
 - Added the initial English five-file Chapter 07 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible, non-depictive SVGs (Abyssinia/Aksum regional orientation; Najashi court account source flow).

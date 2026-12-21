@@ -1,3 +1,16 @@
+# 21 December 2026 — A07 Chapter 04: The First Revelation
+
+- Added the initial English five-file Chapter 04 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible, non-depictive SVGs (first-revelation sequence; early-believers source-aware gallery).
+- Adapted the controlling Urdu-first Chapter 04 outline, separate teacher key and source register. Preserved the three-topic sequence: the first revelation (Hira, Khadijah and Waraqa); the pause and resumption (al-Muddaththir); and the first community (early believers and Dar al-Arqam).
+- Kept the two principal Hadith reports distinct: *Sahih al-Bukhari* 3 narrates seclusion at Hira, the command to recite, Khadijah's reassurance and Waraqa's response; Bukhari 4 narrates a later encounter after a pause and connects it with al-Muddaththir 74:1–5. The pause's duration is not asserted.
+- Used Qur'anic locators 96:1–5 and 74:1–5, plus contextual locators 26:214 and 73:1–10. No uncollated Arabic Qur'anic text or unapproved English translation is reproduced. The English manuscript uses references and thematic paraphrase only.
+- Named Khadijah, Abu Bakr, ʿAli and Zayd as an introductory early-believer group while preserving uncertainty around categories and relative order. Dar al-Arqam is described as a known early Seerah setting; its chronology and detailed activities require separate source verification.
+- Added the University of Chicago dissertation by Mehmetcan Akpınar as a modern study of competing early-conversion traditions, and Chase F. Robinson's Cambridge history chapter for broad context. These are research leads, not religious authorities or substitutes for classical-source and qualified scholarly review.
+- Updated the A07 English course README and proposed Volume I index. Volume I remains provisional under D-03; the proposed three-part grouping remains open under D-04.
+- Updated the progress dashboard, course-status ledger and root README. A07 now has **4 / 16 initial English chapter packages (25%)**; Chapters 05–16 remain not started in English. All content remains an initial English editorial adaptation, not a verified translation, scholar-approved chapter or publication release.
+
+---
+
 # 21 December 2026 — A07 Chapter 03: Marriage to Khadijah رضي الله عنها
 
 - Added the initial English five-file Chapter 03 package: learner manuscript, separate teacher answer key, preliminary source register and two original accessible, non-depictive SVGs (Khadijah character-and-sources profile; marriage and household support framework).

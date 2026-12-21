@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Hijrah sequence from Makkah to Quba and Madinah</title>
+<desc id="desc">A schematic, not-to-scale sequence diagram of the Hijrah: Makkah, the cave of Thawr south of Makkah, an approximate coastal-plain journey with uncertain waypoints, Quba and Madinah. It does not depict the Prophet, Companions or any human figure, and it does not claim an exact route.</desc>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="600" y="58" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#25344a">THE HIJRAH — SEQUENCE OF PLACES</text>
+<text x="600" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#657184">مکّہ سے قباء اور مدینہ تک · schematic sequence, not a surveyed route</text>
+
+<rect x="82" y="150" width="300" height="128" rx="20" fill="#e7edf6" stroke="#5c7698" stroke-width="3"/>
+<text x="232" y="192" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#29415f">MAKKAH · مکّہ</text>
+<text x="232" y="228" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#29415f">Aqabah pledges and departure</text>
+<text x="232" y="255" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#526987">Quraysh plot: Qur'an 8:30</text>
+
+<path d="M232 279 V334" fill="none" stroke="#64748b" stroke-width="5"/>
+<path d="M220 322 L232 338 L244 322" fill="none" stroke="#64748b" stroke-width="5"/>
+
+<rect x="82" y="354" width="300" height="135" rx="20" fill="#f1eadf" stroke="#a18355" stroke-width="3"/>
+<text x="232" y="398" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#614b2b">THAWR · ثور</text>
+<text x="232" y="434" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#614b2b">Cave south of Makkah</text>
+<text x="232" y="463" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#806841">Three nights in Bukhari 3905</text>
+
+<path d="M384 421 H452" fill="none" stroke="#64748b" stroke-width="5"/>
+<path d="M440 409 L456 421 L440 433" fill="none" stroke="#64748b" stroke-width="5"/>
+
+<rect x="468" y="318" width="340" height="205" rx="20" fill="#edf0e7" stroke="#7f8e69" stroke-width="3"/>
+<text x="638" y="362" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#405238">THE JOURNEY · سفر</text>
+<text x="638" y="401" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#405238">Guide and coastal route</text>
+<text x="638" y="435" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#405238">Suraqah's pursuit</text>
+<text x="638" y="469" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#667650">Bukhari 3905–3906</text>
+<text x="638" y="496" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#667650">Exact waypoints are uncertain</text>
+
+<path d="M810 421 H876" fill="none" stroke="#64748b" stroke-width="5"/>
+<path d="M864 409 L880 421 L864 433" fill="none" stroke="#64748b" stroke-width="5"/>
+
+<rect x="892" y="250" width="235" height="128" rx="20" fill="#e8f0e8" stroke="#6d8c73" stroke-width="3"/>
+<text x="1009" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#32583a">QUBA · قباء</text>
+<text x="1009" y="328" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#32583a">Stay and mosque</text>
+<text x="1009" y="354" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#56765c">Rabi' al-Awwal · 1 AH</text>
+
+<path d="M1009 380 V430" fill="none" stroke="#64748b" stroke-width="5"/>
+<path d="M997 418 L1009 434 L1021 418" fill="none" stroke="#64748b" stroke-width="5"/>
+
+<rect x="892" y="448" width="235" height="128" rx="20" fill="#e7edf6" stroke="#5c7698" stroke-width="3"/>
+<text x="1009" y="490" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#29415f">MADINAH · مدینہ</text>
+<text x="1009" y="525" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" fill="#29415f">Community's next stage</text>
+<text x="1009" y="552" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#526987">Chapter 10 follows</text>
+
+<rect x="82" y="615" width="1045" height="82" rx="16" fill="#fff" stroke="#c8c3b8" stroke-width="2"/>
+<text x="604" y="650" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#25344a">IMPORTANT MAP NOTE</text>
+<text x="604" y="678" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#596779">Sequence only — not to scale. The coastal route is reported; exact path and several stop locations remain debated.</text>
+</svg>

@@ -39,15 +39,18 @@ This oral and practical dimension must not be overlooked. At the same time, it i
 
 ### Writing in the Prophetic period
 
-One well-known example concerns Abdullah ibn Amr ibn al-As (Allah be pleased with them). He is reported to have written what he heard from the Prophet ﷺ. In a report commonly located in Sahih al-Bukhari, the Prophet ﷺ is reported to have permitted him to write; the report is associated with the request of Abu Shah. Another report from Abu Hurayrah compares Abdullah's greater volume of transmission with his own and mentions Abdullah's writing.
+The early reports about writing must be kept distinct rather than combined into one story.
 
-These are important research leads, but a classroom draft should not reproduce wording or declare a final grading without checking the selected printed edition, its chapter placement, the full route and the relevant commentary. The written material associated with Abdullah is often discussed under the name *al-Ṣaḥīfah al-Ṣādiqah*. Its surviving textual history and the precise relationship between early records and later transmitted works require specialist bibliographical care.
+- **The request associated with Abu Shah:** a report in *Sahih al-Bukhari* (commonly located as no. 112 in digital numbering) describes a man from Yemen asking for the sermon to be written for him. The report is transmitted from Abu Hurayrah and is a specific example of writing on a particular occasion. It is not the report about Abdullah ibn Amr's personal notes.
+- **Abdullah ibn Amr's writing:** a report commonly located in *Sunan Abi Dawud* 3646 describes Abdullah ibn Amr ibn al-As (Allah be pleased with them both) writing what he heard from the Prophet ﷺ and asking about doing so. A separate report in *Sahih al-Bukhari* (commonly located as no. 113) has Abu Hurayrah mention Abdullah's writing. These are distinct transmissions; they must not be fused into one report or treated as one chain.
+
+These are research locators, not final printed citations or a grading by this chapter. Exact wording, routes, chapter placement and numbering must be checked in the selected printed editions and relevant commentary. The written material associated with Abdullah is often discussed under the name *al-Ṣaḥīfah al-Ṣādiqah*. Its surviving textual history and the precise relationship between early records and later transmitted works require specialist bibliographical care.
 
 ### Reports that appear to restrict writing
 
-A report in Sahih Muslim is commonly cited in discussions of a prohibition against writing from the Prophet ﷺ material other than the Qur'an. Other reports, including the permission associated with Abu Shah and Abdullah ibn Amr, indicate that writing was also permitted in particular circumstances.
+A report from Abu Sa'id al-Khudri in *Sahih Muslim* (commonly located as no. 3004 in some digital numbering systems) is often cited in discussions of a restriction on writing material from the Prophet ﷺ other than the Qur'an. It must be studied alongside the distinct reports about the Abu Shah request and Abdullah ibn Amr's writing. The reports do not all describe the same event, narrator or chain.
 
-Learners should not select one report and ignore the others. Hadith scholars have discussed the context, chronology, scope and reconciliation of these narrations. Explanations include a temporary precaution against confusion between Qur'anic revelation and other material, a distinction between particular circumstances, and the possibility of later permission. The details and preferred reconciliation must be taught from qualified Hadith commentary, not settled by a beginner's guess.
+Learners should not select one report and ignore the others, nor should they merge separate reports into a single account. Hadith scholars have discussed their context, chronology, scope and reconciliation. Explanations include a precaution against confusion between Qur'anic revelation and other material, distinctions between particular circumstances, and the possibility of permission at a later stage. The preferred reconciliation and its evidence must be taught from qualified Hadith commentary, not settled by a beginner's guess.
 
 The safe introductory conclusion is limited: **writing existed in the Prophetic period, but the reports about its regulation require contextual scholarly interpretation.** Do not claim either that all Hadith writing was forbidden throughout the Prophetic period or that every Companion routinely kept a written Hadith book.
 

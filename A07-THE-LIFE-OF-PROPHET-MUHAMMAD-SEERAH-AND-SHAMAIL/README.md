@@ -53,6 +53,11 @@ This is an English editorial adaptation of the Urdu-first master, not an approve
 - [Chapter 08 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
 - [Isra and Mi'raj conceptual overview](books/VOLUME-01/chapters/visuals/CHAPTER-08-ISRA-MIRAJ-CONCEPTUAL-OVERVIEW.svg)
 - [Five prayers Hadith sequence](books/VOLUME-01/chapters/visuals/CHAPTER-08-FIVE-PRAYERS-HADITH-SEQUENCE.svg)
+- [Chapter 08 learner manuscript — The Isra and Mi'raj](books/VOLUME-01/chapters/CHAPTER-08-THE-ISRA-AND-MIRAJ.md)
+- [Chapter 08 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Chapter 08 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Isra and Mi'raj conceptual overview](books/VOLUME-01/chapters/visuals/CHAPTER-08-ISRA-MIRAJ-CONCEPTUAL-OVERVIEW.svg)
+- [Five prayers Hadith sequence](books/VOLUME-01/chapters/visuals/CHAPTER-08-FIVE-PRAYERS-HADITH-SEQUENCE.svg)
 
 ## Course structure and boundaries
 

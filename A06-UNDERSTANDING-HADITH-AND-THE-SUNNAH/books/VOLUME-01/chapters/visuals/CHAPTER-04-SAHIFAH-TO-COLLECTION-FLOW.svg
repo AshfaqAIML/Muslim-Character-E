@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">From learning to written records and collections</title>
+<desc id="desc">A non-depictive flow diagram showing listening and observation, memory and practice, teaching networks, personal written sheets, comparison and organisation, and later collections. Arrows indicate overlapping supportive processes, not a single mandatory sequence.</desc>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#496b80"/></marker></defs>
+<rect width="1200" height="760" fill="#f7f5ef"/>
+<text x="60" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#17324d">From learning to collections</text>
+<text x="60" y="108" font-family="Arial,sans-serif" font-size="19" fill="#526273">Oral and written preservation work together</text>
+<g stroke="#496b80" stroke-width="5" fill="none" marker-end="url(#arrow)">
+<path d="M340 245 H425"/><path d="M775 245 H860"/>
+<path d="M600 310 V390"/><path d="M340 480 H425"/><path d="M775 480 H860"/>
+<path d="M600 545 V615"/>
+</g>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#203448">
+<rect x="55" y="175" width="285" height="135" rx="18" fill="#e3edf1" stroke="#9bb6c4" stroke-width="3"/>
+<text x="197" y="222" font-size="23" font-weight="700">Listen &amp; observe</text><text x="197" y="258" font-size="18">Words, actions and approvals</text>
+<rect x="425" y="175" width="350" height="135" rx="18" fill="#e9eee4" stroke="#aab99b" stroke-width="3"/>
+<text x="600" y="222" font-size="23" font-weight="700">Remember &amp; practise</text><text x="600" y="258" font-size="18">Memorisation, repetition and lived learning</text>
+<rect x="860" y="175" width="285" height="135" rx="18" fill="#f2eadb" stroke="#c9b48d" stroke-width="3"/>
+<text x="1002" y="222" font-size="23" font-weight="700">Teach others</text><text x="1002" y="258" font-size="18">Students, family and learning circles</text>
+<rect x="55" y="410" width="285" height="135" rx="18" fill="#eee5ef" stroke="#bba6bf" stroke-width="3"/>
+<text x="197" y="457" font-size="23" font-weight="700">Written sheets</text><text x="197" y="493" font-size="18">Ṣaḥīfah / ṣuḥuf</text>
+<rect x="425" y="410" width="350" height="135" rx="18" fill="#e4e9f2" stroke="#a6b4cc" stroke-width="3"/>
+<text x="600" y="457" font-size="23" font-weight="700">Compare &amp; organise</text><text x="600" y="493" font-size="18">Routes, wording, topics and records</text>
+<rect x="860" y="410" width="285" height="135" rx="18" fill="#e3edf1" stroke="#9bb6c4" stroke-width="3"/>
+<text x="1002" y="457" font-size="23" font-weight="700">Collections</text><text x="1002" y="493" font-size="18">Different scholarly arrangements</text>
+<rect x="350" y="615" width="500" height="85" rx="16" fill="#17324d"/>
+<text x="600" y="650" font-size="21" font-weight="700" fill="#ffffff">A continuing scholarly process</text>
+<text x="600" y="678" font-size="17" fill="#ffffff">No single path or one-time beginning</text>
+</g>
+<text x="600" y="365" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#526273">Supportive methods; not mutually exclusive</text>
+</svg>

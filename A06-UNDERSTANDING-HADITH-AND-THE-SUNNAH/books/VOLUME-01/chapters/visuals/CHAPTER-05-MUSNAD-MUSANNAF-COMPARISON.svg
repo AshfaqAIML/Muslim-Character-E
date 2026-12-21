@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">Comparing musnad and musannaf arrangements</title>
+<desc id="desc">Two parallel text diagrams compare a musnad collection arranged by Companion narrator with a musannaf collection arranged by subject. Examples are Musnad Ahmad for the first and the Musannaf of Abd al-Razzaq or Ibn Abi Shaybah for the second. A note explains that arrangement does not grade authenticity.</desc>
+<rect width="1400" height="900" fill="#f7f5ef"/>
+<text x="70" y="78" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#17324d">Two ways to arrange Hadith material</text>
+<text x="70" y="122" font-family="Arial,sans-serif" font-size="21" fill="#526273">Arrangement guides research; it does not by itself determine authenticity</text>
+<rect x="70" y="175" width="600" height="555" rx="22" fill="#e3edf1" stroke="#9bb6c4" stroke-width="3"/>
+<rect x="730" y="175" width="600" height="555" rx="22" fill="#f2eadb" stroke="#c9b48d" stroke-width="3"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#17324d">
+<text x="370" y="235" font-size="32" font-weight="700">MUSNAD</text>
+<text x="1030" y="235" font-size="32" font-weight="700">MUṢANNAF</text>
+</g>
+<g font-family="Arial,sans-serif" fill="#203448">
+<text x="115" y="285" font-size="21" font-weight="700">Organised by Companion narrator</text>
+<text x="775" y="285" font-size="21" font-weight="700">Organised by topic or chapter</text>
+</g>
+<g stroke="#496b80" stroke-width="3" fill="none">
+<path d="M370 330 V365 M370 415 V450 M370 500 V535"/>
+<path d="M1030 330 V365 M1030 415 V450 M1030 500 V535"/>
+</g>
+<g font-family="Arial,sans-serif" text-anchor="middle" font-size="21" fill="#203448">
+<rect x="180" y="310" width="380" height="58" rx="12" fill="#ffffff" stroke="#9bb6c4" stroke-width="2"/><text x="370" y="347">Reports under Abu Bakr</text>
+<rect x="180" y="390" width="380" height="58" rx="12" fill="#ffffff" stroke="#9bb6c4" stroke-width="2"/><text x="370" y="427">Reports under Umar</text>
+<rect x="180" y="470" width="380" height="58" rx="12" fill="#ffffff" stroke="#9bb6c4" stroke-width="2"/><text x="370" y="507">Reports under Aisha, etc.</text>
+<rect x="840" y="310" width="380" height="58" rx="12" fill="#ffffff" stroke="#c9b48d" stroke-width="2"/><text x="1030" y="347">Purification</text>
+<rect x="840" y="390" width="380" height="58" rx="12" fill="#ffffff" stroke="#c9b48d" stroke-width="2"/><text x="1030" y="427">Prayer and fasting</text>
+<rect x="840" y="470" width="380" height="58" rx="12" fill="#ffffff" stroke="#c9b48d" stroke-width="2"/><text x="1030" y="507">Trade and manners</text>
+</g>
+<g font-family="Arial,sans-serif" fill="#203448">
+<text x="115" y="590" font-size="20" font-weight="700">Useful for:</text><text x="115" y="625" font-size="19">Comparing a Companion's reports and routes.</text>
+<text x="115" y="675" font-size="19">Example: Musnad Ahmad ibn Hanbal.</text>
+<text x="775" y="590" font-size="20" font-weight="700">Useful for:</text><text x="775" y="625" font-size="19">Finding reports and early material on a subject.</text>
+<text x="775" y="675" font-size="19">Examples: Muṣannaf Abd al-Razzaq and Ibn Abi Shaybah.</text>
+</g>
+<rect x="70" y="775" width="1260" height="75" rx="16" fill="#17324d"/>
+<text x="700" y="822" font-family="Arial,sans-serif" text-anchor="middle" font-size="22" fill="#ffffff">Arrangement is not a grade: evaluate each report through its source and qualified Hadith scholarship.</text>
+</svg>

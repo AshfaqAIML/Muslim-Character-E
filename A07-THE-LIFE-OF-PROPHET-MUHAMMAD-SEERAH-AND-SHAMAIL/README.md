@@ -5,9 +5,9 @@
 
 ## Editorial status
 
-The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–07 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 08–16 are not started in English.
+The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–08 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 09–16 are not started in English.
 
-This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–07 are placed under the proposed Volume I working path for navigation only; that path does not ratify the allocation.
+This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–08 are placed under the proposed Volume I working path for navigation only; that path does not ratify the allocation.
 
 ## Course documents
 
@@ -48,6 +48,11 @@ This is an English editorial adaptation of the Urdu-first master, not an approve
 - [Chapter 07 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
 - [Abyssinia and Aksum regional orientation](books/VOLUME-01/chapters/visuals/CHAPTER-07-ABYSSINIA-AKSUM-REGIONAL-ORIENTATION.svg)
 - [Najashi court account source flow](books/VOLUME-01/chapters/visuals/CHAPTER-07-NAJASHI-COURT-ACCOUNT-SOURCE-FLOW.svg)
+- [Chapter 08 learner manuscript — The Isra and Mi'raj](books/VOLUME-01/chapters/CHAPTER-08-THE-ISRA-AND-MIRAJ.md)
+- [Chapter 08 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-08-ANSWER-KEY.md)
+- [Chapter 08 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-08-SOURCE-REGISTER.md)
+- [Isra and Mi'raj conceptual overview](books/VOLUME-01/chapters/visuals/CHAPTER-08-ISRA-MIRAJ-CONCEPTUAL-OVERVIEW.svg)
+- [Five prayers Hadith sequence](books/VOLUME-01/chapters/visuals/CHAPTER-08-FIVE-PRAYERS-HADITH-SEQUENCE.svg)
 
 ## Course structure and boundaries
 
@@ -76,7 +81,8 @@ A07 owns the Seerah and Shama'il study of the Prophet's ﷺ life, character and 
 | Chapter 05 — The Early Muslim Community | Initial five-file editorial package; review pending |
 | Chapter 06 — Persecution and Patience in Makkah | Initial five-file editorial package; review pending |
 | Chapter 07 — Migration to Abyssinia | Initial five-file editorial package; review pending |
-| Chapters 08–16 | Not started |
+| Chapter 08 — The Isra and Mi'raj | Initial five-file editorial package; review pending |
+| Chapters 09–16 | Not started |
 | Printed-source collation and source-critical review | Pending |
 | Qualified Seerah/Hadith/Aqidah review | Pending |
 | Educational, safeguarding, English-language and accessibility review | Pending |

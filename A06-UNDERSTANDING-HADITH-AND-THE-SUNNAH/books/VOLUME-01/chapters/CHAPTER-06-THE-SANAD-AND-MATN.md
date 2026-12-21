@@ -135,6 +135,23 @@ At this level, remember four points:
 
 *Figure 2. A text-based practice diagram. The digital example must be compared with the selected printed edition before final use.*
 
+## Reading the chronology of the sample chain
+
+The same chain can be considered in the opposite direction: from the earliest source towards the compiler. The following **death-date anchors are approximate historical aids**, not dates on which this particular report was transmitted.
+
+| Order from source towards compiler | Person | Approximate chronological anchor |
+|---:|---|---|
+| 1 | The Messenger of Allah ﷺ | 11 AH in the conventional Muslim chronology |
+| 2 | ʿUmar ibn al-Khaṭṭāb | Died in 23 AH; some reports place his burial in early 24 AH |
+| 3 | ʿAlqamah ibn Waqqāṣ al-Laythī | Disputed: biographical reports include 61, 62, 65 and 72 AH; Ibn Ḥibbān places his death during the rule of ʿAbd al-Malik |
+| 4 | Muḥammad ibn Ibrāhīm al-Taymī | 120 AH commonly given; 119 and 121 AH are also reported |
+| 5 | Yaḥyā ibn Saʿīd al-Anṣārī | 143 AH |
+| 6 | Sufyān ibn ʿUyaynah | 198 AH |
+| 7 | al-Ḥumaydī ʿAbdullāh ibn al-Zubayr | 219 AH |
+| 8 | Imām al-Bukhārī | 256 AH |
+
+The biographical references and disagreements behind these anchors are listed as B1–B7 in the Chapter 06 source register. The dates help learners ask whether the broad chronology is possible. **They do not prove that two transmitters met, that a particular hearing occurred, that every chain link is established, or that a report is authentic.** Those questions require evidence from transmission wording, biographical relationships, source comparison and qualified Hadith scholarship. In particular, do not replace the disputed death reports for ʿAlqamah with one falsely certain year.
+
 ## Why the isnad became a distinctive scholarly discipline
 
 The isnad helps researchers identify the claimed source of a report, investigate transmitters, compare different routes and detect mistaken or inaccurate attribution. Hadith scholars therefore studied transmitters' names, teachers and students, chronology, travel, hearing formulas and parallel chains.
@@ -181,6 +198,7 @@ Do not choose three reports and assign your own grades. The purpose is to learn 
 10. Why should a learner not reject a report solely because its wording seems unfamiliar?
 11. What is an ijazah, and what does it not automatically prove?
 12. What must be recorded when citing a Hadith report for academic or educational use?
+13. What can death dates help a reader investigate in a chain, and what can they not prove?
 
 ## Reflection
 

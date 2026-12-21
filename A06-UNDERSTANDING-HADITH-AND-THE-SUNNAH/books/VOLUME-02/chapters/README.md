@@ -5,7 +5,7 @@
 
 ## Editorial status
 
-**6 / 8 initial English packages (75%).** Chapters 07–12 have initial five-file editorial packages. This is not scholarly approval, a verified translation or a publication release. All human review gates remain open.
+**7 / 8 initial English packages (87.5%).** Chapters 07–13 have initial five-file editorial packages. This is not scholarly approval, a verified translation or a publication release. All human review gates remain open.
 
 ## Chapter sequence
 
@@ -16,6 +16,7 @@
 | 09 | Fabricated Narrations and Their Detection | [Learner manuscript](CHAPTER-09-FABRICATED-NARRATIONS-AND-DETECTION.md) · [Teacher key](answer-keys/CHAPTER-09-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-09-SOURCE-REGISTER.md) · [Research indicators, not verdicts](visuals/CHAPTER-09-RESEARCH-INDICATORS-NOT-VERDICTS.svg) · [Two historical cases](visuals/CHAPTER-09-TWO-HISTORICAL-CASES.svg) — initial package; review pending |
 | 10 | The Six Major Sunni Collections | [Learner manuscript](CHAPTER-10-SIX-MAJOR-SUNNI-COLLECTIONS.md) · [Teacher key](answer-keys/CHAPTER-10-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-10-SOURCE-REGISTER.md) · [Six collection profiles](visuals/CHAPTER-10-SIX-COLLECTION-PROFILES.svg) · [Compiler timeline](visuals/CHAPTER-10-COMPILER-TIMELINE.svg) — initial package; review pending |
 | 11 | Understanding Hadith Commentaries | [Learner manuscript](CHAPTER-11-UNDERSTANDING-HADITH-COMMENTARIES.md) · [Teacher key](answer-keys/CHAPTER-11-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-11-SOURCE-REGISTER.md) · [Commentary layers](visuals/CHAPTER-11-COMMENTARY-LAYERS.svg) · [Reading workflow](visuals/CHAPTER-11-READING-WORKFLOW.svg) — initial package; review pending |
+| 13 | How to Research and Cite a Hadith | [Learner manuscript](CHAPTER-13-HOW-TO-RESEARCH-AND-CITE-A-HADITH.md) · [Teacher key](answer-keys/CHAPTER-13-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-13-SOURCE-REGISTER.md) · [Takhrīj workflow](visuals/CHAPTER-13-TAKHRIJ-RESEARCH-WORKFLOW.svg) · [Citation template](visuals/CHAPTER-13-HADITH-CITATION-TEMPLATE.svg) — initial package; specialist review pending |
 | 12 | Hadith and Hanafi Jurisprudential Reasoning | [Learner manuscript](CHAPTER-12-HADITH-AND-HANAFI-JURISPRUDENTIAL-REASONING.md) · [Teacher key](answer-keys/CHAPTER-12-ANSWER-KEY.md) · [Source register](source-registers/CHAPTER-12-SOURCE-REGISTER.md) · [Muḥaddith and faqīh](visuals/CHAPTER-12-MUHADDITH-FAQIH-ROLES.svg) · [Hanafi reasoning card](visuals/CHAPTER-12-HANAFI-USUL-RULES.svg) — initial package; specialist review pending |
 | 13 | How to Research and Cite a Hadith | Not started |
 | 14 | Applying the Sunnah Responsibly | Not started |
@@ -52,3 +53,8 @@ Chapter 11, **Understanding Hadith Commentaries**, adapts the Urdu-first master 
 ## Chapter 12 scope and safeguards
 
 Chapter 12, **Hadith and Hanafi Jurisprudential Reasoning**, adapts the Urdu-first master manuscript, teacher key, outline and fourteen-source register. It distinguishes Hadith transmission/authentication (*thubūt*) from legal indication (*dalālah*), and introduces the roles of muḥaddith and faqīh, Qur'an and Sunnah, *ijmāʿ*, *qiyās*, *ʿurf*, *istiḥsān*, *khabar al-wāḥid*, *mursal*, reconciliation and *tarjīḥ*. It treats Abū Ḥanīfah's historical record and the school's Hadith/Athar literature with attribution safeguards, including the complex transmission history of Musnad recensions and the role of Zufar as a student/transmitter rather than an unverified book author. The applied *khiyār al-majlis* example uses Bukhārī 2107 and Muslim 1531a to demonstrate interpretive difference, not rejection of Hadith or a practical fatwa. The exact primary Hanafi fiqh passage for this example remains to be selected and collated. Two original accessible SVGs illustrate the distinct but connected scholarly roles and a study framework. Exact print editions, qualified Hadith and Hanafi Usul/fiqh review, Arabic/English proofreading, educational and accessibility review remain pending.
+
+
+## Chapter 13 scope and safeguards
+
+Chapter 13, **How to Research and Cite a Hadith**, adapts the Urdu-first master manuscript, teacher answer key, outline and eight-source register. It teaches an introductory *takhrīj* workflow: preserve the quotation, locate a primary source, record *matn* and *isnād* separately, compare routes and wordings, identify edition/platform numbering, attribute grades, check context and prepare a reproducible citation. Worked digital locators are Bukhārī 1, Muslim 1907a and Tirmidhī 2518. The latter distinguishes al-Tirmidhī's own “ḥasan ṣaḥīḥ” comment from the separate modern Darussalam platform label. Bukhārī 1 and Muslim 1907a are related intention reports with distinct chains and wording; they are not merged. The chapter explicitly does not train learners to independently authenticate chains or issue rulings. Two accessible SVGs provide a research workflow and citation template. Exact printed editions, chain/text collation, qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending.

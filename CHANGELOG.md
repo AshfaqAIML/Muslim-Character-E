@@ -1,3 +1,16 @@
+# 21 December 2026 — A06 Chapter 05 content audit and source-register alignment
+
+- Audited the existing five-file English package for **A06 — Chapter 05: The Development of Hadith Collections** against the controlling Urdu master outline, A06 course blueprint and Chapter 05 master source register. All five package files already existed on `main`; this pass revised the package and tracking records in place, without creating duplicate manuscripts or visuals.
+- Expanded the learner chapter and separate teacher answer key to cover the three transmission practices expressly identified in the master source framework: **samāʿ** (hearing a teacher), **qirāʾah / ʿarḍ** (reading material back to a teacher for listening/correction), and **ijāzah** (authorisation to transmit specified material). The wording distinguishes Hadith reading-back from the separate science of Qur'anic readings and avoids treating any one practice as an automatic guarantee of mastery.
+- Added the controlling outline's required pointer to South Asian Hadith scholarship for later study. The chapter flags later treatment, including the South Asian commentary *Badhl al-Majhūd*, rather than presenting an undeveloped survey.
+- Clarified compiler references by presenting death dates and approximate CE equivalents without relying on disputed or unnecessary birth-year details. Preserved cautions about recensions of al-Muwaṭṭaʾ, the variable historical Six Books grouping, al-Nasāʾī's *al-Kubrā* and *al-Mujtabā*, and edition-specific Hadith counts.
+- Rebuilt the preliminary source register around the master references: Shahab Ahmed's *Encyclopaedia Iranica* entry; Ghassan Abdul-Jabbar's 2020 Wiley chapter “Collections”; Asep Nahrul Musadad's 2026 article on al-Muwaṭṭaʾ and muṣannaf literature; and the Diyanet institutional overview. Added evidence-status labels, primary-work collation needs, date-conversion cautions and explicit pending review gates. No source is labelled VERIFIED or print-collated.
+- Read-back verified the learner manuscript, teacher answer key, expanded source register and both original non-depictive SVGs. The SVGs retain accessible title and description metadata.
+- Updated the A06 course README, Volume I chapter index, English progress dashboard, course-status ledger, root README and changelog. A06 remains **13 / 14 (92.9%)**; Volume I is **6 / 6**, Volume II is **7 / 8**, and Chapter 14 (**Applying the Sunnah Responsibly**) remains not started.
+- Outstanding: printed-edition and recension selection; bibliographical and page collation; qualified Hadith specialist review of collection histories, terminology and methods; Arabic-name/transliteration review; English proofreading; educational and accessibility review. No scholarly approval or publication is claimed.
+
+---
+
 # 21 December 2026 — A06 Chapter 04 source correction and package-count reconciliation
 
 - Audited A06 Chapter 04 against the controlling Urdu master chapter outline and Chapter 04 source register. The five-file English package already existed on `main`; this pass revised it in place rather than creating duplicate files.

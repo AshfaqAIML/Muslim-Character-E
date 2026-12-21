@@ -1,6 +1,6 @@
 # Chapter 05 — The Development of Hadith Collections
 
-**حدیث کی مجموعات کی تشکیل و ارتقا**
+**حدیث کے مجموعوں کی تشکیل و ارتقا**
 
 *A06 — Understanding Hadith and the Sunnah · Volume I · Initial English editorial adaptation*
 
@@ -55,7 +55,7 @@ These are broad descriptions. Individual works can have additional structures an
 
 ## The *al-Muwaṭṭaʾ* of Imam Malik
 
-Imam Malik ibn Anas (93–179 AH; approximately 711–795 CE) was a leading scholar of Madinah. His *al-Muwaṭṭaʾ* is among the earliest major surviving works of Hadith and Islamic legal learning. It was taught and transmitted in more than one recension, so the wording, arrangement and contents of a particular transmitted version should be identified when citing it.
+Imam Malik ibn Anas (d. 179 AH; approximately 795 CE) was a leading scholar of Madinah. His *al-Muwaṭṭaʾ* is among the earliest major surviving works of Hadith and Islamic legal learning. It was taught and transmitted in more than one recension, so the wording, arrangement and contents of a particular transmitted version should be identified when citing it.
 
 The *al-Muwaṭṭaʾ* is arranged by subject. It includes Prophetic reports, reports from Companions and Successors, material concerning the practice of the people of Madinah, and Imam Malik's legal discussion. It should therefore not be described as a book containing only Prophetic Hadith.
 
@@ -65,7 +65,7 @@ The outline calls the *al-Muwaṭṭaʾ* the earliest surviving work. For histor
 
 ## Imam al-Bukhari and his *Ṣaḥīḥ*
 
-Imam Muhammad ibn Isma'il al-Bukhari (194–256 AH; approximately 810–870 CE) travelled widely to learn Hadith from scholars and to compare transmissions. His *al-Jāmiʿ al-Ṣaḥīḥ*, commonly called *Ṣaḥīḥ al-Bukhārī*, became the most highly regarded Hadith collection in Sunni scholarship.
+Imam Muhammad ibn Isma'il al-Bukhari (d. 256 AH; approximately 870 CE) travelled widely to learn Hadith from scholars and to compare transmissions. His *al-Jāmiʿ al-Ṣaḥīḥ*, commonly called *Ṣaḥīḥ al-Bukhārī*, became the most highly regarded Hadith collection in Sunni scholarship.
 
 ### The project and selection
 
@@ -81,7 +81,7 @@ The book contains repeated reports and different chains in different places. Rep
 
 ## Imam Muslim and his *Ṣaḥīḥ*
 
-Imam Muslim ibn al-Hajjaj (204–261 AH; approximately 817–875 CE) was a major Hadith scholar of Nishapur. His *al-Jāmiʿ al-Ṣaḥīḥ*, commonly called *Ṣaḥīḥ Muslim*, is the second of the two most highly regarded Sunni *Ṣaḥīḥ* collections.
+Imam Muslim ibn al-Hajjaj (d. 261 AH; approximately 874–875 CE) was a major Hadith scholar of Nishapur. His *al-Jāmiʿ al-Ṣaḥīḥ*, commonly called *Ṣaḥīḥ Muslim*, is the second of the two most highly regarded Sunni *Ṣaḥīḥ* collections.
 
 ### The project and method
 
@@ -101,19 +101,19 @@ The four Sunan commonly included in the six-book Sunni grouping are:
 
 ### Sunan Abi Dawud
 
-Compiled by Imam Abu Dawud Sulayman ibn al-Ash'ath al-Sijistani (202–275 AH; approximately 817–889 CE). The work gives substantial attention to reports relevant to legal chapters and practical rulings. Its selection and comments should be studied in the context of Abu Dawud's own explanations and later scholarly evaluation. Inclusion in a Sunan does not mean every report in it is automatically authentic.
+Compiled by Imam Abu Dawud Sulayman ibn al-Ash'ath al-Sijistani (d. 275 AH; approximately 888–889 CE). The work gives substantial attention to reports relevant to legal chapters and practical rulings. Its selection and comments should be studied in the context of Abu Dawud's own explanations and later scholarly evaluation. Inclusion in a Sunan does not mean every report in it is automatically authentic.
 
 ### Jamiʿ al-Tirmidhi
 
-Compiled by Imam Muhammad ibn Isa al-Tirmidhi (209–279 AH; approximately 824–892 CE). It is often called *Jamiʿ al-Tirmidhi* and is also included among the Sunan. It is notable for comments on reports, including terminology concerning grades, and for recording the views and practices of jurists and scholars. The meaning of a particular grading term must be interpreted in context and with specialist guidance.
+Compiled by Imam Muhammad ibn Isa al-Tirmidhi (d. 279 AH; approximately 892 CE). It is often called *Jamiʿ al-Tirmidhi* and is also included among the Sunan. It is notable for comments on reports, including terminology concerning grades, and for recording the views and practices of jurists and scholars. The meaning of a particular grading term must be interpreted in context and with specialist guidance.
 
 ### Sunan al-Nasaʾi
 
-Compiled by Imam Ahmad ibn Shu'ayb al-Nasa'i (215–303 AH; approximately 830–915 CE). The collection is known for its careful selection and legal arrangement. The title may refer to the larger *al-Sunan al-Kubra* or the shorter *al-Sunan al-Sughra* (also known as *al-Mujtaba*); bibliographical references must identify which version is intended.
+Compiled by Imam Ahmad ibn Shu'ayb al-Nasa'i (d. 303 AH; approximately 915 CE). The collection is known for its careful selection and legal arrangement. The title may refer to the larger *al-Sunan al-Kubra* or the shorter *al-Sunan al-Sughra* (also known as *al-Mujtaba*); bibliographical references must identify which version is intended.
 
 ### Sunan Ibn Majah
 
-Compiled by Imam Muhammad ibn Yazid Ibn Majah al-Qazwini (209–273 AH; approximately 824–887 CE). It is commonly counted as the sixth book in the familiar Sunni six-book grouping. It contains material not found in the other five, but the reports within it vary in strength. Inclusion in this collection is not a blanket authentication of every narration.
+Compiled by Imam Muhammad ibn Yazid Ibn Majah al-Qazwini (d. 273 AH; approximately 886–887 CE). It is commonly counted as the sixth book in the familiar Sunni six-book grouping. It contains material not found in the other five, but the reports within it vary in strength. Inclusion in this collection is not a blanket authentication of every narration.
 
 ## The six-book Sunni grouping
 
@@ -136,13 +136,27 @@ These books became a widely used core reference set in Sunni Hadith scholarship.
 
 Do not say that every Sunni scholar throughout history used precisely the same six-book list, or that these six works exhaust all important Hadith literature. Other major works — including the *Muwaṭṭaʾ*, the *Musnad* of Ahmad, and the *Muṣannaf* works of Abd al-Razzaq and Ibn Abi Shaybah — remain important.
 
-## Ijāzah and teacher-student transmission
+The controlling course outline also flags South Asian Hadith scholarship for later study. This chapter points forward rather than offering an undeveloped survey: Chapter 11 returns to selected Hadith commentaries, including the South Asian work *Badhl al-Majhūd*. The subcontinent's scholarship should not be treated as one uniform tradition.
 
-An *ijāzah* is an authorisation granted by a qualified teacher to transmit a text or body of knowledge through a recognised scholarly relationship. Forms of ijazah and the practices surrounding them developed in different periods and scholarly settings.
+## Receiving, reading and transmitting Hadith
 
-Ijazah is part of the history of teacher-student transmission. It should not be reduced to a modern certificate or treated as an automatic guarantee that a recipient has mastered every detail of a text. The form of authorisation, the teacher's own transmission, the wording of the permission and the scholarly context all matter.
+Hadith scholars described several ways in which a student could receive material from a teacher and later transmit it. The terms below name distinct practices; they should not be collapsed into one modern idea of “certification”.
 
-Hadith learning also involved direct listening, reading to a teacher, comparison of copies and routes, discussion, memorisation and other recognised methods. Ijazah was one part of a wider system, not the only way knowledge was transmitted.
+### Samāʿ: hearing from a teacher
+
+*Samāʿ* is the student's hearing a teacher recite or dictate Hadith, whether the teacher is reading from a written source or relating material from memory. The student listens and records or remembers what is taught. The term concerns the mode of reception, not a grade assigned to the report.
+
+### Qirāʾah or ʿarḍ: reading back to the teacher
+
+In *qirāʾah ʿalā al-shaykh* or *ʿarḍ*, the student reads or recites the material to the teacher, who listens and may correct the student's copy or reading. In this chapter, *qirāʾah* refers to reading Hadith material back to a teacher; it is not a reference to the separate technical science of Qur'anic readings (*qirāʾāt*).
+
+### Ijāzah: authorisation to transmit
+
+An *ijāzah* is an authorisation granted by a qualified teacher for a student to transmit specified texts or material through the teacher's scholarly authority. Forms of ijazah and the practices surrounding them varied across periods and scholarly settings.
+
+Ijazah should not be reduced to a modern certificate or treated as an automatic guarantee that a recipient has mastered every detail of a text. The wording and scope of the authorisation, the teacher's own transmission and the scholarly context all matter.
+
+These practices existed alongside copying, comparison of manuscripts, memorisation, discussion and other modes of learning. This introductory outline does not attempt to list every technical mode or settle their relative legal status; those details require qualified study of classical Hadith methodology.
 
 ## How to use a collection responsibly
 
@@ -184,7 +198,7 @@ Do not add Hadith counts unless you identify the edition and explain how repetit
 9. Why does inclusion in a Sunan collection not automatically authenticate every report?
 10. Name the six books and their compilers.
 11. Why should the six-book grouping be described as a historical scholarly convention?
-12. What is an ijazah, and why is it not simply the same as a modern certificate?
+12. Distinguish *samāʿ*, *qirāʾah / ʿarḍ* and *ijāzah*. Why should none be reduced to a modern certificate?
 13. Why should Hadith counts always be tied to a named edition and counting method?
 14. What should a learner do when a report's wording, route or grading is disputed?
 
@@ -202,7 +216,7 @@ A book's arrangement makes some kinds of research easier than others. Write a sh
 - **Jāmiʿ:** a collection intended to cover a broad range of subjects.
 - **Al-Ṣaḥīḥayn:** the two Ṣaḥīḥs of al-Bukhari and Muslim.
 - **Al-Kutub al-Sittah:** the familiar six-book Sunni Hadith grouping.
-- **Ijāzah:** authorisation to transmit a text or body of knowledge through a recognised scholarly relationship.
+- **Samāʿ:** receiving Hadith by hearing a teacher recite or dictate it.\n- **Qirāʾah / ʿarḍ:** reading Hadith material to a teacher for listening and possible correction.\n- **Ijāzah:** authorisation to transmit specified material through a recognised scholarly relationship.
 - **Riwayah:** transmission or narration.
 - **Recension:** a particular transmitted version or form of a text.
 

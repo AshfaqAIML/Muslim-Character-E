@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">The Najashi court account: narrative sequence and source cautions</title>
+  <desc id="desc">A non-depictive flowchart of the traditional Seerah account: Quraysh delegates request the migrants' return, the ruler hears the migrants, Ja'far explains their beliefs and circumstances, the account associates a recitation from Surah Maryam with the meeting, and the ruler is said to protect them. A footer contrasts modern scholarship that accepts a likely migration but questions court details with scholarship that challenges the historicity of the whole narrative. This is not a transcript or a verified court record.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ee}.ink{fill:#20313d;font-family:Arial,sans-serif}.muted{fill:#536471;font-family:Arial,sans-serif}.head{font-size:33px;font-weight:700}.sub{font-size:18px}.label{font-size:22px;font-weight:700}.body{font-size:17px}.small{font-size:15px}.panel{fill:#fff;stroke:#263b4a;stroke-width:2}.green{fill:#e8efe9;stroke:#2c614e;stroke-width:2}.sand{fill:#f4ead4;stroke:#8b6932;stroke-width:2}.blue{fill:#e7edf3;stroke:#45677b;stroke-width:2}.line{stroke:#63717a;stroke-width:3;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="900"/>
+  <text class="ink head" x="60" y="68">The Najashi court account</text>
+  <text class="muted sub" x="60" y="103">A traditional Seerah sequence, not a verbatim transcript or independent court record</text>
+
+  <rect class="panel" x="80" y="140" width="1040" height="86" rx="15"/>
+  <text class="ink label" x="600" y="176" text-anchor="middle">Quraysh delegation requests the migrants' return</text>
+  <text class="muted small" x="600" y="204" text-anchor="middle">The familiar Ibn Ishaq / Ibn Hisham version names Amr ibn al-As and Abdullah ibn Abi Rabi'ah</text>
+
+  <path class="line" d="M600 226 V264"/>
+  <rect class="blue" x="80" y="264" width="1040" height="82" rx="15"/>
+  <text class="ink label" x="600" y="299" text-anchor="middle">The ruler hears the migrants' explanation</text>
+  <text class="muted small" x="600" y="326" text-anchor="middle">The traditional account presents the hearing as a decision to listen before judging</text>
+
+  <path class="line" d="M600 346 V384"/>
+  <rect class="green" x="80" y="384" width="1040" height="106" rx="15"/>
+  <text class="ink label" x="600" y="424" text-anchor="middle">Ja'far's address — paraphrased themes</text>
+  <text class="muted body" x="600" y="457" text-anchor="middle">Previous social conditions · the Prophet's ﷺ moral call · pressure on believers · reason for seeking refuge</text>
+  <text class="muted small" x="600" y="478" text-anchor="middle">Not the speaker's exact words; versions of the speech differ.</text>
+
+  <path class="line" d="M600 490 V528"/>
+  <rect class="sand" x="80" y="528" width="1040" height="108" rx="15"/>
+  <text class="ink label" x="600" y="568" text-anchor="middle">Question about Jesus and Mary · Surah Maryam recitation</text>
+  <text class="muted body" x="600" y="601" text-anchor="middle">The familiar report associates the recitation with the opening part of Surah Maryam.</text>
+  <text class="muted small" x="600" y="622" text-anchor="middle">Exact verse range and court dialogue are not asserted here.</text>
+
+  <path class="line" d="M600 636 V674"/>
+  <rect class="green" x="80" y="674" width="1040" height="82" rx="15"/>
+  <text class="ink label" x="600" y="709" text-anchor="middle">Reported outcome: the migrants are not surrendered</text>
+  <text class="muted small" x="600" y="736" text-anchor="middle">The traditional account says the Najashi allowed them to remain under his protection.</text>
+
+  <rect x="60" y="790" width="1080" height="84" rx="13" fill="#e9e5dc" stroke="#7d7568" stroke-width="1.5"/>
+  <text class="ink small" x="85" y="819">Modern source-critical debate</text>
+  <text class="muted small" x="85" y="844">Hylén (2024): migration likely; some court details may be later additions. Reynolds (2026): evidence for the</text>
+  <text class="muted small" x="85" y="865">migration narrative is weak; the court-weeping account may be an exegetical/apologetic construction.</text>
+</svg>

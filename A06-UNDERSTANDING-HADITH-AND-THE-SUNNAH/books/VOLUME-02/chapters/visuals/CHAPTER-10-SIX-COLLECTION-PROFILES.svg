@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">Profiles of the six major Sunni Hadith collections</title>
+<desc id="desc">Six-column educational comparison naming each collection, its broad arrangement and a key research caution. The diagram does not assign a global grade to any collection.</desc>
+<rect width="1200" height="820" fill="#f7f8fa"/>
+<text x="60" y="62" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#172033">Six collection profiles</text>
+<text x="60" y="98" font-family="Arial,sans-serif" font-size="18" fill="#465268">A research guide — not a ranking of every report in each book</text>
+<g font-family="Arial,sans-serif">
+<g transform="translate(60 140)">
+<rect width="340" height="180" rx="16" fill="#e8eef9" stroke="#647da8" stroke-width="2"/>
+<text x="20" y="38" font-size="23" font-weight="700" fill="#172033">Ṣaḥīḥ al-Bukhārī</text>
+<text x="20" y="72" font-size="17" fill="#172033">Thematic and legal chapters</text>
+<text x="20" y="104" font-size="16" fill="#334155">Chapter headings can express</text><text x="20" y="128" font-size="16" fill="#334155">the compiler's reasoning.</text>
+<text x="20" y="160" font-size="15" font-weight="700" fill="#8a3d25">Caution: reports may recur.</text>
+</g>
+<g transform="translate(430 140)">
+<rect width="340" height="180" rx="16" fill="#e9f3ee" stroke="#5d9076" stroke-width="2"/>
+<text x="20" y="38" font-size="23" font-weight="700" fill="#172033">Ṣaḥīḥ Muslim</text>
+<text x="20" y="72" font-size="17" fill="#172033">Related routes grouped together</text>
+<text x="20" y="104" font-size="16" fill="#334155">Useful for comparing chains</text><text x="20" y="128" font-size="16" fill="#334155">and variant wordings.</text>
+<text x="20" y="160" font-size="15" font-weight="700" fill="#8a3d25">Caution: separate the Introduction.</text>
+</g>
+<g transform="translate(800 140)">
+<rect width="340" height="180" rx="16" fill="#f5eee4" stroke="#a98758" stroke-width="2"/>
+<text x="20" y="38" font-size="23" font-weight="700" fill="#172033">Sunan Abī Dāwūd</text>
+<text x="20" y="72" font-size="17" fill="#172033">Legal / practical chapters</text>
+<text x="20" y="104" font-size="16" fill="#334155">Compiler comments help explain</text><text x="20" y="128" font-size="16" fill="#334155">selection and report treatment.</text>
+<text x="20" y="160" font-size="15" font-weight="700" fill="#8a3d25">Caution: silence ≠ automatic ṣaḥīḥ.</text>
+</g>
+<g transform="translate(60 350)">
+<rect width="340" height="180" rx="16" fill="#f1eafa" stroke="#8a70aa" stroke-width="2"/>
+<text x="20" y="38" font-size="23" font-weight="700" fill="#172033">Jāmiʿ al-Tirmidhī</text>
+<text x="20" y="72" font-size="17" fill="#172033">Broad religious subjects</text>
+<text x="20" y="104" font-size="16" fill="#334155">Includes report comments, route</text><text x="20" y="128" font-size="16" fill="#334155">comparison and juristic discussion.</text>
+<text x="20" y="160" font-size="15" font-weight="700" fill="#8a3d25">Caution: comments are contextual.</text>
+</g>
+<g transform="translate(430 350)">
+<rect width="340" height="180" rx="16" fill="#e8f1f4" stroke="#668d9d" stroke-width="2"/>
+<text x="20" y="38" font-size="23" font-weight="700" fill="#172033">Sunan al-Nasāʾī</text>
+<text x="20" y="72" font-size="17" fill="#172033">Legal chapters and route study</text>
+<text x="20" y="104" font-size="16" fill="#334155">Distinguish the shorter al-Mujtabā</text><text x="20" y="128" font-size="16" fill="#334155">from the larger al-Kubrā.</text>
+<text x="20" y="160" font-size="15" font-weight="700" fill="#8a3d25">Caution: identify the exact work.</text>
+</g>
+<g transform="translate(800 350)">
+<rect width="340" height="180" rx="16" fill="#f6e9ec" stroke="#a36e7b" stroke-width="2"/>
+<text x="20" y="38" font-size="23" font-weight="700" fill="#172033">Sunan Ibn Mājah</text>
+<text x="20" y="72" font-size="17" fill="#172033">Thematic chapters; additional reports</text>
+<text x="20" y="104" font-size="16" fill="#334155">Its zawāʾid can add material</text><text x="20" y="128" font-size="16" fill="#334155">for comparative research.</text>
+<text x="20" y="160" font-size="15" font-weight="700" fill="#8a3d25">Caution: additional ≠ authenticated.</text>
+</g>
+</g>
+<rect x="60" y="585" width="1080" height="155" rx="16" fill="#ffffff" stroke="#9aa4b2" stroke-width="2"/>
+<text x="88" y="628" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#172033">Use all six with a research question</text>
+<text x="88" y="666" font-family="Arial,sans-serif" font-size="18" fill="#334155">Collection reputation does not replace individual report assessment.</text>
+<text x="88" y="700" font-family="Arial,sans-serif" font-size="18" fill="#334155">Record the chain, wording, chapter, compiler comment and exact edition or platform.</text>
+</svg>

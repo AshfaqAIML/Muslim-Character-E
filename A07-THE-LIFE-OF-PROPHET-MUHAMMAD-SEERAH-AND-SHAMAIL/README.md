@@ -5,9 +5,9 @@
 
 ## Editorial status
 
-The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–06 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 07–16 are not started in English.
+The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–07 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 08–16 are not started in English.
 
-This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–06 are placed under the proposed Volume I working path for navigation only; that path does not ratify the allocation.
+This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–07 are placed under the proposed Volume I working path for navigation only; that path does not ratify the allocation.
 
 ## Course documents
 
@@ -43,6 +43,11 @@ This is an English editorial adaptation of the Urdu-first master, not an approve
 - [Chapter 06 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-06-SOURCE-REGISTER.md)
 - [Persecution and boycott thematic sequence](books/VOLUME-01/chapters/visuals/CHAPTER-06-PERSECUTION-AND-BOYCOTT-THEMATIC-TIMELINE.svg)
 - [Makkan martyrs and steadfastness memorial](books/VOLUME-01/chapters/visuals/CHAPTER-06-MAKKAN-MARTYRS-AND-STEADFASTNESS-MEMORIAL.svg)
+- [Chapter 07 learner manuscript — Migration to Abyssinia](books/VOLUME-01/chapters/CHAPTER-07-MIGRATION-TO-ABYSSINIA.md)
+- [Chapter 07 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-07-ANSWER-KEY.md)
+- [Chapter 07 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-07-SOURCE-REGISTER.md)
+- [Abyssinia and Aksum regional orientation](books/VOLUME-01/chapters/visuals/CHAPTER-07-ABYSSINIA-AKSUM-REGIONAL-ORIENTATION.svg)
+- [Najashi court account source flow](books/VOLUME-01/chapters/visuals/CHAPTER-07-NAJASHI-COURT-ACCOUNT-SOURCE-FLOW.svg)
 
 ## Course structure and boundaries
 
@@ -70,8 +75,9 @@ A07 owns the Seerah and Shama'il study of the Prophet's ﷺ life, character and 
 | Chapter 04 — The First Revelation | Initial five-file editorial package; review pending |
 | Chapter 05 — The Early Muslim Community | Initial five-file editorial package; review pending |
 | Chapter 06 — Persecution and Patience in Makkah | Initial five-file editorial package; review pending |
-| Chapters 07–16 | Not started |
-| Printed-source and Qur'an-translation collation | Pending |
-| Qualified Seerah/Hadith/Aqidah and Tafsir review | Pending |
+| Chapter 07 — Migration to Abyssinia | Initial five-file editorial package; review pending |
+| Chapters 08–16 | Not started |
+| Printed-source collation and source-critical review | Pending |
+| Qualified Seerah/Hadith/Aqidah review | Pending |
 | Educational, safeguarding, English-language and accessibility review | Pending |
 | Publication | Not approved |

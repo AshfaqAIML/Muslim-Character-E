@@ -1,3 +1,11 @@
+# 21 December 2026 — A06 Volume I: English Chapter 05
+
+- Added the five-file initial English editorial package for **A06 — Understanding Hadith and the Sunnah, Chapter 05: The Development of Hadith Collections**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (six-book reference chart; musnad/muṣannaf comparison).
+- Followed the controlling Chapter 05 outline: musnad and muṣannaf arrangements; teacher-student transmission and ijazah; al-Bukhari's and Muslim's Ṣaḥīḥ projects and Sunni reception; the four Sunan; Imam Malik's *al-Muwaṭṭaʾ*; and the familiar six-book grouping.
+- Used cautious historical framing: the *Muwaṭṭaʾ* is described as one of the earliest major surviving works, not unqualifiedly the earliest surviving Hadith writing; the six-book grouping is described as a later scholarly convention; al-Nasa'i's larger and shorter Sunan are distinguished; and inclusion in a Sunan is not presented as automatic authentication. Compiler dates are approximate death dates, not compilation dates.
+- The preliminary register records online academic/institutional orientation sources and classical works requiring printed-edition/recension collation. No Hadith wording is quoted and no individual report is graded. Both SVGs include accessible title and description metadata.
+- Updated the A06 course README, Volume I chapter index, progress dashboard, course-status ledger, root README and changelog. A06 now has **5 / 14** initial English packages; Volume I has **5 / 6**. Printed-source and recension collation, full bibliographical verification, qualified Hadith/history review, language, educational and accessibility review remain pending. No approval or publication is claimed.
+
 # 21 December 2026 — A06 Volume I: English Chapter 04
 
 - Added the five-file initial English editorial package for **A06 — Understanding Hadith and the Sunnah, Chapter 04: The Early Preservation of Hadith**: learner manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs (broad preservation timeline; learning-to-collection flow).

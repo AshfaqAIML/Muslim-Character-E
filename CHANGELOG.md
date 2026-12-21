@@ -1,3 +1,14 @@
+# 21 December 2026 — A06 Volume II: English Chapter 12
+
+- Added the five-file initial English editorial package for **A06 — Chapter 12: Hadith and Hanafi Jurisprudential Reasoning**: learner manuscript, separate teacher answer key, fourteen-entry source register and two original accessible SVGs (muḥaddith/faqīh responsibilities; Hanafi reasoning study card).
+- Adapted the Urdu-first master manuscript, answer key, outline and source register. Distinguished Hadith transmission/authentication (*thubūt*) from legal indication (*dalālah*); introduced *ijmāʿ*, *qiyās*, *ʿurf*, *istiḥsān*, *khabar al-wāḥid*, *mursal*, reconciliation and *tarjīḥ*.
+- Preserved historical nuance on Abū Ḥanīfah, direct attribution versus later *takhrīj*, the school's Hadith/Athar works and the transmission history of Musnad recensions. Zufar is identified as a student/transmitter; no unverified authored book is claimed.
+- Used Bukhārī 2107 and Muslim 1531a as digital locators for the *khiyār al-majlis* interpretive example. It is not a fatwa or a claim that one school rejects Hadith. The exact primary Hanafi fiqh passage expressly addressing this issue remains pending selection and collation.
+- Updated the A06 course README, Volume II chapter index, progress dashboard, course-status ledger, root README and changelog. A06 now has **12 / 14** initial English packages; proposed Volume II has **6 / 8**.
+- Exact printed editions, primary-source page collation, qualified Hadith and Hanafi Usul/fiqh review, Arabic/English proofreading, educational and accessibility review remain pending.
+
+---
+
 # 21 December 2026 — A06 Volume II: English Chapter 11
 
 - Added the five-file initial English editorial package for **A06 — Chapter 11: Understanding Hadith Commentaries**: learner manuscript, separate teacher answer key, preliminary source register and two original accessible SVGs (commentary layers; responsible reading workflow).

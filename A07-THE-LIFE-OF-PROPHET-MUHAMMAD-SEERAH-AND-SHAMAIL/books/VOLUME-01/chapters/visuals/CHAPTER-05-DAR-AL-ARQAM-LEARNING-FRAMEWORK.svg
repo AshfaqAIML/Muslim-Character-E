@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Dar al-Arqam: a source-aware learning framework</title>
+  <desc id="desc">An abstract educational diagram. Seerah reports remember the house associated with al-Arqam as a gathering place. The diagram connects that reported setting with learning the Qur'an, strengthening belief, worship, moral formation and mutual support. A note explains that it is not a floor plan, verified attendance list or exact timetable.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f4ee}.panel{fill:#fff;stroke:#263b4a;stroke-width:2}.ink{fill:#20313d;font-family:Arial,sans-serif}.muted{fill:#536471;font-family:Arial,sans-serif}.head{font-size:34px;font-weight:700}.sub{font-size:19px}.label{font-size:23px;font-weight:700}.body{font-size:18px}.small{font-size:16px}.accent{fill:#e8efe9;stroke:#2c614e;stroke-width:2}.gold{fill:#f4ead4;stroke:#8b6932;stroke-width:2}.line{stroke:#536471;stroke-width:3;fill:none}
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="820"/>
+  <text class="ink head" x="60" y="76">Dar al-Arqam: a reported learning framework</text>
+  <text class="muted sub" x="60" y="112">A conceptual diagram based on Seerah literature — not a reconstruction of a historical building</text>
+
+  <rect class="panel" x="60" y="160" width="1080" height="126" rx="18"/>
+  <text class="ink label" x="600" y="207" text-anchor="middle">A house associated with al-Arqam ibn Abi al-Arqam رضي الله عنه</text>
+  <text class="muted body" x="600" y="244" text-anchor="middle">Remembered in early Seerah reports as a place of gathering, teaching and support</text>
+
+  <path class="line" d="M600 286 V345 M190 345 H1010 M190 345 V392 M395 345 V392 M600 345 V392 M805 345 V392 M1010 345 V392"/>
+  <rect class="accent" x="60" y="392" width="260" height="150" rx="16"/>
+  <text class="ink label" x="190" y="438" text-anchor="middle">Qur'an learning</text>
+  <text class="muted body" x="190" y="477" text-anchor="middle">Receive, remember,</text>
+  <text class="muted body" x="190" y="505" text-anchor="middle">understand and act</text>
+
+  <rect class="gold" x="340" y="392" width="260" height="150" rx="16"/>
+  <text class="ink label" x="470" y="438" text-anchor="middle">Belief</text>
+  <text class="muted body" x="470" y="477" text-anchor="middle">Tawhid, Prophethood</text>
+  <text class="muted body" x="470" y="505" text-anchor="middle">and accountability</text>
+
+  <rect class="accent" x="620" y="392" width="260" height="150" rx="16"/>
+  <text class="ink label" x="750" y="438" text-anchor="middle">Worship</text>
+  <text class="muted body" x="750" y="477" text-anchor="middle">Prayer and remembrance</text>
+  <text class="muted body" x="750" y="505" text-anchor="middle">as religious practice</text>
+
+  <rect class="gold" x="900" y="392" width="240" height="150" rx="16"/>
+  <text class="ink label" x="1020" y="438" text-anchor="middle">Character</text>
+  <text class="muted body" x="1020" y="477" text-anchor="middle">Truthfulness, patience</text>
+  <text class="muted body" x="1020" y="505" text-anchor="middle">and care for others</text>
+
+  <path class="line" d="M190 542 V590 H600 M470 542 V590 M750 542 V590 M1020 542 V590 H600 V620"/>
+  <rect class="panel" x="300" y="620" width="600" height="86" rx="16"/>
+  <text class="ink label" x="600" y="658" text-anchor="middle">Mutual support and community bonds</text>
+  <text class="muted small" x="600" y="685" text-anchor="middle">Learning joined with worship, conduct and care</text>
+
+  <rect x="60" y="738" width="1080" height="52" rx="10" fill="#e9e5dc" stroke="#7d7568" stroke-width="1.5"/>
+  <text class="ink small" x="600" y="770" text-anchor="middle">Historical limit: no complete attendance list, floor plan, exact timetable or agreed institutional structure is claimed.</text>
+</svg>

@@ -1,3 +1,14 @@
+# 21 December 2026 — A06 Volume II: English Chapter 13
+
+- Added the initial five-file English editorial package for **A06 — Chapter 13: How to Research and Cite a Hadith**: learner manuscript, separate teacher answer key, eight-source register and two accessible SVGs (takhrīj research workflow; Hadith citation template).
+- Adapted the Urdu-first master manuscript, teacher key, outline and source register. The chapter teaches an introductory *takhrīj* workflow, separates *matn* and *isnād*, compares routes/wordings, identifies edition/platform numbering, attributes gradings and prepares reproducible citations.
+- Worked digital locators: Bukhārī 1, Muslim 1907a and Tirmidhī 2518. The Tirmidhī example distinguishes al-Tirmidhī's own “ḥasan ṣaḥīḥ” comment from the separate modern Darussalam platform label. The intention reports in Bukhārī and Muslim are treated as related reports with distinct chains and wording, not merged.
+- The chapter explicitly does not train learners to independently authenticate chains, resolve hidden defects or issue rulings. Unverified print details are left pending rather than guessed.
+- Updated the A06 Volume II chapter index, A06 course README, root README, progress dashboard, course-status ledger and changelog. A06 now has **13 / 14** initial English packages; proposed Volume II has **7 / 8**.
+- Exact printed editions, Arabic chain/text collation, qualified Hadith review, Arabic/English proofreading, educational and accessibility review remain pending.
+
+---
+
 # 21 December 2026 — A06 Volume II: English Chapter 12
 
 - Added the five-file initial English editorial package for **A06 — Chapter 12: Hadith and Hanafi Jurisprudential Reasoning**: learner manuscript, separate teacher answer key, fourteen-entry source register and two original accessible SVGs (muḥaddith/faqīh responsibilities; Hanafi reasoning study card).

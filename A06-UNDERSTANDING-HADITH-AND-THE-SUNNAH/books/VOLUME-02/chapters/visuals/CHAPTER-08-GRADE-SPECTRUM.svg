@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1120" viewBox="0 0 1300 1120" role="img" aria-labelledby="title desc">
+<title id="title">A teaching map of sahih, hasan, daif and fabricated reports</title>
+<desc id="desc">A branched map showing sahih li-dhatihi and hasan li-dhatihi, the possible strengthening of suitable routes to hasan li-ghayrihi or sahih li-ghayrihi, weak reports as a broad category with varying degrees, and fabricated mawdu reports as a distinct false-attribution category rather than merely the bottom of a linear scale.</desc>
+<rect width="1300" height="1120" fill="#fbfaf7"/>
+<text x="650" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#1c2b39">A MAP OF HADITH GRADES</text>
+<text x="650" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#596a78">Introductory relationships · Not a simple numerical ladder</text>
+<rect x="430" y="145" width="440" height="95" rx="18" fill="#e9f2e5" stroke="#6f8d5e" stroke-width="3"/>
+<text x="650" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#3c5d2d">Accepted reports · مقبول</text>
+<text x="650" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#506b43">Ṣaḥīḥ and Ḥasan in common later terminology</text>
+<path d="M650 240 V275 M650 275 H315 V303 M650 275 H985 V303" fill="none" stroke="#7a8a96" stroke-width="3"/>
+<rect x="80" y="303" width="470" height="230" rx="20" fill="#eaf1f8" stroke="#5d7c98" stroke-width="3"/>
+<text x="315" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#294c68">ṢAḤĪḤ · صحیح</text>
+<rect x="115" y="380" width="400" height="62" rx="12" fill="#ffffff" stroke="#9eb6c9" stroke-width="2"/>
+<text x="315" y="418" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#294c68">Ṣaḥīḥ li-dhātihi</text>
+<rect x="115" y="455" width="400" height="62" rx="12" fill="#dce8f1"/>
+<text x="315" y="493" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#294c68">Ṣaḥīḥ li-ghayrihi</text>
+<text x="315" y="558" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526171">On its own · Through suitable support</text>
+<rect x="750" y="303" width="470" height="230" rx="20" fill="#edf3e9" stroke="#718d5b" stroke-width="3"/>
+<text x="985" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#415f32">ḤASAN · حسن</text>
+<rect x="785" y="380" width="400" height="62" rx="12" fill="#ffffff" stroke="#a9bc9a" stroke-width="2"/>
+<text x="985" y="418" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#415f32">Ḥasan li-dhātihi</text>
+<rect x="785" y="455" width="400" height="62" rx="12" fill="#dfe8d6"/>
+<text x="985" y="493" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#415f32">Ḥasan li-ghayrihi</text>
+<text x="985" y="558" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#526171">On its own · Through suitable support</text>
+<rect x="110" y="610" width="1080" height="175" rx="22" fill="#fff3df" stroke="#b88e4b" stroke-width="3"/>
+<text x="650" y="654" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#765321">ḌAʿĪF · ضعیف</text>
+<text x="650" y="690" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#6a4c20">One or more required conditions are not met; the category has varying degrees.</text>
+<rect x="175" y="716" width="430" height="50" rx="10" fill="#ffffff" stroke="#c4a16c" stroke-width="2"/>
+<text x="390" y="748" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#765321">Mild weakness · ہلکی کمزوری</text>
+<rect x="695" y="716" width="430" height="50" rx="10" fill="#f1dfc2" stroke="#c4a16c" stroke-width="2"/>
+<text x="910" y="748" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#765321">Ḍaʿīf jiddan · ضعیف جداً</text>
+<path d="M650 785 V820" stroke="#8a7770" stroke-width="3" fill="none"/>
+<path d="M640 810 L650 820 L660 810" stroke="#8a7770" stroke-width="3" fill="none"/>
+<rect x="255" y="835" width="790" height="130" rx="22" fill="#f7e9e7" stroke="#a75f56" stroke-width="3"/>
+<text x="650" y="881" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="700" fill="#78433d">MAWḌŪʿ · موضوع</text>
+<text x="650" y="920" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#704a45">A fabricated or falsely attributed report — a distinct category.</text>
+<text x="650" y="948" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#704a45">Not every weak report is fabricated; very weak is not automatically mawḍūʿ.</text>
+<rect x="115" y="995" width="1070" height="82" rx="16" fill="#253848"/>
+<text x="650" y="1030" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Corroboration depends on the independence and nature of the routes.</text>
+<text x="650" y="1058" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#e7edf2">More copies do not automatically strengthen a report; every grade needs attributed scholarly assessment.</text>
+</svg>

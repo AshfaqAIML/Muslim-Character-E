@@ -1,0 +1,47 @@
+# A07 — The Life of Prophet Muhammad ﷺ: Seerah and Shama'il
+
+**School A — Foundations of Islam and Muslim Identity** · Permanent course ID A07  
+**Planned core textbook:** *Muhammad ﷺ: The Messenger, His Life, His Character and His Mission*
+
+## Editorial status
+
+The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapter 01 of 16 has its initial five-file editorial package**: learner manuscript, teacher answer key, source register and two original accessible SVGs. Chapters 02–16 are not started in English.
+
+This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapter 01 is placed under the proposed Volume I working path for navigation only; that path does not ratify the allocation.
+
+## Course documents
+
+- [Consolidated chapter outline](chapters_outline.md) — working course map and the 16 official chapter titles, purposes and source requirements.
+- [Proposed Volume I chapter index](books/VOLUME-01/chapters/README.md) — Chapters 01–09 in the working navigation proposal.
+- [Chapter 01 learner manuscript](books/VOLUME-01/chapters/CHAPTER-01-ARABIA-BEFORE-THE-PROPHETIC-MISSION.md)
+- [Chapter 01 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
+- [Chapter 01 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
+- [Regional orientation map](books/VOLUME-01/chapters/visuals/CHAPTER-01-ARABIA-REGIONAL-ORIENTATION.svg)
+- [Tribal society and trade networks diagram](books/VOLUME-01/chapters/visuals/CHAPTER-01-TRIBAL-SOCIETY-AND-TRADE.svg)
+
+## Course structure and boundaries
+
+The master course has 16 chapters. The official chapter numbering and titles are fixed by the Master Curriculum Catalogue. The three volume themes are recorded in the master Books & Manuscript Catalogue, but the chapter-to-volume allocation is a proposal (D-03), and the three-part grouping is also a proposal (D-04). Neither is formally approved. Do not silently convert these proposals into approved structure.
+
+A07 owns the Seerah and Shama'il study of the Prophet's ﷺ life, character and mission. Cross-references to E01 (early Islamic community and caliphate history) must be used carefully; E01 does not replace the Seerah focus of A07. The separate Young Explorers edition YE-03 is not counted as parent-course A07 content.
+
+## How to proceed
+
+1. Read the consolidated outline and the individual chapter outline before preparing each new chapter.
+2. Create and review the chapter source register before expanding historical claims.
+3. Keep Qur'anic references, Hadith reports, early Seerah narratives and modern academic context distinct.
+4. Do not invent quotations, grades, chains, page numbers, editions or exact routes.
+5. Preserve variants and uncertainty in historical reports; a report's presence in a chronicle does not itself prove authenticity.
+6. Use only non-depictive, accessible visuals. Never depict Allah, Prophets, angels or the unseen.
+7. Submit for qualified Seerah/Hadith/Aqidah review, English proofreading, educational and safeguarding review. No drafting workflow self-approves religious material.
+
+## Chapter delivery status
+
+| Work item | English status |
+|---|---|
+| Chapter 01 — Arabia Before the Prophetic Mission | Initial five-file editorial package; review pending |
+| Chapters 02–16 | Not started |
+| Printed-source and Qur'an-translation collation | Pending |
+| Qualified Seerah/Hadith/Aqidah review | Pending |
+| Educational, safeguarding, English-language and accessibility review | Pending |
+| Publication | Not approved |

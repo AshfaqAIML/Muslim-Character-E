@@ -5,14 +5,15 @@
 
 ## Editorial status
 
-The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–09 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 10–16 are not started in English.
+The Urdu-first master course has first editorial drafts for all 16 chapters, with separate teacher answer keys, preliminary source registers and two original SVG visuals each. In this English edition, **Chapters 01–10 of 16 have initial five-file editorial packages**: each has a learner manuscript, separate teacher answer key, source register and two original accessible SVGs. Chapters 11–16 are not started in English.
 
-This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–09 are placed under the proposed Volume I working path for navigation only; that path does not ratify the allocation.
+This is an English editorial adaptation of the Urdu-first master, not an approved translation, scholarly approval or publication release. The proposed three-volume allocation (D-03) and proposed three-part grouping (D-04) remain open with the curriculum owner. Chapters 01–09 are placed under the proposed Volume I working path and Chapter 10 under the proposed Volume II working path for navigation only; neither path ratifies the allocation.
 
 ## Course documents
 
 - [Consolidated chapter outline](chapters_outline.md) — working course map and the 16 official chapter titles, purposes and source requirements.
 - [Proposed Volume I chapter index](books/VOLUME-01/chapters/README.md) — Chapters 01–09 in the working navigation proposal.
+- [Proposed Volume II chapter index](books/VOLUME-02/chapters/README.md) — Chapters 10–14 in the working navigation proposal.
 - [Chapter 01 learner manuscript](books/VOLUME-01/chapters/CHAPTER-01-ARABIA-BEFORE-THE-PROPHETIC-MISSION.md)
 - [Chapter 01 teacher answer key](books/VOLUME-01/chapters/answer-keys/CHAPTER-01-ANSWER-KEY.md)
 - [Chapter 01 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-01-SOURCE-REGISTER.md)
@@ -58,6 +59,11 @@ This is an English editorial adaptation of the Urdu-first master, not an approve
 - [Chapter 09 source register](books/VOLUME-01/chapters/source-registers/CHAPTER-09-SOURCE-REGISTER.md)
 - [Hijrah sequence map](books/VOLUME-01/chapters/visuals/CHAPTER-09-HIJRAH-SEQUENCE-MAP.svg)
 - [Aqabah pledges comparison](books/VOLUME-01/chapters/visuals/CHAPTER-09-AQABAH-PLEDGES-COMPARISON.svg)
+- [Chapter 10 learner manuscript — Establishing the Muslim Community in Madinah](books/VOLUME-02/chapters/CHAPTER-10-ESTABLISHING-THE-MUSLIM-COMMUNITY-IN-MADINAH.md)
+- [Chapter 10 teacher answer key](books/VOLUME-02/chapters/answer-keys/CHAPTER-10-ANSWER-KEY.md)
+- [Chapter 10 source register](books/VOLUME-02/chapters/source-registers/CHAPTER-10-SOURCE-REGISTER.md)
+- [Madinah community institutions diagram](books/VOLUME-02/chapters/visuals/CHAPTER-10-MADINAH-COMMUNITY-INSTITUTIONS.svg)
+- [Sahifah of Madinah thematic summary](books/VOLUME-02/chapters/visuals/CHAPTER-10-SAHIFAH-MADINAH-THEMATIC-SUMMARY.svg)
 
 ## Course structure and boundaries
 
@@ -88,7 +94,8 @@ A07 owns the Seerah and Shama'il study of the Prophet's ﷺ life, character and 
 | Chapter 07 — Migration to Abyssinia | Initial five-file editorial package; review pending |
 | Chapter 08 — The Isra and Mi'raj | Initial five-file editorial package; review pending |
 | Chapter 09 — The Pledges of Aqabah and Hijrah | Initial five-file editorial package; review pending |
-| Chapters 10–16 | Not started |
+| Chapter 10 — Establishing the Muslim Community in Madinah | Initial five-file editorial package; review pending |
+| Chapters 11–16 | Not started |
 | Printed-source collation and source-critical review | Pending |
 | Qualified Seerah/Hadith/Aqidah review | Pending |
 | Educational, safeguarding, English-language and accessibility review | Pending |

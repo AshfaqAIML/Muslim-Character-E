@@ -1,3 +1,10 @@
+# 21 December 2026 — A06 Volume I: English Chapter 02
+
+- Added the initial five-file English editorial package for **A06 — Understanding Hadith and the Sunnah, Chapter 02: Hadith and Its Relationship With the Qur'an**: learner manuscript, separate teacher answer key, preliminary source register and two original non-depictive SVGs (Qur'an–Sunnah relationship; apparent-conflict research flow).
+- Adapted the Urdu-first chapter outline, learner manuscript, answer key and source register. Preserved the three relationships (confirmation, explanation/detail and additional Prophetic guidance), prayer and Hajj examples, the careful apparent-conflict method, the distinction between *naskh*, explanation and specification, and the bequest/inheritance case study. The case study is not a fatwa or a ruling for an actual estate.
+- The preliminary register records eight Qur'anic and six Hadith digital locators. The report at Bukhari 631 is not used as the sole source for all prayer rulings; the narrator detail flagged by the master remains for printed-source/commentary checking. The Tirmidhi 2120 digital page's Darussalam grade is not attributed to al-Tirmidhi. English meanings are original paraphrases, not published translations.
+- Updated the A06 course landing page, Volume I chapter index, progress dashboard, course status ledger, root README and changelog. A06 now has 2 of 14 initial English packages (Volume I: 2 of 6). Printed-source collation, qualified Hadith/Tafsir/Hanafi and inheritance-specialist review, language proofreading, educational and accessibility review remain pending. No approval or publication is claimed.
+
 ## 20 December 2026 — A06 Volume I: English Chapter 01
 
 - Began the English editorial adaptation of **A06 — Understanding Hadith and the Sunnah** with **Chapter 01: Why the Sunnah Matters**.

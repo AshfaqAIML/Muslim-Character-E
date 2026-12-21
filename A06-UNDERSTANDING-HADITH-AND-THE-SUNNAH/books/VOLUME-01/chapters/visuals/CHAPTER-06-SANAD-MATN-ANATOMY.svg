@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+<title id="title">Anatomy of a Hadith report: sanad and matn</title>
+<desc id="desc">A non-depictive diagram showing a chain from compiler through transmitters towards a report source, separated from the matn or reported wording. It shows that chain and text are studied together but require distinct examination.</desc>
+<rect width="1400" height="900" fill="#fbfaf7"/>
+<text x="700" y="55" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#192736">ANATOMY OF A HADITH REPORT</text>
+<text x="700" y="92" text-anchor="middle" font-family="Arial" font-size="20" fill="#566676">The sanad carries attribution; the matn carries reported wording or content</text>
+<rect x="70" y="140" width="1260" height="430" rx="24" fill="#eef3f8" stroke="#5c7d9b" stroke-width="3"/>
+<text x="115" y="190" font-family="Arial" font-size="27" font-weight="700" fill="#244a69">SANAD / ISNAD — CHAIN OF TRANSMISSION</text>
+<text x="700" y="230" text-anchor="middle" font-family="Arial" font-size="17" fill="#526171">Reading direction in a collection: compiler → transmitters → source</text>
+<g fill="#fff" stroke="#88a5bd" stroke-width="2">
+<rect x="95" y="285" width="170" height="112" rx="14"/><rect x="295" y="285" width="170" height="112" rx="14"/><rect x="495" y="285" width="170" height="112" rx="14"/><rect x="695" y="285" width="170" height="112" rx="14"/><rect x="895" y="285" width="170" height="112" rx="14"/><rect x="1095" y="285" width="170" height="112" rx="14"/>
+</g>
+<g font-family="Arial" fill="#243747" text-anchor="middle">
+<text x="180" y="328" font-size="19" font-weight="700">Compiler</text><text x="180" y="360" font-size="15">المصنّف</text>
+<text x="380" y="328" font-size="19" font-weight="700">Transmitter 1</text><text x="380" y="360" font-size="15">راوی</text>
+<text x="580" y="328" font-size="19" font-weight="700">Transmitter 2</text><text x="580" y="360" font-size="15">راوی</text>
+<text x="780" y="328" font-size="19" font-weight="700">Transmitter 3</text><text x="780" y="360" font-size="15">راوی</text>
+<text x="980" y="328" font-size="19" font-weight="700">Transmitter …</text><text x="980" y="360" font-size="15">راوی</text>
+<text x="1180" y="328" font-size="19" font-weight="700">Source</text><text x="1180" y="360" font-size="15">ماخذ</text>
+</g>
+<g fill="none" stroke="#456e8d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M265 341 H285 M277 333 L285 341 L277 349"/><path d="M465 341 H485 M477 333 L485 341 L477 349"/><path d="M665 341 H685 M677 333 L685 341 L677 349"/><path d="M865 341 H885 M877 333 L885 341 L877 349"/><path d="M1065 341 H1085 M1077 333 L1085 341 L1077 349"/>
+</g>
+<rect x="125" y="445" width="1150" height="85" rx="14" fill="#dce8f1"/>
+<text x="700" y="480" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#294d69">Chain research</text>
+<text x="700" y="510" text-anchor="middle" font-family="Arial" font-size="17" fill="#375b77">Identity · chronology · meeting/hearing · formula · narrator assessment · parallel routes</text>
+<path d="M700 570 V625 M690 613 L700 625 L710 613" stroke="#6b7c8c" stroke-width="3" fill="none"/>
+<rect x="70" y="640" width="1260" height="180" rx="24" fill="#edf3e9" stroke="#6c8759" stroke-width="3"/>
+<text x="115" y="690" font-family="Arial" font-size="27" font-weight="700" fill="#415c32">MATN — REPORTED WORDING OR CONTENT</text>
+<rect x="130" y="715" width="1140" height="75" rx="13" fill="#fff" stroke="#a3b792" stroke-width="2"/>
+<text x="700" y="746" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#2a3d25">Reported saying · action · approval · description · event</text>
+<text x="700" y="775" text-anchor="middle" font-family="Arial" font-size="16" fill="#526171">Variants · context · language · stronger reports · scholarly interpretation</text>
+<text x="700" y="865" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#7c5323">A chain of names alone does not authenticate a report; study chain and text together.</text>
+</svg>

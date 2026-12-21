@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-labelledby="title desc">
+<title id="title">The six books in Sunni Hadith scholarship</title>
+<desc id="desc">An accessible text-based reference chart listing the six commonly grouped Sunni Hadith collections, their compilers, approximate death dates and broad character. It notes that the grouping developed historically and that inclusion does not authenticate every report.</desc>
+<rect width="1400" height="1000" fill="#f7f5ef"/>
+<text x="70" y="72" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#17324d">The six books</text>
+<text x="70" y="116" font-family="Arial,sans-serif" font-size="21" fill="#526273">Al-Kutub al-Sittah · a familiar Sunni scholarly grouping</text>
+<g font-family="Arial,sans-serif">
+<g fill="#e3edf1" stroke="#9bb6c4" stroke-width="2"><rect x="70" y="170" width="600" height="190" rx="18"/><rect x="730" y="170" width="600" height="190" rx="18"/></g>
+<g fill="#e9eee4" stroke="#aab99b" stroke-width="2"><rect x="70" y="390" width="600" height="150" rx="18"/><rect x="730" y="390" width="600" height="150" rx="18"/></g>
+<g fill="#f2eadb" stroke="#c9b48d" stroke-width="2"><rect x="70" y="570" width="600" height="150" rx="18"/><rect x="730" y="570" width="600" height="150" rx="18"/></g>
+<g fill="#17324d" font-size="25" font-weight="700">
+<text x="105" y="220">Ṣaḥīḥ al-Bukhārī</text><text x="765" y="220">Ṣaḥīḥ Muslim</text>
+<text x="105" y="440">Sunan Abī Dāwūd</text><text x="765" y="440">Jāmiʿ al-Tirmidhī</text>
+<text x="105" y="620">Sunan al-Nasāʾī</text><text x="765" y="620">Sunan Ibn Mājah</text>
+</g>
+<g fill="#203448" font-size="20">
+<text x="105" y="265">Compiler: Muhammad ibn Isma'il al-Bukhari</text><text x="105" y="300">Death: 256 AH / c. 870 CE</text><text x="105" y="335">Selective Ṣaḥīḥ; subject books and chapters</text>
+<text x="765" y="265">Compiler: Muslim ibn al-Hajjaj</text><text x="765" y="300">Death: 261 AH / c. 875 CE</text><text x="765" y="335">Selective Ṣaḥīḥ; related routes often grouped</text>
+<text x="105" y="485">Compiler: Sulayman ibn al-Ash'ath</text><text x="105" y="520">Death: 275 AH / c. 889 CE · legal chapters</text>
+<text x="765" y="485">Compiler: Muhammad ibn Isa al-Tirmidhi</text><text x="765" y="520">Death: 279 AH / c. 892 CE · grading notes</text>
+<text x="105" y="665">Compiler: Ahmad ibn Shu'ayb al-Nasa'i</text><text x="105" y="700">Death: 303 AH / c. 915 CE · two major versions</text>
+<text x="765" y="665">Compiler: Muhammad ibn Yazid Ibn Majah</text><text x="765" y="700">Death: 273 AH / c. 887 CE · reports vary in strength</text>
+</g>
+<rect x="70" y="775" width="1260" height="150" rx="18" fill="#17324d"/>
+<text x="105" y="820" fill="#ffffff" font-size="23" font-weight="700">Important reading cautions</text>
+<text x="105" y="860" fill="#ffffff" font-size="19">• The six-book grouping developed historically; earlier lists were not always identical.</text>
+<text x="105" y="895" fill="#ffffff" font-size="19">• Inclusion in a Sunan does not mean every report is automatically authentic.</text>
+<text x="105" y="930" fill="#ffffff" font-size="19">• Dates are approximate compiler death dates, not book-completion dates.</text>
+</g>
+</svg>

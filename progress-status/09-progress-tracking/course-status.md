@@ -107,3 +107,6 @@ material available for English work — not English progress.
   [status reconciliation](https://github.com/AshfaqAIML/Muslim-Character/blob/main/progress-status/00-project-foundation/STATUS-RECONCILIATION.md).
 - When this ledger is next reconciled, record the new master commit here and update
   the changelog.
+
+
+A06 Volume I Chapter 02 has an initial English editorial adaptation based on the Urdu-first chapter outline, learner manuscript, separate teacher answer key and source register. The five-file package includes a learner manuscript, teacher key, preliminary source register and two original non-depictive SVGs. Its register records eight Qur'anic and six Hadith digital locators. It distinguishes confirmation, explanation/detail and additional Prophetic guidance, and treats apparent conflict and the bequest/inheritance case with explicit limits on learner competence. English meanings are original paraphrases. Printed-source collation, Hadith/Tafsir/Hanafi and inheritance-specialist review, language proofreading, educational review and accessibility review remain pending. A06 now has 2 of 14 initial English packages; no scholarly approval or publication is claimed.

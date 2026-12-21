@@ -1,7 +1,7 @@
 # Teacher Answer Key — Chapter 05
 
 **The Development of Hadith Collections**  
-**حدیث کی مجموعات کی تشکیل و ارتقا**
+**حدیث کے مجموعوں کی تشکیل و ارتقا**
 
 *A06 — Understanding Hadith and the Sunnah · Volume I*
 
@@ -38,9 +38,13 @@ Imam Malik's *al-Muwaṭṭaʾ* is one of the earliest major surviving works of 
 
 The familiar grouping is Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i and Ibn Majah. The grouping developed historically; other scholarly lists have included the *Muwaṭṭaʾ* in place of Ibn Majah. These are major works, not the entirety of Hadith literature.
 
-### Ijazah
+### Modes of receiving and transmitting Hadith
 
-An ijazah is a form of authorisation to transmit a text or body of knowledge. It is part of a wider teacher-student system and is not simply a modern certificate or a guarantee of complete mastery.
+- **Samāʿ:** the student hears a teacher recite or dictate Hadith material, from memory or a written source.
+- **Qirāʾah / ʿarḍ:** the student reads or recites the material to the teacher, who listens and may correct it. Here *qirāʾah* means reading Hadith back to a teacher, not the separate science of Qur'anic readings.
+- **Ijāzah:** the teacher authorises the student to transmit specified material through the teacher's scholarly authority.
+
+These are distinct practices with historical variations. Ijazah is not simply a modern certificate and does not automatically guarantee complete mastery. Detailed technical distinctions belong to specialist Hadith methodology.
 
 ## Suggested answers to review questions
 
@@ -55,7 +59,7 @@ An ijazah is a form of authorisation to transmit a text or body of knowledge. It
 9. **Why no automatic authentication?** A Sunan collection may include reports of differing strengths; inclusion must be understood according to the compiler's method and later scholarly evaluation.
 10. **Six books and compilers?** Bukhari—Muhammad ibn Isma'il; Muslim—Muslim ibn al-Hajjaj; Abu Dawud—Sulayman ibn al-Ash'ath; Tirmidhi—Muhammad ibn Isa; Nasa'i—Ahmad ibn Shu'ayb; Ibn Majah—Muhammad ibn Yazid.
 11. **Why historical convention?** The group emerged through later scholarly use; earlier lists did not always use precisely the same six works.
-12. **What is ijazah?** Authorisation to transmit a text or knowledge through a recognised scholarly relationship; it is one part of a wider transmission system.
+12. **What are samāʿ, qirāʾah / ʿarḍ and ijāzah?** Samāʿ is hearing a teacher recite or dictate; qirāʾah / ʿarḍ is reading material back to a teacher for listening and possible correction; ijāzah is authorisation to transmit specified material through a teacher's authority. They are distinct methods, not synonyms or automatic proof of mastery.
 13. **Why edition-specific counts?** Editions count repetitions, routes and report categories differently.
 14. **What if disputed?** Record the exact source and edition, compare routes and wording, consult qualified commentary and avoid independent grading or legal conclusions.
 

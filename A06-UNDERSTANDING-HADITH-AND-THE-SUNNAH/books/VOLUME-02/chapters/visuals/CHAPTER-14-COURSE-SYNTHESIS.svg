@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" role="img" aria-labelledby="title desc">
+  <title id="title">From Hadith source to responsible Sunnah practice</title>
+  <desc id="desc">A seven-stage sequence moves from locating a source, preserving the wording and route, reading context and related evidence, consulting juristic interpretation, selecting a manageable practice, practising with good character and people's rights, and teaching gently. Two side notes distinguish a transmission grade from a legal ruling and an online locator from printed-edition collation.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f6f2}.ink{fill:#172638}.muted{fill:#536477}.box1{fill:#eaf1f9;stroke:#7897bd;stroke-width:2}.box2{fill:#edf4ee;stroke:#81a18b;stroke-width:2}.box3{fill:#fbf0e4;stroke:#bc956a;stroke-width:2}.card{fill:#fff;stroke:#cbd4df;stroke-width:2}.title{font:700 36px Arial,sans-serif;fill:#172638}.sub{font:400 20px Arial,sans-serif;fill:#536477}.h{font:700 21px Arial,sans-serif;fill:#172638}.t{font:400 17px Arial,sans-serif;fill:#26384c}.small{font:400 15px Arial,sans-serif;fill:#536477}.n{font:700 18px Arial,sans-serif;fill:#fff}.circle{fill:#26384c}.arrow{stroke:#7b8ca0;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect class="bg" width="1440" height="960"/>
+  <text class="title" x="64" y="74">From source to responsible practice</text>
+  <text class="sub" x="64" y="112">A course synthesis: knowledge becomes daily conduct through careful interpretation and adab.</text>
+
+  <rect class="box1" x="64" y="160" width="395" height="142" rx="18"/>
+  <circle class="circle" cx="105" cy="204" r="24"/><text class="n" x="105" y="211" text-anchor="middle">1</text>
+  <text class="h" x="145" y="207">Locate the source</text>
+  <text class="t" x="145" y="246">Collection · book · chapter</text>
+  <text class="t" x="145" y="273">Narrator · edition or locator</text>
+
+  <rect class="box1" x="522" y="160" width="395" height="142" rx="18"/>
+  <circle class="circle" cx="563" cy="204" r="24"/><text class="n" x="563" y="211" text-anchor="middle">2</text>
+  <text class="h" x="603" y="207">Preserve the report</text>
+  <text class="t" x="603" y="246">Keep wording and chain distinct</text>
+  <text class="t" x="603" y="273">Do not merge different routes</text>
+
+  <rect class="box1" x="980" y="160" width="395" height="142" rx="18"/>
+  <circle class="circle" cx="1021" cy="204" r="24"/><text class="n" x="1021" y="211" text-anchor="middle">3</text>
+  <text class="h" x="1061" y="207">Read context</text>
+  <text class="t" x="1061" y="246">Related evidence · commentary</text>
+  <text class="t" x="1061" y="273">Language · setting · scope</text>
+  <path class="arrow" d="M459 231 H510 M917 231 H968"/>
+
+  <path class="arrow" d="M1177 302 V346 H263 V376"/>
+  <rect class="box2" x="64" y="376" width="395" height="142" rx="18"/>
+  <circle class="circle" cx="105" cy="420" r="24"/><text class="n" x="105" y="427" text-anchor="middle">4</text>
+  <text class="h" x="145" y="423">Learn the legal meaning</text>
+  <text class="t" x="145" y="462">Ask qualified Hanafi scholarship</text>
+  <text class="t" x="145" y="489">Understand the ruling and its proof</text>
+
+  <rect class="box2" x="522" y="376" width="395" height="142" rx="18"/>
+  <circle class="circle" cx="563" cy="420" r="24"/><text class="n" x="563" y="427" text-anchor="middle">5</text>
+  <text class="h" x="603" y="423">Choose a sound practice</text>
+  <text class="t" x="603" y="462">Manageable · informed · sustainable</text>
+  <text class="t" x="603" y="489">Protect obligations and responsibilities</text>
+
+  <rect class="box2" x="980" y="376" width="395" height="142" rx="18"/>
+  <circle class="circle" cx="1021" cy="420" r="24"/><text class="n" x="1021" y="427" text-anchor="middle">6</text>
+  <text class="h" x="1061" y="423">Practise with adab</text>
+  <text class="t" x="1061" y="462">Mercy · fairness · people's rights</text>
+  <text class="t" x="1061" y="489">Respect health and real circumstances</text>
+  <path class="arrow" d="M459 447 H510 M917 447 H968"/>
+
+  <path class="arrow" d="M1177 518 V565 H720 V594"/>
+  <rect class="box3" x="405" y="594" width="630" height="132" rx="18"/>
+  <circle class="circle" cx="450" cy="638" r="24"/><text class="n" x="450" y="645" text-anchor="middle">7</text>
+  <text class="h" x="493" y="641">Teach gently and refer difficult questions</text>
+  <text class="t" x="493" y="681">Attribute sources · respect recognised differences · ask qualified scholars</text>
+
+  <rect class="card" x="64" y="774" width="620" height="104" rx="16"/>
+  <text class="h" x="92" y="815">A report's grade ≠ its legal ruling</text>
+  <text class="t" x="92" y="849">Thubūt, dalālah and fiqh are connected but distinct questions.</text>
+  <rect class="card" x="756" y="774" width="620" height="104" rx="16"/>
+  <text class="h" x="784" y="815">An online locator ≠ print collation</text>
+  <text class="t" x="784" y="849">Check the chosen edition, wording and approved translation.</text>
+  <text class="small" x="64" y="924">Course capstone: source literacy → careful understanding → balanced action → better character.</text>
+</svg>

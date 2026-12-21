@@ -38,6 +38,10 @@ Imam Malik's *al-Muwaṭṭaʾ* is one of the earliest major surviving works of 
 
 The familiar grouping is Bukhari, Muslim, Abu Dawud, Tirmidhi, Nasa'i and Ibn Majah. The grouping developed historically; other scholarly lists have included the *Muwaṭṭaʾ* in place of Ibn Majah. These are major works, not the entirety of Hadith literature.
 
+### South Asian Hadith scholarship — later cross-reference
+
+The controlling outline flags Hadith scholarship in the subcontinent for later study. Chapter 05 should signpost the topic rather than ask learners to memorise a regional canon. The learner manuscript points to Chapter 11's study of selected commentaries, including *Badhl al-Majhūd*. When teaching this cross-reference, emphasise that South Asian scholarship is not one uniform tradition and that individual scholars, works and institutions require careful biographical and bibliographical identification.
+
 ### Modes of receiving and transmitting Hadith
 
 - **Samāʿ:** the student hears a teacher recite or dictate Hadith material, from memory or a written source.
